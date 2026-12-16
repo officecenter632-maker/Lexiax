@@ -1,0 +1,614 @@
+{
+ "version": 1,
+ "video_id": "cq36YXrfyJE",
+ "titre_video": "Ads You See Online Are Now Police Surveillance",
+ "duree_s": 1390.8,
+ "avancement": {
+  "lignes_traitees": 313,
+  "fin_traitee_s": 1390.8,
+  "nb_lignes_total": 313,
+  "complet": true
+ },
+ "nb_segments": 32,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.32,
+   "fin": 14.24,
+   "temps_estime": true,
+   "titre": "Your apps sell police a map of your movements",
+   "resume": "Police are commonly assumed to need a warrant under the Fourth Amendment to track someone's movements. The speech claims that apps such as a weather forecast app now sell the government a map of everywhere a user has been, including where they slept.",
+   "mots_cles": [
+    "police surveillance",
+    "Fourth Amendment",
+    "warrant",
+    "location data",
+    "weather app",
+    "government buying data",
+    "phone tracking"
+   ],
+   "texte": "Everyone knows the police need a warrant to track your movements. That's the Fourth Amendment... right? Not anymore. Because the app you checked for tomorrow's forecast just sold the government a map of everywhere you've been… Including where you slept last night."
+  },
+  {
+   "id": 2,
+   "debut": 14.24,
+   "fin": 61.2,
+   "temps_estime": true,
+   "titre": "Ben Renick murder: ad-tech location data targets the babysitter",
+   "resume": "After snake breeder Ben Renick was found dead in his Missouri reptile facility in 2017, investigators used a tool harvesting location data from popular apps and focused on the babysitter's phone. They reconstructed her movements without a warrant through an ad-tech database subscription starting around $7,500 a year, although she was innocent.",
+   "mots_cles": [
+    "Ben Renick",
+    "Missouri murder",
+    "snake breeder",
+    "babysitter",
+    "innocent suspect",
+    "ad-tech database",
+    "warrantless tracking",
+    "location data"
+   ],
+   "texte": "Ben Renick, a world-renowned exotic snake breeder, was found dead in his Missouri reptile facility in 2017, a pool of blood surrounding. Police thought one of his prized snakes had attacked and killed him. Until they looked closer. They found a shell casing. With few leads, investigators turned to a surveillance tool that harvests location data from popular phone apps. They searched for every phone that was near the property at the time of the murder. One device stood out. The babysitter’s. Investigators spent weeks reconstructing its movements… all without a warrant or its owner's knowledge. To track her, police didn't need a judge's approval. They just needed access to an ad-tech database and a subscription that reportedly starts at $7,500 a year. Except… she was totally innocent."
+  },
+  {
+   "id": 3,
+   "debut": 61.2,
+   "fin": 112.49,
+   "temps_estime": true,
+   "titre": "What Fog Reveal is and how it works",
+   "resume": "Fog Reveal, made by Virginia company Fog Data Science, founded by two former Department of Homeland Security officials, lets a detective draw a box on a map and see every phone in it plus up to 90 days of movements. It pulls location data from advertising systems in navigation, shopping and weather apps to build a 'pattern of life analysis', a method taken from intelligence agencies such as the NSA.",
+   "mots_cles": [
+    "Fog Reveal",
+    "Fog Data Science",
+    "Department of Homeland Security",
+    "pattern of life analysis",
+    "NSA",
+    "law enforcement database",
+    "advertising data",
+    "90 days of movements"
+   ],
+   "texte": "Right now, somewhere in America, a detective can open a web browser, draw a box on a map, choose a date, and click \"Search.\" Seconds later, they'll see every phone that entered that area and up to 90 days of where those phones traveled afterward. All thanks to Fog Reveal. It’s a product of a Virginia company called Fog Data Science, founded by 2 former senior officials from the Department of Homeland Security. Their platform pulls location data from the advertising systems embedded in the apps you use for navigation, shopping rewards, and local weather. It then feeds it all into a searchable database. Law enforcement agencies can log in and find out which phones were inside their perimeter of interest on a specific date, using what the tool calls a “pattern of life analysis.” The phrase came straight from the intelligence community. It’s the same methodology that the NSA uses to profile terrorism suspects."
+  },
+  {
+   "id": 4,
+   "debut": 112.49,
+   "fin": 143.44,
+   "temps_estime": true,
+   "titre": "Fog Reveal contracts uncovered by AP and EFF",
+   "resume": "By 2022, Associated Press reporters and the Electronic Frontier Foundation used freedom of information requests to show Fog Data Science had sold about 40 contracts to state highway patrols, sheriffs, police departments and federal agencies. Some small departments split the cost, making a tool tracking a quarter of a billion devices cheaper than a used police cruiser.",
+   "mots_cles": [
+    "Associated Press",
+    "Electronic Frontier Foundation",
+    "FOIA requests",
+    "police contracts",
+    "county sheriffs",
+    "Fog Data Science",
+    "250 million devices",
+    "cheap surveillance"
+   ],
+   "texte": "By 2022, investigative reporters at the Associated Press and the Electronic Frontier Foundation had uncovered the scope of the program through Freedom of Information Act requests. Fog Data Science had sold around 40 contracts to law enforcement agencies across the country. The list included state highway patrols, county sheriffs, municipal police departments, and federal agencies. Some smaller departments share access with neighboring jurisdictions to split the cost. It’s a tool that can track a quarter of a billion devices for less than the cost of a used police cruiser."
+  },
+  {
+   "id": 5,
+   "debut": 143.44,
+   "fin": 169.07,
+   "temps_estime": true,
+   "titre": "Sydney Sutherland case in Arkansas",
+   "resume": "When nurse Sydney Sutherland disappeared while jogging near Newport, Arkansas in 2020, a local prosecutor shared his agency's Fog Reveal access with the U.S. Marshals Service. Investigators identified devices present where she was last seen, which helped lead to the arrest of a local farmer for her assault and murder.",
+   "mots_cles": [
+    "Sydney Sutherland",
+    "Newport Arkansas",
+    "missing jogger",
+    "U.S. Marshals",
+    "Fog Reveal",
+    "murder investigation",
+    "device identification"
+   ],
+   "texte": "And Missouri wasn't an exception. When nurse Sydney Sutherland disappeared while jogging outside Newport, Arkansas in 2020, her phone was found in a ditch and police had almost nothing to go on. A local prosecutor shared his agency's Fog Reveal access with the U.S. Marshals Service, and investigators used the tool to identify which devices had been in the area when Sutherland was last seen. That data helped lead to the arrest of a local farmer for her assault and murder."
+  },
+  {
+   "id": 6,
+   "debut": 169.07,
+   "fin": 208.16,
+   "temps_estime": true,
+   "titre": "Secret use of Fog Reveal and EFF criticism",
+   "resume": "In both the Missouri and Arkansas investigations, the use of the surveillance tool was not disclosed to the defense or documented in court records. EFF senior adviser Bennett Cyphers called it mass surveillance on a budget, noting that sheriffs in counties under 100,000 people use a secretive, invasive tool on local crime.",
+   "mots_cles": [
+    "undisclosed evidence",
+    "defense rights",
+    "court record",
+    "Bennett Cyphers",
+    "EFF",
+    "mass surveillance on a budget",
+    "rural sheriffs",
+    "secrecy"
+   ],
+   "texte": "Fog’s use was not documented anywhere in the court record. That’s the part that should stop you cold. In two separate investigations, a surveillance tool was used to identify suspects. In neither case was its existence disclosed to the defense. Bennett Cyphers, a senior adviser at the EFF who led the public records investigation, described it as \"a mass surveillance program on a budget.\" He noted there had been no previous record of companies selling this kind of granular data directly to local law enforcement. \"We're seeing counties with less than 100,000 people,\" he said, \"where the sheriff is using this extremely high-tech… invasive, secretive surveillance tool to chase down local crime.\""
+  },
+  {
+   "id": 7,
+   "debut": 208.16,
+   "fin": 237.6,
+   "temps_estime": false,
+   "titre": "Data comes from apps, not carriers or subpoenas",
+   "resume": "Unlike tools that tap cell towers or require subpoenas to Apple, Google or phone carriers, Fog Reveal uses data police never officially collected. Freely used apps gather it, then brokers buy, aggregate and repackage it until it reaches a web portal a county sheriff can open on a laptop.",
+   "mots_cles": [
+    "Fog Reveal",
+    "cell towers",
+    "no subpoena",
+    "phone carriers",
+    "data brokers",
+    "free apps",
+    "data supply chain",
+    "web portal"
+   ],
+   "texte": "Fog Reveal is different from the surveillance tools you’re probably imagining. It doesn’t tap cell towers, go to Apple or Google or your carrier, or require a subpoena or any contact with the company that made your phone to work. The data it uses was never officially collected by law enforcement at all. Instead, it was collected by the apps people freely use. That data is then sold to brokers for the highest bid, aggregated and repackaged until it lands in a web portal that a county sheriff can access from a laptop."
+  },
+  {
+   "id": 8,
+   "debut": 237.6,
+   "fin": 267.2,
+   "temps_estime": false,
+   "titre": "Venntel, Gravy Analytics and federal clients",
+   "resume": "Venntel, a subsidiary of Gravy Analytics, sits at the center of the location data supply chain. Its confirmed government clients include the IRS, DHS, ICE, Customs and Border Protection, the DEA and the FBI, and it claims to source data from over 80,000 apps whose developers mostly do not know where it goes.",
+   "mots_cles": [
+    "Venntel",
+    "Gravy Analytics",
+    "data broker",
+    "IRS",
+    "ICE",
+    "FBI",
+    "DEA",
+    "Customs and Border Protection",
+    "80,000 apps"
+   ],
+   "texte": "The broker sitting at the center of that supply chain is called Venntel, a subsidiary of a company called Gravy Analytics. Venntel's confirmed government clients include the IRS, the Department of Homeland Security, Immigration and Customs Enforcement, Customs and Border Protection, the DEA, and the FBI. Venntel claims to source its data from over 80,000 different apps. The developers of most of those apps almost certainly have no idea where their users' location data ends up. Which is problematic."
+  },
+  {
+   "id": 9,
+   "debut": 267.2,
+   "fin": 305.84,
+   "temps_estime": false,
+   "titre": "How buying location data sidesteps the Fourth Amendment",
+   "resume": "The Fourth Amendment, in place since 1791, requires probable cause, a judge's signature and a specific description before the government searches private life. Companies can still sell location history to federal agencies because the data is removed from constitutional protection before the government takes it.",
+   "mots_cles": [
+    "Fourth Amendment",
+    "probable cause",
+    "search warrant",
+    "constitutional privacy",
+    "legal loophole",
+    "federal agencies",
+    "location history",
+    "1791"
+   ],
+   "texte": "How is any of this legal? The Fourth Amendment is supposed to protect you from exactly this kind of warrantless government surveillance. Yet here we are. The Fourth Amendment says the government can’t search your private life without a warrant. That’s the deal. Police need probable cause, a judge’s signature, and a specific description of what they’re looking for to get in the door. It’s been that way since 1791. So how, you ask, is a company selling your location history to federal agencies without any of that? How does that not violate the most foundational privacy protection in American law? Easy. They make the data disappear from the Constitution before they take it."
+  },
+  {
+   "id": 10,
+   "debut": 305.84,
+   "fin": 339.15,
+   "temps_estime": true,
+   "titre": "The Third-Party Doctrine explained",
+   "resume": "Under the Third-Party Doctrine, law since the 1970s, sharing information with an app, bank or phone company forfeits the reasonable expectation of privacy in it, including against the government. The government can then obtain it from that third party without a warrant.",
+   "mots_cles": [
+    "Third-Party Doctrine",
+    "reasonable expectation of privacy",
+    "voluntary disclosure",
+    "warrantless access",
+    "banks",
+    "phone companies",
+    "apps",
+    "Fourth Amendment"
+   ],
+   "texte": "Here’s how it works. The moment you share your information with a third party app, bank, or phone company, the law says you've voluntarily surrendered your reasonable expectation of privacy in it. Not to that company specifically… to everyone. Including the government. Once it's in someone else's hands, the Fourth Amendment stops following it. The government doesn't need a warrant to get it from the third party, because legally it's not your information anymore. You gave it away; you assumed the risk. This is what’s known as Third-Party Doctrine, and it’s been the law since the 1970s."
+  },
+  {
+   "id": 11,
+   "debut": 339.15,
+   "fin": 398.08,
+   "temps_estime": true,
+   "titre": "1976 Baltimore case and Justice Marshall's dissent",
+   "resume": "The doctrine came from a Baltimore robbery case where police, without a warrant, had the phone company record numbers dialed by a suspect threatening his victim, and the Supreme Court approved. Justice Thurgood Marshall dissented, warning of unchecked government monitoring of associations, but lost 5 to 3 while the broad logic became a key to digital surveillance.",
+   "mots_cles": [
+    "Smith v. Maryland",
+    "Baltimore 1976",
+    "pen register",
+    "Thurgood Marshall",
+    "dissent",
+    "Supreme Court",
+    "dialed numbers",
+    "digital surveillance"
+   ],
+   "texte": "If you thought the Supreme Court invented the enabling of mass surveillance after a mass terror event like 9/11, you’re wrong. It actually came out of a mundane robbery case in Baltimore in 1976 where the suspect kept calling his victim afterward to threaten her. Police wanted to prove it was him, so they went to the phone company and asked them to record which numbers he was dialing from his home phone. They had no warrant, and the court said that was fine. The suspect, they argued, had voluntarily shared those numbers with the phone company by dialing them. Therefore, he had no reasonable expectation they'd stay private. But the logic the Court used was so broad, so cleanly transferable, that it became the master key for nearly every form of digital surveillance that followed. Supreme Court Justice Thurgood Marshall saw it coming in his dissent to this case. He warned that the ruling gave the government unchecked power to monitor patterns of association. He was outvoted 5 to 3, and largely ignored for 4 decades."
+  },
+  {
+   "id": 12,
+   "debut": 398.08,
+   "fin": 440.72,
+   "temps_estime": false,
+   "titre": "Carpenter v. United States protects cell records",
+   "resume": "In 2018 the Supreme Court ruled 5 to 4 in Carpenter v. United States, a case about Detroit armed robberies, that collecting 127 days of a suspect's cell phone records without a warrant violated the Fourth Amendment. Chief Justice John Roberts compared phone tracking to an ankle monitor revealing familial, political, religious and sexual associations.",
+   "mots_cles": [
+    "Carpenter v. United States",
+    "Supreme Court 2018",
+    "John Roberts",
+    "cell phone records",
+    "warrant requirement",
+    "ankle monitor",
+    "127 days",
+    "location tracking"
+   ],
+   "texte": "Then in 2018, the Supreme Court blinked. Then, in 2018, the Supreme Court heard a case called Carpenter v. United States. It centered on a string of armed robberies in Detroit. In a 5 to 4 decision, the Court ruled that police violated the Fourth Amendment by collecting 127 days of a suspect's cell phone records from his carrier without a warrant. Chief Justice John Roberts wrote that tracking a phone amounted to \"near perfect surveillance, as if it had attached an ankle monitor to the phone's user.\" He said it gave the government a window into a person's \"familial, political, professional, religious, and sexual associations.\" It had to stop. Privacy advocates celebrated his stance. The government more broadly just took notes and nodded."
+  },
+  {
+   "id": 13,
+   "debut": 440.72,
+   "fin": 492.8,
+   "temps_estime": false,
+   "titre": "The gap Carpenter left for app location data",
+   "resume": "Carpenter only protects location data held by cell carriers, not data handed to apps and resold through brokers to the government. That gap powers Fog Reveal and Venntel's sales to ICE, the DEA and the FBI, since tapping 'allow' on a location prompt counts as sharing with a third party.",
+   "mots_cles": [
+    "Carpenter loophole",
+    "app location data",
+    "data brokers",
+    "location permission",
+    "Third-Party Doctrine",
+    "Fog Reveal",
+    "Venntel",
+    "warrantless purchase"
+   ],
+   "texte": "Carpenter v. United States protected location data held by your cell carrier, the company whose towers your phone pings just by being switched on. That narrow category of data now needs a warrant. Everything else is still wide open. That includes every piece of location data you hand to an app, which then sells it to a broker, who sells it to another broker, who sells it to the government. That entire chain powers Fog Reveal as well as Venntel's confirmed clients at ICE, the DEA, and the FBI. It currently sits in the gap Carpenter deliberately didn't close. When you tapped “allow” on that Weather App’s location prompt, you shared your data with a third party. And the Third-Party Doctrine took things from there. The Constitution stopped following your location at the exact moment you let an app see it. What the government buys from brokers is, legally speaking, data you already gave away."
+  },
+  {
+   "id": 14,
+   "debut": 492.8,
+   "fin": 524.0,
+   "temps_estime": false,
+   "titre": "Free apps versus privacy: the choice never disclosed",
+   "resume": "Arkansas prosecutor Kevin Metcalf, who used Fog Reveal in the Sutherland case, argued people cannot have both free technology and privacy. The speech replies that no disclosure ever said tapping 'Allow' would let police buy a 90-day movement map without a judge.",
+   "mots_cles": [
+    "Kevin Metcalf",
+    "free technology",
+    "privacy trade-off",
+    "informed consent",
+    "tap Allow",
+    "disclosure",
+    "push notification"
+   ],
+   "texte": "Kevin Metcalf, the Arkansas prosecutor who used Fog Reveal in the Sydney Sutherland case said people need to decide whether they want \"all this free technology.\" His position is that you can't have free apps and privacy. You need to pick one. What he left out is that nobody taught you that was the choice. Have you ever seen a disclosure that said, “tap Allow, and law enforcement agencies can purchase a 90-day map of your movements without ever speaking to a judge.” Of course not. You got a push notification, and you tapped yes. That was the transaction."
+  },
+  {
+   "id": 15,
+   "debut": 524.0,
+   "fin": 554.16,
+   "temps_estime": true,
+   "titre": "Online ads once targeted content, not people",
+   "resume": "Internet advertising began by matching ads to content, such as fishing ads on a fishing website in 1998. Advertisers only needed to know where someone was reading, and the reader's identity did not matter.",
+   "mots_cles": [
+    "contextual advertising",
+    "internet history",
+    "1998",
+    "fishing ads",
+    "ad targeting",
+    "anonymity",
+    "online advertising"
+   ],
+   "texte": "Here’s something worth knowing about the internet advertising business. It all started as a pretty sensible concept. Back then, mass surveillance operations were still just a remote Orwellian pipe dream. If you were reading a fishing website in 1998, you got fishing ads. Advertisers matched the ad to the content. It was a surefire way to reach someone who was actually interested in your wares, and at that point, your identity was irrelevant to that transaction. Nobody needed to know who you were. All they needed to know is where you were reading."
+  },
+  {
+   "id": 16,
+   "debut": 554.16,
+   "fin": 605.76,
+   "temps_estime": true,
+   "titre": "Smartphones turned location into the most revealing data",
+   "resume": "With GPS smartphones, advertising shifted to following the person, and location became more revealing than search or purchase history. It shows where someone sleeps or prays, visits to an oncologist, divorce lawyer or methadone clinic, and hints at politics, health and relationships.",
+   "mots_cles": [
+    "smartphone GPS",
+    "behavioral targeting",
+    "sensitive locations",
+    "methadone clinic",
+    "health privacy",
+    "personal life",
+    "location tracking",
+    "advertisers"
+   ],
+   "texte": "Then the smartphone arrived. The moment a GPS-enabled computer went into everyone’s pocket, someone in an office somewhere had the thought we didn’t know we were dreading: What if the ad didn’t follow the content? What if it followed the person? Because location, it turned out, was the most important thing about you. Even more than your search history, or your purchase history, or anything you consciously typed into a box. It is the one thing that gets transmitted even if a service is disabled on a smartphone. Where you go tells a story about who you are that you’d never volunteer to a stranger. It shows where you sleep, where you pray, whether you’re at an oncologist or a divorce attorney or a methadone clinic. It shows your politics, your vices, your health, your relationships, all in ways you’d never openly verbalize. Advertisers figured this out fast. And they built an industry around it."
+  },
+  {
+   "id": 17,
+   "debut": 605.76,
+   "fin": 635.2,
+   "temps_estime": false,
+   "titre": "SDKs: hidden code harvesting data inside apps",
+   "resume": "A Software Development Kit is a small package of code developers add to apps, usually for a share of revenue. Each time the app opens it records the advertising ID, location and timestamp and sends them to the SDK owner, where government contractors can eventually collect them.",
+   "mots_cles": [
+    "SDK",
+    "Software Development Kit",
+    "advertising ID",
+    "app developers",
+    "revenue sharing",
+    "location harvesting",
+    "government contractor"
+   ],
+   "texte": "The technical name for what they built is a Software Development Kit, or SDK. It’s a small package of code that app developers can drop into their apps, usually in exchange for revenue sharing. You've never seen it and the app developer often barely thinks about it. But every time you open an app with one embedded, it wakes up and starts harvesting. It notes your device's advertising ID, records your location, timestamps it, and sends it upstream to whoever owns the SDK. Eventually, a government contractor is waiting to collect it."
+  },
+  {
+   "id": 18,
+   "debut": 635.2,
+   "fin": 701.28,
+   "temps_estime": false,
+   "titre": "NRK journalist traces his data to Venntel",
+   "resume": "In 2020 Martin Gundersen of Norway's broadcaster NRK installed a Sygic navigation app and Funny Weather, then filed GDPR access requests. His data went from Sygic to Predicio, Gravy Analytics and Venntel, which held over 75,400 location records that could identify him by searching his name and address in about 30 seconds.",
+   "mots_cles": [
+    "Martin Gundersen",
+    "NRK",
+    "Norway",
+    "GDPR access request",
+    "Sygic",
+    "Predicio",
+    "Venntel",
+    "Funny Weather",
+    "supply chain"
+   ],
+   "texte": "Martin Gundersen, a journalist at Norway's national broadcaster NRK, decided in 2020 to find out exactly how this worked in practice. He installed a navigation app from a company called Sygic and an app called Funny Weather on an Android phone, granting them both location permissions. Then, using Europe's GDPR privacy law, which gives citizens the right to know who holds their data, filed access requests with every company he could find in the chain. What came back was a map of a supply chain nobody had ever fully traced before. Sygic sent his data to a broker called Predicio. Predicio sold it to Gravy Analytics. Gravy Analytics passed it to its subsidiary Venntel. Venntel informed Gundersen that his data had been shared with their customers, who use it for purposes including \"federal law enforcement and national security.\" They declined to say which agencies specifically. Gundersen did a simple Google search of his own name and address. He found himself immediately. The data Venntel held on him was just a device ID and just over 75,400 location records. Anyone with access to that data and a search engine could have identified him in about 30 seconds."
+  },
+  {
+   "id": 19,
+   "debut": 701.28,
+   "fin": 756.56,
+   "temps_estime": false,
+   "titre": "App developers do not know where data ends up",
+   "resume": "Funny Weather's developer said it did not know Venntel, Sygic could not confirm involvement, and neither app named Venntel in its privacy policy. Developers add SDKs to make money, and the data enters a chain so long and opaque that intermediaries and users cannot see its destination.",
+   "mots_cles": [
+    "app developers",
+    "privacy policy",
+    "SDK",
+    "opaque supply chain",
+    "Funny Weather",
+    "Sygic",
+    "Venntel",
+    "smartphone trap"
+   ],
+   "texte": "The developer of Funny Weather, when contacted by NRK, said they weren’t familiar with Venntel and wouldn’t comment on their practices. Sygic said they couldn't confirm their data had been involved. None of the apps had mentioned Venntel anywhere in their privacy policies. The people who built the apps had no idea where their users' data ended up. That’s the smartphone trap. A single app doesn’t tend to be malicious in isolation. The developers are still trying to build something useful and make money while they do it. So they drop in an SDK, agree to some terms they don't fully read either, and move on. The data leaves their hands and enters a supply chain so long and so opaque that nobody in the middle knows where it ends up. The person at the fishing website at least understood they were looking at a fishing ad. You have no idea that the navigation app you used to find a parking spot 3 months ago helped a government contractor build a file on your movements. When ads stopped selling products, they started selling lives."
+  },
+  {
+   "id": 20,
+   "debut": 756.56,
+   "fin": 816.32,
+   "temps_estime": false,
+   "titre": "How real-time bidding broadcasts your data",
+   "resume": "Each time an ad loads, the phone sends a bid request with the app used, content viewed and location to an ad exchange, which broadcasts it to hundreds or thousands of companies. Losing bidders also receive the data, industry documentation admits there are no technical measures to control it, and most do not delete it.",
+   "mots_cles": [
+    "bid request",
+    "ad exchange",
+    "ad auction",
+    "data broadcast",
+    "losing bidders",
+    "no technical measures",
+    "real-time bidding",
+    "ad loading"
+   ],
+   "texte": "Today, your life is worth just a fraction of a cent. Every time an ad loads on your phone, something happens. Something that takes about as long as a camera flash to finish. Your device sends out a packet of data, something known as a bid request, to an advertising exchange. That packet contains information about you. It knows what app you’re using, what you were looking at on that app, and where you were when you were looking at it. The exchange broadcasts that packet simultaneously to hundreds, sometimes thousands, of companies. Each of those companies decides in a fraction of a second whether to bid to show you an ad. One of them wins, so their ad loads, and usually you scroll past it without looking. Every company that received that packet, including all the ones who lost the bid, already had your data. They received it the moment the broadcast went out. There are, according to the advertising industry’s own documentation, “no technical measures” to control what happens to that data once it’s been broadcast. The losing bidders are not required to delete it, and most of them don’t."
+  },
+  {
+   "id": 21,
+   "debut": 816.32,
+   "fin": 889.92,
+   "temps_estime": false,
+   "titre": "The scale of real-time bidding according to ICCL",
+   "resume": "A 2022 Irish Council for Civil Liberties study estimated the average American's activity and location are exposed 747 times a day by Real-Time Bidding, excluding Facebook and Amazon. Google lets almost 4,700 companies receive such data and Microsoft over 1,600, in a $117 billion industry with 107 trillion U.S. broadcasts a year.",
+   "mots_cles": [
+    "Real-Time Bidding",
+    "RTB",
+    "ICCL",
+    "747 times per day",
+    "Google",
+    "Microsoft",
+    "$117 billion",
+    "data exposure"
+   ],
+   "texte": "This system is called Real-Time Bidding, and it runs behind every ad on every app and every website you visit. The Irish Council for Civil Liberties, or ICCL, spent 30 days analyzing it and published their findings in 2022. The headline number claimed that the average American has their online activity and location exposed 747 times per day by the RTB industry. That’s once every 2 minutes during your waking hours. If every bid request were a text message, your phone would be physically unusable. And that figure, the ICCL notes, is a conservative estimate. It excludes Facebook and Amazon, whose RTB operations they couldn't fully measure. To understand the scale of who receives that data, consider that Google alone allows almost 4,700 companies to receive RTB data about people in the United States. Microsoft’s ad platform sends data to over 1,600 companies. It’s a $117 billion industry. Those numbers are just the ones those 2 companies admit to, not the total count of companies in the RTB system as a whole. The ICCL estimates that across the U.S., location and behavioral data is broadcast 107 trillion times per year."
+  },
+  {
+   "id": 22,
+   "debut": 889.92,
+   "fin": 955.76,
+   "temps_estime": false,
+   "titre": "2025 Gravy Analytics hack exposes military locations",
+   "resume": "In January 2025 a hacker breached Gravy Analytics, claimed 17 terabytes of stolen data and posted samples on a Russian cybercrime forum. The samples showed precise locations of devices inside Fort Bragg and near the White House, the Kremlin and the Vatican, including military personnel and officials.",
+   "mots_cles": [
+    "Gravy Analytics hack",
+    "data breach",
+    "17 terabytes",
+    "Fort Bragg",
+    "military personnel",
+    "national security",
+    "Russian forum",
+    "White House"
+   ],
+   "texte": "Consider who is on the receiving end of all of that, since it’s not only advertisers. In January 2025, a hacker breached Gravy Analytics, the government contractor selling location data to ICE, the DEA, and the FBI. The hacker claimed to have stolen 17 terabytes of data and posted samples on a Russian cybercrime forum to prove it. Researchers who analyzed those samples found precise location records for devices that had been inside military installations including Fort Bragg. Devices near the White House, the Kremlin, the Vatican. The same surveillance infrastructure that a data broker built to sell shoe ads had assembled one of the most comprehensive maps of human movement on earth, including the movements of American military personnel and government officials. They stored it on servers that a single stolen key could unlock. A former employee at a location data firm that sells to U.S. law enforcement said, \"I don't think people understand just to what degree your location tells you everything you need to know about someone's life; just how invasive that is.\" The people running these companies understood it just fine. That was the whole point."
+  },
+  {
+   "id": 23,
+   "debut": 955.76,
+   "fin": 1016.88,
+   "temps_estime": false,
+   "titre": "Anonymous location data is easy to re-identify",
+   "resume": "Data brokers say location data is safe because it carries no names. A 2013 MIT study of 15 months of mobility data from 1.5 million people found four approximate place-and-time points usually identified 95% of them.",
+   "mots_cles": [
+    "anonymization",
+    "re-identification",
+    "MIT study",
+    "2013",
+    "mobility data",
+    "four data points",
+    "Scientific Reports",
+    "data brokers"
+   ],
+   "texte": "The free apps populating your phone are data collection terminals that also happen to show you a rain forecast or see what live events are occurring in your city that weekend. The brokers who buy the end product - your data - tell you not to worry, because none of it has your name on it. It’s all anonymous, they claim. It’s completely safe. That is technically true and functionally meaningless. We’ve known that since 2013. That year, MIT researchers published a study in Nature Scientific Reports analyzing 15 months of mobility data from 1.5 million people. The names were all stripped; the date contained only device IDs and locations. They wanted to know how much information you'd actually need to identify someone from a supposedly anonymous dataset. With 4 data points - 4 approximate locations at 4 approximate times - it was generally enough to identify 95% of the 1.5 million people in the dataset. The researchers concluded bluntly that “even coarse datasets provide little anonymity,” which was at the time only slightly alarming."
+  },
+  {
+   "id": 24,
+   "debut": 1016.88,
+   "fin": 1069.76,
+   "temps_estime": false,
+   "titre": "Police identify device owners with dwell time analysis",
+   "resume": "A St. Louis County officer wrote after a Fog Reveal briefing that skilled investigators could work out who owns an ad ID. Dwell time analysis finds where a device stays overnight, and property records or voter rolls then give a name, which Fog's own marketing boasts can show where owners sleep, work and worship.",
+   "mots_cles": [
+    "dwell time analysis",
+    "ad ID",
+    "home address",
+    "voter roll",
+    "property records",
+    "St. Louis County",
+    "deanonymization",
+    "Fog marketing"
+   ],
+   "texte": "Law enforcement knew that. A St. Louis County officer, after a Fog Reveal briefing, wrote in an internal email: \"There is no (personal information) linked to the (ad ID). But if we are good at what we do, we should be able to figure out the owner.\" One EFF attorney called it child's play. The method they use is called dwell time analysis. If a device consistently appears at the same address between 10pm and 7am, it sleeps there. That's the home address. If you cross-reference a public property record or voter roll, you have a name. Suddenly that \"anonymous\" device just became an all-seeing eye providing a known address and 90 days of movement history for any given person. Fog's own marketing materials describe the service's ability to identify \"where the device owner sleeps, works, studies, worships, and associates.” It’s basically a company casually dismantling its own anonymity claim in a sales brochure."
+  },
+  {
+   "id": 25,
+   "debut": 1069.76,
+   "fin": 1121.92,
+   "temps_estime": false,
+   "titre": "The Pillar outs a Catholic official via location data",
+   "resume": "In 2021 Catholic outlet The Pillar bought commercial location data and used an analytics firm to identify Monsignor Jeffrey Burrill, general secretary of the U.S. Conference of Catholic Bishops. The data showed near-daily Grindr signals from his device over two years, and he resigned the day before publication.",
+   "mots_cles": [
+    "The Pillar",
+    "Jeffrey Burrill",
+    "Grindr",
+    "Catholic bishops",
+    "outing",
+    "data broker",
+    "commercial location data",
+    "resignation"
+   ],
+   "texte": "The most striking demonstration of how powerful this technology is didn't come from law enforcement. It came from a small Catholic media outlet called The Pillar. In 2021, it bought commercially available location data from a broker and hired an independent analytics firm. The dataset contained no names. Yet investigators were still able to identify Monsignor Jeffrey Burrill, the general secretary of the U.S. Conference of Catholic Bishops, essentially the top administrator of the American Catholic Church. The data showed his device emitting signals from Grindr on a near-daily basis over 2 years, at his office, his residence, and during official church events in other cities. Burrill resigned the day before the story was published. All it took was a media outlet with a data broker subscription to out the highest-ranking administrator in American Catholicism using the same ecosystem that sells him ads."
+  },
+  {
+   "id": 26,
+   "debut": 1121.92,
+   "fin": 1194.48,
+   "temps_estime": false,
+   "titre": "Apple's App Tracking Transparency bypassed by fingerprinting",
+   "resume": "Apple's App Tracking Transparency, launched in April 2021, made apps ask permission to track, but trackers turned to device fingerprinting using screen size, GPU, fonts and battery level. One vendor claimed to still reach over 95% of iOS users, Apple did not enforce its ban, and Oxford researchers found server-side evasion.",
+   "mots_cles": [
+    "App Tracking Transparency",
+    "ATT",
+    "Apple",
+    "device fingerprinting",
+    "Ask App Not to Track",
+    "iOS",
+    "Oxford researchers",
+    "tracking evasion"
+   ],
+   "texte": "At this point, nobody could blame you for reaching for your phone and turning something off. You probably remember all those little prompts that said, “Ask App Not to track” you mindlessly accepted, feeling vaguely righteous inside. In April 2021, Apple launched App Tracking Transparency, or ATT, an initiative that required every App to ask your permission before tracking you across other apps and websites. Most people said no when the prompt came up, and for a while that looked like a genuine win. For 6 weeks. Fingerprinting was the first workaround. Instead of using the advertising ID Apple was blocking, trackers began assembling device profiles of dozens of data points that ATT didn’t cover. This included screen dimensions, GPU specs, CPU core count, installed fonts, battery level. Combine enough of them and you've built a unique identifier that works just about as well as the one Apple blocked. One vendor was caught telling clients in writing that it could still reach more than 95% of iOS users this way. Apple's own policy banned fingerprinting, but Apple didn't enforce it. Oxford researchers studying ATT’s real-world impact found apps computing fingerprint-derived identifiers through server-side code specifically to evade Apple’s on-device enforcement."
+  },
+  {
+   "id": 27,
+   "debut": 1194.48,
+   "fin": 1213.04,
+   "temps_estime": false,
+   "titre": "App Tracking Transparency does not stop bid requests",
+   "resume": "App Tracking Transparency only targets cross-app tracking through the advertising identifier. It does not affect the bid request sent whenever an ad loads, which works at network level and sends location data to thousands of companies.",
+   "mots_cles": [
+    "App Tracking Transparency",
+    "Apple privacy prompt",
+    "bid request",
+    "advertising identifier",
+    "network level",
+    "ad loading",
+    "opt-out limits"
+   ],
+   "texte": "App Tracking Transparency targets cross-app tracking via the advertising identifier, so it has no effect on the bid request broadcast that fires every time an ad loads. You know, the one sending your location data to thousands of companies. That system operates at the network level. Apple's prompt never came near it."
+  },
+  {
+   "id": 28,
+   "debut": 1213.04,
+   "fin": 1240.16,
+   "temps_estime": false,
+   "titre": "The free app business model runs on location data",
+   "resume": "Free apps need revenue, revenue depends on behavioral data, and that data is worth more with location. No opt-out prompt or corporate privacy gesture changes this system, which the speech calls too big and profitable to stop itself.",
+   "mots_cles": [
+    "business model",
+    "free apps",
+    "behavioral data",
+    "monetization",
+    "surveillance economy",
+    "opt-out",
+    "free internet"
+   ],
+   "texte": "The underlying villain in all this is the smartphone app business model itself. Free apps need revenue. Revenue means behavioral data. Behavioral data is worth more with location. The entire economic logic of the free internet is built on harvesting human movement. No single opt-out prompt, no corporate privacy gesture, changes that logic. The machine is too big, too distributed, and too profitable to stop itself. You can’t turn it off, because the system was never designed to let you."
+  },
+  {
+   "id": 29,
+   "debut": 1240.16,
+   "fin": 1303.92,
+   "temps_estime": false,
+   "titre": "Geofence warrants can sweep up innocent people",
+   "resume": "With about 747 broadcasts a day, over 272,000 points a year, a phone can be placed near a crime scene by chance, and geofence warrants make companies hand over every device in an area and time. Cases include a Florida cyclist swept into a 2019 burglary probe, split Fifth and Fourth Circuit rulings, and a June 2026 Supreme Court decision that such a warrant is a search.",
+   "mots_cles": [
+    "geofence warrant",
+    "innocent suspects",
+    "Florida cyclist",
+    "Fifth Circuit",
+    "Fourth Circuit",
+    "Supreme Court 2026",
+    "dragnet",
+    "crime scene"
+   ],
+   "texte": "Right now, you’re generating roughly 747 location data broadcasts per day. Over a year, that’s more than 272,000 data points mapping your movements. Every one of those data points exists in a database somewhere, attached to a device ID that any competent investigator can trace back to you in minutes. Now imagine one of those points places your phone near a crime scene. You could have been innocently driving past. You could have been stopping for gas. The geofence warrant, a court order compelling tech companies to hand over every device that appeared in a defined area at a defined time. It has become a standard investigative tool these days. A Florida man was swept into a 2019 burglary investigation because he regularly cycled past the scene for exercise. A Virginia federal judge found that police had violated the rights of innocent people by collecting their data in a robbery investigation dragnet. In 2024, the Fifth Circuit ruled geofence warrants unconstitutional. The Fourth Circuit ruled they're fine. However, in June 2026, the Supreme Court decided that law enforcement’s use of ‘geofence warrant’ was a search."
+  },
+  {
+   "id": 30,
+   "debut": 1303.92,
+   "fin": 1338.4,
+   "temps_estime": false,
+   "titre": "You pay to carry your own surveillance device",
+   "resume": "Smartphone owners generate a detailed commercial record of their movements that anyone with a budget can buy. A roughly $1,000 iPhone plus two years of data plans costs about $2,200, so users fund the infrastructure that a $7,500 Fog Reveal subscription exploits.",
+   "mots_cles": [
+    "cost of smartphone",
+    "iPhone",
+    "data plan",
+    "self-surveillance",
+    "data for sale",
+    "Fog Reveal subscription",
+    "$7,500"
+   ],
+   "texte": "But it's a system working exactly as the business model intended. The consumers are generating a permanent, detailed, commercially available record of where every person with a smartphone has been. And it’s for sale to anyone with a budget and a use case. Your iPhone costs around $1,000. Your data plan runs $50 to $80 a month. Over 2 years, you've spent roughly $2,200 to carry, power, and maintain the surveillance infrastructure being used to track you. That $7,500 Fog Reveal subscription that law enforcement uses means you are subsidizing your own surveillance at a loss."
+  },
+  {
+   "id": 31,
+   "debut": 1338.4,
+   "fin": 1369.44,
+   "temps_estime": false,
+   "titre": "Proposed fixes: warrant requirement and data privacy law",
+   "resume": "Two remedies are proposed: a federal law requiring a warrant before government agencies buy commercial location data, and a comprehensive privacy framework with meaningful consent. Congress has seen versions of both for years without passing either.",
+   "mots_cles": [
+    "federal privacy law",
+    "warrant for data purchases",
+    "Congress",
+    "meaningful consent",
+    "data privacy reform",
+    "legislation",
+    "commercial location data"
+   ],
+   "texte": "Two things can fix this. A federal law requiring a warrant before any government agency purchases commercial location data, and a comprehensive data privacy framework that treats meaningful consent as something more than a push notification you tapped at 7am before heading out on your morning jog. Neither exists yet. Congress has been introduced to versions of both for years, but neither has passed. Until one does, the deal is simple. You bought the phone. You pay the bill. And 747 times a day, it tells someone exactly where you are."
+  },
+  {
+   "id": 32,
+   "debut": 1369.44,
+   "fin": 1390.8,
+   "temps_estime": false,
+   "titre": "Outro: teaser for a Nokia 3310 video",
+   "resume": "The closing lines suggest that phones are engineered to be hard to put down and that a simpler phone may appeal to people tired of tracking. They promote another video about the Nokia 3310 and the company it destroyed.",
+   "mots_cles": [
+    "Nokia 3310",
+    "dumbphone",
+    "Indestructible Phone",
+    "smartphone addiction",
+    "video promotion",
+    "outro"
+   ],
+   "texte": "And if you think that's bad, you probably don’t need us to tell you that your phone was deliberately engineered to make sure you never put it down. If your smartphone is constantly tracking you, it's tempting to want something a little... dumber. No phone does that better than the Nokia 3310. Watch The Indestructible Phone That Destroyed Its Own Company to discover its story. Or click on this video."
+  }
+ ]
+}
