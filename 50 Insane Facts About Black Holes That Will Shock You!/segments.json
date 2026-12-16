@@ -1,0 +1,869 @@
+{
+  "version": 1,
+  "video_id": "yRgpAhc3WlA",
+  "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+  "duree_s": 1129.66,
+  "avancement": {
+    "lignes_traitees": 381,
+    "fin_traitee_s": 1129.66,
+    "nb_lignes_total": 381,
+    "complet": true
+  },
+  "nb_segments": 48,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.32,
+      "fin": 27.45,
+      "temps_estime": false,
+      "titre": "Falling toward a black hole",
+      "resume": "A narrator describes tumbling through space after a routine spacewalk near a ship, accelerating helplessly toward a black hole, the universe's most powerful and mysterious killer. The video promises fifty facts to help understand black holes quickly.",
+      "mots_cles": [
+        "black hole",
+        "falling into a black hole",
+        "spacewalk",
+        "space ship",
+        "fifty facts",
+        "introduction",
+        "deep space",
+        "gravity"
+      ],
+      "texte": "You find yourself tumbling through space. Moments before you were just out on a routine space walk examining some minor cosmetic damage on your ship when suddenly, you started feeling strange. You felt a lurching in your stomach as your body started accelerating, and now you find yourself hurtling helplessly through deep space in the direction of the universe’s most powerful, most mysterious killer: A black hole. You need to understand black holes. And fast! Here are fifty insane facts that may help…"
+    },
+    {
+      "id": 2,
+      "debut": 27.45,
+      "fin": 42.63,
+      "temps_estime": false,
+      "titre": "Definition of a black hole",
+      "resume": "A black hole is a point in space whose gravitational pull is so strong that nothing, not even light, can escape it. Since sight depends on emitted or reflected light, a black hole appears black because no light leaves it.",
+      "mots_cles": [
+        "black hole definition",
+        "gravitational pull",
+        "light cannot escape",
+        "sight",
+        "reflected light",
+        "invisible",
+        "darkness",
+        "gravity"
+      ],
+      "texte": "Fact One! A black hole is a point in space that has such a strong gravitational pull that nothing can escape it. Not even light. Our sense of sight relies heavily on seeing the light either emitted or reflected from the surface of objects. A black hole doesn’t let that happen."
+    },
+    {
+      "id": 3,
+      "debut": 42.63,
+      "fin": 56.27,
+      "temps_estime": false,
+      "titre": "The event horizon",
+      "resume": "The event horizon is the border beyond which light can no longer escape a black hole. Because light is the fastest thing in the universe, anything else crossing the event horizon is also doomed to fall in.",
+      "mots_cles": [
+        "event horizon",
+        "point of no return",
+        "speed of light",
+        "escape velocity",
+        "light",
+        "black hole border",
+        "falling in"
+      ],
+      "texte": "Fact Two! The border at which light can no longer escape is known as the event horizon. Since light is the fastest thing in the universe and has the best chance of getting away, it’s safe to say that anything else passing the event horizon will also end up tumbling in."
+    },
+    {
+      "id": 4,
+      "debut": 56.27,
+      "fin": 88.19,
+      "temps_estime": false,
+      "titre": "Spaghettification",
+      "resume": "Crossing the event horizon leads to spaghettification: gravity pulls harder on the feet than the head, stretching the body lengthwise while compressing it sideways into a thin strand of human spaghetti. The tidal force is the cause.",
+      "mots_cles": [
+        "spaghettification",
+        "tidal force",
+        "stretching",
+        "gravity gradient",
+        "human spaghetti",
+        "event horizon",
+        "falling into black hole",
+        "compression"
+      ],
+      "texte": "Fact Three! Right now, you’re hurtling towards the event horizon, going faster and faster. What will happen if you go past it? Well, the process is called ‘speghettification’, and yes, that is its real name. The gravitational force affecting your feet will be stronger than it is at your head, meaning your toes will be stretched away from the rest of your body. At the same time, they’ll be compressed together, forced into a tinier and tinier space, meaning you will be strung and stretched into a piece of human spaghetti for the black hole to slurp up. Delicious."
+    },
+    {
+      "id": 5,
+      "debut": 88.19,
+      "fin": 107.64,
+      "temps_estime": false,
+      "titre": "What you see while falling in",
+      "resume": "Looking down at the black hole shows only blackness since no light rises from it, but looking back up you can still see where you came from. Light behind you travels in the same direction as you but faster, so photons still reach your eyes.",
+      "mots_cles": [
+        "view falling into black hole",
+        "blackness",
+        "photons",
+        "light behind you",
+        "speed of light",
+        "what you would see",
+        "looking back"
+      ],
+      "texte": "Fact Four! If you look down, all you will see is blackness as no light is rising up towards you from the black hole, but if you manage to crane your head just enough to look up behind you on your way in, you will be able to see where you have come from. That’s because the light behind you is traveling in the same direction you are and at a greater speed, so the photons will still hit your eyes."
+    },
+    {
+      "id": 6,
+      "debut": 107.64,
+      "fin": 122.0,
+      "temps_estime": false,
+      "titre": "The photon sphere",
+      "resume": "Passing the photon sphere, the view of the universe warps: the window of sky curves up and away and shrinks, giving a last glimpse of crewmates waving from the escaping ship.",
+      "mots_cles": [
+        "photon sphere",
+        "light bending",
+        "warped view",
+        "gravitational lensing",
+        "shrinking sky",
+        "last glimpse",
+        "crewmates"
+      ],
+      "texte": "Fact Five! Soon, you’ll pass the photon sphere, and things will start to look weird. Your window of the universe curves up and away from you, steadily shrinking smaller and smaller, giving you one last glimpse of your crewmates waving at you from the escaping ship."
+    },
+    {
+      "id": 7,
+      "debut": 122.0,
+      "fin": 146.0,
+      "temps_estime": false,
+      "titre": "Stellar versus supermassive black holes",
+      "resume": "The fate of an infalling person depends on the black hole type. Spaghettification occurs for stellar black holes, while supermassive black holes are stronger but have weaker stretching tidal force and treat you slightly better, though there is still no escape.",
+      "mots_cles": [
+        "stellar black hole",
+        "supermassive black hole",
+        "tidal force",
+        "spaghettification",
+        "black hole types",
+        "escape chances",
+        "black hole size"
+      ],
+      "texte": "Fact Six! But that fate actually depends on the kind of black hole you’re in. The spaghettification happens if you are falling into a stellar black hole. A supermassive black hole will be much stronger but will treat you slightly better. That’s because the stretching tidal force is less here. But bad luck, you’re still not making it out… or could you? To understand your chances at escape, we need to first understand black holes in a bit more detail."
+    },
+    {
+      "id": 8,
+      "debut": 146.0,
+      "fin": 190.17,
+      "temps_estime": false,
+      "titre": "John Michell's dark stars",
+      "resume": "In 1784 astronomer John Michell theorized dark stars, normal suns about 500 times the diameter of ours whose light would escape, slow down and be pulled back by gravity. Today the theory fails because the speed of light is constant and cannot be slowed, and the question of whether light is a particle is deferred.",
+      "mots_cles": [
+        "John Michell",
+        "dark stars",
+        "1784",
+        "history of black holes",
+        "speed of light constant",
+        "light particles",
+        "early theory",
+        "500 times the sun"
+      ],
+      "texte": "Fact Seven! Since they’re black, and space is also black, it took scientists a long time to realize they were even there. As far back as 1784, an astronomer by the name of John Michell theorized that such a thing could exist. He called them Dark Stars and thought that they were normal functioning suns like our own. His theory was that they were so big and heavy (500x the diameter of our sun!) that the light particles would fly out away from them, gradually slow down, and be pulled straight back in by the force of gravity. Of course, his theory doesn’t hold water today as we know that the speed of light is constant, you can’t simply slow it down, and that light isn’t a particle. Or is it? More on that later. For now, let’s focus on the black holes themselves!"
+    },
+    {
+      "id": 9,
+      "debut": 190.17,
+      "fin": 251.1,
+      "temps_estime": false,
+      "titre": "Formation of black holes from stars",
+      "resume": "A black hole's story starts with a nebula of dust and gas clumping under gravity until collisions create heat and a main sequence star forms, balanced by fusion pressure for billions of years like our Sun. A sufficiently massive star eventually cannot balance gravity, explodes as a supernova and leaves a dense core that collapses into a black hole.",
+      "mots_cles": [
+        "black hole formation",
+        "nebula",
+        "main sequence star",
+        "nuclear fusion",
+        "supernova",
+        "stellar collapse",
+        "dust and gas",
+        "gravity",
+        "massive star"
+      ],
+      "texte": "Fact Eight! Where do Black Holes come from? Well, let’s start with a cloud of dust and gas, or a nebula. Loose matter floats around in space. Each particle has a tiny gravitational pull, and so they eventually start clumping together. The more it all clumps together, the more mass it has. The more mass it has, the stronger its gravitational pull. Meaning more dust and gas. In the middle of things, the particles start colliding more and more. Each collision produces some heat. Keep this going long enough, and soon, you’re cooking with a Main Sequence Star. The outward pressure of the nuclear fusion reactions in the middle balances out the gravitational forces pulling everything towards its core, and so this star is happy and healthy for billions of years. Our own Sun is square in the middle of this era. But all good things come to an end eventually. If the star is big enough then eventually it will no longer have enough energy to balance out the forces of its own gravity. It will have one last giant explosion called a ‘supernova’ and leave behind an incredibly dense core that collapses in on itself and forms a black hole."
+    },
+    {
+      "id": 10,
+      "debut": 251.1,
+      "fin": 290.8,
+      "temps_estime": false,
+      "titre": "The singularity and the Planck length",
+      "resume": "The black hole's core, once about ten solar masses, crushes down below an atom, nucleus, proton and quark to the Planck length, becoming infinitely dense and small. At that scale quantum physics and our models of reality break down, so what happens beyond is unknowable.",
+      "mots_cles": [
+        "singularity",
+        "Planck length",
+        "infinitely dense",
+        "quantum physics",
+        "atom",
+        "quark",
+        "smallest size",
+        "models break down",
+        "10 solar masses"
+      ],
+      "texte": "Fact Nine! The core crushes itself smaller and smaller and smaller infinitely. The point of a black hole is infinitely dense and infinitely small. The core that was once as heavy as 10 of our suns crushes itself to be smaller than an atom. Smaller than a nucleus. Smaller than a proton. Smaller than a quark. All the way down to a Planck Length. But at that point, the universe hits its size limit. Quantum physics and our models of reality simply cannot compute anything beyond that point as the wheels all fall off the carriage. We cannot ever know with any certainty what happens beyond that small of a point since the concept of ‘happens’ no longer even applies."
+    },
+    {
+      "id": 11,
+      "debut": 290.8,
+      "fin": 308.87,
+      "temps_estime": false,
+      "titre": "Planck length compared to dust and Earth",
+      "resume": "To illustrate how small the Planck length is, the narration compares a speck of dust to the Earth. On a log scale that dust speck sits halfway between the mass of the Earth and the mass of an atom.",
+      "mots_cles": [
+        "Planck length",
+        "speck of dust",
+        "log scale",
+        "Earth mass",
+        "atom mass",
+        "size comparison",
+        "scale"
+      ],
+      "texte": "Fact Ten! If you want to understand just how small the Planck Length really is, picture a speck of dust by your window. Compare that speck of dust to the size of the Earth. It’s tiny! But on a log scale, that speck of dust is the halfway point between the mass of the Earth and the mass of an atom."
+    },
+    {
+      "id": 12,
+      "debut": 308.87,
+      "fin": 325.09,
+      "temps_estime": false,
+      "titre": "Atom and nucleus stadium analogy",
+      "resume": "An atom is 100,000 times bigger than its nucleus. If the atom were the biggest NFL stadium in the US, the nucleus would be a marble in the middle of the field, which is still far from the Planck length.",
+      "mots_cles": [
+        "atom size",
+        "nucleus",
+        "NFL stadium analogy",
+        "marble",
+        "100,000 times",
+        "Planck length",
+        "scale comparison"
+      ],
+      "texte": "Fact Eleven! But the size of an atom is 100,000 times bigger than its nucleus. So, if the atom was the size of the biggest NFL stadium in the US, the nucleus would be a marble in the middle of the field. So that’s almost the size of a Planck Length, right?"
+    },
+    {
+      "id": 13,
+      "debut": 325.09,
+      "fin": 340.59,
+      "temps_estime": false,
+      "titre": "Planck length is far smaller still",
+      "resume": "The Planck length is a quadrillion times smaller than a nucleus, requiring the stadium and marble trick again. If the whole Earth were the size of an atom, a Planck length would be smaller than a proton at the Earth's core.",
+      "mots_cles": [
+        "Planck length",
+        "quadrillion times smaller",
+        "proton",
+        "Earth as an atom",
+        "size analogy",
+        "smallest scale"
+      ],
+      "texte": "Fact Twelve! Nope! You need to go a quadrillion times smaller than that and then do the football stadium and marble trick again. If the whole Earth was the size of an atom, a Planck Length would be smaller than a proton in the core of the Earth."
+    },
+    {
+      "id": 14,
+      "debut": 340.59,
+      "fin": 351.94,
+      "temps_estime": false,
+      "titre": "The opposite extreme of scale",
+      "resume": "After the singularity as the smallest thing, the video asks what the biggest thing is and answers: black holes themselves.",
+      "mots_cles": [
+        "biggest thing in the universe",
+        "black holes",
+        "singularity",
+        "scale of the universe",
+        "largest objects"
+      ],
+      "texte": "Fact Thirteen! So, what’s at the other end of the scale? If the singularity at the core of a black hole is compacting it down to the be the smallest thing, what’s the biggest thing? You’ve guessed it. Black holes."
+    },
+    {
+      "id": 15,
+      "debut": 351.94,
+      "fin": 379.0,
+      "temps_estime": false,
+      "titre": "Solar masses and the Japan example",
+      "resume": "Black holes are measured in solar masses, one being the Sun's mass of 2x10^30 kg, or two nonillion kilograms. A black hole the size of Japan would weigh about 140 solar masses, 140 suns squashed to 0.001 percent of their size.",
+      "mots_cles": [
+        "solar mass",
+        "2x10^30 kg",
+        "nonillion",
+        "black hole size Japan",
+        "140 solar masses",
+        "mass unit",
+        "sun mass"
+      ],
+      "texte": "Fact Fourteen! Black holes are measured in Solar Masses, in other words, that’s the mass of our very own sun! This mass is 2×10^30 kg. That’s 2 with 30 zeros after it or two nonillion kg. Fact Fifteen! A black hole the size of Japan would weigh about 140 solar masses. That’s 140 of our suns squashed to 0.001 percent of their usual size."
+    },
+    {
+      "id": 16,
+      "debut": 379.0,
+      "fin": 398.65,
+      "temps_estime": false,
+      "titre": "The mass gap between black hole sizes",
+      "resume": "There is a big gap in black hole sizes: observed stellar black holes go up to about 150 solar masses, and the next ones are millions of solar masses. Why none exist in between is an open question that could earn a Nobel Prize.",
+      "mots_cles": [
+        "mass gap",
+        "intermediate-mass black holes",
+        "150 solar masses",
+        "millions of solar masses",
+        "Nobel Prize",
+        "unsolved problem",
+        "black hole sizes"
+      ],
+      "texte": "Fact Sixteen! We have a gap in our black hole size comparison chart. A BIG gap. Scientists have observed plenty of black holes around this size range up to about 150 solar masses. The next ones up in size are millions of solar masses. Why aren’t there any in between these two? Find out, and you could win a Nobel Prize!"
+    },
+    {
+      "id": 17,
+      "debut": 398.65,
+      "fin": 413.2,
+      "temps_estime": false,
+      "titre": "Black holes merging",
+      "resume": "Because black holes are massive they attract other massive bodies, including other black holes, and can join into bigger ones.",
+      "mots_cles": [
+        "black hole merger",
+        "colliding black holes",
+        "massive bodies",
+        "growth of black holes",
+        "binary black holes"
+      ],
+      "texte": "Fact Seventeen! What’s worse than one black hole? Two! Since they are so massive, they tend to attract other equally massive bodies towards themselves, including other black holes. That’s right, black holes can join together to be even bigger and badder."
+    },
+    {
+      "id": 18,
+      "debut": 413.2,
+      "fin": 433.79,
+      "temps_estime": false,
+      "titre": "Merger energy and gravitational waves",
+      "resume": "Merging black holes release the most energy of any known phenomenon except the Big Bang. Two black holes of millions of stars each spiral together and send powerful gravitational waves rippling through space.",
+      "mots_cles": [
+        "gravitational waves",
+        "black hole collision",
+        "energy release",
+        "Big Bang",
+        "spiraling black holes",
+        "most energetic event"
+      ],
+      "texte": "Fact Eighteen! When two black holes join together, they release the most energy of any known phenomena in the universe, besides the big bang! Two massive bodies, weighing the equivalent of a couple of million stars each, swirling around and around, getting close to each other and sending incredibly powerful gravitational waves rippling through space in their wake."
+    },
+    {
+      "id": 19,
+      "debut": 433.79,
+      "fin": 462.51,
+      "temps_estime": false,
+      "titre": "Black Hole-chan and the M87 image",
+      "resume": "The meme character Black Hole-chan personifies a black hole as an anime girl, based on the black hole at the center of Messier 87. It became a big meme in 2019 after the Event Horizon Telescope captured and released a photo of it.",
+      "mots_cles": [
+        "Black Hole-chan",
+        "meme",
+        "Messier 87",
+        "M87",
+        "Event Horizon Telescope",
+        "2019 black hole image",
+        "anime",
+        "NASA"
+      ],
+      "texte": "Fact Nineteen! We all know that black holes can crush you, but do you think you could ever have a crush on a black hole? The iconic meme character Black Hole-chan is based on the personification of a blank hole in the form of an anime girl - because certain parts of the internet are just like that. Specifically, she’s based on the Black Hole in the center of the Messier 87 Galaxy, which became a generally huge meme in 2019 when a photo of it was successfully captured by NASA’s Event Horizon telescope and released to the public."
+    },
+    {
+      "id": 20,
+      "debut": 462.51,
+      "fin": 494.15,
+      "temps_estime": false,
+      "titre": "Black holes help create stars and galaxies",
+      "resume": "Beyond destroying, black holes can create: a 2018 study says fragments from them can form new stars and supermassive black holes influence star formation in galaxies. The smaller the central black hole, the sooner star formation stops, leading to smaller galaxies.",
+      "mots_cles": [
+        "star formation",
+        "2018 study",
+        "supermassive black hole",
+        "galaxy size",
+        "creating stars",
+        "black hole role",
+        "galaxy evolution"
+      ],
+      "texte": "Fact Twenty! Black Holes have a bit of a bad rep for sucking in stars and galaxies, but did you know they can have an equally important role in creating them? According to a 2018 study, fragments loosed from black holes can sometimes create entirely new stars, and Supermassive Black Holes sometimes play a part in determining how many stars a new galaxy has by influencing the process of star formation. According to the study, the smaller the black hole in the center of a galaxy, the sooner the process of star formation turns off, leading to smaller galaxies in turn."
+    },
+    {
+      "id": 21,
+      "debut": 494.15,
+      "fin": 508.17,
+      "temps_estime": false,
+      "titre": "Sagittarius A* at the Milky Way's center",
+      "resume": "Sagittarius A* is the black hole at the center of the Milky Way. The text says it is small compared with others, with a radius only 17 times the Sun, which keeps our galaxy fairly stable.",
+      "mots_cles": [
+        "Sagittarius A*",
+        "Milky Way",
+        "galactic center",
+        "central black hole",
+        "stable galaxy",
+        "17 solar radii"
+      ],
+      "texte": "Fact Twenty-One! Sagittarius A* is the black hole at the center of our galaxy The Milky Way is much, much smaller than that in comparison. Its radius is only 17x our sun. It’s tiny, and so our galaxy is fairly stable."
+    },
+    {
+      "id": 22,
+      "debut": 508.17,
+      "fin": 522.51,
+      "temps_estime": false,
+      "titre": "Phoenix A*, the biggest known black hole",
+      "resume": "The largest black hole found so far is Phoenix A*, at the center of the Phoenix Cluster about 5.8 billion light years away, so it is no immediate danger.",
+      "mots_cles": [
+        "Phoenix A*",
+        "biggest black hole",
+        "Phoenix Cluster",
+        "5.8 billion light years",
+        "largest black hole",
+        "distance"
+      ],
+      "texte": "Fact Twenty-Two! So, what’s the biggest black hole ever? Well, the biggest we’ve found so far is Phoenix A*. You can find it at the center of the Phoenix Cluster, and don’t worry, it’s about 5.8 billion lightyears away. You won’t be falling into it anytime soon."
+    },
+    {
+      "id": 23,
+      "debut": 522.51,
+      "fin": 551.57,
+      "temps_estime": false,
+      "titre": "How huge Phoenix A* is",
+      "resume": "Phoenix A* is 1.5 times bigger than the previous record holder TON-618 and weighs as much as 100 billion suns. Its diameter could fit the solar system 50 times over, and a photon inside its event horizon would take over a week to reach the singularity.",
+      "mots_cles": [
+        "Phoenix A*",
+        "TON-618",
+        "100 billion suns",
+        "solar system",
+        "event horizon",
+        "photon travel time",
+        "record black hole",
+        "size"
+      ],
+      "texte": "Fact Twenty-Three! The previous record holder, TON-618, was pretty terrifying already, but Phoenix A* is 1.5x bigger than even that. Fact Twenty-Four! Here, the numbers get even more ridiculous. It weighs the same as 100 billion suns. Fact Twenty-Five! You could fit the entire solar system into its diameter, 50 times over. Fact Twenty-Six! A photon of light that falls inside its event horizon would take well over a week to reach the singularity at its center."
+    },
+    {
+      "id": 24,
+      "debut": 551.57,
+      "fin": 570.77,
+      "temps_estime": false,
+      "titre": "Ultramassive and stupendously large black holes",
+      "resume": "Scientists created the category of ultramassive black holes for gargantuan ones, and Phoenix A* pushed for an even bigger category, stupendously large black holes, or SLABs.",
+      "mots_cles": [
+        "ultramassive black holes",
+        "stupendously large black holes",
+        "SLAB",
+        "Phoenix A*",
+        "black hole classification",
+        "new category"
+      ],
+      "texte": "Fact Twenty-Seven! Scientists have had to come up with a new category for black holes to accommodate such gargantuan celestial bodies. Ultramassive black holes. Fact Twenty-Eight! But now Phoenix A* has pushed for an even bigger category: stupendously large black holes. Or SLABs. Who says physics can’t be fun?"
+    },
+    {
+      "id": 25,
+      "debut": 570.77,
+      "fin": 597.14,
+      "temps_estime": false,
+      "titre": "Phoenix A* is probably bigger than observed",
+      "resume": "Because Phoenix A* is 5.8 billion light years away, we see it as it was 5.8 billion years ago, so it has had that long to keep growing and is likely much larger now. The only way to find out is to keep pointing telescopes at the sky.",
+      "mots_cles": [
+        "Phoenix A*",
+        "look-back time",
+        "light travel time",
+        "5.8 billion years",
+        "black hole growth",
+        "telescopes",
+        "observation delay"
+      ],
+      "texte": "Fact Twenty-Nine! But Phoenix A* is probably even bigger than we think. Since it is 5.8 billion lightyears away, we are looking at an old version of it, since the light has taken 5.8 billion years to reach us. That means it’s already had an extra 5.8 billion years to grow, and right now will be a good deal larger. Who knows how big the biggest black hole in the universe is right now? The best we can do is point our telescopes at the stars and look."
+    },
+    {
+      "id": 26,
+      "debut": 597.14,
+      "fin": 616.13,
+      "temps_estime": false,
+      "titre": "How to find a black hole",
+      "resume": "Since black holes absorb all light in the dark of space, they are found by their gravitational effects: their huge pull makes nearby matter behave strangely.",
+      "mots_cles": [
+        "finding black holes",
+        "detecting black holes",
+        "gravitational effects",
+        "dark space",
+        "matter orbiting",
+        "observation",
+        "absorb light"
+      ],
+      "texte": "Fact Thirty! This brings us to another question: how do you find a black hole? If they absorb all light and are in the darkness of space, how do you see one? Well, you find a black hole by looking at its effects on gravity. Because they are so massive, they exert immense amounts of pull on the matter around them. Things start to act weirdly when they are next to a black hole."
+    },
+    {
+      "id": 27,
+      "debut": 616.13,
+      "fin": 632.41,
+      "temps_estime": false,
+      "titre": "Galaxies are held together by dark energy claim",
+      "resume": "Black holes sit at galaxy centers, so one might assume they hold galaxies together like the Sun holds the solar system. The video claims that most galaxies are instead held together by the forces of dark energy.",
+      "mots_cles": [
+        "galaxy center",
+        "holding galaxies together",
+        "dark energy",
+        "Sun orbit",
+        "supermassive black hole",
+        "galactic structure"
+      ],
+      "texte": "Fact Thirty-One! We often find them at the center of galaxies, and so you would assume they are holding everything together, right? The sun in our solar system is so heavy that it holds everything in orbit around it. In reality, most galaxies are instead held together by the forces of dark energy!"
+    },
+    {
+      "id": 28,
+      "debut": 632.41,
+      "fin": 656.16,
+      "temps_estime": false,
+      "titre": "Cygnus A and relativistic jets",
+      "resume": "The Cygnus A black hole, 14 million solar masses, is surrounded by a fast spinning disk of matter being devoured. Matter spins so quickly that funnels of plasma shoot from its top and bottom at close to the speed of light.",
+      "mots_cles": [
+        "Cygnus A",
+        "accretion disk",
+        "plasma jets",
+        "14 million solar masses",
+        "speed of light",
+        "orbiting matter",
+        "supermassive black hole"
+      ],
+      "texte": "Fact Thirty-Two! One example of things getting weird is the Cygnus A black hole, which is 14 million suns in mass. It’s surrounded by a spinning disk of matter in a fast accelerating orbit that is steadily being devoured beyond its event horizon. Matter is spinning around it so quickly, in fact, that there are funnels of plasma shooting out of the top and bottom that are traveling close to the speed of light!"
+    },
+    {
+      "id": 29,
+      "debut": 656.16,
+      "fin": 694.34,
+      "temps_estime": false,
+      "titre": "Aligned radio jets of supermassive black holes",
+      "resume": "Deep radio imaging by South African astronomers shows many supermassive black holes in one region have radio jets aligned the same way. This may reflect electromagnetic fields or conditions at the dawn of the universe, not communication between black holes.",
+      "mots_cles": [
+        "radio jets alignment",
+        "South Africa",
+        "radio imaging",
+        "supermassive black holes",
+        "primordial forces",
+        "electromagnetic fields",
+        "early universe"
+      ],
+      "texte": "Fact Thirty-Three! While Black Holes are isolated interstellar events, there is a possibility that they could have created similar qualities across multiple instances. Deep radio imaging from astronomers in South Africa has revealed that many of the supermassive black holes in a particular region of space have radio jets that align the same way. Whether due to enormous electromagnetic fields or other primordial intergalactic forces, it seems as though the condition of the universe at the dawn of time played a role in this shared alignment. Either that or the black holes are communicating with each other and deciding to match, which, while fun to imagine, isn’t scientifically possible."
+    },
+    {
+      "id": 30,
+      "debut": 694.34,
+      "fin": 716.25,
+      "temps_estime": false,
+      "titre": "Any object can become a black hole",
+      "resume": "If squeezed to about 3.7 miles or 6 kilometers across, our Sun's mass would become a black hole. This is theoretically true for any object, including a human body, but we cannot achieve such compression.",
+      "mots_cles": [
+        "Schwarzschild radius",
+        "Sun as black hole",
+        "3.7 miles",
+        "6 kilometers",
+        "compression",
+        "any object",
+        "mass compressed"
+      ],
+      "texte": "Fact Thirty-Four! Theoretically, if it was squeezed down to a size of only 3.7 miles or 6 kilometers across, our sun’s mass would be compressed enough to become a black hole. In theory, this is actually true for any object - Including your body! Thankfully, a means of causing that degree of compression isn’t exactly within our grasp, so don’t expect it to happen any time soon."
+    },
+    {
+      "id": 31,
+      "debut": 716.25,
+      "fin": 736.11,
+      "temps_estime": false,
+      "titre": "Primordial black holes",
+      "resume": "Primordial black holes are thought to have formed from the condensation of raw material after the Big Bang, and most were far tinier than the majority of black holes today.",
+      "mots_cles": [
+        "primordial black holes",
+        "Big Bang",
+        "early universe",
+        "tiny black holes",
+        "condensation of matter",
+        "origin"
+      ],
+      "texte": "Fact Thirty-Five! Some of the earliest black holes are believed to be appropriately named Primordial Black Holes! The general consensus among scientists is that these black holes formed from the condensation of raw materials in the aftermath of the Big Bang, and most of these were far tinier than the majority of black holes currently at large in our universe today."
+    },
+    {
+      "id": 32,
+      "debut": 736.11,
+      "fin": 757.66,
+      "temps_estime": false,
+      "titre": "Measuring black hole mass",
+      "resume": "Scientists measure black hole masses by studying the behavior of surrounding celestial bodies with powerful telescopes, simple in theory and very complex in practice.",
+      "mots_cles": [
+        "measuring mass",
+        "black hole mass",
+        "orbits of stars",
+        "telescopes",
+        "surrounding bodies",
+        "astronomy methods"
+      ],
+      "texte": "Fact Thirty-Six! There’s been a lot of discussion about the masses of various black holes in this video. It wouldn’t be unreasonable to wonder: How do scientists actually measure the mass of these things? The answer is simple in theory and incredibly complex in practice: They do it by studying the behavior of surrounding celestial bodies with incredibly powerful telescopes."
+    },
+    {
+      "id": 33,
+      "debut": 757.66,
+      "fin": 797.09,
+      "temps_estime": false,
+      "titre": "The big crunch versus accelerating expansion",
+      "resume": "Eventually the universe will be made almost entirely of black holes, which keep growing as long as there is mass. The big crunch would pull everything back for another Big Bang, but the universe's expansion is accelerating due to dark energy.",
+      "mots_cles": [
+        "end of the universe",
+        "big crunch",
+        "accelerating expansion",
+        "dark energy",
+        "black holes growing",
+        "Big Bang",
+        "cosmic fate"
+      ],
+      "texte": "Fact Thirty-Seven! We’ll all end up in black holes eventually. One day, the universe will be made up almost entirely of black holes. Unlike a star, there is no big explosion at the end of a black hole. They keep on growing larger and larger as long as there is more mass to absorb. One theory about the way our universe could end is the big crunch. The Big Bang happened, everything expanded outwards, but eventually, gravity would pull it all back together again in one big crunch, theoretically triggering another Big Bang event. The current model is much more bleak. The expansion of our universe isn’t slowing down like it should be about now. It’s accelerating. There’s another force pushing it to get wider: Dark Energy."
+    },
+    {
+      "id": 34,
+      "debut": 797.09,
+      "fin": 813.68,
+      "temps_estime": false,
+      "titre": "Dark energy and ordinary matter fractions",
+      "resume": "Dark energy is said to make up 69% of the universe and drives its continued expansion, while regular matter makes up only 5% of the cosmos.",
+      "mots_cles": [
+        "dark energy 69%",
+        "regular matter 5%",
+        "universe composition",
+        "expansion",
+        "cosmic content",
+        "ordinary matter"
+      ],
+      "texte": "Fact Thirty-Eight! Dark energy is now believed to make up 69% of the universe’s mass, and that dark energy is causing it to continue to expand. Fact Thirty-Nine! Regular matter, the stuff we’re built from and everything we observe around us, makes up only 5% of the cosmos."
+    },
+    {
+      "id": 35,
+      "debut": 813.68,
+      "fin": 827.44,
+      "temps_estime": false,
+      "titre": "Galaxies disappear in a couple trillion years",
+      "resume": "In a couple trillion years the universe will have expanded so much that neighboring galaxies cannot be seen. Star formation will stop and black holes will grow as they swallow everything around them.",
+      "mots_cles": [
+        "trillion years",
+        "galaxies out of sight",
+        "star formation ends",
+        "black holes growing",
+        "expanding universe",
+        "far future"
+      ],
+      "texte": "Fact Forty! In just a couple trillion years, the universe will have expanded so much that we won’t be able to see our neighboring galaxies anymore. Stars will stop forming, and black holes will grow larger and larger as they swallow up all that’s around them."
+    },
+    {
+      "id": 36,
+      "debut": 827.44,
+      "fin": 840.73,
+      "temps_estime": false,
+      "titre": "The Big Freeze",
+      "resume": "In the Big Freeze, black holes dominate the universe having absorbed nearly all matter and thermal energy, with the average temperature just above absolute zero.",
+      "mots_cles": [
+        "Big Freeze",
+        "heat death",
+        "absolute zero",
+        "black holes dominate",
+        "end of universe",
+        "thermal energy"
+      ],
+      "texte": "Fact Forty-One! Then we’re into the Big Freeze. Black holes will dominate the universe, having absorbed virtually all of the matter and thermal energy around. The average temperature of the universe will sit just above absolute zero."
+    },
+    {
+      "id": 37,
+      "debut": 840.73,
+      "fin": 850.7,
+      "temps_estime": false,
+      "titre": "Black holes can die",
+      "resume": "It seems black holes will live forever leaving nothing else, but the video says a black hole can actually die.",
+      "mots_cles": [
+        "black hole death",
+        "black holes live forever",
+        "end of black holes",
+        "dying black hole",
+        "mortality of black holes",
+        "nothing left"
+      ],
+      "texte": "Fact Forty-Two! So that’s it, then. Black holes will live forever, and there will be nothing left. Well, not quite. You see, a black hole can actually die."
+    },
+    {
+      "id": 38,
+      "debut": 850.7,
+      "fin": 906.42,
+      "temps_estime": false,
+      "titre": "Hawking and virtual particle pairs",
+      "resume": "In 1971 Stephen Hawking, linking quantum mechanics with black holes, showed that nothing escaping a black hole is not quite true. Virtual matter-antimatter pairs normally annihilate, but near a black hole gravity separates them so one falls in and the other flies away.",
+      "mots_cles": [
+        "Stephen Hawking",
+        "virtual particles",
+        "quantum mechanics",
+        "antimatter",
+        "particle pairs",
+        "black hole escape",
+        "1971",
+        "event horizon"
+      ],
+      "texte": "Fact Forty-Three! In 1971, Stephen Hawking had an idea. He had spent years studying quantum mechanics. He was fascinated by the constant links between the smallest things in the universe and the largest. He believed that you simply couldn’t understand black holes without quantum physics and vice versa; the two are inseparably linked. Hawking made a huge breakthrough that took decades to be proven, changing our model of how a black hole dies. Do you remember when we told you that nothing can escape a black hole? Well, that isn’t quite true. Quantum mechanics has revealed that in the depths of space, all the time, little particles flit in and out of existence. These are called virtual particles. They come in pairs: matter and antimatter. Since they have opposite charges, they almost always immediately crash into one another, canceling each other out. But next to a black hole, the gravity is so strong that they get separated. One flies into the core of the black hole, and the other flies off into space."
+    },
+    {
+      "id": 39,
+      "debut": 906.42,
+      "fin": 937.19,
+      "temps_estime": false,
+      "titre": "Hawking radiation and evaporation",
+      "resume": "The particle falling in carries negative energy and slightly lowers the black hole's temperature, while the escaping one carries positive energy, a process called Hawking Radiation. Like a glass of water evaporating, a black hole evaporates, but only once all nearby matter is consumed in a cold, dead universe.",
+      "mots_cles": [
+        "Hawking radiation",
+        "black hole evaporation",
+        "negative energy",
+        "cooling black hole",
+        "virtual particles",
+        "cold dead universe",
+        "evaporate"
+      ],
+      "texte": "Fact Forty-Four! Over time, black holes cool down. The particle from that pair that falls into the black hole has negative energy, so it reduces its temperature by a tiny, tiny, tiny amount. The one that gets away has managed to escape the clutches of a black hole with a tiny, tiny, tiny amount of positive energy. This is called Hawking Radiation. So, just like a glass of water on a table eventually evaporates, so too does a black hole. Of course, this can only happen once they’ve fed on all of the abundant matter around them and are left alone in a cold, dead universe."
+    },
+    {
+      "id": 40,
+      "debut": 937.19,
+      "fin": 957.69,
+      "temps_estime": false,
+      "titre": "The failed antimatter escape plan",
+      "resume": "A joke escape plan suggests spontaneously generating an antimatter version of yourself to fall in while you escape. It is not possible, so without a powerful rocket and near-infinite fuel it is too late.",
+      "mots_cles": [
+        "escape plan",
+        "antimatter self",
+        "rocket fuel",
+        "no escape",
+        "humor",
+        "falling narrator",
+        "too late"
+      ],
+      "texte": "So there’s your escape plan! It’s simple. All you need to do is just spontaneously generate an antimatter version of yourself at the exact right moment, and negative-you can fall to their death while positive-you gets away scot-free. Sadly no. You won’t be escaping like that. So unless you have a pretty powerful rocket strapped to your back with near-infinite fuel, it’s probably too late."
+    },
+    {
+      "id": 41,
+      "debut": 957.69,
+      "fin": 991.41,
+      "temps_estime": false,
+      "titre": "Crossing a supermassive horizon as seen by the crew",
+      "resume": "Falling into a supermassive black hole involves no spaghettification yet. The crew sees you slow down and pause at the event horizon, a still frame fading away like a ghostly afterimage as the last reflected light lingers.",
+      "mots_cles": [
+        "supermassive black hole",
+        "event horizon",
+        "time dilation",
+        "ghostly afterimage",
+        "slow motion",
+        "last light",
+        "crew watching"
+      ],
+      "texte": "Fact Forty-Five! But you’re in luck! There’s no spaghettification happening to you here since you’re falling into a supermassive black hole, and you’re not being funneled into quite as small of a space just yet. As your crew watches you cross the event horizon, they see something weird. Your body, moving in super slow motion, suddenly pauses as you cross it. A still frame of you hangs in their vision slowly fading away. No more light is able to reflect off your body, so the last instant where it could sticks around for a few moments as it slowly fades away. Like a ghostly afterimage."
+    },
+    {
+      "id": 42,
+      "debut": 991.41,
+      "fin": 1002.71,
+      "temps_estime": false,
+      "titre": "Space and time inside the black hole",
+      "resume": "Inside the black hole space and time stop behaving normally and every direction you move leads toward the center, even the direction you came from.",
+      "mots_cles": [
+        "inside a black hole",
+        "space and time",
+        "all directions lead to center",
+        "singularity",
+        "time and space swap"
+      ],
+      "texte": "Fact Forty-Six! Space and time inside the black hole stop behaving as they should. Any direction that you try to move takes you close to the center, even if it seems like the direction you had just come from."
+    },
+    {
+      "id": 43,
+      "debut": 1002.71,
+      "fin": 1029.4,
+      "temps_estime": false,
+      "titre": "Information loss at the singularity",
+      "resume": "As you approach the singularity, crushed to a tiny point, there is no way to know it was you, and all information is destroyed. All singularities would be identical, from the biggest black hole to the smallest.",
+      "mots_cles": [
+        "singularity",
+        "information loss",
+        "identical singularities",
+        "no hair",
+        "crushed information",
+        "black hole paradox"
+      ],
+      "texte": "Fact Forty-Seven! You’re well on your way to becoming part of the singularity. Since it crushes everything down so small, there is no way of knowing that it was ever you who went into it. All information that we could ever hope to gather from a singularity is crushed out of existence. This means that if you ‘switched off’ every black hole in the universe and compared the singularities side by side, you’d have no way of knowing which was which. From the biggest black hole to the smallest, they’d all be identical."
+    },
+    {
+      "id": 44,
+      "debut": 1029.4,
+      "fin": 1041.89,
+      "temps_estime": false,
+      "titre": "The black hole vanishes",
+      "resume": "Hawking Radiation shrinks the black hole until the singularity vanishes, giving off a burst of energy and leaving nothing.",
+      "mots_cles": [
+        "Hawking radiation",
+        "black hole vanishes",
+        "burst of energy",
+        "singularity disappears",
+        "final evaporation"
+      ],
+      "texte": "Fact Forty-Eight! Over time, the Hawking Radiation will shrink the black hole further and further until, eventually, the singularity at the center will vanish from existence, giving off a burst of energy on its way out and leaving nothing."
+    },
+    {
+      "id": 45,
+      "debut": 1041.89,
+      "fin": 1077.38,
+      "temps_estime": false,
+      "titre": "Limits of models and ringularity",
+      "resume": "Human brains are small relative to the universe and black hole knowledge is virtually all theoretical. Models usually assume non-spinning black holes with a single-point singularity, but spinning ones would have a ring core, a ringularity.",
+      "mots_cles": [
+        "ringularity",
+        "spinning black holes",
+        "rotating black holes",
+        "singularity models",
+        "theoretical limits",
+        "Kerr",
+        "human understanding"
+      ],
+      "texte": "Fact Forty-Nine! Except, of course, we are only humans, and our brains are absolutely tiny relative to the scale of the universe. Our ability to understand these concepts is severely limited especially since we can’t exactly head over to one to run experiments. It’s virtually all theoretical, and one of the big limitations we’ve put on our models is that we almost always calculate for black holes that aren’t spinning. Our models of singularities all hinge around a single point of infinite mass. But with black holes spinning at the speeds they do, that just wouldn’t be accurate, the core would be spinning as well, forming a little ring or ‘ringularity’."
+    },
+    {
+      "id": 46,
+      "debut": 1077.38,
+      "fin": 1109.25,
+      "temps_estime": false,
+      "titre": "Ringularity, wormholes and white holes",
+      "resume": "If stationary black holes are barely understood, ringularity ones are far off, yet general relativity says passing through a ringularity means a wormhole and exiting a white hole, which nothing can enter and which expels everything faster than light. Thermodynamics says white holes cannot exist but general relativity says they must.",
+      "mots_cles": [
+        "white hole",
+        "wormhole",
+        "ringularity",
+        "general relativity",
+        "thermodynamics",
+        "Einstein",
+        "last hope",
+        "faster than light"
+      ],
+      "texte": "Fact Fifty! If we can barely understand black holes that are stationary, we are a long way off from figuring out ringularity black holes. And here lies your one last bit of hope. Under Einstein’s laws of general relativity, anything passing through a ringularity is actually passing through a wormhole and will pop out of a white hole. This is the opposite of a black hole. Nothing can enter it, and everything leaves it traveling even faster than the speed of light! So, do these exist? They can’t, according to thermodynamics. But according to general relativity, they must."
+    },
+    {
+      "id": 47,
+      "debut": 1109.25,
+      "fin": 1124.83,
+      "temps_estime": false,
+      "titre": "Where do you end up in a black hole?",
+      "resume": "The video speculates about where one ends up after falling in: exiting another black hole traveling backward in time, appearing in another dimension, or being the start of a pocket universe inside ours. The narrator says the guess is as good as anyone's.",
+      "mots_cles": [
+        "after falling into a black hole",
+        "time travel",
+        "another dimension",
+        "pocket universe",
+        "Big Bang",
+        "speculation",
+        "other end"
+      ],
+      "texte": "So, where do you end up once you’ve fallen into the core of a black hole? Do you now fly out of another black hole but now traveling backwards through time? Do you appear in another dimension altogether? Does this mark the big bang bang of another pocket universe inside our own? Your guess is as good as ours."
+    },
+    {
+      "id": 48,
+      "debut": 1124.83,
+      "fin": 1129.66,
+      "temps_estime": false,
+      "titre": "Closing: you won't be there to see it",
+      "resume": "The narrator concludes that it is a shame you will not be there to see what happens, as you will be dead by the time you get there, ending with a farewell.",
+      "mots_cles": [
+        "ending",
+        "farewell",
+        "you will be dead",
+        "conclusion",
+        "good luck",
+        "humor"
+      ],
+      "texte": "It’s just a shame you won’t be there to see it, given you’ll be very much dead by the time you get there. It was nice knowing you, good luck!"
+    }
+  ]
+}
