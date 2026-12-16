@@ -24,3 +24,6 @@ Dernière ligne traitée : 2547. Prochaine étape : reprendre à la ligne 2548 (
 
 - Tranche : lignes 2548 à 3383, 5467.52 à 7263.32 s (29.9 min), 27 segments (ids 146-172). Sujets : OVNI américains (Blue Book, manuel de l'Air Force, rencontre de Kelly 1955, CIA, Grusch), puis nouvelle vidéo CIA contre KGB. Aucun temps estimé.
   Point d'arrêt : ligne 3383. Prochaine étape : ligne 3384.
+
+- Tranche : lignes 3384 à 4186, 7263.32 à 9082.72 s (30.3 min), 45 segments (ids 173-217). Sujets : fin CIA contre KGB (Ames, U2, Cuba, Hongrie, Tchécoslovaquie, Afghanistan, Pologne), puis nouvelle liste de faits sur la CIA (faits 1 à 29, un segment par fait). Noms douteux dans les sous-titres (ex. « sucaro » pour Sukarno) : texte laissé tel quel. Aucun temps estimé.
+  Point d'arrêt : ligne 4186. Prochaine étape : ligne 4187.
