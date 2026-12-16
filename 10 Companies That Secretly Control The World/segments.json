@@ -1,0 +1,915 @@
+{
+  "version": 1,
+  "video_id": "WtWmZUc6a1E",
+  "titre_video": "10 Companies That Secretly Control The World",
+  "duree_s": 1614.66,
+  "avancement": {
+    "lignes_traitees": 878,
+    "fin_traitee_s": 1614.66,
+    "nb_lignes_total": 878,
+    "complet": true
+  },
+  "nb_segments": 47,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.32,
+      "fin": 28.26,
+      "temps_estime": true,
+      "titre": "Hook: ten companies that secretly control the world",
+      "resume": "The video opens with a teaser: one little-known company holds assets equal to more than 40% of US GDP and, with two others, controls almost 90% of the most powerful companies in the United States. It promises a fact-based countdown of the 10 companies that secretly rule the world, not a conspiracy theory.",
+      "mots_cles": [
+        "secret control",
+        "most powerful companies",
+        "40% of US GDP",
+        "90% of US companies",
+        "countdown",
+        "not a conspiracy theory",
+        "intro"
+      ],
+      "texte": "What if we told you that a single company, one you've probably never heard of, has assets equivalent to more than 40% of the US GDP? And that, along with two others, controls almost 90% of the most powerful companies in the United States . If you think it's crazy, just wait because we're only scratching the surface. There is much more to discover. And this is not a far-fetched conspiracy theory. We stick to the facts as we reveal the 10 companies that secretly rule the world ."
+    },
+    {
+      "id": 2,
+      "debut": 28.26,
+      "fin": 64.69,
+      "temps_estime": true,
+      "titre": "Number 10: Nvidia, from video games to AI",
+      "resume": "Number 10 is Nvidia, which some companies on the list earn a spot for future power as much as present power. Once known mostly for its logo on video game loading screens, Nvidia is now almost single-handedly supporting the AI revolution and is best known for making GPUs, graphics processing units.",
+      "mots_cles": [
+        "Nvidia",
+        "number 10",
+        "GPU",
+        "graphics processing units",
+        "AI revolution",
+        "video games",
+        "ranking"
+      ],
+      "texte": "Number 10, Nvidia. Some of the companies on our list are here not just because of how powerful they are now, but because of how powerful they will become in the future. A few years ago, most people hadn't even heard of Nvidia unless they saw the company's logo on the loading screens of their video games. Now, Nvidia is all over the news. So what exactly does Nvidia do? And why is everyone talking about it? Well, Nvidia is almost single-handedly supporting the entire AI revolution. Although the company has ventured into some technological areas, it is best known for one thing: the manufacture of GPUs or graphics processing units."
+    },
+    {
+      "id": 3,
+      "debut": 64.69,
+      "fin": 89.45,
+      "temps_estime": true,
+      "titre": "Why AI needs high-performance GPUs",
+      "resume": "GPUs turn digital data into the visual elements shown on a computer. Artificial intelligence needs huge data centers of interconnected computers, and high-performance GPUs make that computing power work so AI can run through possible answers and pick the most likely one.",
+      "mots_cles": [
+        "GPU",
+        "data centers",
+        "AI computing power",
+        "high-performance chips",
+        "visual data",
+        "interconnected computers"
+      ],
+      "texte": "GPUs are responsible for producing the visual elements on your computer. They receive digital data and generate visual data. Artificial intelligence requires huge data centers of interconnected computers to function, and high- performance GPUs are needed to make all this computing power work. Because, even though AI isn't truly intelligent, it needs a lot of computers to run through all the possible answers that AI can give you and see which one is the most likely."
+    },
+    {
+      "id": 4,
+      "debut": 89.45,
+      "fin": 136.2,
+      "temps_estime": true,
+      "titre": "Nvidia's early bet on programmable AI GPUs",
+      "resume": "Nvidia cornered the high-performance GPU market, formerly used for visuals in games like Metal Gear Solid. It invested early in programmable GPUs customized for AI calculations, a bet experts thought risky that paid off, and ChatGPT was trained on 10,000 Nvidia GPUs.",
+      "mots_cles": [
+        "Nvidia",
+        "programmable GPUs",
+        "ChatGPT",
+        "10,000 GPUs",
+        "risky bet",
+        "Metal Gear Solid",
+        "AI chips",
+        "first mover"
+      ],
+      "texte": "And that's where Nvidia comes in. It has cornered the high-performance GPU market. Until now, they were used to produce incredible visual elements for Metal Gear Solid. But Nvidia saw the future. A few years ago, he realized that GPUs could do much more and began investing heavily in chips specifically designed for AI. They were called programmable GPUs, which could be customized to perform many calculations such as those used in artificial intelligence. Although market experts thought it was a risky bet on Nvidia's part , it turned out to be a safe bet . And now they are the only ones in the city. They were the first and only ones to invest in these GPUs before Chat GPT came onto the market. In fact, Chat GPT was trained on 10,000 Nvidia GPUs."
+    },
+    {
+      "id": 5,
+      "debut": 136.2,
+      "fin": 162.05,
+      "temps_estime": true,
+      "titre": "Nvidia as the arms dealer of the AI war",
+      "resume": "A Wall Street analyst calls Nvidia the only arms dealer in the war going on in AI. Google, Meta, Apple, Microsoft and OpenAI all need its chips, which power chatbots, CPUs and autonomous vehicle technology such as Tesla's.",
+      "mots_cles": [
+        "arms dealer",
+        "AI war",
+        "Google",
+        "Meta",
+        "Apple",
+        "Microsoft",
+        "OpenAI",
+        "Tesla",
+        "autonomous vehicles"
+      ],
+      "texte": "As one Wall Street analyst said , there is a war going on in AI. And Nvidia is the only arms dealer right now. All major companies like Google, Meta, Apple, Microsoft, and OpenAI need Nvidia chips to function. Their GPUs power chatbots, CPUs, and even autonomous vehicle technology. We're looking at you, Tesla. Although some of these tech giants and other companies have started producing chips, Nvidia is still light years ahead ."
+    },
+    {
+      "id": 6,
+      "debut": 162.05,
+      "fin": 179.48,
+      "temps_estime": true,
+      "titre": "Nvidia's 80% market share and market value surge",
+      "resume": "Even though some tech giants have started producing their own chips, Nvidia is far ahead with an 80% share of GPU chips. Its market capitalization jumped from $364 billion in 2023 to $3.65 trillion in 2024, making it the most valuable company in the world in a single year.",
+      "mots_cles": [
+        "80% market share",
+        "market capitalization",
+        "$3.65 trillion",
+        "most valuable company",
+        "GPU market",
+        "2023",
+        "2024"
+      ],
+      "texte": "Right now, the company has an 80% market share in GPU chips. Perhaps that's why the company's market capitalization jumped from $364 billion in 2023 to $3.65 trillion in 2024. In just one year, Nvidia became the most valuable company in the world."
+    },
+    {
+      "id": 7,
+      "debut": 179.48,
+      "fin": 213.67,
+      "temps_estime": true,
+      "titre": "The AI market depends on Nvidia's production schedule",
+      "resume": "Nvidia became the first chip company valued above $3 trillion, because 50 of the 100 largest US tech companies must buy its chips. This leaves the whole AI market dependent on one company's production schedule, and Super Micro Computer said Nvidia is not producing AI chips fast enough, hurting its profits.",
+      "mots_cles": [
+        "Super Micro Computer",
+        "chip shortage",
+        "AI chip demand",
+        "production schedule",
+        "$3 trillion",
+        "dependence",
+        "Nvidia stockholders"
+      ],
+      "texte": "Meanwhile, we just disappointed Dolingo with our progress in Spanish. The company is now valued at more than $3 trillion , making it the first chip company to cross that line. But that's what happens when 50 of the 100 largest US tech companies have to buy your chips. While this is great news for Nvidia stockholders, it also means the entire AI market now depends on one company's production schedule. Something that is already causing problems for buyers. One of those companies, Super Micro Computer, said that Nvidia is not producing AI chips fast enough to meet demand , resulting in disappointing profits."
+    },
+    {
+      "id": 8,
+      "debut": 213.67,
+      "fin": 237.93,
+      "temps_estime": true,
+      "titre": "Number nine: Saudi Aramco, the biggest oil company",
+      "resume": "Number nine is Saudi Aramco, the largest company in the oil sector, ahead of Exxon, BP and Shell, and headquartered in Saudi Arabia. It has had a winning streak over the past two years thanks to a perfect storm of factors.",
+      "mots_cles": [
+        "Saudi Aramco",
+        "number nine",
+        "oil company",
+        "Exxon",
+        "BP",
+        "Shell",
+        "Saudi Arabia",
+        "oil sector"
+      ],
+      "texte": "Number nine, Saudia Ramco. You've heard of Exxon, BP, Shell, the companies that overcharge you at the pump and sometimes experience leaks that kill entire fish populations. Well, they 're not the biggest companies in the oil sector. That honor goes to Saudi Aramco, an oil company headquartered in— where else? Saudi Arabia. And let's just say they've had a winning streak over the past two years thanks to a perfect storm of factors."
+    },
+    {
+      "id": 9,
+      "debut": 237.93,
+      "fin": 262.98,
+      "temps_estime": true,
+      "titre": "Aramco's record profits from global conflicts",
+      "resume": "Global conflicts disrupted supply lines and pushed gas prices up, and Saudi Aramco took advantage to become the most profitable company in the world. In 2022 ExxonMobil earned $56 billion, while Aramco sold $592 billion of oil and petrochemicals and earned $156 billion in profit.",
+      "mots_cles": [
+        "Aramco profit",
+        "$156 billion",
+        "ExxonMobil",
+        "gas prices",
+        "supply lines",
+        "most profitable company",
+        "2022",
+        "revenue"
+      ],
+      "texte": "Global conflicts disrupted supply lines and caused gas prices to skyrocket. And Saudi Aramco took full advantage. Its revenue skyrocketed to astonishing levels, making it the most profitable company in the world. Although other companies also fared well, ExxonMobil earned $56 billion in 2022. Aramco spent $592 billion selling oil and petrochemicals that same year, earning $156 billion in profit."
+    },
+    {
+      "id": 10,
+      "debut": 262.98,
+      "fin": 284.28,
+      "temps_estime": true,
+      "titre": "Who owns Saudi Aramco",
+      "resume": "Saudi Aramco, short for Saudi Arabian Petroleum Company, is effectively a joint venture between the Kingdom of Saudi Arabia and itself. The Saudi government owns a 92% stake and the Saudi sovereign wealth fund, a public investment fund, owns the other 8%.",
+      "mots_cles": [
+        "Aramco ownership",
+        "Saudi government",
+        "92% stake",
+        "public investment fund",
+        "sovereign wealth fund",
+        "joint venture",
+        "state-owned company"
+      ],
+      "texte": "If you're wondering who owns Saudi Aramco, which stands for Saudi Arabian Petroleum Company, it's a joint venture between the Kingdom of Saudi Arabia and, well, the Kingdom of Saudi Arabia. The Saudi Arabian government owns a 92 % stake, while another 8% is owned by a public investment fund, the Saudi Arabian sovereign wealth fund."
+    },
+    {
+      "id": 11,
+      "debut": 284.28,
+      "fin": 330.84,
+      "temps_estime": true,
+      "titre": "Crown Prince MBS and the Ritz-Carlton detentions",
+      "resume": "When Crown Prince Muhammad bin Salman (MBS) came to power in 2018, he detained nearly 400 Saudi oil tycoons and royal family members at the Ritz Carlton on suspicion of corruption. They swore allegiance to him along with over $100 billion in cash, and no Saudi oil tycoon has appeared on Forbes' billionaires list since.",
+      "mots_cles": [
+        "MBS",
+        "Muhammad bin Salman",
+        "Ritz Carlton",
+        "corruption detentions",
+        "2018",
+        "$100 billion",
+        "Forbes billionaires",
+        "Saudi royal family",
+        "oil tycoons"
+      ],
+      "texte": "So how did Aramco amass so much wealth? In part, thanks to the tactics of Crown Prince Muhammad bin Salman, better known as MBS. When the NBS came to power in 2018 , it detained nearly 400 Saudi oil tycoons and members of its own royal family at the Ritz Carlton for questioning. He claimed that they were all being held on suspicion of corruption. Then he politely suggested that everyone stop asking questions. The royalty and tycoons, eager to escape this interminable interrogation, not to mention the horrendous Ritz Carlton accommodations, and return to their palaces , finally swore allegiance to NBS along with over $100 billion in cash. No Saudi oil tycoon has appeared on Forbes' list of the world's billionaires since then, although they used to be regulars."
+    },
+    {
+      "id": 12,
+      "debut": 330.84,
+      "fin": 373.17,
+      "temps_estime": true,
+      "titre": "Aramco's wealth: NEOM, The Line and diplomatic power",
+      "resume": "Many of Aramco's profits are reinvested in the kingdom as Saudi Arabia modernizes its image, opens to tourism and funds high-tech projects such as NEOM and The Line, a futuristic AI-run city of 9 million people with no cars or emissions. Aramco's wealth also gives Saudi Arabia great political and diplomatic power.",
+      "mots_cles": [
+        "NEOM",
+        "The Line",
+        "Saudi modernization",
+        "tourism",
+        "futuristic city",
+        "renewable energy",
+        "diplomatic power",
+        "Red Sea"
+      ],
+      "texte": "Many of Irano's profits are reinvested in the kingdom. Saudi Arabia is trying to modernize its image in the eyes of the outside world, has opened up to tourism for the first time in decades, and is investing in glamorous new infrastructure and high-tech projects. The most impressive and somewhat useless of these proposed projects has to be Neon . It will be a futuristic city of 9 million people on the Red Sea coast and built on a line 110 m long and 600 feet wide, imaginatively called the line. It will run on artificial intelligence and renewable energy and will not include cars or emissions. Saudi Arabia's growing wealth through Aramco has given it an enormous amount of political and diplomatic power to achieve its goals around the world."
+    },
+    {
+      "id": 13,
+      "debut": 373.17,
+      "fin": 403.72,
+      "temps_estime": true,
+      "titre": "Number eight: BlackRock and the Big Three",
+      "resume": "Number eight is BlackRock. Beyond the famous conglomerates, larger and better-hidden companies hold majority shares in almost all of them, the puppeteers of the puppeteers known as the Big Three, and each of the three illustrates one main problem.",
+      "mots_cles": [
+        "BlackRock",
+        "Big Three",
+        "number eight",
+        "puppeteers",
+        "majority shareholders",
+        "conglomerates",
+        "asset managers",
+        "hidden power"
+      ],
+      "texte": "Number eight, Black Rock. When people think of companies that rule the world, especially in the US, they think of infamous conglomerates, perhaps large banks or media empires. But there are larger, well-hidden companies that hold majority shares and, therefore, control of almost all of these large conglomerates—the puppeteers of the puppeteers. They are known as the Big Three. The problems of the three major companies that rule the world are quite similar, so we will use each company to explain one of the main problems."
+    },
+    {
+      "id": 14,
+      "debut": 403.72,
+      "fin": 463.27,
+      "temps_estime": true,
+      "titre": "BlackRock's $11.5 trillion in assets",
+      "resume": "BlackRock is a fiduciary that pools investors' money in mutual funds and now holds $11.5 trillion in assets, equal to 42% of the 2023 US GDP of $27.36 trillion and more than the public spending of the world's 10 richest countries combined. A company this large has enormous influence on corporate decisions in almost every major US sector.",
+      "mots_cles": [
+        "BlackRock",
+        "$11.5 trillion",
+        "fiduciary",
+        "mutual funds",
+        "US GDP",
+        "assets under management",
+        "corporate influence",
+        "public spending"
+      ],
+      "texte": "Companies like Black Rock. BlackRock operates as a fiduciary, which means that people, for whatever reason, trust the people who work there to invest their money. They operate primarily by offering mutual funds in which many investors can pool their money to buy a portfolio of bonds, stocks, or other investments. So many people have entrusted their money to BlackRock that the company now has $11.5 trillion in assets. And if that seems like an outrageous amount to you, it's because it is. Here 's some context. The US GDP in 2023 was 27.36 trillion. Black Rock's assets represent 42 % of that figure. In fact, BlackRock's assets are equivalent to more than the total public spending of the world's 10 richest countries combined. One of the main problems with a company accumulating so much money and power is that BlackRock has an enormous influence on corporate decisions in almost every major sector in the US. The how and the why will surprise you, as we will soon discover."
+    },
+    {
+      "id": 15,
+      "debut": 463.27,
+      "fin": 496.7,
+      "temps_estime": true,
+      "titre": "BlackRock's access to China",
+      "resume": "BlackRock was the first company to gain access to China's bond and stock markets and the first foreign company to start a mutual fund business in China. The media hailed US-China financial cooperation, but finance insiders asked what BlackRock promised China in return.",
+      "mots_cles": [
+        "BlackRock China",
+        "Chinese bond market",
+        "mutual fund business",
+        "Xi Jinping",
+        "US-China cooperation",
+        "first foreign company",
+        "market access"
+      ],
+      "texte": "But BlackRock also works abroad, and not only with other companies, but also with governments. For example, BlackRock was the first company to gain access to China's bond and stock markets and then became the first foreign company to start a mutual fund business in China. The media hailed this new development in financial cooperation between the US and China. Meanwhile, those versed in the financial sector had only one question. What exactly did Black Rock promise China in return? We doubt that Xi Jinping opened the Chinese market to a powerful American company after years of prohibitions because he was simply feeling generous that day ."
+    },
+    {
+      "id": 16,
+      "debut": 496.7,
+      "fin": 536.24,
+      "temps_estime": true,
+      "titre": "BlackRock accusations: blacklisted Chinese firms and the Amazon",
+      "resume": "The US House of Representatives asked the same question and disliked the answers: BlackRock was accused of heavy investment in blacklisted Chinese companies tied to the military, surveillance and forced labor camps. It is also accused of helping to deforest the Amazon, and the video doubts it would put the US ahead of its bottom line.",
+      "mots_cles": [
+        "US House of Representatives",
+        "blacklisted companies",
+        "Chinese military",
+        "surveillance state",
+        "forced labor camps",
+        "Amazon deforestation",
+        "BlackRock accusations",
+        "conflict of interest"
+      ],
+      "texte": "The U.S. House of Representatives asked itself the same question. He did n't like some of the answers he found. BlackRock was accused of investing heavily in red-flag Chinese companies that have been blacklisted by the US. These include companies that develop the Chinese military, enable China's techno-totalitarian surveillance state, and, most worryingly, help manage forced labor camps in the Wester region. These are by no means the only accusations against Black Rock. They have also been accused of helping to deforest the Amazon. And if BlackRock's financial interests end up conflicting with the national and civil interests of the US, we doubt that the company will put the well-being of its neighbors before its bottom line."
+    },
+    {
+      "id": 17,
+      "debut": 536.24,
+      "fin": 596.35,
+      "temps_estime": true,
+      "titre": "Number seven: Vanguard and the Big Three's grip on US companies",
+      "resume": "Number seven is Vanguard, another of the Big Three and another trustee with worrying influence. Financial experts estimate the Big Three control more than 88% of the 500 largest US companies as main shareholders, including Apple, ExxonMobil, General Electric and Coca-Cola, while tech giants like Amazon and Meta keep private ownership.",
+      "mots_cles": [
+        "Vanguard",
+        "number seven",
+        "Big Three",
+        "88%",
+        "500 largest US companies",
+        "main shareholders",
+        "Apple",
+        "Coca-Cola",
+        "Amazon",
+        "Meta"
+      ],
+      "texte": "Just like number seven, Vanguard. Vanguard is another of the companies known as the Big Three. The third one is coming. Vanguard is also a trustee with a worrying influence. In fact, financial experts estimate that the Big Three control more than 88% of the 500 largest US companies today by being their main shareholders, meaning they own the majority of the company's shares. That includes some of the largest US companies such as Apple, Exxon Mobile, General Electric, and Coca-Cola. When corporations justify their greed by saying they have a duty to shareholders, they're not referring to you, sitting at home with the four Apple shares you bought 3 years ago. They are referring to Vanguard, Black Rock and other giants that really call the shots. Some of the only companies that retain private ownership and oversight are tech giants like Amazon and Meta. Perhaps that's why we hear so much about Jeff Bezos and Mark Zuckerberg as about the CEOs of, for example, Coca-Cola. Because the three big ones have much more say and a vote in what their board of directors does."
+    },
+    {
+      "id": 18,
+      "debut": 596.35,
+      "fin": 650.94,
+      "temps_estime": true,
+      "titre": "Vanguard's CEO admits influence; Big Three vote with management",
+      "resume": "Vanguard is more open about interfering in corporate decisions: in 2015 its CEO William McNab said its mostly passive management style does not mean a passive attitude toward governance. The Big Three vote according to share size and, per University of Amsterdam researchers, side with management rather than shareholders about 90% of the time.",
+      "mots_cles": [
+        "Vanguard",
+        "William McNab",
+        "corporate governance",
+        "passive management",
+        "proxy voting",
+        "90% with management",
+        "University of Amsterdam",
+        "shareholders"
+      ],
+      "texte": "And Vanguard is more forthright about its interference in corporate decisions than its sister companies. While BlackRock claims that it does not own the stocks it invests in, but only manages them for its clients , Vanguard's chief executive, William McNab, had a different opinion. In 2015, he openly acknowledged the influence that comes with having such large stakes in major companies. In the past, some have mistakenly assumed that our predominantly passive management style suggests a passive attitude toward corporate governance. Nothing could be further from the truth. Simply put , they can interfere in corporate decisions and governance whenever they want, and they certainly will. Because no matter what BlackRock tries to say, the Big Three do have the right to vote on company decisions according to the size of their shares. They tend to vote on the side of management rather than shareholders about 90% of the time, according to professors and researchers at the University of Amsterdam who analyzed the data."
+    },
+    {
+      "id": 19,
+      "debut": 650.94,
+      "fin": 701.79,
+      "temps_estime": true,
+      "titre": "After 2008: why investors left active funds for index funds",
+      "resume": "After the 2008 financial crisis, people looked for safer ways to invest. Actively managed funds charged 1% to 2% in yearly commissions and rarely beat the market, so investors decided to save those fees by choosing index funds instead.",
+      "mots_cles": [
+        "2008 financial crisis",
+        "actively managed funds",
+        "index funds",
+        "commissions 1-2%",
+        "fees",
+        "market index",
+        "investors"
+      ],
+      "texte": "So how did a company like Vanguard become so powerful? Well, it all started after the 2008 financial crisis, a shock that shook the entire economic system. When markets crashed and wiped out life savings, people looked for safer ways to invest, hoping to avoid losing their homes and hard- earned money again. They used to invest money in actively managed funds where managers analyze the market and try to get better returns than the average stock market index. The problem was that these highly paid managers who handled millions and millions of dollars were rarely able to do what they promised. But they still charged between 1% and 2% in commissions each year. So the public, or more specifically the kind of people who think mutual funds are interesting topics to talk about at a dinner party, thought, \" Hey, why don't we save that 1 or 2% and invest in an index fund and get the same amount of money, or even more?\" And that's exactly what they did."
+    },
+    {
+      "id": 20,
+      "debut": 701.79,
+      "fin": 728.24,
+      "temps_estime": true,
+      "titre": "Trillions flow into index funds run by the Big Three",
+      "resume": "From 2007 to 2016, $1.2 trillion was withdrawn from actively managed funds and $1.4 trillion invested in index funds. Most of those index funds were managed by BlackRock, Vanguard and State Street, which then took control of major American companies.",
+      "mots_cles": [
+        "$1.4 trillion index funds",
+        "$1.2 trillion withdrawn",
+        "2007 to 2016",
+        "State Street",
+        "BlackRock",
+        "Vanguard",
+        "index fund managers",
+        "control of companies"
+      ],
+      "texte": "From 2007 to 2016, $1.2 trillion was withdrawn from actively managed funds and $1.4 trillion was invested in index funds. Who managed most of those index funds? Well, it was Black Rock, Vanguard and, in sixth place, State Street. Now that many American investors have invested their money in three large companies like State Street, they have gone on to take control of major American companies ."
+    },
+    {
+      "id": 21,
+      "debut": 728.24,
+      "fin": 751.96,
+      "temps_estime": true,
+      "titre": "Mergers and weakened competition",
+      "resume": "Sectors such as banking, media and aviation, once run by 50 or 60 companies at the end of the 20th century, can now be run by four or five, creating a very bad environment for competition. The video concludes this is bad for the economy.",
+      "mots_cles": [
+        "consolidation",
+        "mergers",
+        "banking",
+        "media",
+        "aviation",
+        "competition",
+        "four or five companies",
+        "economy"
+      ],
+      "texte": "What does that mean for the present and future of the economy? As expected, nothing good. Many large companies have merged over the years. Sectors such as banking, media and aviation, which used to be managed by 50 or 60 different companies at the end of the 20th century, can now be managed by four or five companies. This creates a really bad environment for competition, as it doesn't allow any."
+    },
+    {
+      "id": 22,
+      "debut": 751.96,
+      "fin": 783.3,
+      "temps_estime": true,
+      "titre": "Big Three stakes in the biggest banks",
+      "resume": "The mega-companies left after mergers are controlled by the Big Three, which explains unfair bank rules, overdraft fees and extortionate credit cards, and why switching banks gives no better offer. State Street and its sister companies hold controlling stakes in JPMorgan Chase, Wells Fargo, Bank of America and Citigroup.",
+      "mots_cles": [
+        "banks",
+        "overdraft fees",
+        "credit cards",
+        "JPMorgan Chase",
+        "Wells Fargo",
+        "Bank of America",
+        "Citigroup",
+        "State Street",
+        "customer service"
+      ],
+      "texte": "And what do the mega-companies that remain at the top after all the others have merged with them or gone out of business have in common? Above all, they are controlled by the Big Three. Have you ever noticed that your bank is applying rules that seem unfair, with overdraft fees and credit cards that border on extortion, and then you try to switch banks and realize that the offers there are no better? Well, this is the reason. State Street and its two sister companies have controlling stakes in JP Morgan Chase, Wells Fargo , Bank of America, and Croup. So good luck finding better customer service in the near future."
+    },
+    {
+      "id": 23,
+      "debut": 783.3,
+      "fin": 808.37,
+      "temps_estime": true,
+      "titre": "Big Three stakes in airlines and the incentive problem",
+      "resume": "The Big Three hold stakes in Delta, United and American Airlines, and those CEOs are accountable to them. Lower prices or eliminating fees would reduce shareholder income, so the companies have little reason to treat customers better.",
+      "mots_cles": [
+        "airlines",
+        "Delta",
+        "United",
+        "American Airlines",
+        "fees",
+        "shareholders",
+        "ticket prices",
+        "Big Three"
+      ],
+      "texte": "I tried to book a flight on a good American airline and discovered that no such thing exists. Guess what? The three major airlines have stakes in Delta, United, and American Airlines. The CEOs of all these companies are accountable to the Big Three. If they lower their prices or eliminate ridiculous fees, that means their three major shareholders receive less money. And when the Big Three try to scam customers, why would the companies they control be any different?"
+    },
+    {
+      "id": 24,
+      "debut": 808.37,
+      "fin": 846.88,
+      "temps_estime": true,
+      "titre": "State Street's fraud and $115 million fine",
+      "resume": "In 2021 the US Department of Justice found State Street had defrauded its customers of hundreds of millions of dollars over decades by adding hidden profit margins to routine expenses. After 17 years of overcharging it paid a $115 million fine, yet in 2024 it manages $4.7 trillion in assets.",
+      "mots_cles": [
+        "State Street",
+        "fraud",
+        "$115 million fine",
+        "Department of Justice",
+        "hidden margins",
+        "overcharging",
+        "$4.7 trillion",
+        "2021"
+      ],
+      "texte": "In 2021, the U.S. Department of Justice discovered that State Street defrauded its own customers of hundreds of millions of dollars over decades in the most vulgar way. They added hidden profit margins to routine out-of-pocket expenses. According to federal prosecutor Nathaniel Armandel, the good news is that, after 17 years of overcharging its own customers to pocket the difference, State Street was forced to pay a $115 million fine. The bad news is that, in 2024, State Street manages $4.7 trillion in assets, and the merging corporate empires they control are also doing everything they can to control the world on their own."
+    },
+    {
+      "id": 25,
+      "debut": 846.88,
+      "fin": 894.02,
+      "temps_estime": true,
+      "titre": "Number five: Comcast and NBCUniversal",
+      "resume": "Number five is Comcast, which the video calls the largest and possibly most important entertainment company, ahead of Disney. It owns NBCUniversal, including Universal Studios, NBC, MSNBC, USA, Bravo and Peacock, theme parks, telecom companies and DreamWorks Animation (Shrek, Kung Fu Panda, Madagascar, How to Train Your Dragon).",
+      "mots_cles": [
+        "Comcast",
+        "number five",
+        "NBCUniversal",
+        "Universal Studios",
+        "NBC",
+        "MSNBC",
+        "Peacock",
+        "DreamWorks",
+        "Disney",
+        "media conglomerate"
+      ],
+      "texte": "Companies like number five, Comcast. Walt Disney Media Company may be the most recognized entertainment company in the world, but Comcast is actually the largest and possibly the most important. And that's because Comcast is not just a giant in television channels, multimedia services, and film production. It also owns theme parks and a network of telecommunications companies worldwide. Its best-known property is NBCUniversal . This means that, in addition to Universal Studios, Comcast owns NBC, MSNBC, USA, Sci-Fi, Bravo and the Peacock streaming service . Although in recent years it has spun off some of its basic cable channels into an independent company. Comcast also owns DreamWorks Animation Studios, the brains behind Shrek, Kung Fu Panda, Madagascar and How to Train Your Dragon."
+    },
+    {
+      "id": 26,
+      "debut": 894.02,
+      "fin": 924.15,
+      "temps_estime": true,
+      "titre": "Comcast's move into Xfinity and telecom",
+      "resume": "Comcast acquired so many properties that it moved beyond media into the technology delivering it. Its brand Xfinity sells cable, internet and landlines, and another Comcast brand offers mobile phone service, which the video names as AT&T.",
+      "mots_cles": [
+        "Xfinity",
+        "Comcast",
+        "cable",
+        "internet service",
+        "landlines",
+        "mobile phone",
+        "AT&T",
+        "telecommunications"
+      ],
+      "texte": "In fact, Comcast has acquired so many properties that it has gone beyond entertainment and media and entered other areas, specifically the technology that allows you to get entertainment and media. One of its most important brands is Xfinity, which offers cable and internet services, as well as landlines for the 10% of people who still use them. If you're ready to ditch your landline and the 10 extra calls from telemarketers and scammers that come with it, you can use Comcast's other brand for mobile phone calls, AT&T."
+    },
+    {
+      "id": 27,
+      "debut": 924.15,
+      "fin": 958.38,
+      "temps_estime": true,
+      "titre": "Comcast and Charter's internet monopoly",
+      "resume": "Comcast, like rival Charter, often operates as a monopoly. A 2020 report on FCC data found the two hold an absolute monopoly on internet for at least 47 million people, with another 33 million having only slower DSL, leading to complaints about Xfinity pricing and service.",
+      "mots_cles": [
+        "monopoly",
+        "Charter",
+        "FCC data",
+        "2020 report",
+        "47 million people",
+        "33 million",
+        "DSL",
+        "Xfinity complaints",
+        "internet providers"
+      ],
+      "texte": "The problem is that, in many cases, Comcast, like its rival Charter, operates as a monopoly. A 2020 report analyzing FCC data found that Comcast and Charter maintain an absolute monopoly over internet service for at least 47 million people. Another 33 million also have no real competition, since their only alternative is DSL, which is slower and less reliable. This has led to numerous online complaints about Xfinity and Comcast's online pricing and service. But why would a giant media company even try to do better if it knows there's no other real option for its customers?"
+    },
+    {
+      "id": 28,
+      "debut": 958.38,
+      "fin": 980.51,
+      "temps_estime": true,
+      "titre": "Comcast's Sky and its profits",
+      "resume": "Comcast's reach extends beyond the US through Sky, Europe's largest pay-TV provider. That helps it far outpace other media companies, with $45.62 billion in profits in 2023 on revenues of $121.57 billion.",
+      "mots_cles": [
+        "Sky",
+        "pay-TV",
+        "Europe",
+        "Comcast profits",
+        "$45.62 billion",
+        "$121.57 billion revenue",
+        "2023",
+        "media companies"
+      ],
+      "texte": "But Comcast's reach extends beyond the United States. Its other massive media property is Sky, Europe's largest pay-TV provider . And that's why Comcast is so far ahead of other media companies in terms of profits. It earned $45.62 billion in profits in 2023 on total revenues of $121.57 billion."
+    },
+    {
+      "id": 29,
+      "debut": 980.51,
+      "fin": 1018.34,
+      "temps_estime": true,
+      "titre": "Number four: Walmart, the world's largest employer",
+      "resume": "Number four is Walmart. Even people who never shop there are likely shaped by its business practices; it is the world's largest employer with 2.1 million employees, about 1.6 million in the US, and affects indirect workers such as manufacturers, factory workers and local businesses.",
+      "mots_cles": [
+        "Walmart",
+        "number four",
+        "largest employer",
+        "2.1 million employees",
+        "1.6 million US",
+        "manufacturers",
+        "indirect employment",
+        "retail"
+      ],
+      "texte": "Number four, Walmart. You might be scratching your head right now because your last interaction with Walmart was when you went in to buy a shirt after keeping that nice one on your way to a friend's party. Controlling the world, you think that's too much. Even if you've never set foot in a Walmart or live in a country without one, it's very likely that Walmart's business practices have shaped your life in ways you can't even imagine. Walmart is currently the world's largest employer , with 2.1 million employees, around 1.6 million of them in the US. But it also has a major impact on the people it employs indirectly, such as manufacturers, factory workers, and local community businesses."
+    },
+    {
+      "id": 30,
+      "debut": 1018.34,
+      "fin": 1079.63,
+      "temps_estime": true,
+      "titre": "Walmart dictates to suppliers: Huffy and Master Lock",
+      "resume": "Walmart is so big that it tells factories what to produce, how and how much, and desperate suppliers accept. Huffy got an 1980s Walmart order for 900,000 low-end bikes, double its capacity, then kept facing demands for cheaper prices, went non-union, outsourced to China and went bankrupt in 2004; Master Lock suffered similarly.",
+      "mots_cles": [
+        "Walmart suppliers",
+        "Huffy",
+        "Master Lock",
+        "900,000 bicycles",
+        "outsourcing",
+        "China",
+        "bankruptcy 2004",
+        "American manufacturing",
+        "union"
+      ],
+      "texte": "Walmart is so big that it doesn't just do orders. It tells factories what to produce, how to do it, and how much. And the factories, desperate for a contract with a client as large as Walmart, quickly accept. And they soon discover that they have just signed their own death warrant. That's what happened to major US manufacturers like Master Lock, which made padlocks, and bicycle manufacturer Huffy. In the 1980s, Walmart placed a huge order with Huffy for 900,000 low-end bicycles, double what Huffy could manufacture. Eager to work with Walmart, Huffy transferred his plans to its competitors. In this way, everyone who worked overtime could meet the demand. And, miraculously, they succeeded. But Walmart was never satisfied. They wanted more products at cheaper prices in less time. To keep up, Huffy went from being a unionized factory to a non-UN factory and eventually outsourced to China before declaring bankruptcy in 2004. What remains of the company now operates entirely from China. And that's the story of many companies, especially American manufacturing companies , that Walmart has destroyed."
+    },
+    {
+      "id": 31,
+      "debut": 1079.63,
+      "fin": 1120.87,
+      "temps_estime": false,
+      "titre": "Walmart's toll on workers and local communities",
+      "resume": "Walmart's lowest prices come at a cost: cost-cutting in factories worldwide, violations of workers' rights and depressed American communities. UC Irvine economists found that when Walmart opens in a city local employment declines, small businesses disappear, wages fall and poverty rises.",
+      "mots_cles": [
+        "Walmart effect",
+        "UC Irvine",
+        "small businesses",
+        "local employment",
+        "wages",
+        "poverty",
+        "family-owned stores",
+        "cost-cutting",
+        "workers' rights"
+      ],
+      "texte": "Walmart's relentless focus on offering the lowest prices while remaining one of the most profitable companies in the world comes at a cost. It often leads to cost-cutting in factories around the world and, sometimes, to blatant violations of workers' rights. It has also played a significant role in the depression of American communities. Economists from the University of California, Irvine, discovered that when Walmart sets up shop in a city, it has devastating effects. Local employment is declining , small businesses are disappearing, wages are falling, and poverty is increasing . Walmart is driving out of business small, local, and family-owned stores that compete with it. It can afford to lower prices and sell a wide range of products, while at the same time paying its employees poorly."
+    },
+    {
+      "id": 32,
+      "debut": 1120.87,
+      "fin": 1157.17,
+      "temps_estime": true,
+      "titre": "Walmart wages, unions and the race to the bottom",
+      "resume": "Walmart employees earn on average 15% less than those of other large retailers, and the company fiercely resists unions, depressing wages further. Communities are left with few places to shop, work or start businesses, and the video says Walmart helped enforce the race to the bottom in wages, US deindustrialization and poor factory conditions abroad.",
+      "mots_cles": [
+        "Walmart wages",
+        "15% less",
+        "unions",
+        "anti-union",
+        "race to the bottom",
+        "deindustrialization",
+        "factory conditions",
+        "small communities"
+      ],
+      "texte": "Walmart employees earn on average 15% less than employees of other large retailers. It also fiercely resists unions in all the places where it operates, further depressing wages. The local population of small communities is left without many options for places to shop, places to work, or many opportunities to start their own business that can compete with any Walmart product. And those who work at Walmart barely survive on their wages. It may not have single-handedly caused the race to the bottom in American wages, the deindustrialization of the U.S., or the horrific conditions in factories abroad, but Walmart did everything it could to foster and enforce this new reality."
+    },
+    {
+      "id": 33,
+      "debut": 1157.17,
+      "fin": 1186.67,
+      "temps_estime": true,
+      "titre": "Number three: Johnson & Johnson is a pharmaceutical giant",
+      "resume": "Number three is Johnson & Johnson, a company associated with baby shampoo that is actually the world's most valuable pharmaceutical company, worth $85.2 billion in 2023 according to the video. Pharmaceuticals are only the most important of its many products.",
+      "mots_cles": [
+        "Johnson & Johnson",
+        "number three",
+        "pharmaceutical company",
+        "baby shampoo",
+        "most valuable pharmaceutical company",
+        "$85.2 billion",
+        "2023"
+      ],
+      "texte": "Number three, Johnson and Johnson. It's hard to think of Johnson and Johnson, the company most associated with no- nonsense shampoos and heartwarming baby commercials, as some kind of all-powerful, world-dominating corporation. But J&J manufactures many products besides baby shampoos. The most important of which may be pharmaceutical products. They are not just a pharmaceutical company. Johnson and Johnson is a pharmaceutical company . They are the world's most valuable pharmaceutical company, worth $85.2 billion in 2023."
+    },
+    {
+      "id": 34,
+      "debut": 1186.67,
+      "fin": 1230.4,
+      "temps_estime": true,
+      "titre": "J&J's drug and health brands",
+      "resume": "Many medical, pharmaceutical and biotech brands sit under J&J, including Benadryl, Motrin, Sudafed and Tylenol. It also owns Acuvue contact lenses, Visine, Neosporin, Lactaid and Listerine.",
+      "mots_cles": [
+        "Benadryl",
+        "Motrin",
+        "Sudafed",
+        "Tylenol",
+        "Acuvue",
+        "Visine",
+        "Neosporin",
+        "Lactaid",
+        "Listerine",
+        "over-the-counter"
+      ],
+      "texte": "You'd be surprised to learn how many medical, pharmaceutical, and biotechnology brands fall under the company's umbrella . These brands include Benadryil, Motrin, Sudafed, Tylenol, and other well- known over-the-counter medications. Whether you have a cold, allergies, or just a headache, you probably need to give your money to Johnson & Johnson. But that's not all. Do you wear contact lenses? Yes, Acu is part of Johnson & Johnson. Just like Visine. Is your hair falling out? Make uncontrolled profits from, yes, you guessed it, Johnson and Johnson. Do you have a cut? Neosporin has you covered. Lactose intolerant? That's where Lactate comes in. Do you need fresh, minty breath? Say hello to Listerine. All this is brought to you by one of the most far-reaching pharmaceutical giants the world has ever seen."
+    },
+    {
+      "id": 35,
+      "debut": 1230.4,
+      "fin": 1249.74,
+      "temps_estime": true,
+      "titre": "J&J cosmetics and the Band-Aid brand",
+      "resume": "J&J also owns cosmetic skin care lines such as Neutrogena. Band-Aid is a Johnson & Johnson brand name, not a generic word for a plaster.",
+      "mots_cles": [
+        "Neutrogena",
+        "Band-Aid",
+        "plaster",
+        "bandage",
+        "skin care",
+        "brand name",
+        "cosmetics"
+      ],
+      "texte": "They also have cosmetic lines for skin care such as Neutrogena. Did you hit your elbow on the chair from the shock of hearing all this and get a small scratch? Put on a plaster, which is, once again, a Johnson and Johnson product. That's how it is. Band-aid is actually a brand name, not a generic name for something that helps heal cuts and remove all arm hair."
+    },
+    {
+      "id": 36,
+      "debut": 1249.74,
+      "fin": 1276.22,
+      "temps_estime": true,
+      "titre": "J&J's lack of transparency about its brands",
+      "resume": "Owning many brands is not shady in itself, but more than half of J&J's money comes from pharmaceuticals, and its drugs do not carry the company's name unlike bandages or baby shampoo. Few know that their contact lens solution and Tylenol come from the same company, which the video calls a worrying lack of transparency.",
+      "mots_cles": [
+        "J&J transparency",
+        "pharmaceutical revenue",
+        "brand names",
+        "Tylenol",
+        "contact lens solution",
+        "hidden ownership",
+        "consumer awareness"
+      ],
+      "texte": "Although J&J owns many brands, that doesn't necessarily mean they do anything shady. The problem is that more than half of Johnson & Johnson's money comes from pharmaceuticals rather than cosmetics and household products. But unlike products such as bandages or baby shampoo, their pharmaceutical products do not carry their company's brand name . It's no wonder you never knew that both your contact lens solution and your Tylenol come from the same company. It is a worrying lack of transparency with no apparent reason."
+    },
+    {
+      "id": 37,
+      "debut": 1276.22,
+      "fin": 1305.85,
+      "temps_estime": true,
+      "titre": "J&J's talcum powder asbestos verdict",
+      "resume": "As a large corporation, J&J has faced many lawsuits. Most devastating recently, a jury ordered it to pay billions to 22 women who developed ovarian cancer from its talcum powder, after it was revealed J&J knew the powder was sometimes contaminated with asbestos and tried to cover it up.",
+      "mots_cles": [
+        "talcum powder",
+        "asbestos",
+        "ovarian cancer",
+        "22 women",
+        "jury verdict",
+        "lawsuit",
+        "cover-up",
+        "Johnson & Johnson",
+        "billions"
+      ],
+      "texte": "Furthermore, being a large corporation, Johnson & Johnson has faced its share of lawsuits and accusations over the years. Perhaps the most devastating occurred recently, when a jury ordered the company to pay billions of dollars to 22 women who had developed ovarian cancer as a result of using its talcum powder. It was revealed that Johnson & Johnson knew that its talcum powder was sometimes contaminated with asbestos, and they tried to cover it up. A jury, finding this behavior highly questionable, ordered the company to pay its victims."
+    },
+    {
+      "id": 38,
+      "debut": 1305.85,
+      "fin": 1340.98,
+      "temps_estime": false,
+      "titre": "Number two: Cargill, the largest private US company",
+      "resume": "Number two is Cargill, the largest private company in the US, estimated at $160 billion in revenue in 2024. It is a food production giant making ingredients such as flour, beef, salt, corn, pork and oil, and says its purpose is to feed the world safely, responsibly and sustainably.",
+      "mots_cles": [
+        "Cargill",
+        "number two",
+        "largest private company",
+        "$160 billion revenue",
+        "food production",
+        "flour",
+        "beef",
+        "corn",
+        "pork",
+        "agribusiness"
+      ],
+      "texte": "Second, Cargill. What the hell is Cargill? Perhaps you are thinking about it right now. And you might be surprised to learn that it's the largest private company in the US. It's estimated that, in 2024 alone, it generated $160 billion in revenue . What is it about? Cargill is a food production giant that manufactures many of the ingredients that end up on your table. Flour, beef, salt, corn, pork , oil, etc. The company's website states that its purpose is to feed the world safely, responsibly, and sustainably, which sounds great. What's the problem?"
+    },
+    {
+      "id": 39,
+      "debut": 1340.98,
+      "fin": 1365.72,
+      "temps_estime": false,
+      "titre": "Cargill's broken promise and family-owned secrecy",
+      "resume": "In its 155 years Cargill has often failed to deliver on its promise and has done a lot of harm, and the known incidents are only part of the picture. With 88% owned by the Cargill family, it has little obligation or incentive to share information with the public.",
+      "mots_cles": [
+        "Cargill",
+        "155 years",
+        "Cargill family",
+        "88% owned",
+        "private company",
+        "secrecy",
+        "transparency",
+        "feed the world"
+      ],
+      "texte": "The problem is that, in its 155 years of operation, Cargill has frequently failed to deliver on that promise. In fact, he has gone out of his way to do a lot of harm to the world. And those are just the incidents we are aware of. Since Cargill is a private company in which 88% of the corporation is owned by the Cargill family, it has no obligation and probably no incentive to share much of the information about its operations with the public."
+    },
+    {
+      "id": 40,
+      "debut": 1365.72,
+      "fin": 1395.11,
+      "temps_estime": true,
+      "titre": "Cargill and the four traders behind cheap commodities",
+      "resume": "University of Sussex professor Eric Milstone says a large share of the world's major agricultural products passes through just four international trading companies, Cargill among them. Experts argue Cargill helped focus agriculture on cheap commodities like wheat, corn and soybeans grown in high volumes on large tracts, pushing many family farms to the limit.",
+      "mots_cles": [
+        "Eric Milstone",
+        "University of Sussex",
+        "four trading companies",
+        "agricultural commodities",
+        "wheat",
+        "corn",
+        "soybeans",
+        "family farms",
+        "industrial agriculture"
+      ],
+      "texte": "University of Sussex professor Eric Milstone states that a large portion of the world's major agricultural products passed through the hands of just four international trading companies . Cargill is one of them. He also argues, as do many other experts, that Cargill contributed to the agricultural world focusing on a handful of cheap commodities such as wheat, corn, and soybeans, which could be produced on large tracts of land in very high volumes. This change in the sector pushed many family farms to the limit and turned agriculture into a sector dominated by farming."
+    },
+    {
+      "id": 41,
+      "debut": 1395.11,
+      "fin": 1418.53,
+      "temps_estime": true,
+      "titre": "Cargill's contaminated food and toxic dumping",
+      "resume": "Cargill has hurt the environment and human lives: since 2000 it was responsible for several contaminated food outbreaks such as Listeria and Salmonella. In 2004 it dumped 60 million gallons of toxic waste into Florida streams, followed by 65 million gallons of acid into Tampa Bay.",
+      "mots_cles": [
+        "Cargill",
+        "Listeria",
+        "Salmonella",
+        "contaminated food",
+        "toxic waste",
+        "Florida",
+        "Tampa Bay",
+        "environmental damage",
+        "2004"
+      ],
+      "texte": "But that's not all . Cargill has had a devastating effect not only on the environment , but also on human lives around the world. Since 2000 alone, the company has been responsible for several outbreaks of contaminated food , such as Listeria and Salmonella. In 2004 alone, they dumped 60 million gallons of toxic waste into Florida streams, followed by 65 million gallons of acid into Tampa Bay ."
+    },
+    {
+      "id": 42,
+      "debut": 1418.53,
+      "fin": 1457.07,
+      "temps_estime": true,
+      "titre": "Cargill and child labor lawsuits",
+      "resume": "In 2005 the International Labor Rights Forum sued Cargill over trafficked Malian children forced to work on cocoa for it, and Cargill is also accused of child labor in Papua New Guinea palm oil. In 2018 a court ruled former child slaves could sue, and former Representative Henry Waxman called Cargill the worst company in the world.",
+      "mots_cles": [
+        "Cargill",
+        "child labor",
+        "cocoa",
+        "Ivory Coast",
+        "Mali",
+        "slavery",
+        "palm oil",
+        "Papua New Guinea",
+        "Henry Waxman",
+        "lawsuit"
+      ],
+      "texte": "In 2005, the International Forum for Labor Rights filed a lawsuit against Cargill. They discovered that Malian children were victims of trafficking in Kot Devoir to work long hours without pay and receiving frequent beatings in order to produce cocoa beans for Cargill. Another word for this type of work is slavery. They have also been accused of using child labor in Papua New Guinea to produce palm oil. In 2018, a court ruled that former slaves of Kivois could sue Cargill. The children who had worked on the cocoa plantation said that Cargill representatives had visited the plantations and knew that there were children working there. Former California representative Henry Waxman called them the worst company in the world."
+    },
+    {
+      "id": 43,
+      "debut": 1457.07,
+      "fin": 1498.92,
+      "temps_estime": true,
+      "titre": "Number one: Nestlé and the fight over water",
+      "resume": "Number one is Nestlé, also named in the child labor suit against Cargill, and better known for chocolate than for controlling water. With climate instability and water scarcity, experts think future wars will be fought over water, which people need within days.",
+      "mots_cles": [
+        "Nestlé",
+        "number one",
+        "water",
+        "water scarcity",
+        "climate instability",
+        "water wars",
+        "bottled water",
+        "chocolate",
+        "Cargill lawsuit"
+      ],
+      "texte": "But we have another company we need to talk about. One that is also mentioned in the forced child labor lawsuit filed against Cargill. The number one, Nestlé . What comes to mind when you think of Nestlé? Is it chocolate ? They are undoubtedly part of the food giant's business, but Nestlé may control much more than you think. Mainly our water. As we move into an era of increasing climate instability and water scarcity is felt around the world, water availability has become a hot topic. Many experts believe that, just as past wars were fought over oil, future wars will be fought over water, which seems a much more essential resource for survival. After all, your body can only survive 3 days without water. Although you could go at least a week without your car,"
+    },
+    {
+      "id": 44,
+      "debut": 1498.92,
+      "fin": 1532.13,
+      "temps_estime": true,
+      "titre": "Nestlé's Michigan water extraction for $200",
+      "resume": "Nestlé is criticized for taking water from public sources, bottling it and selling it at exorbitant prices. In 2017 it extracted more than 130 million gallons in northwest Michigan from wells that should have been available for public use, paying a $200 annual fee for pumping as much as it could.",
+      "mots_cles": [
+        "Nestlé",
+        "Michigan",
+        "130 million gallons",
+        "$200 fee",
+        "public water",
+        "bottled water",
+        "wells",
+        "groundwater",
+        "2017"
+      ],
+      "texte": "Nestlé decided that maybe they should get all that water for themselves. The company has received criticism for taking water from public sources, bottling it, and then selling it to customers at an exorbitant price. In 2017, Nestlé extracted more than 130 million gallons of water in northwest Michigan alone. This water was drawn from wells in the area that , otherwise, should have been available for public use. Nestlé paid a fee to pump water from those wells, a whopping $200 . To be clear, that rate was not per well. It was the annual fee for pumping as much as they could."
+    },
+    {
+      "id": 45,
+      "debut": 1532.13,
+      "fin": 1565.92,
+      "temps_estime": true,
+      "titre": "Nestlé depletes water sources and tops food industry",
+      "resume": "Beyond exploiting a public source, Nestlé extracting groundwater and streams often depletes them for the people who need them, while earning more than $3.5 billion in bottled water sales. It earned $111 billion in revenue in 2023, making it the world's largest food manufacturer.",
+      "mots_cles": [
+        "Nestlé",
+        "groundwater depletion",
+        "bottled water sales",
+        "$3.5 billion",
+        "$111 billion revenue",
+        "largest food manufacturer",
+        "water sources",
+        "2023"
+      ],
+      "texte": "The problem goes beyond the mere exploitation of a public water source. When Nestlé extracts groundwater and water from natural streams and other resources, it often ends up depleting that water source. Therefore, it not only takes public water and resells it to the public at an exorbitant price, but it often ends up depleting that water source for the people who use and need it , while generating more than $3.5 billion in global sales of bottled water. Nestlé earned $111 billion in annual revenue in 2023, making it the world's largest food manufacturer."
+    },
+    {
+      "id": 46,
+      "debut": 1565.92,
+      "fin": 1602.53,
+      "temps_estime": true,
+      "titre": "Nestlé's human rights record and broken child labor pledges",
+      "resume": "Nestlé was named in the lawsuit filed against Cargill, as former child slaves claim Nestlé representatives visited cocoa plantations and knew children were forced to work there. The US Supreme Court dismissed the suit in 2021 for mostly technical reasons, and Nestlé pledged to improve despite a 2001 pledge to end child labor in its supply chain that, per the Washington Post, has not been fulfilled.",
+      "mots_cles": [
+        "Nestlé",
+        "human rights violations",
+        "child slaves",
+        "cocoa plantations",
+        "Supreme Court 2021",
+        "child labor pledge 2001",
+        "Washington Post",
+        "broken promises"
+      ],
+      "texte": "Even worse than trying to control and deplete our already dwindling water supply, Nestlé has committed serious human rights violations. Furthermore, she was named in the lawsuit filed against Cargill , as former child slaves claim that Nestlé representatives also visited the cocoa plantations and knew that children were forced to work there. After the U.S. Supreme Court dismissed the lawsuit in 2021 for mostly technical reasons, Nestlé pledged to improve. But the food giant has broken promises of this kind before, as the Washington Post pointed out, since in 2001 they pledged to end the use of child labor in their supply chain, and well, that hasn't really happened."
+    },
+    {
+      "id": 47,
+      "debut": 1602.53,
+      "fin": 1614.66,
+      "temps_estime": true,
+      "titre": "Outro and call to comment",
+      "resume": "The video closes by asking viewers what surprised them most about the companies that secretly control the world and to comment. It then points them to a video about the oldest companies in the world.",
+      "mots_cles": [
+        "outro",
+        "comments",
+        "oldest companies in the world",
+        "call to action",
+        "secretly control the world",
+        "viewer question"
+      ],
+      "texte": "Did you know that there are companies that secretly control the entire world? What surprised you the most? Tell us in the comments. Now go see the oldest companies in the world or click on this video."
+    }
+  ]
+}
