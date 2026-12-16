@@ -27,3 +27,6 @@ Dernière ligne traitée : 2547. Prochaine étape : reprendre à la ligne 2548 (
 
 - Tranche : lignes 3384 à 4186, 7263.32 à 9082.72 s (30.3 min), 45 segments (ids 173-217). Sujets : fin CIA contre KGB (Ames, U2, Cuba, Hongrie, Tchécoslovaquie, Afghanistan, Pologne), puis nouvelle liste de faits sur la CIA (faits 1 à 29, un segment par fait). Noms douteux dans les sous-titres (ex. « sucaro » pour Sukarno) : texte laissé tel quel. Aucun temps estimé.
   Point d'arrêt : ligne 4186. Prochaine étape : ligne 4187.
+
+- Tranche : lignes 4187 à 5010, 9082.72 à 10973.16 s (31.5 min), 45 segments (ids 218-262). Sujets : fin de la liste CIA (faits 30 à 50), puis top 50 MI6 (#50 à #28). Noms mal transcrits dans les sous-titres (« Ole goreski » = Gordievsky, « hovert Hall » = Hubbard-Hall) : texte laissé tel quel, nom probable dans résumé/mots-clés. Aucun temps estimé.
+  Point d'arrêt : ligne 5010. Prochaine étape : ligne 5011.
