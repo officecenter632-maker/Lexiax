@@ -21,3 +21,6 @@ Départ vérifié : segments.json existant OK (109 segments, lignes 1 à 1714). 
 
 ## Point d'arrêt (mis à jour)
 Dernière ligne traitée : 2547. Prochaine étape : reprendre à la ligne 2548 (« things in the sky in 1952 a series of Highly publicized UFO incidents over Washington DC », Project Blue Book).
+
+- Tranche : lignes 2548 à 3383, 5467.52 à 7263.32 s (29.9 min), 27 segments (ids 146-172). Sujets : OVNI américains (Blue Book, manuel de l'Air Force, rencontre de Kelly 1955, CIA, Grusch), puis nouvelle vidéo CIA contre KGB. Aucun temps estimé.
+  Point d'arrêt : ligne 3383. Prochaine étape : ligne 3384.
