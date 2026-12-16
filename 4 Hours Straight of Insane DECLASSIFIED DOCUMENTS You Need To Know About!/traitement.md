@@ -37,3 +37,7 @@ Départ vérifié : segments.json existant OK (262 segments, lignes 1 à 5010).
 
 - Tranche : lignes 5011 à 5818, 10973.16 à 12808.0 s (30.6 min), 45 segments (ids 263-307). Sujets : fin du top 50 MI6 (#27 à #1), puis NOUVELLE compilation top 50 FBI (#50 COINTELPRO à #42 Lavender Scare, long récit Galindez/Trujillo scindé en plusieurs idées). Noms mal transcrits laissés tels quels dans le texte, nom probable dans résumé/mots-clés (darbishire = Darbyshire, Von Boling = von Bolschwing, Mayu = Maheu). Aucun temps estimé.
   Point d'arrêt : ligne 5818. Prochaine étape : ligne 5819.
+
+
+- Tranche : lignes 5819 à 6583, 12808.0 à 14578.56 s (29.5 min), 38 segments (ids 308-345). Sujets : top 50 FBI, #41 à #8 (Lavender Scare/Mattachine, dossiers MLK, JFK/Oswald/Ruby, Fred Hampton, John Lennon, George White/MK Ultra, Viola Liuzzo, OVNI, torture et sites noirs). Noms mal transcrits (keni = Kameny, mine Society = Mattachine Society, hey Adams = Hay-Adams, liuto/luto = Liuzzo, mton = Moton, Abu zida = Abu Zubaydah, kubar = KUBARK) : texte tel quel, nom probable dans résumé/mots-clés. Aucun temps estimé.
+  Point d'arrêt : ligne 6583. Prochaine étape : ligne 6584.
