@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "video_id": "0j0bnfqnUUA",
+  "titre_video": "Alien Radio Signal From Outer Space Discovered",
+  "duree_s": 391.33,
+  "avancement": {
+    "lignes_traitees": 101,
+    "fin_traitee_s": 391.33,
+    "nb_lignes_total": 101,
+    "complet": true
+  },
+  "nb_segments": 12,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.29,
+      "fin": 33.68,
+      "temps_estime": false,
+      "titre": "Parkes telescope targets Proxima Centauri",
+      "resume": "On April 29, 2019 the Parkes Radio Telescope in Australia observed Proxima Centauri, a small red dwarf about four light years away. Proxima Centauri is a Breakthrough Listen target because its planet Proxima b sits in the habitable zone of its star.",
+      "mots_cles": [
+        "Parkes Radio Telescope",
+        "Proxima Centauri",
+        "red dwarf",
+        "Proxima b",
+        "habitable zone",
+        "Breakthrough Listen",
+        "nearest star",
+        "April 29 2019"
+      ],
+      "texte": "On April 29th, 2019, the Parkes Radio Telescope in Australia was trained on our nearest galactic neighbor- Proxima Centauri. A small red dwarf roughly an eighth the size of our own sun, Proxima Centauri nonetheless has been a candidate for Breakthrough Listen- a privately funded multi-million dollar initiative to conclusively discover evidence of alien life by listening in on its transmissions. That's because out of a possible three planets in orbit around our closest galactic neighbor, just four light years away, Proxima Centauri b sits comfortably on the habitable zone of its parent star."
+    },
+    {
+      "id": 2,
+      "debut": 33.68,
+      "fin": 61.25,
+      "temps_estime": false,
+      "titre": "Narrowband signal at 982.02 MHz detected",
+      "resume": "While scanning Proxima Centauri for solar flares, Parkes recorded a single narrowband transmission at 982.02 MHz buried in the radio noise. The signal repeated five times and may be the first evidence of intelligent extraterrestrial life.",
+      "mots_cles": [
+        "narrowband signal",
+        "982.02 MHz",
+        "Parkes",
+        "radio noise",
+        "solar flares",
+        "repeated signal",
+        "extraterrestrial life",
+        "Proxima Centauri"
+      ],
+      "texte": "And on that fateful day in 2019, scientists may have recorded the first evidence of intelligent extraterrestrial life. Scanning Proxima Centauri for signs of solar flares, the Parkes radio telescope recorded something altogether different. Buried amidst the radio noise being blasted out by the red dwarf was something unique, a single narrowband transmission at a frequency of 982.02 MHz. What's more, the signal repeated a total of five different times."
+    },
+    {
+      "id": 3,
+      "debut": 61.25,
+      "fin": 114.99,
+      "temps_estime": false,
+      "titre": "Breakthrough Listen, SETI on steroids",
+      "resume": "The signal was found by Breakthrough Listen, a SETI program funded by Yuri Milner that will survey over a million stars and 100 galaxies. It will also search for laser signals, a likely way civilizations might communicate. After about four years and $100,000,000 the program had compelling evidence.",
+      "mots_cles": [
+        "Breakthrough Listen",
+        "SETI",
+        "Yuri Milner",
+        "laser signals",
+        "optical SETI",
+        "million stars",
+        "$100 million",
+        "artificial light"
+      ],
+      "texte": "The signal was discovered by researchers working for the Breakthrough Listen initiative, a program aimed at discovering intelligent alien life funded by Russian billionaire Yuri Milner. Breakthrough Listen is SETI on steroids, with a survey that will eventually include over a million stars in our own galaxy, and will even include over 100 galaxies outside of our own. But because aliens might be trying to communicate in ways other than radio, Breakthrough Listen will also use extremely sensitive telescopes to look for laser signals amidst the light put out by millions of stars. Large, powerful lasers could put out concentrated light that a distant civilization would instantly recognize as being artificial, and has thus been proposed as one of several extremely likely ways civilizations may signal each other from across the galactic void. At a total cost of $100,000,000, and after almost four years of operation, Breakthrough Listen finally had compelling evidence of alien life."
+    },
+    {
+      "id": 4,
+      "debut": 114.99,
+      "fin": 159.23,
+      "temps_estime": false,
+      "titre": "Why BLC1 is unique: narrowband versus interference",
+      "resume": "BLC1 stands out because its narrowband nature is typical of human technology, while natural cosmic phenomena produce broadband signals. This raises the possibility of human origin, since sensitive telescopes pick up interference from Earth, even a faulty microwave causing false positives.",
+      "mots_cles": [
+        "BLC1",
+        "narrowband",
+        "broadband",
+        "natural cosmic signals",
+        "human interference",
+        "false positives",
+        "faulty microwave",
+        "radio telescope"
+      ],
+      "texte": "But this isn't the first time odd radio signals have been detected, so what makes BLC1 so unique, and why is it potentially alien in origin? The first qualifier and what immediately got the attention of researchers is the narrowband nature of the signal. Natural cosmic phenomena almost always produce broadband signals, and as of yet only humans are known to use narrowband radio signals. This has raised the possibility that the signal is in fact, human in origin. After all, the same sensitive telescopes being used to hunt for alien signals from stars thousands of light years away are sensitive enough to be affected by interference from the earth or space directly around it. Sometimes, as in the case of one radio telescope facility, even a faulty microwave can cause false positives in the data."
+    },
+    {
+      "id": 5,
+      "debut": 159.23,
+      "fin": 187.44,
+      "temps_estime": false,
+      "titre": "A peculiar signal and uncertain source location",
+      "resume": "If BLC1 is man-made, it must come from a perplexing source astronomers have not identified. The signal may not even come from Proxima Centauri, since it originates from a sixteen foot circle in the sky around the star.",
+      "mots_cles": [
+        "BLC1",
+        "man-made source",
+        "human interference",
+        "peculiar signal",
+        "sixteen foot circle",
+        "Proxima Centauri",
+        "source location",
+        "astronomers"
+      ],
+      "texte": "Yet if BLC1 is in fact coming from a man-made source, and at this point the responsible assumption is that it is not alien in origin and just human interference, then it must be coming from a particularly perplexing source that astronomers have yet to pin down. That's because properties of the signal itself are extremely peculiar. For starters, the signal may not even be from Proxima centauri, as the signal originates from a sixteen foot wide circle around proxima centauri in the sky- that's quite a lot of real estate."
+    },
+    {
+      "id": 6,
+      "debut": 187.44,
+      "fin": 215.9,
+      "temps_estime": false,
+      "titre": "Signal persisted when the telescope moved away",
+      "resume": "Astronomers moved the telescope off the signal and back hours later, a standard technique to rule out Earth interference, and the signal was still present. It was detectable for thirty minute periods over several days, but was only found in the data a year later, so better observations were missed.",
+      "mots_cles": [
+        "telescope nodding",
+        "Earth interference",
+        "thirty minute periods",
+        "repeating signal",
+        "discovered a year later",
+        "archival data",
+        "observation technique",
+        "BLC1"
+      ],
+      "texte": "What is notable though is that when astronomers moved the telescope away from the signal and then back again hours later- a common technique to rule out earth interference- the signal was still present. In fact it would be detectable for thirty minute periods over several days. Keep in mind that astronomers who were operating the telescope at the time did not even know the signal was there- it was only discovered buried in the data a full year later. Had they known it was there, they could have made even better observations which may have helped prove or disprove its alien origin."
+    },
+    {
+      "id": 7,
+      "debut": 215.9,
+      "fin": 257.01,
+      "temps_estime": false,
+      "titre": "Why a satellite is an unlikely explanation",
+      "resume": "The signal repeated in the same small patch of sky for up to thirty minutes, so the only Earth-based explanation is a satellite in a very high, slow orbit, since normal satellites move out of the telescope's narrow cone within minutes. Unregistered spy satellites have fooled astronomers before, but such an orbit would have little functionality.",
+      "mots_cles": [
+        "satellite",
+        "unregistered spy satellite",
+        "high orbit",
+        "slow orbit",
+        "narrow listening cone",
+        "Earth interference",
+        "patch of sky",
+        "thirty minutes"
+      ],
+      "texte": "What's important is that the signal did in fact repeat in the same relatively small patch of sky, and for up to thirty minutes at a time. This means the only realistic explanation for earth-based interference would be a satellite, yet for the signal to continue uninterrupted in such a small area of the sky would require a satellite to be in an extremely high, and very slow moving orbit. Otherwise, a normal satellite would simply move so fast that the signal would leave the telescope's narrow listening cone after only a few minutes. Now this isn't the first time that astronomers have found an exciting signal from space, only to discover later it was coming from an unregistered spy satellite. However, this satellite would have to be in an unrealistic orbit over the earth that would seem to have little to no functionality for its operators."
+    },
+    {
+      "id": 8,
+      "debut": 257.01,
+      "fin": 292.5,
+      "temps_estime": false,
+      "titre": "No modulation and a drifting frequency",
+      "resume": "The signal does not modulate, so it carries no information and is just a steady tone with no known value to human operators. Its frequency also increased over time as expected from a transmitter on a rotating planet or moon, which a man-made source would only replicate by deliberately changing frequency.",
+      "mots_cles": [
+        "modulation",
+        "steady tone",
+        "no information",
+        "frequency drift",
+        "planetary rotation",
+        "Doppler",
+        "transmitter on moon",
+        "BLC1"
+      ],
+      "texte": "Even more damning is the fact that the signal does not modulate, meaning that there is no information in the signal. It's just a steady, clear tone- something that again, would have no known value to human operators. Even more interesting is that the signal increased in frequency over time as it was observed, in the exact same way that a signal being broadcast from the surface of a planet or moon would do as the body it was stationed on slowly rotated in space. The only way this could be replicated in a man-made source would be if the object creating this transmission slowly increased its frequency for again, an unknown reason."
+    },
+    {
+      "id": 9,
+      "debut": 292.5,
+      "fin": 327.5,
+      "temps_estime": false,
+      "titre": "Detractors and the radar explanation",
+      "resume": "Detractors say a signal with no information is unlikely to be alien, and it is indeed a monotone broadcast. However radar is an artificial signal matching BLC1's properties, and our own radar emissions have already reached nearby stars, so aliens could be blasting Earth with radar too.",
+      "mots_cles": [
+        "radar",
+        "detractors",
+        "monotone broadcast",
+        "no information",
+        "alien radar",
+        "radar emissions",
+        "galactic neighbors",
+        "BLC1"
+      ],
+      "texte": "Detractors have pointed to the lack of information in the signal as making it unlikely to be alien in origin, and as we mentioned earlier the signal does in fact not contain any information. It's simply a monotone broadcast that continues without interruption. However, there is one type of artificial radio signal that we humans use that matches the same properties of BLC1 perfectly, and something that aliens would no doubt also be using: radar. Our own radar emissions have washed over several of our nearest galactic neighbors by now, so would it be any surprise if alien radio astronomers inadvertently blasted our own planet with their radar too?"
+    },
+    {
+      "id": 10,
+      "debut": 327.5,
+      "fin": 345.7,
+      "temps_estime": false,
+      "titre": "The coincidence of two neighboring civilizations",
+      "resume": "Two intelligent species with similar technology arising next door would seem too coincidental. Yet the universe is so vast that this is almost certainly possible, like rolling the dice enough times, including two neighbors hitting each other with radar.",
+      "mots_cles": [
+        "coincidence",
+        "probability",
+        "two civilizations",
+        "galactic neighbors",
+        "vast universe",
+        "technological species",
+        "radar",
+        "Fermi"
+      ],
+      "texte": "What would be perhaps entirely too coincidental however would be two intelligent species with similar level of technology arising right next door to each other, but then again the universe is so vast that probability is almost certainly 100%. Roll the dice enough times and almost anything is possible- including two galactic neighbors blasting each other with their radar."
+    },
+    {
+      "id": 11,
+      "debut": 345.7,
+      "fin": 368.64,
+      "temps_estime": false,
+      "titre": "Caution, human interference and the Wow! signal",
+      "resume": "With the question of whether we are alone at stake, science must be cautious, so the reasonable assumption is that BLC1 is unknown man-made interference. Even so, it is the strongest candidate for alien life ever discovered, beating the Wow! Signal of 1977.",
+      "mots_cles": [
+        "scientific caution",
+        "are we alone",
+        "man-made interference",
+        "strongest candidate",
+        "Wow! Signal",
+        "1977",
+        "BLC1",
+        "alien life"
+      ],
+      "texte": "With the answer to the greatest question mankind has ever asked on the line: are we alone?- science must tread very carefully and err on the side of caution. So for now, the reasonable assumption is that BLC1 is simply some unknown form of man-made interference. However, BLC1 is by far the strongest candidate ever discovered for alien life- beating out even the infamous Wow! Signal discovered in 1977."
+    },
+    {
+      "id": 12,
+      "debut": 368.64,
+      "fin": 391.33,
+      "temps_estime": false,
+      "titre": "Future listening and meeting our alien neighbors",
+      "resume": "With several more years of listening and new radio astronomy equipment being built, humanity may soon have an answer. If lucky, the answer may come from right next door, raising the possibility of meeting alien neighbors, hopefully without them eating our brains.",
+      "mots_cles": [
+        "future radio astronomy",
+        "new telescopes",
+        "answer to the ultimate question",
+        "alien neighbors",
+        "first contact",
+        "humanity",
+        "brains joke",
+        "SETI"
+      ],
+      "texte": "With several more years of listening to go, and a plethora of new radio astronomy equipment being built now, humanity may soon have the answer to the ultimate question. And if we're really lucky, that answer may come from right next door, creating a very real possibility of one day meeting our alien neighbors face-to-face. And hopefully not having them eat our brains."
+    }
+  ]
+}
