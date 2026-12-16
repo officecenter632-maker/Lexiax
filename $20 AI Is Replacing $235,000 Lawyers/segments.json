@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "video_id": "haZ5gddlQ4g",
+  "titre_video": "$20 AI Is Replacing $235,000 Lawyers",
+  "duree_s": 832.08,
+  "avancement": {
+    "lignes_traitees": 179,
+    "fin_traitee_s": 832.08,
+    "nb_lignes_total": 179,
+    "complet": true
+  },
+  "nb_segments": 16,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.24,
+      "fin": 32.56,
+      "temps_estime": false,
+      "titre": "AI Disrupts Industries, Law Seemed Immune",
+      "resume": "The video opens by saying AI is replacing jobs in finance, healthcare, customer service, logistics and manufacturing through faster, cheaper automation. Law was long considered the one profession immune to this takeover.",
+      "mots_cles": [
+        "AI replacing jobs",
+        "automation",
+        "job loss",
+        "finance",
+        "healthcare",
+        "customer service",
+        "law profession",
+        "AI takeover"
+      ],
+      "texte": "AI is coming for your job. Right now. Entire industries are being decimated by the AI machine. Jobs being wiped as human workers are replaced by automated algorithms that can do the same tasks faster, more efficiently… and more importantly, cheaper. We’ve already seen it in finance. In healthcare. In customer service, logistics, and manufacturing. One by one, AI is taking over the work that millions of people thought was untouchable. But one profession seemed immune to the takeover… Law. Or at least, that’s what lawyers thought…"
+    },
+    {
+      "id": 2,
+      "debut": 32.56,
+      "fin": 78.8,
+      "temps_estime": false,
+      "titre": "The Billable Hour and the Illusion of Indispensable Time",
+      "resume": "Since the 1960s law firms have billed clients by the hour rather than per case, recording time on contracts, drafting and precedent research. The public believed the finest legal minds worked tirelessly, but the video calls this an illusion, as top lawyers delegated time-consuming tasks to junior associates.",
+      "mots_cles": [
+        "billable hour",
+        "legal industry revenue",
+        "law firms",
+        "hourly billing",
+        "contracts",
+        "legal precedents",
+        "junior associates",
+        "illusion"
+      ],
+      "texte": "Since the 1960s, legal firms have relied on the billable hour. Companies charged their clients not on a case-by-case basis, but an hour-by-hour basis. Clients not only paid for the firm’s expertise, but for the time invested. Poring over contracts, drafting documents, digging through specific files or legal precedents all take time. Each hour was recorded, multiplied by a fixed rate, and billed to the client, who then happily paid, believing that every second of the firm’s time was indispensable. It’s why the legal industry became so valuable. It’s why the biggest firms were able to rake in ridiculous amounts of revenue, year on year. The public bought into the illusion that the finest legal minds were working tirelessly on their cases. Behind the scenes, it was a different story. The illusion was smoke and mirrors."
+    },
+    {
+      "id": 3,
+      "debut": 78.8,
+      "fin": 141.52,
+      "temps_estime": false,
+      "titre": "The Law Firm Pyramid and the Hire-More-Juniors Model",
+      "resume": "Law firms worked like a pyramid with partners and owners at the top, who dealt with clients, and junior associates at the bottom doing tedious work. Hiring more juniors meant more billable hours and more profit for partners, a system that lasted decades despite new technology, until AI arrived.",
+      "mots_cles": [
+        "law firm pyramid",
+        "partners",
+        "junior associates",
+        "billable hours",
+        "hire more juniors",
+        "tedious work",
+        "firm profits",
+        "legal technology"
+      ],
+      "texte": "Those at the top often relegated many of their most time-consuming tasks to junior associates; These entry-level employees still received sizable salaries, but they brought in more money to the firm overall through numerous billable hours they put in each week. The legal field functioned like a pyramid. At the top were the most elite, experienced partners and firm owners. They were the faces of their firms and spent much of their time liaising with clients and cultivating relationships. At the bottom of the pyramid, propping up everything else, were the juniors. The people doing the hard work, grinding through tedious tasks. Day in and day out. Firms saw a simple path to success: hire more juniors. More bodies meant more billable hours charged to clients. That meant that more money flowing into the firm, and the pockets of its partners. It was a successful and lucrative system. One that lasted decades, even as the legal world evolved. Lawyers got access to technology that could speed certain processes, but large parts of their work were still entirely reliant on someone looking over documents and textbooks. Then came AI."
+    },
+    {
+      "id": 4,
+      "debut": 141.52,
+      "fin": 196.64,
+      "temps_estime": false,
+      "titre": "The Pyramid Crumbles: Firms Cut Junior Hiring",
+      "resume": "With AI, partners make decisions that once seemed illogical: graduates struggle to find work and firms drop the keep-hiring approach. Clifford Chance has made dozens of roles redundant and PwC says AI will mean fewer hires, leaving partners facing a dilemma between hiring juniors and embracing AI.",
+      "mots_cles": [
+        "Clifford Chance",
+        "PwC",
+        "redundancies",
+        "graduates",
+        "fewer hires",
+        "AI automation",
+        "partners dilemma",
+        "grunt work"
+      ],
+      "texte": "And the whole pyramid began to crumble. Across the legal sphere, partners are making the kinds of decisions that wouldn’t have seemed logical just a few years ago. Graduates are finding it harder to get work as firms abandon the age-old “just keep hiring” approach that served them so well before. Clifford Chance, one of the world’s largest law firms, has made dozens of roles redundant. PwC, another giant, has openly stated that the rise of AI will lead to fewer workers being hired. Whole categories of legal work are now being taken over, automated, and optimized by AI. An industry built on the bedrock of “every hour is immensely valuable” is now having to wake up to a new reality. One in which every hour of work can be condensed to a couple of clicks and an algorithm. Partners have seen what AI can do. And it’s left them with a dilemma: do they keep hiring new junior recruits, or do they embrace AI and let technology take over the grunt work? The answer is obvious."
+    },
+    {
+      "id": 5,
+      "debut": 196.64,
+      "fin": 268.64,
+      "temps_estime": false,
+      "titre": "$235,000 Junior Associate vs $20 ChatGPT Plus",
+      "resume": "A first-year associate at a major law firm earns a base salary of about $235,000, plus bonuses, benefits, office space and training costs. Previously juniors brought in several times that in billable hours, but a ChatGPT Plus subscription costs $20, a gap no firm can ignore.",
+      "mots_cles": [
+        "$235,000 salary",
+        "first-year associate",
+        "ChatGPT Plus",
+        "$20 subscription",
+        "cost comparison",
+        "law firm costs",
+        "junior associate",
+        "cheaper AI"
+      ],
+      "texte": "A first-year associate at a major law firm today will command an approximate base salary of around $235,000. That’s not including things like bonuses, healthcare, and other costs related to office space, equipment. Some firms cover some of the costs related to junior employees’ post-graduate education, too. For years, the price tag didn’t actually matter as far as the firm’s bottom line was concerned. Even if it spent a quarter of a million dollars on a junior associate’s salary, that same employee would bring in several times that amount in billable hours. They were self-contained and highly profitable factories, churning through reams of work and producing far more money than they cost to run. Now firms can upgrade to a factory that is a thousand times faster, able to operate around the clock… and more importantly, cheaper to run. A junior associate costs $235,000. A ChatGPT Plus subscription costs $20. That difference is too vast for anyone to ignore. Why would any firm worth its salt bother itself with sourcing talent, hiring junior associates, paying for their education, training them up, allocating office space to them, and paying them six figure salaries when they could just get AI to do it all for them for a tiny fraction of the cost?"
+    },
+    {
+      "id": 6,
+      "debut": 268.64,
+      "fin": 304.88,
+      "temps_estime": false,
+      "titre": "AI Reviews Documents Faster and With Fewer Mistakes",
+      "resume": "A human reviewer spends around 2 minutes per page, so a 100-page document takes hours, while AI can review a thousand contracts in a few hours, a 75% time reduction. AI also avoids the errors that overworked juniors can make.",
+      "mots_cles": [
+        "document review",
+        "contract review",
+        "AI speed",
+        "75% time reduction",
+        "human error",
+        "100 page document",
+        "overworked juniors",
+        "efficiency"
+      ],
+      "texte": "Even with laser focus and a decent work rate, people can only process so much information at a time. The average worker will need to spend around 2 minutes on every page. That’s several hours of work for a 100 page document. AI, meanwhile, is capable of reviewing a thousand contracts in just a few hours. It’s a 75% reduction in time. It can operate infinitely faster than entire teams of legal experts. Without the mistakes that overworked lawyers might make. It only takes one momentary lapse from a junior to miss something important or make a mistake that ends up costing the firm time and money. AI doesn’t have that problem."
+    },
+    {
+      "id": 7,
+      "debut": 304.88,
+      "fin": 328.4,
+      "temps_estime": false,
+      "titre": "Top Lawyers Stay, Entry-Level Work Is Not Required",
+      "resume": "Senior lawyers at the top are still needed for their unique abilities and experience. The repetitive labor of the underlings is no longer required, so firms invest in AI and reduce entry-level positions.",
+      "mots_cles": [
+        "senior lawyers",
+        "entry-level positions",
+        "repetitive labor",
+        "AI investment",
+        "legal underlings",
+        "law firms",
+        "experience"
+      ],
+      "texte": "But it doesn’t mean that lawyers don’t matter. The ones at the top are still needed. Their unique abilities and experience are still as valuable as ever. But the work of the underlings – the repetitive labor that forms the foundations on which everything else sits – is no longer required. It’s easy to see, then, why so many firms see no other option but to invest in AI and ease off on the number of entry-level positions."
+    },
+    {
+      "id": 8,
+      "debut": 328.4,
+      "fin": 385.12,
+      "temps_estime": false,
+      "titre": "The Billable Hour Changes as Clients Refuse to Pay",
+      "resume": "Firms are forced to adapt and cannot keep charging hundreds of dollars per hour for tasks AI completes in seconds. Clients are refusing to pay for legal research and document review, as quoted from a California business litigation firm owner, so firms lose revenue while gaining a cost-saving tool.",
+      "mots_cles": [
+        "billable hour",
+        "clients refusing to pay",
+        "legal research",
+        "document review",
+        "California litigation firm owner",
+        "lost revenue",
+        "AI automation",
+        "legal playbook"
+      ],
+      "texte": "This isn’t something that law firms and partners “opt into” or decide on. It’s something that is being forced upon them. They either go with the flow and adapt to the new legal order if they want to survive. The billable hour is changing. They can’t keep charging clients hundreds of dollars an hour for tasks that a computer can complete in seconds for fractions of a single cent. Clients recognize the new reality, too. There are already reports of them refusing to pay for the likes of foundational legal research and document reviews. As one business litigation firm owner from California states: “The fact is that lawyers charge clients for a lot of tasks that can be better and more efficiently handled through automation and AI. As clients realize this, they will refuse to pay lawyers… to perform tasks that a computer could easily handle for almost nothing.” Legal firms have lost a significant source of revenue. But they have discovered a tool that can save them a lot of time and money. The entire playbook of the legal field is being rewritten before our eyes."
+    },
+    {
+      "id": 9,
+      "debut": 385.12,
+      "fin": 448.4,
+      "temps_estime": false,
+      "titre": "Partners Profit While Juniors Are Sacrificed",
+      "resume": "The people at the top sacrifice those at the bottom and become richer, since they avoid the overheads of hiring associates and keep all profit. A single elite partner can do an entire firm's worth of work, while middle and lower-level lawyers see their career progression extinguished.",
+      "mots_cles": [
+        "partners get richer",
+        "apex predators",
+        "profit hoarding",
+        "junior lawyers",
+        "career progression",
+        "overheads",
+        "elite partner",
+        "no safety net"
+      ],
+      "texte": "The people at the top are sacrificing those at the bottom to not only keep their jobs positions, but to become even more powerful. The people at the peak of the pyramid are somehow set to become even richer out of all of this. That’s despite the fact that their firms can no longer charge clients for countless hours of paperwork. They don’t need to deal with the overheads, the costs, or the burdens involved with hiring and managing associate workers. These apex predator legal professionals can now reach unprecedented peaks of productivity. A single elite-level partner can now carry out an entire firm’s worth of work quicker and easier than they ever imagined. They can hoard every single piece of profit they generate in the process, since none of it needs to “trickle down” to those lower down the ladder. But while the predators prosper, everyone else suffers. The people in the middle and down at the lower ends of the legal firms are about to see their paths of progression extinguished overnight. The lawyers who just want to build their careers and take on the tedious but necessary aspects of legal work are being forced out of the industry. There’s no safety net to catch them."
+    },
+    {
+      "id": 10,
+      "debut": 448.4,
+      "fin": 546.96,
+      "temps_estime": false,
+      "titre": "The Legal Engineer: A Trojan Horse Career",
+      "resume": "The video claims the Legal Engineer role is a smokescreen, sold as a hybrid of law and technology. AI adoption among law firms rose from 19% to 79% between 2023 and 2024, but most legal engineers end up in sales and customer success at legal tech vendors, accelerating automation of the industry.",
+      "mots_cles": [
+        "Legal Engineer",
+        "Trojan Horse",
+        "legal technology vendors",
+        "AI adoption 19% to 79%",
+        "sales and customer success",
+        "software implementation",
+        "hybrid career",
+        "pharmaceutical rep analogy"
+      ],
+      "texte": "In order to cover up the sheer brutality of this maneuver, the legal industry has created a sort of smokescreen. A new career path has been hastily pieced together: the Legal Engineer. It sounds intriguing at first. Prestigious, even. A post that combines legal work with technological excellence. A legal profession for the AI era. People are already attempting to build hype and excitement around this new job. They’re selling students on the idea of some sort of “hybrid” career where they can explore new technologies while pursuing their passions for justice. The numbers behind the “Legal Engineer” role seem equally optimistic. Data shows that AI adoption among legal firms jumped from 19% to 79% between 2023 and 2024 alone. The job market for legal engineers exploded in a similarly broad style. Dig deeper and evidence also suggests that the majority of so-called “engineers” are placed into sales and customer success departments of legal technology vendors. These aren’t lawyers. They barely even qualify for the category of “legal professionals.” They’re salesmen in suits; the law industry equivalent of someone who used to be or wanted to become a doctor but instead ended up as a pharmaceutical rep. These roles are focused entirely around software implementation. They exist to accelerate the automation of the legal industry. The entire career is a modern-day Trojan Horse. People who would have dedicated their lives to courtroom cases and the justice system are being funneled into positions that undermine their ambitions. They’re being tricked into playing leading roles in the destruction of the very industry that means so much to them. And those at the top know exactly what they’re doing."
+    },
+    {
+      "id": 11,
+      "debut": 546.96,
+      "fin": 608.0,
+      "temps_estime": false,
+      "titre": "Firms Invent New Roles and Even Legal Engineers Will Be Replaced",
+      "resume": "Partners cannot admit they are freezing junior hiring, so they invent roles like Solutions Consultant and Legal Technologist, steering graduates to sell AI to the firms that might have hired them. The video predicts these legal engineer jobs will also disappear once AI is integrated into most firms.",
+      "mots_cles": [
+        "Solutions Consultant",
+        "Legal Technologist",
+        "graduates",
+        "hiring freeze",
+        "selling AI solutions",
+        "dismantling the ladder",
+        "legal engineers collapse",
+        "entry-level roles"
+      ],
+      "texte": "They realize that the days of junior associates climbing up the corporate ladder are done. But they can’t just announce that. They can’t say they’re freezing all hires and abandoning young talents entirely. So, they make up a new role, claim it’s the perfect path for aspiring legal professionals to follow, and outsource the dirty work to the next generation. They snatch up the best and brightest graduates and shepherd them into vendor-side roles, promising that it’ll all work out in the end. But it won’t. These young professionals are being given made-up titles like “Solutions Consultant” and “Legal Technologist. Then they’re being tasked with selling AI solutions to the firms that might have hired and trained them. They’re being brainwashed into dismantling the very ladder that they were supposed to climb. It’s a dark and seedy scheme. The worst part of all is that even these “Engineers” aren’t immune to the inevitable collapse. Their “Trojan Horse” will go up in flames just like every other entry-level role once AI has been integrated into the majority of firms. Then, the services of legal engineers are no longer needed."
+    },
+    {
+      "id": 12,
+      "debut": 608.0,
+      "fin": 696.08,
+      "temps_estime": false,
+      "titre": "Law Is Language: GPT-4 Passes the Bar Exam",
+      "resume": "Law at its core is language, words, rules and patterns, which AI learns quickly and can analyze in a blink, even a 100-page draft. By 2023 GPT-4 passed the Uniform Bar Exam above the average graduate score, and by 2025 OpenAI's o3 earned A+ to B grades on 8 University of Maryland finals.",
+      "mots_cles": [
+        "GPT-4",
+        "Uniform Bar Exam",
+        "OpenAI o3",
+        "University of Maryland finals",
+        "legal language",
+        "AI reading comprehension",
+        "100-page legal draft",
+        "junior associates doomed"
+      ],
+      "texte": "And that may happen sooner than people realize. AI isn’t just spreading like wildfire across the legal landscape; it’s also getting smarter by the day, especially when it comes to reading and analyzing language. While it’s a complex form of it, law, at its core, is language. It’s all about words, rules, patterns, and terms. The exact things that AI is able to learn quickly. For centuries, the complexity of legal texts meant that they could only be successfully parsed by people who dedicated themselves to the field. The people who spent years learning legal language and studying the intricacies of contracts and agreements. AI models don’t need to do that. To them, a 100-page legal draft is simply a collection of data points that can be extrapolated, analyzed, and understood in the time it takes a person to blink their eyes. They didn’t even need years of training and development to reach this point. By 2023, months after ChatGPT’s public release, GPT-4 passed the Uniform Bar Exam. And it passed with flying colors. It exceeded the average score of real legal graduates. By 2025, AI had gone further. OpenAI’s o3 model earned A+ to B grades on 8 finals from the University of Maryland. It took time for the legal profession and the wider world to actually realize, but the truth is that from the moment AI came into existence, the future of the sector was already determined. Junior associates were doomed and t high-profile partners would abandon their entry-level employees in favor of cheap generative subscriptions."
+    },
+    {
+      "id": 13,
+      "debut": 696.08,
+      "fin": 727.92,
+      "temps_estime": false,
+      "titre": "The Short-Term Trap: Who Becomes Future Partners?",
+      "resume": "If firms stop hiring junior associates, the next generation of senior partners cannot train under mentors, raising the question of who will handle boardroom negotiations in 10 to 30 years. Current partners have no answer and do not care, since they make more money than ever and many will retire first.",
+      "mots_cles": [
+        "future partners",
+        "junior training",
+        "mentorship",
+        "short-term thinking",
+        "boardroom negotiations",
+        "partner retirement",
+        "succession problem"
+      ],
+      "texte": "But the problem with their approach is that it’s only focused on the short term. Because if firms stop hiring junior associates, how will the next generation of senior partners ever rise up? If young pros aren’t spending their formative years training under senior mentors, then who is going to be handling boardroom negotiations in 10, 20, or 30 years from now? The top partners today don’t have an answer for that. Even worse, they don’t care about finding one. Because they’re still making money. More money than ever. And since many of them will retire before the big problems actually appear,"
+    },
+    {
+      "id": 14,
+      "debut": 727.92,
+      "fin": 776.96,
+      "temps_estime": false,
+      "titre": "44% of Legal Tasks Automated, Half a Trillion Dollars Shifts",
+      "resume": "An estimated 44% of legal tasks can be fully automated by commercially available AI software, meaning 44% of a trillion dollar market leaves law firms. Around half a trillion dollars of annual corporate spending moves into the software industry, and firms will earn less for almost half of all legal tasks.",
+      "mots_cles": [
+        "44% of legal tasks",
+        "half a trillion dollars",
+        "legal market",
+        "automated pipelines",
+        "software industry",
+        "revenue loss",
+        "law firm economics",
+        "unsustainable"
+      ],
+      "texte": "why would they? Why would they mind that an estimated 44% of all legal tasks can now be fully automated by commercially available AI-powered software? They wouldn’t. But they should. Everyone should. Because when 44% of all legal tasks are being done by AI, that means 44% of a trillion dollar marketplace is gone. Around half a trillion dollars’ worth of annual corporate expenditure will leave law firms and flow into the software industry. The numbers only get uglier from there. When a law firm transitions from human-oriented workflows that can be billed at several hundred dollars per hour to instant, automated pipelines, the cost to execute many tasks falls dramatically. Once the AI takeover is complete, firms will receive less money for almost half of all legal tasks. It’s unsustainable."
+    },
+    {
+      "id": 15,
+      "debut": 776.96,
+      "fin": 796.24,
+      "temps_estime": false,
+      "titre": "Top Partners Survive While the Middle and Bottom Suffer",
+      "resume": "The very top lawyers will continue to lead courtroom litigation and corporate contract signings. For thousands of middle and entry-level legal professionals the system is broken, dismantled by those who were supposed to protect it.",
+      "mots_cles": [
+        "courtroom litigation",
+        "contract signings",
+        "middle-level lawyers",
+        "entry-level legal professionals",
+        "broken system",
+        "top partners",
+        "grim future"
+      ],
+      "texte": "Not for those at the very top, of course. They’ll continue to take charge in cases of courtroom litigation and corporate contract signings. But for absolutely everyone else below them the future is grim. For thousands of middle and entry-level legal professionals, the system is broken. It’s being dismantled by those that were supposed to protect it."
+    },
+    {
+      "id": 16,
+      "debut": 796.24,
+      "fin": 832.08,
+      "temps_estime": false,
+      "titre": "Will AI Replace Lawyers? Conclusion and Next Video",
+      "resume": "The video concludes AI will not entirely replace lawyers, since human judgment is still needed in courtrooms and boardroom negotiations, but it is changing the industry by wiping out entire careers. It ends by pointing to a follow-up video, Top 20 Jobs AI Will Replace.",
+      "mots_cles": [
+        "will AI replace lawyers",
+        "human judgment",
+        "courtrooms",
+        "AI revolution",
+        "careers wiped out",
+        "Top 20 Jobs AI Will Replace",
+        "conclusion",
+        "legal industry future"
+      ],
+      "texte": "And nothing can stop this process now. So, will AI replace lawyers? Not entirely. The profession will always call for a certain level of human judgment. People will continue to represent their clients, whether it be in courtrooms or boardroom negotiations. But AI will and is already changing the industry forever, not just in terms of “improving efficiency” and “optimizing workflows,” but in wiping out entire careers. And they’ll never be seen again. Whether we like it or not, the AI revolution is here. But what other careers are in the firing line? Watch “Top 20 Jobs AI Will Replace” to find out. Or click on this video."
+    }
+  ]
+}
