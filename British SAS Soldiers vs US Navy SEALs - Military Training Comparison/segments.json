@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "video_id": "o067761qRuI",
+  "titre_video": "British SAS Soldiers vs US Navy SEALs - Military Training Comparison",
+  "duree_s": 394.26,
+  "avancement": {
+    "lignes_traitees": 98,
+    "fin_traitee_s": 394.26,
+    "nb_lignes_total": 98,
+    "complet": true
+  },
+  "nb_segments": 21,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.12,
+      "fin": 21.85,
+      "temps_estime": false,
+      "titre": "Origins and role of the British SAS",
+      "resume": "The British Army's Special Air Service (SAS) began operations in 1941, during the Second World War, to get behind enemy lines, attack from within, destroy targets and gather intelligence. It still takes part in UK operations, but as a covert Special Forces unit much of its work is secret.",
+      "mots_cles": [
+        "SAS",
+        "Special Air Service",
+        "British Army",
+        "1941",
+        "World War II",
+        "behind enemy lines",
+        "special forces",
+        "covert operations"
+      ],
+      "texte": "The British Army's Special Air Service, aka SAS, began operations in 1941 during the Second World War. The reason for having such a specialized set of soldiers was to get behind enemy lines and attack them from within, or at least destroy what they could while gaining intelligence. It still takes part in operations that involve the United Kingdom, but as it’s very much a covert Special Forces unit much of what the SAS does is a secret."
+    },
+    {
+      "id": 2,
+      "debut": 21.85,
+      "fin": 39.8,
+      "temps_estime": false,
+      "titre": "Creation of the US Navy SEALs",
+      "resume": "The Navy SEALs (Sea, Air, and Land teams) were established in 1962 by President John F. Kennedy as a clandestine unit taking on special missions, often in very hostile environments. They operate under secrecy and are sometimes called America's secret warriors.",
+      "mots_cles": [
+        "Navy SEALs",
+        "Sea Air and Land",
+        "John F. Kennedy",
+        "1962",
+        "clandestine unit",
+        "America's secret warriors",
+        "special missions"
+      ],
+      "texte": "The Navy SEALs (Sea, Air, and Land team) was formed much later, when President John F. Kennedy established them in 1962 as a clandestine unit which, like the SAS, would take-on special missions much of the time in very hostile environments. They also act under a veil of secrecy, and are sometimes referred to as America’s secret warriors."
+    },
+    {
+      "id": 3,
+      "debut": 39.8,
+      "fin": 63.35,
+      "temps_estime": true,
+      "titre": "How civilians and soldiers can apply to the SAS",
+      "resume": "Civilians cannot apply directly to the SAS: candidates must already serve in the British Armed Forces or be soldiers in the Commonwealth. Another route is the SAS reserves, which accept civilians, who can apply to the regular SAS after passing reserve training and serving at least 18 months.",
+      "mots_cles": [
+        "SAS selection",
+        "how to join the SAS",
+        "civilians",
+        "SAS reserves",
+        "British Armed Forces",
+        "Commonwealth soldiers",
+        "eligibility",
+        "18 months"
+      ],
+      "texte": "If both these units are so secretive, then how does one get a job with them? Well, with the SAS, there is a small problem to begin with if you are a mere civilian…they won’t allow you to apply. So to start with, you must already be in the British Armed Forces, or be a soldier in the British Commonwealth. Another way to get in is to join the SAS reserves, and they do accept civilians. As long as you’ve passed the reserve training and worked with them at least 18 months, you can apply to work in the SAS proper."
+    },
+    {
+      "id": 4,
+      "debut": 63.35,
+      "fin": 86.44,
+      "temps_estime": true,
+      "titre": "SAS age, commitment and risk requirements",
+      "resume": "SAS applicants should be 18 to 32 years old, in excellent physical and mental shape, and serve at least three years; women can apply but had so far been excluded from most combat roles. Because people have died during training, candidates sign an Army General Administrative Instruction (AGAI) form accepting the risks.",
+      "mots_cles": [
+        "SAS age limit",
+        "18-32",
+        "3-year commitment",
+        "women in the SAS",
+        "AGAI form",
+        "training deaths",
+        "application requirements"
+      ],
+      "texte": "To apply for the SAS, you should be 18-32 years of age, and be in amazing physical and mental shape. You’ll be required do at least a 3-year stretch. Women can apply, but have so far been excluded from most combat movements. To apply, you must accept that you know the harsh demands expected of you – people have died during training – and that means signing an Army General Administrative Instruction (AGAI) form. You’re basically acknowledging you are willing to go through hell."
+    },
+    {
+      "id": 5,
+      "debut": 86.44,
+      "fin": 101.8,
+      "temps_estime": false,
+      "titre": "SAS medical and Battle Fitness Test",
+      "resume": "After applying, SAS candidates face a medical and the Battle Fitness Test, running 1.5 miles (2.5 km) in 15 minutes fully kitted or squadded. About 10 percent of applicants reportedly fail at this stage, before the real training starts.",
+      "mots_cles": [
+        "Battle Fitness Test",
+        "SAS medical",
+        "1.5 mile run",
+        "15 minutes",
+        "fully kitted",
+        "failure rate",
+        "SAS selection"
+      ],
+      "texte": "Next comes the medical, the Battle Fitness Test, which will mean running fully-kitted, or squadded, for 1.5 miles (2.5 km) in 15 minutes. Apparently 10 percent of applicants don’t even make it past this point. That pace for even an average person in running shoes and shorts isn’t too bad. Now you start your real training."
+    },
+    {
+      "id": 6,
+      "debut": 101.8,
+      "fin": 117.45,
+      "temps_estime": false,
+      "titre": "Navy SEAL citizenship, age and gender eligibility",
+      "resume": "Navy SEAL candidates must be natural-born or naturalized Americans aged 18 to 28, or 17 with parental consent, and up to 33 for officers. The first woman to start the training did so in 2017 and dropped out soon after.",
+      "mots_cles": [
+        "join the Navy SEALs",
+        "US citizenship",
+        "SEAL age limit",
+        "officer",
+        "parental consent",
+        "women SEALs",
+        "2017",
+        "eligibility"
+      ],
+      "texte": "To join the Navy SEALs, you need to be a natural born or naturalized American between the ages of 18 and 28, although at 17 you can join if your parents say it’s ok. If you want to become an officer, you can be up to the age of 33. The first woman ever started the training in 2017, but dropped out soon after."
+    },
+    {
+      "id": 7,
+      "debut": 117.45,
+      "fin": 145.22,
+      "temps_estime": true,
+      "titre": "SEAL background checks, vision test and preparation",
+      "resume": "SEAL applicants need a clean record, pass background checks and undergo physical and mental tests, including an eye test requiring better than 20/70 vision. The SEALs advise following the Naval Special Warfare Physical Training Guide, with swims, runs, interval and strength training.",
+      "mots_cles": [
+        "background check",
+        "20/70 vision",
+        "Naval Special Warfare Physical Training Guide",
+        "SEAL preparation",
+        "interval training",
+        "swimming",
+        "strength training",
+        "cardio"
+      ],
+      "texte": "You’ll need to have a clean record, and many background checks will be done. You’ll then undergo physical and mental tests, including an eye test to make sure you have under 20/70 vision. As for what shape you must be in, well, you are going to go through hell with the SEALs so they suggest you follow their Naval Special Warfare Physical Training Guide. This includes lots of long and short swims and runs, lots of interval training, as well as other workouts. As for other strength training, their gym workouts basically tell you you’ll have to be as strong as a bull, as well have all the cardio attributes."
+    },
+    {
+      "id": 8,
+      "debut": 145.22,
+      "fin": 159.85,
+      "temps_estime": true,
+      "titre": "SEAL physical screening test standards",
+      "resume": "Before starting training, SEAL candidates must complete a 500-yard (450 m) swim in 12.30 minutes, 42 push-ups, 50 sit-ups, 6 pull-ups and a 1.5-mile (2.5 km) run in 11 minutes, not squadded. Short rests separate the exercises.",
+      "mots_cles": [
+        "SEAL screening test",
+        "500 yard swim",
+        "push-ups",
+        "sit-ups",
+        "pull-ups",
+        "1.5 mile run",
+        "11 minutes",
+        "fitness standards"
+      ],
+      "texte": "You’ll be screened before you can start training, and that will mean you must show you can run 1.5 miles (2.5 km) in 11 minutes, but not squadded. This also comes after a 500 yard (450 meter) swim in 12.30 minutes, 42 push-ups, 50 sit-ups, and 6 pull-ups. All with a short rest in between."
+    },
+    {
+      "id": 9,
+      "debut": 159.85,
+      "fin": 182.56,
+      "temps_estime": false,
+      "titre": "SAS first phase in the Welsh mountains and training deaths",
+      "resume": "The first phase of SAS training lasts four weeks and tests endurance and wilderness navigation in a mountain range in Wales. The speech says a young recruit died there in 2015 half a kilometre from the end, in the area nicknamed VW (Voluntary Withdrawal) Valley, and two other soldiers died that day, leading to an inquest.",
+      "mots_cles": [
+        "SAS selection phase 1",
+        "Wales mountains",
+        "endurance",
+        "navigation",
+        "VW Valley",
+        "Voluntary Withdrawal Valley",
+        "recruit death",
+        "inquest"
+      ],
+      "texte": "Once you actually start training with the SAS, the first phase lasts 4 weeks. This will test your endurance and ability to navigate through the wilderness – that being a harsh mountain range in Wales. In 2015, a young recruit died during this exercise just half a kilometer from the end. He died at the part nicknamed VW Valley, standing for Voluntary Withdrawal Valley. Two other soldiers died that day, too, leading to an inquest into the treatment of soldiers."
+    },
+    {
+      "id": 10,
+      "debut": 182.56,
+      "fin": 196.69,
+      "temps_estime": true,
+      "titre": "SAS long-distance hikes with heavy load",
+      "resume": "SAS candidates start with a 15-mile (24 km) hike, then must cover 40 miles (64 km) carrying a 55 lb (25 kg) backpack, a rifle, food and water. Established trails are forbidden, and they navigate with a map and compass.",
+      "mots_cles": [
+        "SAS march",
+        "40 mile hike",
+        "15 mile hike",
+        "55 lb backpack",
+        "rifle",
+        "map and compass",
+        "endurance test"
+      ],
+      "texte": "Some of the activities in the mountains include a 15 mile (24 km) hike to start with. Those that can get through that then have to do a 40 mile (64 km) hike carrying a 55 lb backpack (25 kg), a rifle, plus their food and water. They are not allowed to use any established trails, but they do have a map and a compass."
+    },
+    {
+      "id": 11,
+      "debut": 196.69,
+      "fin": 206.4,
+      "temps_estime": true,
+      "titre": "SAS weapons, parachute and jungle training",
+      "resume": "After the mountain phase, SAS recruits move on to weapons training and parachute training. They then complete six weeks of jungle training, usually in the rainforests of Belize, Borneo or Brunei.",
+      "mots_cles": [
+        "jungle training",
+        "weapons training",
+        "parachute training",
+        "Belize",
+        "Borneo",
+        "Brunei",
+        "rainforest",
+        "SAS training"
+      ],
+      "texte": "After that, they can rest a bit and start the weapons training phase as well as do parachute training. After that, there is 6 weeks of jungle training, usually in the rainforests of Belize, Borneo, or Brunei."
+    },
+    {
+      "id": 12,
+      "debut": 206.4,
+      "fin": 226.86,
+      "temps_estime": true,
+      "titre": "SAS Escape and Evasion and interrogation resistance",
+      "resume": "The final SAS phase, Escape and Evasion, involves harsh survival scenarios and learning to withstand interrogation. Candidates face humiliation, blindfolding, sleep, food and water deprivation, stress positions, confinement in a small cage and constant loud noise.",
+      "mots_cles": [
+        "Escape and Evasion",
+        "interrogation resistance",
+        "stress positions",
+        "sleep deprivation",
+        "blindfold",
+        "psychological pressure",
+        "survival",
+        "SAS final phase"
+      ],
+      "texte": "The last phase is called ‘Escape and Evasion’, which will mean being forced into some horrible survival scenarios as well as learning how to handle being interrogated. This will include humiliations and other psychological harassment, as well as being blindfolded, deprived of sleep, given nothing to eat or drink, being put in stress positions, imprisoned in a small cage, and having to listen to loud noises all the time."
+    },
+    {
+      "id": 13,
+      "debut": 226.86,
+      "fin": 235.27,
+      "temps_estime": true,
+      "titre": "Mental strength needed to pass SAS training",
+      "resume": "An SAS veteran turned novelist, not named in the speech, said physical injuries eliminate many candidates during training. He added that great strength of will is needed to get through the psychological challenges.",
+      "mots_cles": [
+        "willpower",
+        "mental toughness",
+        "physical injuries",
+        "psychological stress",
+        "SAS veteran",
+        "dropout"
+      ],
+      "texte": "SAS tough guy turned novelist said physical injuries finish a lot of people off during training, but you need a lot of strength of will to get through the psychological stuff."
+    },
+    {
+      "id": 14,
+      "debut": 235.27,
+      "fin": 254.14,
+      "temps_estime": false,
+      "titre": "Navy SEAL training deaths and Hell Week dropouts",
+      "resume": "A 2016 Washington Times report cited in the speech said a trainee died in three of the last four SEAL classes: a drowning, a suicide and a car crash after heavy drinking. The six-month course includes Hell Week, seven days of little sleep, induced hypothermia and brutal conditioning, when most recruits drop out.",
+      "mots_cles": [
+        "Washington Times",
+        "SEAL training deaths",
+        "Hell Week",
+        "drowning",
+        "suicide",
+        "hypothermia",
+        "dropout rate",
+        "2016"
+      ],
+      "texte": "In 2016, the Washington Times reported that one Navy SEAL died in three out of the last four training classes. One was a drowning, another a suicide, and another a car crash after drinking heavily. The Post states that the 6 month training will include “a seven-day stretch of little sleep, self-induced hypothermia, and brutal physical conditioning known as “Hell Week.” It’s Hell Week where most recruits drop out."
+    },
+    {
+      "id": 15,
+      "debut": 254.14,
+      "fin": 281.29,
+      "temps_estime": true,
+      "titre": "SEAL pre-training and physical ordeals",
+      "resume": "SEAL training begins with five weeks of classroom pre-training (the speech says in Colorado), followed by tests to the limits of fatigue. Exercises include running in sand, night ocean swims, rappelling, cold and heat, getting lost, combat, long underwater dives, weapons, explosives, mission planning and tactics.",
+      "mots_cles": [
+        "BUD/S",
+        "SEAL training",
+        "pre-training",
+        "ocean swim",
+        "rappelling",
+        "underwater diving",
+        "explosives training",
+        "tactics",
+        "Coronado"
+      ],
+      "texte": "The training in Colorado starts with 5 weeks of pre-training in class. Get through that and you enter the realm of pain and indignity. The Navy SEALs website doesn’t go into specifics, but states that you’ll be tested to your limits of fatigue. This will include running through sand, swimming in oceans – sometimes in the middle of the night with your clothes on – rappelling down cliffs or buildings at speed, enduring cold and heat, getting lost and finding ways out, combat training, long-distance underwater dives, weapons and explosives training, mission planning, tactics training, and more."
+    },
+    {
+      "id": 16,
+      "debut": 281.29,
+      "fin": 300.92,
+      "temps_estime": true,
+      "titre": "What Hell Week is like for SEAL recruits",
+      "resume": "Hell Week is described as the hardest part of SEAL training, lasting five and a half days of near-continuous exertion and harassment with no more than about four hours of sleep in total. One soldier said only 19 of his class of 300 completed the training.",
+      "mots_cles": [
+        "Hell Week",
+        "sleep deprivation",
+        "harassment",
+        "4 hours sleep",
+        "5 1/2 days",
+        "19 of 300",
+        "attrition",
+        "Navy SEALs"
+      ],
+      "texte": "Hell Week seems to be the worst part. One soldier described it as being, “designed to put you through 24/7 days of no rest and continual harassment.” From his class of 300, only 19 completed the training. In all, it will last 5 ½ days and you’ll almost continuously be pushed to your limits. You are allowed no more than about 4 hours sleep during the entire training."
+    },
+    {
+      "id": 17,
+      "debut": 300.92,
+      "fin": 314.55,
+      "temps_estime": false,
+      "titre": "SEAL Survival, Evasion, Resistance and Escape phase",
+      "resume": "SEAL trainees also go through Survival, Evasion, Resistance and Escape (SERE), which includes interrogation. Former SEAL Brandon Webb said it involves sacks over the head, beatings with sticks and humiliation, and that some people lose their minds there.",
+      "mots_cles": [
+        "SERE",
+        "Survival Evasion Resistance Escape",
+        "interrogation",
+        "Brandon Webb",
+        "beatings",
+        "humiliation",
+        "psychological breaking point"
+      ],
+      "texte": "You’ll also have to deal with integration in what’s called the Survival, Evasion, Resistance, and Escape phase. Former SEAL Brandon Webb said it will involve sacks over your head, being beaten with sticks, and humiliation. It’s here, he said, that some people lose their minds."
+    },
+    {
+      "id": 18,
+      "debut": 314.55,
+      "fin": 328.67,
+      "temps_estime": false,
+      "titre": "SEAL land warfare, Trident and advanced training",
+      "resume": "After SERE, SEAL trainees get classroom time, a seven-week land warfare phase and parachute training. Those who pass receive the Navy SEAL Trident and go on to advanced sniper, communications and free-fall parachute training.",
+      "mots_cles": [
+        "SEAL Trident",
+        "land warfare",
+        "parachute training",
+        "sniper training",
+        "communications",
+        "free fall",
+        "advanced training"
+      ],
+      "texte": "At least after that you get some classroom time. For 7 weeks you’ll also have a land warfare phase, as well as parachute training. If you pass it all, you’ll be given the Navy SEAL Trident, but then have to do advanced training. This will include sniper, communications, and free fall parachute training."
+    },
+    {
+      "id": 19,
+      "debut": 328.67,
+      "fin": 360.2,
+      "temps_estime": false,
+      "titre": "Weapons and kit used by the SAS",
+      "resume": "Qualified SAS soldiers use far more weapons than regular troops, including the C8 carbine, M16, HK MP5, HK417 and AW50 rifles, handguns, tear gas and grenade launchers, stun grenades, rocket launchers, anti-personnel mines and surface-to-air missiles. They also receive equipment such as body armour.",
+      "mots_cles": [
+        "SAS weapons",
+        "C8 carbine",
+        "HK MP5",
+        "HK417",
+        "AW50",
+        "stun grenades",
+        "surface-to-air missiles",
+        "body armor"
+      ],
+      "texte": "Once you are done, you’ll have way more weapons to use than a regular soldier. In the SAS, this will include a C8 Carbine assault rifle, an Ultra Compact Individual Weapon, an M16, an HK MP5 sub machine gun, an HK417 sniper rifle, an AW 50 anti-material rifle, handguns, tear gas canister launchers, stun grenades, rocket launchers, portable anti-personnel mines, grenade launchers, Surface-To-Air missiles, and many more things it will take too much time to talk about. You’ll also, of course, get all the kit, including things like body armor."
+    },
+    {
+      "id": 20,
+      "debut": 360.2,
+      "fin": 382.11,
+      "temps_estime": false,
+      "titre": "Weapons carried by Navy SEALs",
+      "resume": "According to the Navy SEAL website, SEALs on land carry weapons such as the Colt Automatic Rifle-15, M60 machine gun, M203 grenade launcher, shotgun, .50 caliber SASR sniper rifle, M107 anti-material rifle, Beretta M9 pistol, 20mm Gatling gun and AT-4 rockets. These are only some of the most used.",
+      "mots_cles": [
+        "Navy SEAL weapons",
+        "CAR-15",
+        "M60",
+        "M203",
+        "M107",
+        "Beretta M9",
+        "AT-4",
+        "sniper rifle"
+      ],
+      "texte": "According to the Navy Seal website, your regular SEAL on land will carry such things as the Colt Automatic Rifle-15, the M 60 machine gun, M-203 grenade launchers, a shot gun, an SASR .50 caliber sniper rifle, an M107 anti-material rifle, a Beretta M9 hand gun, a 20mm Gatling gun and AT-4 rockets. Again, these are just some of the most used weapons as the list is endless."
+    },
+    {
+      "id": 21,
+      "debut": 382.11,
+      "fin": 394.26,
+      "temps_estime": false,
+      "titre": "Closing question: SAS or SEAL training?",
+      "resume": "The video ends by asking viewers whether the SAS or the Navy SEALs have the best training and whether they could get through it. It invites comments, likes and subscriptions and promotes another video, The Top 10 Most Powerful Militaries.",
+      "mots_cles": [
+        "best training",
+        "SAS vs Navy SEALs",
+        "comments",
+        "subscribe",
+        "Top 10 Most Powerful Militaries",
+        "outro"
+      ],
+      "texte": "So, who do you think has the best training? Do you think you could get through it? Let us know in the comments! Also, be sure to check out our other video called The Top 10 Most Powerful Militaries! Thanks for watching, and, as always, don’t forget to like, share, and subscribe. See you next time!"
+    }
+  ]
+}
