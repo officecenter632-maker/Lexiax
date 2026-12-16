@@ -32,4 +32,4 @@ Point d'arrêt : ligne 280 (fin du speech). Aucune étape restante.
 
 ## Problèmes rencontrés
 
-Aucun pendant la segmentation.
+Premier push refusé par le proxy git (droits) ; résolu avec add_repo puis une adresse de dépôt sans jeton (commit ee6f280).
