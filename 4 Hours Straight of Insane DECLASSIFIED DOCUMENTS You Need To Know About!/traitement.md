@@ -30,3 +30,10 @@ Dernière ligne traitée : 2547. Prochaine étape : reprendre à la ligne 2548 (
 
 - Tranche : lignes 4187 à 5010, 9082.72 à 10973.16 s (31.5 min), 45 segments (ids 218-262). Sujets : fin de la liste CIA (faits 30 à 50), puis top 50 MI6 (#50 à #28). Noms mal transcrits dans les sous-titres (« Ole goreski » = Gordievsky, « hovert Hall » = Hubbard-Hall) : texte laissé tel quel, nom probable dans résumé/mots-clés. Aucun temps estimé.
   Point d'arrêt : ligne 5010. Prochaine étape : ligne 5011.
+
+
+## Reprise à la ligne 5011 (agent suivant)
+Départ vérifié : segments.json existant OK (262 segments, lignes 1 à 5010).
+
+- Tranche : lignes 5011 à 5818, 10973.16 à 12808.0 s (30.6 min), 45 segments (ids 263-307). Sujets : fin du top 50 MI6 (#27 à #1), puis NOUVELLE compilation top 50 FBI (#50 COINTELPRO à #42 Lavender Scare, long récit Galindez/Trujillo scindé en plusieurs idées). Noms mal transcrits laissés tels quels dans le texte, nom probable dans résumé/mots-clés (darbishire = Darbyshire, Von Boling = von Bolschwing, Mayu = Maheu). Aucun temps estimé.
+  Point d'arrêt : ligne 5818. Prochaine étape : ligne 5819.
