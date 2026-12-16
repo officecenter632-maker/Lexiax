@@ -14,3 +14,10 @@ Départ : début de la vidéo (aucun segments.json existant). Speech : 6858 lign
 
 ## Point d'arrêt
 Dernière ligne traitée : 1714. Prochaine étape : reprendre à la ligne 1715 (suite de #11/#10 : Egypte, roquettes pour la Russie).
+
+## Reprise à la ligne 1715 (agent suivant)
+Départ vérifié : segments.json existant OK (109 segments, lignes 1 à 1714). Les mots « number 10 another similar secret » en fin de ligne 1714 restent dans le segment 109 (non modifié) ; le segment 110 continue le #10 (Egypte).
+- Tranche 3 : lignes 1715 à 2547, 3667.24 à 5467.52 s (30,0 min), 36 segments (ids 110-145). Sujets : fin du top 50 Pentagone (#10 à #1, Pentagon Papers, appartement secret), puis NOUVELLE compilation sur les OVNI soviétiques (Dalnegorsk 1986-87, Voronej 1989, Borisov, Minsk, Petrozavodsk 1977, base nucléaire 1982, le « Network » du réseau d'enquête soviétique), puis début de l'histoire des OVNI américains (Congrès, Roswell). Aucun temps estimé. Coupures aux fins de ligne, avec règle de la majorité de mots quand une ligne mélange deux idées.
+
+## Point d'arrêt (mis à jour)
+Dernière ligne traitée : 2547. Prochaine étape : reprendre à la ligne 2548 (« things in the sky in 1952 a series of Highly publicized UFO incidents over Washington DC », Project Blue Book).
