@@ -14,6 +14,6 @@ Départ : début de la vidéo (aucun segments.json préexistant).
 ## Bilan
 - Méthode : lecture du speech par paquets de 60 lignes, découpage manuel par idées, génération par script, vérification par script (JSON, ids, mots-clés 5 à 10, temps sans trou, textes bout à bout = lignes 1 à 179).
 - 15 segments ; plus court ~16,2 s, plus long ~56,9 s.
-- Temps estimés : aucun. Particularité : trou de ~15 s dans les sous-titres entre les lignes 173 et 174 (544,78 s à 559,90 s), rattaché au segment de l'outro.
+- Temps estimés : aucun. Particularité : trou de ~15 s dans les sous-titres entre les lignes 173 et 174 (544,78 s à 559,90 s), inclus dans le segment 14 (Shopper), dont la fin est 559,90 s.
 - Speech : source manuelle, pas de passage douteux.
 - Problèmes rencontrés : aucun. complet = true.
