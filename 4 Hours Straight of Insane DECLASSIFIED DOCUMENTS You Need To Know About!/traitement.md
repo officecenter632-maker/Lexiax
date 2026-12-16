@@ -41,3 +41,14 @@ Départ vérifié : segments.json existant OK (262 segments, lignes 1 à 5010).
 
 - Tranche : lignes 5819 à 6583, 12808.0 à 14578.56 s (29.5 min), 38 segments (ids 308-345). Sujets : top 50 FBI, #41 à #8 (Lavender Scare/Mattachine, dossiers MLK, JFK/Oswald/Ruby, Fred Hampton, John Lennon, George White/MK Ultra, Viola Liuzzo, OVNI, torture et sites noirs). Noms mal transcrits (keni = Kameny, mine Society = Mattachine Society, hey Adams = Hay-Adams, liuto/luto = Liuzzo, mton = Moton, Abu zida = Abu Zubaydah, kubar = KUBARK) : texte tel quel, nom probable dans résumé/mots-clés. Aucun temps estimé.
   Point d'arrêt : ligne 6583. Prochaine étape : ligne 6584.
+
+## Reprise à la ligne 6584 (agent suivant)
+Départ vérifié : segments.json existant OK (345 segments, lignes 1 à 6583).
+
+- Tranche : lignes 6584 à 6858, 14578.56 à 15205.2 s (10.4 min), 14 segments (ids 346-359). Sujets : fin du top 50 FBI (#7 à #1) et conclusion. Noms mal transcrits (loose = Luce, dullas = Dulles, Ben beg dickan = Bagdikian, ellberg = Ellsberg, laosa Nostra = La Cosa Nostra, Kimble = Kimball, Hansen = Hanssen, pastone = Pistone) : texte tel quel, nom probable dans résumé/mots-clés.
+  Point d'arrêt : ligne 6858. Traitement terminé.
+
+## Bilan final
+Méthode : segmentation par idées, par tranches d'environ 30 min, coupures en fin de ligne.
+Segments : 359. Durée min 9.6 s, max 115.2 s. Segments à temps estimé : 0.
+Douteux : sous-titres automatiques (noms et chiffres mal transcrits). Ligne 6691-6692 : memo daté « 1977 », date suspecte (COINTELPRO a pris fin en 1971).
