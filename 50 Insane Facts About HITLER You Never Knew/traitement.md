@@ -29,3 +29,6 @@ Jugement d'après les connaissances générales, sans recherche de sources.
 
 ## Point d'arrêt
 Ligne 234 sur 234 : terminé, rien à reprendre.
+
+## Problèmes rencontrés
+- Premier push refusé (dépôt non autorisé dans la session) ; réglé avec add_repo puis une adresse sans jeton (commit dd6f684).
