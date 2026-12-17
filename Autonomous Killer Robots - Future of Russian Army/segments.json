@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "video_id": "sK0KSkvzHCI",
+  "titre_video": "Autonomous Killer Robots -  Future of Russian Army",
+  "duree_s": 657.39,
+  "avancement": {
+    "lignes_traitees": 158,
+    "fin_traitee_s": 657.39,
+    "nb_lignes_total": 158,
+    "complet": true
+  },
+  "nb_segments": 17,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.16,
+      "fin": 55.31,
+      "temps_estime": false,
+      "titre": "A vision of a machine apocalypse",
+      "resume": "Robots and armed drones exterminating humanity, and a rogue artificial intelligence firing nuclear weapons, are familiar science-fiction nightmares that now seem closer to reality, with Russia among the nations leading the way. The Infographics Show introduces its topic: autonomous military killer robots as the possible future of the Russian and other armies.",
+      "mots_cles": [
+        "killer robots",
+        "machine apocalypse",
+        "artificial intelligence",
+        "autonomous weapons",
+        "Russian army",
+        "science fiction",
+        "Infographics Show"
+      ],
+      "texte": "Sometime in the not too distant future a robot crushes a human skull underfoot as it scours the landscape for more people to kill. Overhead heavily armed drones hunt out the last human survivors, mercilessly pushing the human race into extinction, and in a shining metal facility somewhere deep in the desert, a mastermind artificial intelligence fires the last few remaining human nuclear weapons back down onto the people who created them. Any human survivors are rounded up by the machines and sent to prison camps where they are forced to compute pi for eternity. We've all seen these horrible visions of the future, and while this has been fantasy for many decades, today we're moving closer than ever to a manmade machine apocalypse with modern nations like Russia leading the way. Hello and welcome to another episode of The Infographics Show, today we're taking a look at autonomous military killer robots and how they might be the future of the Russian, and other nation's, armies."
+    },
+    {
+      "id": 2,
+      "debut": 55.31,
+      "fin": 85.67,
+      "temps_estime": false,
+      "titre": "Why build killer robots: saving soldiers' lives",
+      "resume": "Armed forces want to limit the risk to their own soldiers, and a destroyed drone means no loss of human life. This is also politically attractive to generals and politicians, because combat deaths can have severe repercussions with civilians.",
+      "mots_cles": [
+        "why use military robots",
+        "soldier safety",
+        "combat casualties",
+        "drones replacing soldiers",
+        "political cost of war",
+        "public opinion",
+        "military losses"
+      ],
+      "texte": "First of all, why build a killer robot in the first place? Well, the simplest answer is that as humans we are generally adverse to taking any unnecessary risks, and as an act of altruism we seek to limit the amount of danger that we place our own soldiers in. A drone can do many of the things a human soldier can, and if the drone gets killed then there's no loss of human life. Politically though this is an incredibly appealing option for generals and politicians alike, as losing human lives in combat can have severely negative repercussions with the civilian population."
+    },
+    {
+      "id": 3,
+      "debut": 85.67,
+      "fin": 127.23,
+      "temps_estime": false,
+      "titre": "Recruitment problems and draft dodging in Russia",
+      "resume": "Volunteer armies such as those of the US and Great Britain depend on public opinion to get enough good recruits. About two thirds of Russia's military are conscripts, the shift to an all-volunteer force is difficult, and up to 164,000 young men avoided draft notices in 2018.",
+      "mots_cles": [
+        "Russian conscription",
+        "draft dodging",
+        "volunteer military",
+        "military recruitment",
+        "conscripts",
+        "Russian military service",
+        "164,000 draft evaders"
+      ],
+      "texte": "In nations such as the US and Great Britain which rely completely on a volunteer military, this is an especially important consideration as low public opinion of the military directly correlates with less, and less quality, recruits. Russia, of which approximately two thirds of its military are still conscripts, is slowly trying to shift to an all-volunteer service- something it has difficulty doing because of the low appeal that the military has as a viable career option. In fact, even its mandatory conscription policies are proving difficult to implement in recent years, with up to 164,000 young men in Russia avoiding their draft notices in 2018. Military service is overwhelmingly an unappealing option for Russian men."
+    },
+    {
+      "id": 4,
+      "debut": 127.23,
+      "fin": 172.12,
+      "temps_estime": false,
+      "titre": "US versus Russian military service benefits",
+      "resume": "US service members can get a sign-on bonus, medical care and generous education and housing benefits. Russian service members mainly get preferred university entry through an interview instead of exams, and Russia's military budget cannot afford to match US benefits.",
+      "mots_cles": [
+        "military benefits",
+        "US vs Russian army",
+        "sign-on bonus",
+        "education benefits",
+        "university entry",
+        "defense budget",
+        "volunteer service"
+      ],
+      "texte": "For example, in the US a service member can enlist with a sign-on bonus and leave the military expecting access to medical care, with a very generous education benefits package that includes tens of thousands of dollars for school, supplies, and basic allowance for housing to cover food and rent. A Russian service member's benefits however are limited to preferred entry status to universities, which allows them to replace the entry exams required with an interview. They must still pay for their own education, and can expect no help at all with paying for housing, medical care, or supplies. While Russia has been slowly trying to make volunteer service more appealing, its military budget simply can't afford to offer the same benefits as the US, and thus it continues to struggle to create a completely volunteer military force."
+    },
+    {
+      "id": 5,
+      "debut": 172.12,
+      "fin": 227.03,
+      "temps_estime": false,
+      "titre": "Drones as the answer to Russia's manpower problem",
+      "resume": "Russian conscripts suffer from low morale, poor retention and low quality, which hurts competitiveness against Western militaries. Armed drones need no morale, salaries or benefit packages, cost far less to supply than soldiers and eliminate training costs.",
+      "mots_cles": [
+        "armed drones",
+        "replacing soldiers with robots",
+        "conscript morale",
+        "personnel retention",
+        "supply costs",
+        "training costs",
+        "Russian military manpower"
+      ],
+      "texte": "With low morale, nearly zero retention, and low quality, conscripts are a universally unappealing option for any military, let alone a Russian military trying to maintain its competitive edge against Western militaries. This is where armed drones are suddenly a very appealing option for the Russian military. With no need to maintain their morale, no expensive benefits to pay out after the end of their service, and no impact on public opinion, armed drones seem like the perfect answer to the Russian military's personnel retention problems and lack of a fully volunteer military force. Simply put, the Russian military can avoid the hassle of a manned workforce altogether by simply replacing soldiers with robots who don't need salaries or enticing benefit packages. Drones also don't require much in the way of supply costs, certainly far less than the housing, medical care, and feeding costs of a human soldier, and they completely eliminate the greatest cost of a manned military altogether- the cost of training."
+    },
+    {
+      "id": 6,
+      "debut": 227.03,
+      "fin": 309.95,
+      "temps_estime": false,
+      "titre": "The cost of recruiting and training a soldier",
+      "resume": "A new US Marine costs $44,887 in the first year, including $6,539 in recruitment, gear, training, salary, ammunition and support staff. A four-year contract averages about $180,000 and realistically nears $300,000, while a military academy graduate costs about $340,000 before military training.",
+      "mots_cles": [
+        "cost of a soldier",
+        "US Marine recruit",
+        "recruitment cost",
+        "training cost",
+        "military salary",
+        "military academy",
+        "military spending"
+      ],
+      "texte": "To recruit a new Marine the United States spends $6,539 per Marine in recruitment costs alone, which include the cost of advertisement, college fund, and an enlistment bonus. But then you have to train that new recruit, which adds $1,614 in uniforms and gear, with $301 in classroom training costs- unsurprisingly the lowest classroom training costs of any branch of the US military. Then there's annual salary as well as clothing and moving expenses which tack on an additional $19,973. Ammunition costs for training and kitting out add up to $787, and support staff to include drill sergeants and teachers add an additional $15,674. In just his first year alone, a brand new Marine recruit costs the US government $44,887- over a four year service contract you can expect that cost to come to an average of $180,000, and that's before figuring out pay increases and additional training costs, which realistically push the figure closer to $300,000. Yet these figures are only for a basic infantry grunt, and with modern militaries requiring ever more technologically proficient service members to do more high tech jobs, costs are skyrocketing. The cost of graduating a single recruit from a military academy is on average $340,000, and that's before receiving their military training."
+    },
+    {
+      "id": 7,
+      "debut": 309.95,
+      "fin": 329.68,
+      "temps_estime": false,
+      "titre": "Robots are far cheaper than soldiers",
+      "resume": "A small unmanned ground vehicle such as a robotic mule costs about $10,000, and a larger fire support platform about $100,000 on average. Compared with the cost of human soldiers, this makes robots very appealing to any military, especially the Russian armed forces.",
+      "mots_cles": [
+        "robot cost",
+        "unmanned ground vehicle",
+        "UGV",
+        "robotic mule",
+        "fire support robot",
+        "cheap military robots",
+        "cost comparison"
+      ],
+      "texte": "Compare those costs with the $10,000 cost for a small unmanned ground vehicle such as a robotic mule, and $100,000 on average for a larger model such as a platform capable of delivering ground fire support and you start to see why robots are an incredibly appealing option for any military, but specially for the Russian armed forces."
+    },
+    {
+      "id": 8,
+      "debut": 329.68,
+      "fin": 360.25,
+      "temps_estime": false,
+      "titre": "Robots as a force multiplier",
+      "resume": "A force multiplier is any strategy or equipment that multiplies the effectiveness and lethality of military forces. Examples range from a strong defensive position at the tactical level to combined arms warfare at the macro level, and robots offer Russia this effect.",
+      "mots_cles": [
+        "force multiplier",
+        "military strategy",
+        "combined arms warfare",
+        "defensive position",
+        "lethality",
+        "tactics",
+        "military robots"
+      ],
+      "texte": "Yet for Russia, robots are a very appealing option for another much more practical reason, and that's their power as a force multiplier. A force multiplier is any strategy or equipment which has a multiplicative effect on the effectiveness of your military forces. On a tactical level it can be as simple as a strategically advantageous defensive position, and on a macro level it can be advanced warfighting concepts such as combined arms warfare. Anything that directly increases the lethality of your military forces is a force multiplier."
+    },
+    {
+      "id": 9,
+      "debut": 360.25,
+      "fin": 387.28,
+      "temps_estime": false,
+      "titre": "Russia's weak strategic and economic position",
+      "resume": "NATO countries push up against Russia's doorstep and Western economies outpace Russia in finance and technology. Higher salaries abroad draw Russians with advanced technical training away, a brain drain that limits innovation and growth.",
+      "mots_cles": [
+        "NATO",
+        "Russian economy",
+        "brain drain",
+        "strategic position",
+        "Western economies",
+        "technology gap",
+        "skilled emigration"
+      ],
+      "texte": "Currently Russia finds itself in a very unfavorable strategic position. NATO countries push up against its doorstep, and Western economies continue to outstrip it both in the financial sector and the technology and development sectors. The more powerful economies in the West are increasingly more appealing for Russian nationals with advanced technical training, who may prefer to seek out higher salaries in other countries. This has led to a brain drain across the Russian economy, further impacting its ability to innovate and expand."
+    },
+    {
+      "id": 10,
+      "debut": 387.28,
+      "fin": 406.14,
+      "temps_estime": false,
+      "titre": "Russia cannot afford to field its new technologies",
+      "resume": "Russia develops cutting-edge military technology but often cannot deploy it because of the cost. The example given is the 5th generation fighter program, described as abruptly put on indefinite hiatus after years of development.",
+      "mots_cles": [
+        "Russian military technology",
+        "5th generation fighter",
+        "program cancellation",
+        "defense costs",
+        "military procurement",
+        "stealth fighter",
+        "budget limits"
+      ],
+      "texte": "While Russia continues to develop cutting edge military technologies, it very often finds itself unable to actually field those technologies due to their cost. This is most apparent in the official cancellation of Russia's 5th generation fighter program, which after years of development was abruptly placed on indeterminate hiatus."
+    },
+    {
+      "id": 11,
+      "debut": 406.14,
+      "fin": 453.26,
+      "temps_estime": false,
+      "titre": "Cheap robot masses in Russian military doctrine",
+      "resume": "Russian doctrine has for decades aimed not to defeat NATO but to offer it only very unfavorable win conditions. Cheap, mass-produced armed ground robots, immune to fear, low morale and desertion, could be rushed into conflicts and help reach numerical parity with NATO troops.",
+      "mots_cles": [
+        "Russian military doctrine",
+        "NATO deterrence",
+        "mass-produced robots",
+        "armed ground robots",
+        "desertion",
+        "numerical parity",
+        "conscript army"
+      ],
+      "texte": "Ground robots offer many favorable solutions to Russia's growing military quandary, providing Russia with a cheap option for bolstering its military forces. While Russia's generals- as any other nation's generals would do- dream of completely overpowering any potential enemies, the strategic truth behind Russian military doctrine has for decades been not to defeat NATO, but to offer them only extremely unfavorable win conditions. Armed ground robots can directly aid in this vision by offering Russia a cheap, mass-produceable fighting force that can be rushed into any potential conflict. Immune to fear, low morale, or mass desertion- as is feared from Russia's conscript force in a real war- ground robots seem the perfect tool, and when fielded in large numbers can help bring a numerological parity of sorts versus NATO troops."
+    },
+    {
+      "id": 12,
+      "debut": 453.26,
+      "fin": 480.0,
+      "temps_estime": false,
+      "titre": "Moral issues and the public backlash against drones",
+      "resume": "Armed robots raise many moral issues, and US drone use has generated strong negative public opinion after accusations of indiscriminately killing civilians. Russia would face the same problem with combat ground drones, with a far larger backlash.",
+      "mots_cles": [
+        "drone ethics",
+        "civilian casualties",
+        "US drone strikes",
+        "public opinion",
+        "moral issues",
+        "combat ground drones",
+        "backlash"
+      ],
+      "texte": "Yet ground robots come with a host of moral issues, and thanks to the US, the use of drones generates serious negative public opinion around the world. Blamed for using drones to indiscriminately kill civilians along with their military targets, the US military has fought a fierce public opinion war to defend its use of drones. Russia would face a similar problem if it were to begin the use of combat ground drones, though it would quickly discover the public backlash to be exponentially magnified."
+    },
+    {
+      "id": 13,
+      "debut": 480.0,
+      "fin": 529.44,
+      "temps_estime": false,
+      "titre": "Ground robots on the front line endanger civilians",
+      "resume": "Unlike American aerial drones that strike individual targets from far behind enemy lines, masses of Russian ground robots would fight on the front line, among civilians caught in urban combat. Russia's plan for large numbers makes the problem worse, although it has historically shown little concern for collateral damage.",
+      "mots_cles": [
+        "ground robots",
+        "collateral damage",
+        "urban combat",
+        "civilians in war",
+        "aerial vs ground drones",
+        "front line",
+        "robot operators"
+      ],
+      "texte": "While American aerial drones strike surgically at individual targets, Russia's ambition to field a large force of ground robots would place these robots on the front lines of combat, exposing them to far more civilian casualties than an individual drone loitering far behind enemy lines and seeking out one specific target. Ground robots, or their operators, would face the difficulty of executing a ground war on the front lines against enemy combat forces while also navigating the hordes of civilians inevitably caught in the crossfire of modern urban combat operations. While any military faces this quandary, Russia's troubles in this regard are specially significant because of its desire to field ground robots in numbers significant enough to deter NATO's traditional armed forces, though historically Russia has not given much concern to the collateral damage of their military operations."
+    },
+    {
+      "id": 14,
+      "debut": 529.44,
+      "fin": 569.9,
+      "temps_estime": false,
+      "titre": "The Russian Marker combat robot",
+      "resume": "Marker is a family of large, tank-sized remotely operated ground robots developed by Russia, able to carry mortars, .50 caliber machine guns and tank-caliber cannons. In the anti-tank role it carries up to four missiles that can defeat up to 800mm of explosive reactive armor, at a fraction of the cost and risk of a real tank.",
+      "mots_cles": [
+        "Marker robot",
+        "Russian combat robot",
+        "anti-tank missiles",
+        "unmanned tank",
+        "explosive reactive armor",
+        "remotely operated drone",
+        "ground robot weapons"
+      ],
+      "texte": "Currently Russia has several ground robots in development to fulfill a variety of duties, but the most prominent models are those of the Marker family of large remotely operated drones. The size of a small tank, Marker robots can be outfitted with a variety of weapon systems to fulfill roles from indirect fire support to anti-tank, and can be armed with mortars, .50 caliber machine guns, and tank-caliber cannons. In an anti-tank role the Marker is also equipped with up to four anti-tank missiles capable of defeating up to 800mm of explosive reactive armor, making them lethal even against the most modern tanks- and all these capabilities come at a fraction of the cost and risk to human lives as a real tank."
+    },
+    {
+      "id": 15,
+      "debut": 569.9,
+      "fin": 599.47,
+      "temps_estime": false,
+      "titre": "Vulnerability to jamming and hacking",
+      "resume": "Ground robots need a human operator and a secure communications link that can be jammed or hacked, as when Taliban insurgents accessed Predator drone camera feeds with off-the-shelf software. Electronic warfare by a sophisticated enemy makes these robots a risky investment.",
+      "mots_cles": [
+        "drone hacking",
+        "signal jamming",
+        "electronic warfare",
+        "Predator drone",
+        "Taliban",
+        "communications link",
+        "cyber vulnerability"
+      ],
+      "texte": "Yet ground robots require a human operator, which can be eliminated, and a secure communications link which can be jammed or even used to hack the robot itself- as the US found out early in the war in Afghanistan when Taliban insurgents hacked into the camera feeds of a loitering Predator drone using off-the-shelf software. While they remain an appealing option, the vulnerability to hacking and electronic warfare- especially against a technologically sophisticated enemy- makes ground robots currently a very risky investment."
+    },
+    {
+      "id": 16,
+      "debut": 599.47,
+      "fin": 642.37,
+      "temps_estime": false,
+      "titre": "Conclusion: strategic safeguard or political crisis",
+      "resume": "Ground combat robots are currently risky: they could help Russia keep some firepower parity, but overuse could cause high civilian casualties and a public relations nightmare. Deaths caused by machines disturb people more than deaths caused by human troops, so the robots could become either a safeguard against NATO or a political crisis.",
+      "mots_cles": [
+        "future of warfare",
+        "ground combat robots",
+        "firepower parity",
+        "civilian deaths",
+        "fear of robots",
+        "NATO",
+        "political crisis"
+      ],
+      "texte": "In the end ground combat robots are currently a risky proposition. If used successfully they could help nations like Russia, which find themselves increasingly outclassed militarily, maintain some level of firepower parity, but if overused can threaten to become a public opinion nightmare due to the inevitable high level of civilian casualties they could generate as front line combatants. Those same casualties if inflicted by human troops can still be troubling, but our deeply-seated fear of unmanned robots makes us especially sensitive to human deaths at the hands of a machine. With Russia's historically poor concern for collateral damage, ground combat robots could either be a strategic safeguard against NATO's growing military sophistication, or an unmitigated political crisis- only time will tell."
+    },
+    {
+      "id": 17,
+      "debut": 642.37,
+      "fin": 657.39,
+      "temps_estime": false,
+      "titre": "Outro: viewer question and channel plug",
+      "resume": "Viewers are asked whether more or fewer robots should be used in warfare and to comment why. The Infographics Show promotes another video on why the US military cannot upgrade from Windows XP and asks viewers to like, share and subscribe.",
+      "mots_cles": [
+        "robots in warfare debate",
+        "viewer comments",
+        "Windows XP US military",
+        "subscribe",
+        "Infographics Show",
+        "outro"
+      ],
+      "texte": "Do you think we should use more robots in warfare, or less? Why or why not? Let us know in the comments! Also, be sure to check out our other video called Why The US Military Can't Upgrade From Windows XP? Thanks for watching, and, as always, don’t forget to like, share, and subscribe. See you next time!"
+    }
+  ]
+}
