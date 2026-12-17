@@ -1,0 +1,372 @@
+{
+ "version": 1,
+ "video_id": "EAQxElHsySw",
+ "titre_video": "Did North Korea Really Hack Sony Pictures Because Of a Movie?",
+ "duree_s": 446.25,
+ "avancement": {
+  "lignes_traitees": 119,
+  "fin_traitee_s": 446.25,
+  "nb_lignes_total": 119,
+  "complet": true
+ },
+ "nb_segments": 21,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.88,
+   "fin": 22.56,
+   "temps_estime": false,
+   "titre": "The 2014 Sony Pictures hack and who to blame",
+   "resume": "Sony Pictures, a film studio subsidiary of Sony, was hacked as a movie potentially offensive to Kim Jong Un's regime neared release. North Korea was the first suspect, which raises the question of what really happened and who was responsible.",
+   "mots_cles": [
+    "Sony Pictures hack",
+    "North Korea",
+    "Kim Jong Un",
+    "film studio",
+    "cyberattack",
+    "who is to blame"
+   ],
+   "texte": "Four years ago the world was shocked by the hacking of one of the largest film studios in the world. As a subsidiary of Sony international, Sony Pictures finances and distributes films around the world, and with a potentially very offensive movie to the Kim Jong Un regime nearing release, it's no surprise that when hacked, North Korea was the first to be blamed. But what really happened and who is to blame?"
+  },
+  {
+   "id": 2,
+   "debut": 22.56,
+   "fin": 38.54,
+   "temps_estime": false,
+   "titre": "The Interview, a comedy targeting Kim Jong Un",
+   "resume": "On November 24th, 2014, the Seth Rogen and James Franco comedy The Interview was weeks from release. Financed and developed by Sony, the film depicts a fictional assassination attempt on Kim Jong Un and portrays him as an unstable, buffoonish maniac.",
+   "mots_cles": [
+    "The Interview",
+    "Seth Rogen",
+    "James Franco",
+    "Kim Jong Un satire",
+    "Sony comedy",
+    "assassination plot"
+   ],
+   "texte": "On November 24th, 2014 there are just weeks before the release of the Seth Rogen and James Franco comedy, The Interview. Financed and developed by Sony, the film is a fictionalized attempt on Kim Jong Un's life, and portrays the dear leader as an unstable and slightly baffoonish maniac."
+  },
+  {
+   "id": 3,
+   "debut": 38.54,
+   "fin": 65.21,
+   "temps_estime": false,
+   "titre": "Why greenlighting The Interview was risky",
+   "resume": "Other studios had passed on The Interview out of fear of North Korean reprisals, given the country's past abductions of Japanese filmmakers and international assassinations. Sony Pictures, Japanese-owned and tied to one of North Korea's most hated rivals, nevertheless greenlit and developed it.",
+   "mots_cles": [
+    "The Interview greenlight",
+    "North Korean reprisal",
+    "Japanese filmmakers abduction",
+    "assassinations",
+    "Japanese company",
+    "Sony Pictures risk"
+   ],
+   "texte": "The project was always considered potentially sensitive, and prior to Sony's greenlight had been passed on by other studios- fear of a possible North Korean reprisal hung around the project, and given North Korea's previous abductions of famous Japanese filmmakers and international assassinations, they weren't completely unfounded. Yet surprisingly it's Sony pictures- a Japanese owned company, and one of North Korea's most hated international rivals- who greenlighted the film and helped develop it."
+  },
+  {
+   "id": 4,
+   "debut": 65.21,
+   "fin": 93.73,
+   "temps_estime": false,
+   "titre": "Red skeleton screen: Hacked by #GOP",
+   "resume": "Sony employees found themselves locked out of their network by a glowing red skeleton and the message 'Hacked by #GOP'. The hackers claimed to hold all internal data, including secrets and top secrets, and threatened to release it if Sony did not obey.",
+   "mots_cles": [
+    "Hacked by #GOP",
+    "Guardians of Peace",
+    "red skeleton screen",
+    "network lockout",
+    "data theft threat",
+    "Sony employees"
+   ],
+   "texte": "That morning Sony employees showed up to work much like normal only to find themselves locked out of their computer network by a screen filled with a glowing red skeleton and the following message: Hacked by #GOP. The screen cryptically stated Sony had already been warned, and that “this is just the beginning.” The hackers also claimed to have obtained all their internal data including “your secrets and top secrets”, then a final warning that if they don't obey, they'll release the data to the world."
+  },
+  {
+   "id": 5,
+   "debut": 93.73,
+   "fin": 111.26,
+   "temps_estime": false,
+   "titre": "Data dump and embarrassing Sony emails",
+   "resume": "After the 11:00 pm deadline was ignored, the hackers dumped internal documents, unreleased films and embarrassing emails. Racist exchanges between two of Sony's top producers led to public apologies.",
+   "mots_cles": [
+    "Sony email leak",
+    "data dump",
+    "racist emails",
+    "Sony producers apology",
+    "unreleased films",
+    "internal documents"
+   ],
+   "texte": "A deadline offered by the hackers- 11:00 pm that same day- was ignored, which led directly to a massive dump of internal documents, unreleased films, and very embarrassing emails. Of the emails, racist exchanges between two of Sony's top producers were the most embarrassing which led to public apologies."
+  },
+  {
+   "id": 6,
+   "debut": 111.26,
+   "fin": 121.6,
+   "temps_estime": false,
+   "titre": "Early suspicion of North Korea",
+   "resume": "North Korea was blamed almost immediately, and the FBI suspected it early in its investigation. Whether North Korea was really responsible remained an open question.",
+   "mots_cles": [
+    "FBI investigation",
+    "North Korea suspect",
+    "attribution",
+    "Sony hack blame",
+    "early suspicion"
+   ],
+   "texte": "The finger was almost immediately pointed at North Korea, and for obvious reasons, with the FBI suspecting North Korea pretty early into the investigation. But where they really to blame?"
+  },
+  {
+   "id": 7,
+   "debut": 121.6,
+   "fin": 153.56,
+   "temps_estime": false,
+   "titre": "Months of undetected access to Sony's network",
+   "resume": "US investigators found that the culprits spent at least two months eavesdropping and copying critical files, while one hacker claimed access for at least a year before November 2014. The hackers also claimed to have copied over 100 terabytes, which was never confirmed.",
+   "mots_cles": [
+    "network intrusion duration",
+    "eavesdropping",
+    "100 terabytes",
+    "undetected breach",
+    "US investigators",
+    "data exfiltration"
+   ],
+   "texte": "Nobody knows exactly how long the perpetrators spent hacking Sony, but per US investigators the culprits spent at least two months eavesdropping on Sony and copying critical files from their network. Later in the investigation, one of the hackers involved claimed that they had had access for at least a year prior to the November 2014 ultimatum- an impressive amount of time for Sony to have had no clue their security had been completely defeated. The hackers would go on to claim that over 100 terabytes of data had been copied in the attack, but the claim was never confirmed."
+  },
+  {
+   "id": 8,
+   "debut": 153.56,
+   "fin": 179.69,
+   "temps_estime": false,
+   "titre": "Malware toolkit: SMB worm and destructive tools",
+   "resume": "The attack used a Server Message Block (SMB) worm with a listening implant, backdoor, proxy tool, destructive hard drive tool and target cleaning tool. The FBI said these components showed an intent to return repeatedly, extract information, destroy data if wanted and erase evidence.",
+   "mots_cles": [
+    "SMB worm",
+    "Server Message Block",
+    "malware",
+    "backdoor",
+    "destructive wiper tool",
+    "listening implant",
+    "evidence removal",
+    "FBI"
+   ],
+   "texte": "The attack was executed using a Server Message Block Worm Tool- a form of malware- and included a listening implant to eavesdrop on Sony's most sensitive communications, a backdoor, proxy tool, destructive hard drive tool, and destructive target cleaning tool. The FBI said that the components involved clearly suggested an intent to gain entry repeatedly, extract information, have the option to be destructive, and remove evidence of the attack itself."
+  },
+  {
+   "id": 9,
+   "debut": 179.69,
+   "fin": 193.99,
+   "temps_estime": false,
+   "titre": "Was any Sony content actually destroyed?",
+   "resume": "Beyond the stolen emails, documents and unreleased films, it is unknown whether the attackers destroyed content inside Sony's network. Multiple backups of film scripts and final edits would have made destruction largely pointless.",
+   "mots_cles": [
+    "data destruction",
+    "backups",
+    "redundancy",
+    "film scripts",
+    "final edits",
+    "stolen files"
+   ],
+   "texte": "Other than a great deal of stolen emails, documents, and unreleased films, it's not known if the perpetrators actually destroyed any content within the network, but given the multiple redundancy taken with film scripts and final edits of films, the act would have been largely pointless anyways."
+  },
+  {
+   "id": 10,
+   "debut": 193.99,
+   "fin": 231.25,
+   "temps_estime": false,
+   "titre": "The ignored extortion email from God'sApstls",
+   "resume": "The Friday before the attack, Sony executives received an email from a group called God'sApstls demanding money or Sony Pictures would be bombarded. It was overlooked or treated as junk among thousands of daily emails, prompting a joke that ultimatums sent to producers never get read.",
+   "mots_cles": [
+    "God'sApstls",
+    "extortion email",
+    "ransom demand",
+    "ignored warning",
+    "junk mail",
+    "Sony executives"
+   ],
+   "texte": "Unknown to the public, Sony Pictures executives had actually received an email the previous Friday from a group called “God'sApstls”, demanding monetary compensation or “Sony Pictures will be bombarded as a whole”. The email had been pretty much ignored by everyone at Sony, with most completely missing it in the massive amount of daily emails, or discarding it as junk mail. Note to any would be hackers: learn from thousands of struggling screenwriters and don't email your ultimatums-or scripts- to producers who's inboxes fill with thousands of emails daily, it will literally never get opened by the slave, we mean intern, tasked with pouring over each one for anything important."
+  },
+  {
+   "id": 11,
+   "debut": 231.25,
+   "fin": 247.91,
+   "temps_estime": false,
+   "titre": "Leaking unreleased films and emails",
+   "resume": "With their deadline ignored, the Guardians of Peace leaked unreleased films online, hurting Sony at the box office. They also leaked stolen emails and other data to attract social media and news coverage, without saying what they wanted.",
+   "mots_cles": [
+    "Guardians of Peace",
+    "leaked films",
+    "online piracy",
+    "box office damage",
+    "stolen emails",
+    "media attention"
+   ],
+   "texte": "With their deadline ignored, the Guardians of Peace began leaking unreleased films online, which would go on to hurt Sony in the box office. They also began to leak other data, to include the stolen emails, in order to gain attention from social media sites and news outlets- yet didn't specify what they wanted in return."
+  },
+  {
+   "id": 12,
+   "debut": 247.91,
+   "fin": 266.1,
+   "temps_estime": false,
+   "titre": "Sony's response: FBI and FireEye",
+   "resume": "Sony put its top IT staff on the case and brought in the FBI and the security firm FireEye to protect exposed employees, repair its digital infrastructure and find the source of the leak. Four days later, a public report was already blaming North Korea.",
+   "mots_cles": [
+    "FireEye",
+    "FBI",
+    "incident response",
+    "employee personal data",
+    "infrastructure repair",
+    "public report"
+   ],
+   "texte": "Sony immediately put its top IT professionals on the job and wisely contacted the FBI and private security firm FireEye to help protect Sony employees who's personal data had been exposed, repair their digital infrastructure, and find the source of the leak. Four days later though a public report was already blaming North Korea for the hack."
+  },
+  {
+   "id": 13,
+   "debut": 266.1,
+   "fin": 295.74,
+   "temps_estime": false,
+   "titre": "9/11 threat turns the hack into national security",
+   "resume": "On December 8th, 2014, the GOP released another large dump with threatening language referring to the September 11th attacks. US security and intelligence agencies took up what had seemed a minor criminal matter, and North Korea was soon identified as the perpetrator.",
+   "mots_cles": [
+    "September 11 threat",
+    "national security",
+    "US intelligence",
+    "December 8 2014",
+    "Guardians of Peace",
+    "terror threat"
+   ],
+   "texte": "On December 8th, 2014 another major dump of information was dumped by the GOP, along with language threatening Sony relating to the September 11th terrorist attacks. Big mistake. The terror-like threats immediately garnered the attention of US security agencies, and what had been initially considered a nearly inconsequential criminal matter, suddenly became a national security concern. With the US intelligence agency turning its attention against the Guardians of Peace, nobody was surprised when North Korea was quickly being identified as the perpetrator."
+  },
+  {
+   "id": 14,
+   "debut": 295.74,
+   "fin": 312.87,
+   "temps_estime": false,
+   "titre": "North Korea's internet blackout in 2015",
+   "resume": "North Korea lost all internet access for several days in early 2015. The narrator argues that only powerful cyber agencies such as those of Russia, the US or China could have done it, possibly as a warning shot.",
+   "mots_cles": [
+    "North Korea internet outage",
+    "2015",
+    "cyber retaliation",
+    "warning shot",
+    "US cybersecurity agencies",
+    "Russia China"
+   ],
+   "texte": "Most mysterious of all however was North Korea's complete loss of access to the internet for several days during early 2015, a feat which surely only the most powerful cybersecurity agencies in the world- Russia, US, or China- could have managed, and possibly a 'shot across the bow' warning to the rogue state."
+  },
+  {
+   "id": 15,
+   "debut": 312.87,
+   "fin": 325.49,
+   "temps_estime": false,
+   "titre": "Doubts from Seth Rogen versus the attack's timing",
+   "resume": "Debate over North Korea's guilt continued, with Seth Rogen saying in 2017 that he was not sure North Korea was behind it. The timing, weeks before The Interview's release, nevertheless did not look like a coincidence.",
+   "mots_cles": [
+    "Seth Rogen doubts",
+    "North Korea culpability",
+    "timing",
+    "The Interview release",
+    "coincidence",
+    "2017"
+   ],
+   "texte": "Debate about North Korea's culpability continued though, with even Seth Rogen saying in 2017 that he wasn't sure it really had been North Korea. Yet the timing of the attack- just weeks before the release of The Interview- didn't seem like a coincidence."
+  },
+  {
+   "id": 16,
+   "debut": 325.49,
+   "fin": 350.95,
+   "temps_estime": false,
+   "titre": "North Korea asked the UN to block the film",
+   "resume": "North Korea petitioned the UN to block The Interview, calling a film about assassinating a head of state improper and dangerous to peace and stability. The UN disregarded the request, citing freedom, and the narrator mocks the regime for starving its people and sending them to gulags.",
+   "mots_cles": [
+    "United Nations petition",
+    "ban The Interview",
+    "head of state assassination",
+    "freedom of expression",
+    "gulags",
+    "hermit kingdom"
+   ],
+   "texte": "There's also the fact that North Korea had petitioned the UN to block the release of the film, stating that a film portraying the assassination of a head of state was improper and dangerous to peace and stability. We guess that if you live in a nation where your head of state is a maniac who starves his own people and throws them in gulags, such a film may indeed be dangerous to peace and stability. The UN naturally disregarded North Korea's request and reminded the hermit kingdom that that's not how freedom works."
+  },
+  {
+   "id": 17,
+   "debut": 350.95,
+   "fin": 371.21,
+   "temps_estime": false,
+   "titre": "Threats against theaters showing The Interview",
+   "resume": "Specific threats warned of a bitter fate for people who went to see The Interview and invoked September 11th, 2001. They told people to avoid theaters showing the film and told anyone living near one to leave home.",
+   "mots_cles": [
+    "movie theater threats",
+    "The Interview screenings",
+    "September 11 2001",
+    "terror warning",
+    "moviegoers",
+    "bitter fate"
+   ],
+   "texte": "There was also the specific threat made against The Interview, followed by warnings such as “how bitter fate those who seek fun in terror should be doomed to” if people went to see the film. The threat said “the world will be full of fear, remember the 11th of September 2001.” It warned people to stay away from movie theaters showing the film and that if anybody lived near a theater they should leave their house."
+  },
+  {
+   "id": 18,
+   "debut": 371.21,
+   "fin": 382.62,
+   "temps_estime": false,
+   "titre": "The inside-job theory",
+   "resume": "Many doubted North Korea's responsibility and argued the hack was an inside job. The theory pointed to one of six disgruntled former Sony employees with both the motive and the skills.",
+   "mots_cles": [
+    "inside job",
+    "disgruntled former employees",
+    "alternative theory",
+    "insider threat",
+    "motive",
+    "Sony hack doubts"
+   ],
+   "texte": "Yet doubts about North Korea's culpability continued, with many saying that it had been an inside job done by one of six disgruntled former employees who had both the motivation and know-how to execute such an attack."
+  },
+  {
+   "id": 19,
+   "debut": 382.62,
+   "fin": 399.42,
+   "temps_estime": false,
+   "titre": "US Justice Department names Park Jin Hyok",
+   "resume": "The US Department of Justice laid out sweeping evidence that North Korea was behind the attack and named Park Jin Hyok. He was also tied to the WannaCry attack and a major bank theft in Bangladesh.",
+   "mots_cles": [
+    "Park Jin Hyok",
+    "Department of Justice",
+    "WannaCry",
+    "Bangladesh bank heist",
+    "indictment evidence",
+    "North Korean hacker"
+   ],
+   "texte": "But just this September the US Department of Justice at last laid out sweeping evidence showing that North Korea had indeed been behind the attack, and specifically naming one individual: Park Jin Hyok, highlighting his attacks against Sony, the WannaCry attack, and a major theft from a bank in Bangladesh."
+  },
+  {
+   "id": 20,
+   "debut": 399.42,
+   "fin": 430.09,
+   "temps_estime": false,
+   "titre": "Verdict: the terror threats exposed North Korea",
+   "resume": "The narrator concludes that North Korea was behind the hack, and that without the September 11th threats it might have stayed a routine criminal case that was never solved. Instead the US traced the source and at least one individual, who risks extradition if he leaves North Korea.",
+   "mots_cles": [
+    "conclusion",
+    "North Korea guilty",
+    "terrorist threats mistake",
+    "attribution",
+    "extradition",
+    "criminal matter"
+   ],
+   "texte": "Ultimately its clear that North Korea was behind the Sony pictures hack, but what's even more clear is that you really, really should not threaten terrorist action against the US. Had the hackers left September 11th well enough alone, the hack would have been considered a fairly routine criminal matter and we might never know- but due to the terrorist threats, the US not only discovered the source of the attack, but somehow managed to track down at least one specific individual. One individual that has to live in fear of extradition for the rest of his life if he ever steps out of North Korea again."
+  },
+  {
+   "id": 21,
+   "debut": 430.09,
+   "fin": 446.25,
+   "temps_estime": false,
+   "titre": "Outro: viewer question and related video",
+   "resume": "Viewers are asked whether North Korea really hacked Sony Pictures or is a convenient scapegoat, and to comment. The outro promotes the video 50 Insane Facts About North Korea You Didn't Know and asks viewers to like, share and subscribe.",
+   "mots_cles": [
+    "scapegoat question",
+    "comments",
+    "50 Insane Facts About North Korea",
+    "subscribe",
+    "outro"
+   ],
+   "texte": "What do you think about the Sony Pictures hack? Was it really North Korea, or are they just a convenient scapegoat? Let us know in the comments! Also, make sure you check our other video: 50 Insane Facts About North Korea You Didn't Know! As always if you enjoyed this video don't forget to Like, Share, and Subscribe! See you tomorrow!"
+  }
+ ]
+}
