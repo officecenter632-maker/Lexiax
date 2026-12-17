@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "video_id": "R4sk6CwmdIA",
+  "titre_video": "Coronavirus Herd Immunity - Explained",
+  "duree_s": 622.88,
+  "avancement": {
+    "lignes_traitees": 178,
+    "fin_traitee_s": 622.88,
+    "nb_lignes_total": 178,
+    "complet": true
+  },
+  "nb_segments": 17,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.23,
+      "fin": 23.21,
+      "temps_estime": false,
+      "titre": "Intro: herd immunity as a 2020 buzzword",
+      "resume": "After social distancing and flattening the curve, herd immunity has become the latest pandemic buzzword of 2020. The video asks whether herd immunity really means everyone must get infected, and promises to explain it using what experts say about COVID-19.",
+      "mots_cles": [
+        "herd immunity",
+        "COVID-19",
+        "buzzwords",
+        "social distancing",
+        "flattening the curve",
+        "2020",
+        "introduction"
+      ],
+      "texte": "As if you need any more proof that twenty-twenty is shaping up to be an interesting year, just take a look at some of the year’s most popular buzzwords so far - first it was social distancing; then it was flattening the curve; and now it’s herd immunity. But what exactly is “herd immunity” - does it really mean we all need to get infected to get immunity? Let’s take a look at what the experts are saying and get COVID-19 herd immunity explained."
+    },
+    {
+      "id": 2,
+      "debut": 23.21,
+      "fin": 50.19,
+      "temps_estime": false,
+      "titre": "Definition of herd immunity",
+      "resume": "Herd immunity occurs when a significant portion of a population is immune to an infection, which slows or stops its spread. It is about preventing widespread outbreaks rather than protecting each individual, and the more immune people in the herd, the less easily the infection spreads.",
+      "mots_cles": [
+        "herd immunity",
+        "definition",
+        "immune population",
+        "outbreak prevention",
+        "infection spread",
+        "community protection"
+      ],
+      "texte": "Simply put, herd immunity is what happens when a significant portion of the population is immune to an infection, which slows down or stops the spread of the infection. Herd immunity isn’t about protecting each individual person - it’s really about preventing a widespread outbreak of infection. Herd immunity means that each person who does contract the infection won’t be able to spread it to as many, if any, other people. The more people in the group, or herd, that are immune to the infection, the less easily the infection can spread through the population."
+    },
+    {
+      "id": 3,
+      "debut": 50.19,
+      "fin": 82.79,
+      "temps_estime": false,
+      "titre": "Dot visualization: blue, yellow and red dots",
+      "resume": "Herd immunity is pictured as dots: blue dots are immune, yellow dots are susceptible and a red dot is an infected person. A red dot can infect yellow dots but not blue ones, so enough blue dots block spread, while too many yellow dots let the infection race through the group.",
+      "mots_cles": [
+        "dots visualization",
+        "immune",
+        "susceptible",
+        "infected",
+        "transmission",
+        "herd immunity",
+        "analogy"
+      ],
+      "texte": "To visualize how herd immunity works, you can picture a group of dots representing people. Blue dots are people who are immune to the infection, and yellow dots are people who are not immune and are therefore susceptible to the infection. A red dot represents an infected person. A red dot can infect any yellow dot it comes into contact with, turning the yellow dot red. The red dot cannot infect the blue dots. If enough of the dots in the group are blue, or immune, the red dot won’t be able to spread to the yellow dots as easily. But if too many of the dots are yellow, or susceptible, the infection can quickly spread throughout the group."
+    },
+    {
+      "id": 4,
+      "debut": 82.79,
+      "fin": 111.51,
+      "temps_estime": false,
+      "titre": "Protecting the vulnerable who cannot be vaccinated",
+      "resume": "Herd immunity matters most for older people, very young children, pregnant women, people with underlying conditions and people with compromised immune systems such as chemotherapy patients. Some of them cannot be vaccinated because of side effects even from weakened vaccines, so they depend on herd immunity.",
+      "mots_cles": [
+        "vulnerable people",
+        "at-risk",
+        "compromised immune system",
+        "cancer patients",
+        "chemotherapy",
+        "vaccine side effects",
+        "elderly",
+        "pregnant women"
+      ],
+      "texte": "Herd immunity is most important for protecting the most vulnerable and at-risk people in our communities. Older people, very young children, pregnant women and people with underlying health issues stand a higher risk of experiencing serious complications if they contract an infection. People with compromised immune systems, like cancer patients undergoing chemotherapy, are also at higher risk from infections. These vulnerable people can’t be vaccinated due to the potential for serious side effects from even the weakened vaccine, so they rely on herd immunity to keep themselves safe."
+    },
+    {
+      "id": 5,
+      "debut": 111.51,
+      "fin": 135.32,
+      "temps_estime": false,
+      "titre": "Herd immunity only works for person-to-person infections",
+      "resume": "Herd immunity only applies to infections spread through person-to-person contact. Tetanus, caught from a rusty nail, cannot be passed on to others, so herd immunity is irrelevant to it.",
+      "mots_cles": [
+        "person-to-person transmission",
+        "tetanus",
+        "rusty nail",
+        "infected surfaces",
+        "herd immunity limits",
+        "contagious"
+      ],
+      "texte": "It’s important to note that herd immunity only works for infections that spread through person-to-person contact. Some infections spread only through contact with infected surfaces, not people, so herd immunity is ineffective at preventing their spread. For example, you might contract a tetanus infection after stepping on a rusty old nail, but you won’t be able to spread that infection on to other people that you come into contact with, so herd immunity is irrelevant to tetanus infections."
+    },
+    {
+      "id": 6,
+      "debut": 135.32,
+      "fin": 180.56,
+      "temps_estime": false,
+      "titre": "Herd Immunity Threshold",
+      "resume": "The Herd Immunity Threshold is the percentage of the population that must be immune to slow or stop an infection, and it depends on how contagious the infection is. Some need about forty percent, but most need eighty to ninety-five percent; at eighty percent, four out of five contacts will not get sick or pass the virus on.",
+      "mots_cles": [
+        "herd immunity threshold",
+        "percentage immune",
+        "contagiousness",
+        "forty percent",
+        "eighty to ninety-five percent",
+        "widespread outbreak"
+      ],
+      "texte": "For infections that do spread from person to person, like COVID-19, once a certain percentage of the population is immune to the infection, it’s ability to spread slows or stops. The precise percentage of people that need to be immune is called the Herd Immunity Threshold, and the threshold is different for every infection depending on just how contagious it is. Some infections that aren’t very contagious only need about forty percent of people to be immune to prevent the infection from leading to widespread outbreaks. In most cases, though, the herd immunity threshold is much higher - we need eighty to ninety-five percent of the population to be immune to stop most infections from spreading widely. So if eighty percent of the population is immune, that means that four out of every five people who come in contact with the virus won’t get sick, and they won’t spread the virus on to other people."
+    },
+    {
+      "id": 7,
+      "debut": 180.56,
+      "fin": 242.61,
+      "temps_estime": false,
+      "titre": "Measles as an example of herd immunity",
+      "resume": "Measles infected three to four million Americans a year before 1963 and was declared eliminated in the U.S. in 2000 after vaccination reached the threshold. Because each case infects ten to fifteen people, its threshold is ninety-five percent, so outbreaks such as the 2014 Disneyland one occur when immunity drops below it.",
+      "mots_cles": [
+        "measles",
+        "measles vaccine",
+        "Disneyland outbreak",
+        "2014",
+        "95 percent threshold",
+        "elimination",
+        "vaccination rates",
+        "Mickey Mouse Measles"
+      ],
+      "texte": "Measles is a great example of herd immunity in action. Before nineteen sixty-three, measles infected three to four million Americans each year, and killed between four-hundred and five-hundred people every year. Once an effective measles vaccine was developed and a significant portion of the population was vaccinated, the Herd Immunity Threshold was met and in the year two-thousand, the American government declared that measles had been eliminated in the U.S. And yet, we still hear stories of localized measles outbreaks from time to time - like the twenty-fourteen “Mickey Mouse Measles” outbreak that saw fifty-two people become infected with measles after a New Zealand teen with the disease visited Disneyland in California. The scary thing about measles is that it’s extremely contagious - each person with measles can infect another ten to fifteen people. Because measles is so contagious, it also has a very high Herd Immunity Threshold - ninety-five percent, or nineteen out of every twenty people needs to be immune to prevent an outbreak from spreading. Anytime a population dips below that threshold, whether because they can’t be vaccinated or because they chose not to be, measles can once again begin spreading from person to person."
+    },
+    {
+      "id": 8,
+      "debut": 242.61,
+      "fin": 270.4,
+      "temps_estime": false,
+      "titre": "COVID-19: no initial immunity and the 70 percent estimate",
+      "resume": "When COVID-19 first spread in humans nobody was immune, so it spread quickly and caused major outbreaks like those in Italy and New York. Early estimates say about seventy percent of the population would need immunity for herd immunity, though this is not certain.",
+      "mots_cles": [
+        "COVID-19",
+        "no immunity",
+        "Italy",
+        "New York",
+        "outbreak",
+        "70 percent",
+        "herd immunity estimate",
+        "novel virus"
+      ],
+      "texte": "In the case of COVID-19, when the virus first began spreading in humans no one was immune to it. The virus encountered no resistance and so it spread quickly from person to person, leading to major outbreaks like what we’ve seen in Italy and New York. The more people who become immune to the virus, the slower it will spread and the faster the outbreak will end. Early estimates are that seventy percent of the population will need to be immune for herd immunity to be effective, but we still don’t know for sure - more on that in a bit. First, let’s find out how we can actually achieve herd immunity."
+    },
+    {
+      "id": 9,
+      "debut": 270.4,
+      "fin": 320.8,
+      "temps_estime": false,
+      "titre": "Two paths to herd immunity: vaccination or infection, H1N1 in Norway",
+      "resume": "Herd immunity can be reached through vaccination, the safest and most effective route, or through natural infection. After the 2009-2010 H1N1 swine flu pandemic, Norwegian researchers found nearly sixty percent of people had some immunity, with researcher Olav Hungnes saying vaccination likely drove most of the increase.",
+      "mots_cles": [
+        "vaccination",
+        "natural immunity",
+        "H1N1",
+        "swine flu",
+        "Norway",
+        "Olav Hungnes",
+        "Norwegian Institute of Public Health",
+        "herd immunity"
+      ],
+      "texte": "There are two ways that herd immunity happens - a significant portion of the population needs to either contract the infection, or get vaccinated against it. Vaccines are the safest and most effective way to achieve herd immunity, but natural herd immunity can happen when a significant portion of a population ends up getting infected. Back in two-thousand ten, after the global H1N1 Swine Flu pandemic, researchers in Norway determined that nearly sixty percent of the population now had some form of immunity to the infection, and in many cases this was the result of natural immunity after contracting the disease. Olav Hungnes, a researcher at the Department of Virology at the Norwegian Institute of Public Health, has said: “Even though many acquired immunity through infection, we believe that vaccination may have been responsible for most of the increase.” Although an H1N1 vaccine was eventually developed, natural immunity certainly played a part in helping Norway to achieve herd immunity to H1N1."
+    },
+    {
+      "id": 10,
+      "debut": 320.8,
+      "fin": 368.83,
+      "temps_estime": false,
+      "titre": "Should we try to catch COVID-19? Johns Hopkins on the threshold",
+      "resume": "The video says deliberately catching COVID-19 to get it over with is a very bad idea. Johns Hopkins Bloomberg School of Public Health says we are far from herd immunity, estimates a threshold of at least seventy percent, and states that natural herd immunity is not the answer without a vaccine.",
+      "mots_cles": [
+        "Johns Hopkins",
+        "Bloomberg School of Public Health",
+        "natural herd immunity",
+        "70 percent threshold",
+        "no vaccine",
+        "catching COVID-19",
+        "experts"
+      ],
+      "texte": "So, does that mean we should all be rushing out to try and “catch” COVID-19 now so that we can “get it to get it over with”? Umm, not exactly. To find out why that’s a really, really bad idea, let’s see what the experts at John Hopkins have to say about COVID-19 herd immunity. According to John Hopkins’ Bloomberg School of Public Health, we’re a long way from achieving herd immunity against COVID-19. Based on early data about the contagiousness of the infection, experts estimate that the Herd Immunity Threshold for COVID-19 is at least seventy percent - that means seven out of every ten people would need to either be vaccinated against COVID-19, or get the disease to develop natural immunity. Since we don’t yet have a vaccine, natural immunity might sound like a good alternative, but the researchers at Johns Hopkins are also very clear about the fact that natural herd immunity is not the answer to beating COVID-19."
+    },
+    {
+      "id": 11,
+      "debut": 368.83,
+      "fin": 427.02,
+      "temps_estime": false,
+      "titre": "Risks of natural immunity: severity and unknown immunity duration",
+      "resume": "Natural immunity requires getting sick, risking serious complications, and COVID-19 is described as up to ten times deadlier than the flu, including for healthy young people. It is also unknown whether infection gives immunity at all; if like other coronaviruses it may last only months or years.",
+      "mots_cles": [
+        "natural immunity risks",
+        "COVID-19 mortality",
+        "ten times deadlier than flu",
+        "SARS-CoV-2",
+        "antibodies",
+        "reinfection",
+        "coronaviruses",
+        "duration of immunity"
+      ],
+      "texte": "First of all, natural immunity means that people need to actually get the disease first in order to give their body a chance to develop antibodies against it. This means they may have to get sick and experience symptoms, and that can put them at risk of serious complications. COVID-19 is up to ten times more deadly than the normal flu, and even young, otherwise healthy people have been hit with serious and even fatal cases. That’s another major reason why natural immunity is dangerous - we still don’t know enough about COVID-19 and the SARS-CoV-2 virus to know for sure how natural immunity to it works. Research is still ongoing into how the virus spreads and why some people experience more severe symptoms than others. Researchers aren’t even sure if getting the infection actually gives you any immunity at all against future infections. If COVID-19 is similar to other coronaviruses that have been studied, getting sick probably provides some level of immunity, but only for a matter of months or years, not for life. Researchers are still trying to understand how immunity to COVID-19 works, but we just don’t have all the answers yet."
+    },
+    {
+      "id": 12,
+      "debut": 427.02,
+      "fin": 471.64,
+      "temps_estime": false,
+      "titre": "Healthcare system burden and the 1919 Spanish Flu in Philadelphia",
+      "resume": "The main reason not to rely on natural immunity is the strain on the healthcare system. The 1919 Spanish Flu in Philadelphia saw hundreds dying daily, all thirty-one hospitals over capacity and a morgue built for thirty-six bodies overrun.",
+      "mots_cles": [
+        "healthcare system",
+        "hospital capacity",
+        "Spanish Flu",
+        "1919",
+        "Philadelphia",
+        "morgue",
+        "overwhelmed hospitals"
+      ],
+      "texte": "Perhaps the most important reason why we can’t rely on natural immunity to achieve the herd immunity threshold for COVID-19 is because of the huge burden that would put on our health case system. Quicker is definitely not better when it comes to infections - we just have to look back at the nineteen-nineteen Spanish Flu outbreak to see what happens when natural immunity plays out on a huge scale. In Philadelphia, one of the hardest-hit cities, hundreds of people were dying every single day and hundreds of thousands of people were sick. Every one of the city’s thirty-one hospitals were over capacity, and the city’s morgue, which was only designed to hold thirty-six bodies, was quickly overrun. The city rushed to build five temporary morgues, but it still wasn’t enough - unembalmed bodies piled up in the corridors of hospitals, on front porches and even in the streets, and the smell of death was everywhere."
+    },
+    {
+      "id": 13,
+      "debut": 471.64,
+      "fin": 510.01,
+      "temps_estime": false,
+      "titre": "Johns Hopkins worst case scenario",
+      "resume": "In the worst case, with no physical distancing, the virus would infect many people within months and crash the healthcare system with a very high death rate. Reaching herd immunity naturally would mean hundreds of millions of Americans sick at once, which healthcare systems cannot handle.",
+      "mots_cles": [
+        "worst case scenario",
+        "no physical distancing",
+        "healthcare system collapse",
+        "death rate",
+        "hundreds of millions",
+        "natural herd immunity",
+        "Johns Hopkins"
+      ],
+      "texte": "The Johns Hopkins team lays out a worst case scenario for COVID-19 - if no physical distancing measures were in place, the virus would spread very quickly, infecting many people in a matter of months. The huge number of cases would crash the healthcare system and we would see a very high death rate. To achieve herd immunity to COVID-19 through natural immunity, hundreds of millions of people just in America alone would have to get sick all at once, a huge burden that our already stretched healthcare systems simply cannot handle. So what does this mean for us going forward? Well, we obviously know we shouldn’t be trying to catch COVID-19 to speed up herd immunity, but how long will it take for things to go back to normal?"
+    },
+    {
+      "id": 14,
+      "debut": 510.01,
+      "fin": 553.02,
+      "temps_estime": false,
+      "titre": "Best case and most likely scenarios",
+      "resume": "In Johns Hopkins' best case, strict physical distancing is maintained for a year or more until a vaccine provides herd immunity. The most likely scenario lies in between, with some distancing needed for at least a year and normal life not returning until a vaccine exists.",
+      "mots_cles": [
+        "best case scenario",
+        "most likely scenario",
+        "physical distancing",
+        "vaccine",
+        "return to normal",
+        "Johns Hopkins",
+        "one year"
+      ],
+      "texte": "Johns Hopkins lays out a best case scenario for containing the spread of COVID-19, too. If we can maintain current physical distancing measures, we might be able to maintain or even reduce the rate of infections and buy ourselves time until herd immunity can be achieved through a vaccine. This would require the entire population to continue to cooperate and maintain strict physical distancing measures for up to a year or more - and that’s the best case scenario. The most likely scenario falls somewhere in between. It’s probably not realistic to expect people to maintain current social distancing for years, but Johns Hopkins predicts that some form of physical distancing measures will need to be in place for at least a year or more, and that life won’t truly go back to “normal” until we can develop a vaccine."
+    },
+    {
+      "id": 15,
+      "debut": 553.02,
+      "fin": 584.21,
+      "temps_estime": false,
+      "titre": "Relaxing and reintroducing distancing measures",
+      "resume": "As distancing works and more people become immune, explosive outbreaks should become less frequent, letting some measures relax. If infection rates climb again, measures may need to return to control local outbreaks, and herd immunity cannot protect us until there is a vaccine.",
+      "mots_cles": [
+        "relaxing restrictions",
+        "localized outbreaks",
+        "infection rate",
+        "physical distancing measures",
+        "reintroduce measures",
+        "herd immunity",
+        "vaccine"
+      ],
+      "texte": "But, they also point out that things probably won’t always be as strict as they are right now. As the physical distancing measures we’re already doing start to pay off, and as more people become naturally immune to COVID-19, we’ll see less of the explosive outbreaks we’ve seen so far in this pandemic. As the rate of infection falls, some physical distancing measures can be relaxed; if the infection rates start climbing again, those measures might have to be reintroduced to control localized outbreaks. According to Johns Hopkins, until we have a vaccine we won’t be able to rely on herd immunity to keep us safe from COVID-19."
+    },
+    {
+      "id": 16,
+      "debut": 584.21,
+      "fin": 612.75,
+      "temps_estime": false,
+      "titre": "Vaccine development and the importance of distancing and handwashing",
+      "resume": "Developing a safe and effective vaccine takes a long time to create, test, mass-produce and distribute. Until then, physical distancing and frequent handwashing are the most effective ways to prevent COVID-19 spread, requiring a prolonged collective effort.",
+      "mots_cles": [
+        "vaccine development",
+        "mass production",
+        "handwashing",
+        "physical distancing",
+        "prevent spread",
+        "COVID-19",
+        "collective effort"
+      ],
+      "texte": "And that’s still a long way off - scientists are working furiously to develop a vaccine, but it takes a long time to create, test and mass-produce a safe and effective vaccine, and more time to get the majority of the healthy population vaccinated. Until then, physical distancing measures and frequent handwashing are the most effective ways to prevent the spread of COVID-19. It’s going to take a prolonged effort on all of our parts to contain the spread of the virus until a vaccine is available and we can safely achieve herd immunity to COVID-19."
+    },
+    {
+      "id": 17,
+      "debut": 612.75,
+      "fin": 622.88,
+      "temps_estime": false,
+      "titre": "Outro: related videos",
+      "resume": "The video closes by recommending the video on COVID-19 versus H1N1 swine flu and another video, and offers entertainment for people stuck at home.",
+      "mots_cles": [
+        "outro",
+        "related videos",
+        "COVID-19 vs H1N1",
+        "stuck at home",
+        "entertainment"
+      ],
+      "texte": "Now go check out “COVID-19 vs H1N1 Swine Flu - How Do They Compare?”, or this other one instead. If you’re going to be stuck at home for a while yet, we can at least keep you entertained!"
+    }
+  ]
+}
