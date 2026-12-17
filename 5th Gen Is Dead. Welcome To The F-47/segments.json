@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "video_id": "keJYVtgI0Fo",
+  "titre_video": "5th Gen Is Dead. Welcome To The F-47",
+  "duree_s": 842.0,
+  "avancement": {
+    "lignes_traitees": 176,
+    "fin_traitee_s": 842.0,
+    "nb_lignes_total": 176,
+    "complet": true
+  },
+  "nb_segments": 28,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.4,
+      "fin": 15.6,
+      "temps_estime": false,
+      "titre": "Intro: the F-47 and why it is hidden",
+      "resume": "Host Josh introduces The Infographics Show episode on the F-47, a mysterious aircraft long rumored over secret military test sites. He frames it as the future of air dominance and promises to reveal what is known and why the rest is hidden.",
+      "mots_cles": [
+        "F-47",
+        "Infographics Show",
+        "secret aircraft",
+        "air dominance",
+        "rumors",
+        "military test sites"
+      ],
+      "texte": "Hey, Josh here. For years, rumors of a mysterious aircraft have haunted the skies over secret military test sites. But now, the F-47 isn’t just a ghost - it’s the future of air dominance. On today’s episode of The Infographics show, we’ll reveal everything we know… and why it’s hidden."
+    },
+    {
+      "id": 2,
+      "debut": 15.6,
+      "fin": 40.32,
+      "temps_estime": false,
+      "titre": "March 2025 contract and NGAD program",
+      "resume": "In March 2025 the U.S. awarded the contract that produced the F-47, the successor to the F-22 Raptor. It is the centerpiece of the Next Generation Air Dominance (NGAD) program, with at least 185 jets planned and over $20 billion already spent on development.",
+      "mots_cles": [
+        "F-47",
+        "March 2025 contract",
+        "F-22 Raptor replacement",
+        "NGAD",
+        "Next Generation Air Dominance",
+        "185 aircraft",
+        "$20 billion",
+        "5th generation"
+      ],
+      "texte": "In March 2025, the U.S. quietly handed out one of the most important defense contracts in modern history. The result was the F-47. This isn’t just the replacement for the F-22 Raptor. It’s the centerpiece of the Next Generation Air Dominance program - and it’s designed to do things 5th-generation fighters simply can’t. The Air Force plans to buy at least 185 of them. More than $20 billion has already been sunk into development."
+    },
+    {
+      "id": 3,
+      "debut": 40.32,
+      "fin": 58.24,
+      "temps_estime": false,
+      "titre": "Top speed: Mach 2 and beyond",
+      "resume": "The F-47 is built to exceed Mach 2, over 1,500 mph (2,414 kph), with some reports suggesting Mach 2.25 or higher. The exact figure remains classified.",
+      "mots_cles": [
+        "F-47 speed",
+        "Mach 2",
+        "Mach 2.25",
+        "1,500 mph",
+        "classified performance",
+        "fighter speed"
+      ],
+      "texte": "What makes this jet a game-changer? Let’s start with speed. The F-47 is built for speed - reaching over Mach 2, that’s more than 1,500 miles per hour (2,414 kph). While the exact speed remains classified, some reports say it could be Mach 2.25 - over 1,700 miles per hour (27,35 kph) - or higher."
+    },
+    {
+      "id": 4,
+      "debut": 58.24,
+      "fin": 95.28,
+      "temps_estime": false,
+      "titre": "Combat range of over 1,000 nautical miles",
+      "resume": "The F-47 can fly more than 1,000 nautical miles (1,852 km) into combat without refueling, which matters in the Pacific where battle zones are separated by vast ocean. Its large airframe uses carbon-fiber composites that are lighter and stronger than steel, letting it carry more fuel than any previous fighter.",
+      "mots_cles": [
+        "range",
+        "1,000 nautical miles",
+        "Pacific",
+        "carbon-fiber composites",
+        "fuel capacity",
+        "large airframe",
+        "no refueling"
+      ],
+      "texte": "But speed is only part of the story. The jet can fly over 1,000 nautical miles (1,852 km) into combat without refueling. That’s a massive shift in capability. It means the F-47 can push deep into hostile territory and stay there for hours. And that matters most in regions like the Pacific, where battle zones can be separated by open ocean spanning thousands of miles. The aircraft itself is also much larger than most conventional fighters. It uses advanced carbon-fiber composites that are stronger than steel, but lighter. That extra strength and weight savings allow the F-47 to carry more fuel than any fighter before it - dramatically extending how far and how long it can fight."
+    },
+    {
+      "id": 5,
+      "debut": 95.28,
+      "fin": 134.6,
+      "temps_estime": true,
+      "titre": "Endurance and loitering without tankers",
+      "resume": "Unlike most 5th-generation jets, the F-47 can patrol vast ocean areas and orbit enemy fleets for hours without a tanker. The video contrasts an F-47 deep in the Pacific with China's J-20 calculating its trip home, arguing that endurance combined with speed changes the rules of war.",
+      "mots_cles": [
+        "endurance",
+        "loiter",
+        "aerial refueling",
+        "tanker",
+        "J-20",
+        "China",
+        "Pacific",
+        "long-range theatre"
+      ],
+      "texte": "You won’t believe how far it can go without stopping. Most 5th-generation jets need to refuel multiple times for missions of similar distance. The F-47’s endurance allows it to patrol vast areas of ocean, orbiting enemy fleets or staying above critical locations for hours without ever needing a tanker. This gives a flexibility that has never existed before. Imagine an F-47 pushing deep into the Pacific - fuel tanks still heavy, while China’s 5th generation fighter, the J-20 is already calculating the trip home. In a long-range theatre, endurance isn’t just an advantage. It’s dominance. And when you combine that range with blistering speed,it doesn’t just look impressive. It changes the rules of war."
+    },
+    {
+      "id": 6,
+      "debut": 134.6,
+      "fin": 163.2,
+      "temps_estime": true,
+      "titre": "Three-stream adaptive engine",
+      "resume": "The F-47's engine uses a three-stream system that reconfigures in flight between a maximum-thrust mode and a fuel-efficient long-range mode, essentially two engines in one. The third airstream absorbs heat from onboard systems, reducing the thermal signature and making the jet harder to detect.",
+      "mots_cles": [
+        "three-stream engine",
+        "adaptive cycle",
+        "variable cycle engine",
+        "thrust mode",
+        "fuel efficiency",
+        "thermal signature",
+        "heat absorption",
+        "two engines in one"
+      ],
+      "texte": "But speed isn’t just a number - it’s a weapon. The real breakthrough is inside the engines.. The F-47 uses a three-stream system - a system that can reconfigure itself in flight. In one mode, it delivers raw thrust for maximum speed. In another, it shifts for fuel efficiency and extended range. It’s essentially two engines in one. The third stream of air does something even more important. It absorbs heat from onboard systems, reducing the aircraft’s thermal signature and making it harder to detect."
+    },
+    {
+      "id": 7,
+      "debut": 163.2,
+      "fin": 196.24,
+      "temps_estime": false,
+      "titre": "Supercruise and development timeline",
+      "resume": "The F-47 is expected to supercruise, flying supersonic without afterburners and so without burning excessive fuel or lighting up infrared sensors. Test versions have reportedly flown since 2020, with the first official flight set for 2028 and combat readiness targeted for the early 2030s.",
+      "mots_cles": [
+        "supercruise",
+        "no afterburner",
+        "infrared signature",
+        "test flights since 2020",
+        "first flight 2028",
+        "combat readiness 2030s",
+        "supersonic"
+      ],
+      "texte": "And here’s where it gets serious. The F-47 is expected to fly at supersonic speeds without afterburners - a capability known as supercruise. That means it can move faster than the speed of sound without burning through fuel or lighting up the sky with infrared heat. This means it covers vast distances in record time - quietly, efficiently, and fast. Test versions have reportedly been flying since 2020, with the first official flight set for 2028. Full combat readiness is targeted for the early 2030s. This isn’t just fast - it’s a completely new type of threat."
+    },
+    {
+      "id": 8,
+      "debut": 196.24,
+      "fin": 215.92,
+      "temps_estime": false,
+      "titre": "Supercruise as operational surprise",
+      "resume": "Supercruise plus endurance lets the F-47 reach a contested zone before the enemy can react, for example in Pacific island operations or European rapid response missions. The video describes it as a new type of threat that is nearly untouchable from the moment it arrives.",
+      "mots_cles": [
+        "operational surprise",
+        "Pacific island operations",
+        "European rapid response",
+        "speed and endurance",
+        "contested zone",
+        "new threat"
+      ],
+      "texte": "Supercruise also gives the F-47 an operational surprise edge. In scenarios like Pacific island operations or European rapid response missions, it could potentially reach a contested zone before the enemy can react. That speed combined with endurance creates a completely new type of threat - one that is almost untouchable from the moment it arrives."
+    },
+    {
+      "id": 9,
+      "debut": 215.92,
+      "fin": 244.72,
+      "temps_estime": false,
+      "titre": "Stealth-first design and the pilot's cockpit",
+      "resume": "The F-47 trades traditional dogfighting ability for range and stealth, so it can hang over a target until the right moment to strike. The cockpit centers on a huge display showing hundreds of miles around the jet, while the onboard computer makes split-second decisions so the pilot can focus on the mission.",
+      "mots_cles": [
+        "stealth over dogfighting",
+        "cockpit display",
+        "onboard computer",
+        "pilot workload",
+        "survivability",
+        "strike timing"
+      ],
+      "texte": "But being invisible isn’t just a trick - it’s survival. The F-47’s stealth changes how battles are fought before a single shot is fired. It is made to survive in places where no other fighter can get close. It gives up old style dogfighting skills for range and stealth, able to hang over a target until the perfect moment to strike. The cockpit is like a video game - a massive screen showing everything happening for hundreds of miles. The onboard computer makes split-second decisions, letting the pilot focus on the mission at hand."
+    },
+    {
+      "id": 10,
+      "debut": 244.72,
+      "fin": 277.12,
+      "temps_estime": false,
+      "titre": "Airframe toughness and strategic stakes",
+      "resume": "The fuselage can handle turns that would tear apart ordinary fighters, with the computer continuously adjusting flight. The segment frames the F-47 as a bet to keep U.S. air control for the next 50 years and a statement of absolute American air power.",
+      "mots_cles": [
+        "airframe strength",
+        "high-g turns",
+        "flight control computer",
+        "50 years air control",
+        "American air power",
+        "statement"
+      ],
+      "texte": "And the plane itself is tougher than anything you’ve ever seen. Its fuselage can handle turns that would rip ordinary fighters apart. All the while, the onboard computer calculates and adjusts every move, keeping the flight smooth and precise. Basically, this is the most advanced machine ever built to fly. The U.S. military is risking everything on the F-47 to keep the skies under control for the next 50 years. This plane is not just a weapon; it is a statement.Every bolt. Every line of code. Every system. All of it is designed to ensure the air remains a place where American power is absolute."
+    },
+    {
+      "id": 11,
+      "debut": 277.12,
+      "fin": 339.04,
+      "temps_estime": false,
+      "titre": "Stealth Plus: materials, shaping and tiny signature",
+      "resume": "Called Stealth Plus by the military, the F-47 has radar-absorbing man-made coatings, a reduced infrared signature, metal-coated cockpit glass and no sharp edges to reflect radar. Its signature is claimed to be smaller than the F-22's, itself described as smaller than a marble, so enemy radar would struggle to lock on.",
+      "mots_cles": [
+        "Stealth Plus",
+        "radar cross-section",
+        "radar-absorbing materials",
+        "infrared signature",
+        "cockpit glass coating",
+        "F-22 comparison",
+        "marble-sized radar signature",
+        "invisibility"
+      ],
+      "texte": "And its stealth technology is like nothing the world has ever seen. The military calls it Stealth Plus. The F-47 is coated in advanced man-made materials that don’t just absorb radar to reduce its radar crosssection. The jet will also have reduced infrared signature, making it almost invisible to heat-seeking weapon sensors. Even the glass on the cockpit is coated with special metal layers to keep it hidden. There are no sharp edges to bounce radar back to the ground. Every line, every curve is dedicated to invisibility. To an enemy radar operator, the screen stays blank. There is no beep, no dot, and no warning. The F-47’s signature is even smaller than an F-22, which is already smaller than a marble. The best radar systems in the world would struggle to lock onto something that tiny from far away. An enemy radar can sweep the skies constantly, but see nothing. Other jets would appear as blips or echoes, but the F-47? For all intents and purposes, it doesn’t exist. This is not camouflage or evasion - it’s a fundamental redesign of what it means to be invisible in the sky."
+    },
+    {
+      "id": 12,
+      "debut": 339.04,
+      "fin": 362.53,
+      "temps_estime": true,
+      "titre": "Heat reduction and signal jamming",
+      "resume": "The F-47 cools its engine exhaust before it leaves the nozzles, giving a heat trail smaller than the F-22's. It also carries a signal jammer that sends false returns to radar, making the jet appear to be somewhere else.",
+      "mots_cles": [
+        "exhaust cooling",
+        "heat trail",
+        "signal jammer",
+        "electronic warfare",
+        "false radar returns",
+        "deception",
+        "infrared"
+      ],
+      "texte": "And it’s not just stealth - it sees everything. Heat is usually a big giveaway, but the F-47 has that covered too. High-tech systems cool the engine exhaust before it leaves the nozzles, shrinking its heat trail to smaller than an F-22’s. It even has a signal jammer that can confuse enemy signals. If a radar tries to find it, the jet sends back false signals to make it look like it is somewhere else entirely."
+    },
+    {
+      "id": 13,
+      "debut": 362.53,
+      "fin": 392.48,
+      "temps_estime": true,
+      "titre": "Internal weapons bays and 360-degree awareness",
+      "resume": "Rumors say the F-47 may carry up to 12 air-to-air missiles in internal bays, since external missiles would be visible to radar. The onboard computer fuses sensor data into 360-degree awareness over hundreds of miles and can track dozens of targets without revealing its position.",
+      "mots_cles": [
+        "internal weapons bay",
+        "12 air-to-air missiles",
+        "360-degree awareness",
+        "sensors",
+        "track dozens of targets",
+        "passive detection",
+        "stealth firepower"
+      ],
+      "texte": "When it comes to firepower, stealth comes first. There are also rumors that the F-47 could have up to 12 air-to-air missiles stored in internal weapon bays. Keeping them inside is critical - hanging missiles on the wings would make it easily visible to radar. The advanced onboard computer handles everything the sensors see, giving the jet 360-degree awareness across hundreds of miles. It can track dozens of targets at once - without ever revealing its own position. It’s the nightmare of every defense system - you cannot fight what you cannot see."
+    },
+    {
+      "id": 14,
+      "debut": 392.48,
+      "fin": 420.32,
+      "temps_estime": true,
+      "titre": "Sensor fusion and predictive threat response",
+      "resume": "All radar and infrared sensors feed a single network that analyzes threats and opportunities instantly. If a surface-to-air missile is launched, the computer can compute evasive maneuvers, countermeasures and attack options at once, in fractions of a second.",
+      "mots_cles": [
+        "sensor fusion",
+        "situational awareness",
+        "predictive computing",
+        "surface-to-air missile",
+        "countermeasures",
+        "evasive maneuvers",
+        "unified network"
+      ],
+      "texte": "Beyond stealth and speed, the F-47’s systems redefine situational awareness. Every sensor, radar, and infrared detector feeds into a single, unified network that instantly analyzes threats and opportunities. The jet doesn’t just react - it predicts. If an enemy surface-to-air missile is launched, the onboard computer can calculate evasive maneuvers, countermeasures, and attack options simultaneously. This information is delivered in fractions of a second that would take a human minutes to process."
+    },
+    {
+      "id": 15,
+      "debut": 420.32,
+      "fin": 448.32,
+      "temps_estime": true,
+      "titre": "AIM-260 long-range air-to-air missile",
+      "resume": "The main air-to-air weapon is the AIM-260 missile, with a range of about 120 miles (200 km) and a speed of Mach 5. Defenses struggle to track such fast missiles, especially when fired from an aircraft radar cannot see.",
+      "mots_cles": [
+        "AIM-260",
+        "air-to-air missile",
+        "120 miles",
+        "Mach 5",
+        "200 km range",
+        "one-man army",
+        "missile speed"
+      ],
+      "texte": "Now that you know it’s nearly invisible and fast, imagine what it carries. This isn’t just a fighter - it’s a one-man army. The main weapon for air fighting is the AIM-260 missile. These missiles have a range of 120 miles (200 km) and fly at 5 times the speed of sound - giving enemy pilots little to no time to react once the missile is in the air. Even modern air defenses have trouble tracking such fast-moving targets, especially when fired from an aircraft that the radar cannot even see."
+    },
+    {
+      "id": 16,
+      "debut": 448.32,
+      "fin": 487.92,
+      "temps_estime": false,
+      "titre": "Long-range strike and hypersonic gliding munitions",
+      "resume": "The F-47 carries long-range precision missiles for bunkers, command centers and armored columns, and could hit radar sites, artillery and launchers hundreds of miles apart in a single sortie. It also deploys hypersonic gliding munitions designed to evade interception, with the computer calculating each shot.",
+      "mots_cles": [
+        "air-to-ground strike",
+        "precision missiles",
+        "hypersonic glide munitions",
+        "command centers",
+        "radar stations",
+        "targeting computer",
+        "deep strike"
+      ],
+      "texte": "The F-47 carries long-range precision missiles, capable of striking high-value targets - bunkers, command centers, or armored columns - from well beyond enemy defenses. Imagine a single jet simultaneously neutralizing radar stations, artillery positions, and mobile missile launchers hundreds of miles apart, all without the enemy knowing who or what delivered the strike. It also deploys hypersonic gliding munitions, engineered to evade interception and reach their targets in seconds. The computer sorts through an array of data so that each shot is calculated with near-perfect precision. Every shot anticipates responses, creating a cascade of consequences before the enemy can even react."
+    },
+    {
+      "id": 17,
+      "debut": 487.92,
+      "fin": 522.56,
+      "temps_estime": true,
+      "titre": "Possible directed-energy laser weapons",
+      "resume": "Though unconfirmed, the F-47 might carry directed-energy lasers powered by engines producing record electrical output. They could intercept missiles, blind sensors and fry radar dishes, potentially making a defended airfield useless without a conventional shot.",
+      "mots_cles": [
+        "directed-energy weapon",
+        "laser",
+        "missile interception",
+        "electrical power",
+        "unconfirmed",
+        "disable sensors",
+        "airfield"
+      ],
+      "texte": "But that’s not all. While it remained unconfirmed, the F-47 could potentially have a directed-energy laser systems. These can intercept incoming missiles mid-flight or disable enemy sensors in a fraction of a second, drawing power from engines that generate more electrical output than any fighter in history. These lasers are not just defensive - they can turn the entire battlefield into a controlled environment. Radar dishes fry, cameras blind, and incoming munitions are vaporized before they reach their target. In practical terms, a single F-47 can make a well-defended airfield useless without firing a traditional shot."
+    },
+    {
+      "id": 18,
+      "debut": 522.56,
+      "fin": 544.56,
+      "temps_estime": true,
+      "titre": "Modular internal bays and mission configuration",
+      "resume": "The F-47's internal bays are modular, so the jet can add range or extra firepower depending on the mission. This makes each aircraft a custom mission platform, from high-speed interception to concentrated strikes behind enemy lines.",
+      "mots_cles": [
+        "modular bays",
+        "mission configuration",
+        "custom mission platform",
+        "interception",
+        "deep strike",
+        "adaptability",
+        "extra fuel"
+      ],
+      "texte": "Need it to go farther? Or pack more firepower? It can do both. Its internal bays are modular. This adaptability means the F-47 can be configured for every mission type - from high-speed interception to concentrated strikes deep behind enemy lines. Each aircraft is essentially a custom mission platform, reshaped and recalibrated depending on the objective."
+    },
+    {
+      "id": 19,
+      "debut": 544.56,
+      "fin": 586.04,
+      "temps_estime": true,
+      "titre": "Secrecy and the flying command center",
+      "resume": "The F-47 remains one of the most secret programs, described as a flying command center linking every weapon to a network that tells the pilot when to fire. The military carefully safeguards each test and component, and leaked information usually lags years behind real capability.",
+      "mots_cles": [
+        "secret program",
+        "flying command center",
+        "networked weapons",
+        "classified",
+        "leaks",
+        "test flights",
+        "balance of air power"
+      ],
+      "texte": "This level of power is why the F-47 remains one of the most secret programs in history. It is not just a plane; it is a flying command center. Every weapon is connected to a network that tells the pilot exactly when to fire for the best results.No enemy jet will ever get close enough to see it coming. It’s the deadliest machine ever built to take to the skies, and it is designed to make sure no enemy jet ever gets close enough to even see it. The military knows that once the full capabilities are revealed, the balance of air power could change forever. Every test flight, every new feature, and every component has been carefully engineered and safeguarded. Leaks are rare, and the information that does surface is usually years behind what the jet can actually do."
+    },
+    {
+      "id": 20,
+      "debut": 586.04,
+      "fin": 634.0,
+      "temps_estime": true,
+      "titre": "Loyal wingman drones and the Valkyrie",
+      "resume": "One F-47 pilot can direct a group of wingman drones such as the Valkyrie in real time from the cockpit. The drones carry sensors and missiles, scout ahead, act as decoys or attack independently, while the onboard computer coordinates paths and targeting.",
+      "mots_cles": [
+        "wingman drones",
+        "Valkyrie",
+        "collaborative combat aircraft",
+        "drone swarm",
+        "decoys",
+        "scouting",
+        "pilot control",
+        "autonomous aircraft"
+      ],
+      "texte": "The F-47 has already proven itself as a lone threat. Now, imagine an unstoppable swarm. With advanced systems, one pilot can control a group of wingman drones - all directed in real time straight from the cockpit. Every move the pilot makes is amplified across dozens of these autonomous aircraft, turning one jet into what feels like an entire squadron. These drones, like the Valkyrie, carry their own sensors and missiles. They can scout ahead of the F-47, mapping enemy positions and identifying the most vulnerable targets before the jet even arrives. They can also act as decoys, drawing enemy fire and attention away from the pilot, or attack targets independently. The onboard computer handles all of the coordination - every flight path, every targeting solution, every missile launch - leaving the pilot to focus on strategy, commands, and timing."
+    },
+    {
+      "id": 21,
+      "debut": 634.0,
+      "fin": 694.4,
+      "temps_estime": false,
+      "titre": "Expendable drones and the F-47 as mission brain",
+      "resume": "The drones cost less than the main jet and can take risks no human pilot could, so the military accepts losing them. A secure data link shares information with the F-47, which orchestrates swarm attacks while the enemy is distracted, and the video mentions an unconfirmed self-repairing software claim.",
+      "mots_cles": [
+        "expendable drones",
+        "cost",
+        "secure data link",
+        "swarm attack",
+        "decisive strike",
+        "self-repairing software",
+        "cyberattack",
+        "battlefield view"
+      ],
+      "texte": "The drones are less expensive than the main jet, so the military is okay with sacrificing them if it means winning. With no pilot onboard, the drones are able to take risks that a human simply couldn’t survive. A secure connection shares real-time information with the F-47, providing the pilot with a comprehensive view of the battlefield. Each drone adds another layer of information and firepower, multiplying the F-47’s effectiveness. An enemy might be able to engage one or two fighter jets, but a swarm of drones attacking from all directions is an entirely different battle. The F-47 acts as the brain of the entire mission, orchestrating every move with precision. It even has a self-repairing software system, capable of fixing its own code if it comes under cyberattack, however this claim is completely unconfirmed. This ensures the connection to all drones remains secure and uninterrupted. While the enemy focuses on shooting down the drones, the F-47 is already maneuvering into position for the decisive strike. Every movement is coordinated, every attack timed perfectly."
+    },
+    {
+      "id": 22,
+      "debut": 694.4,
+      "fin": 709.14,
+      "temps_estime": true,
+      "titre": "End of dogfighting: the force multiplier",
+      "resume": "One pilot with one jet now controls an entire networked force, which the video says ends dogfighting as we know it. The F-47 is presented as the ultimate force multiplier and a frightening prospect for competing nations.",
+      "mots_cles": [
+        "end of dogfighting",
+        "force multiplier",
+        "networked force",
+        "one pilot",
+        "US air technology",
+        "competitors"
+      ],
+      "texte": "One pilot, one jet, now controls an entire networked force. That ends dogfighting as we know it. It’s a frightening new reality for any country trying to compete with US air technology. The F-47 turns one pilot into the ultimate force multiplier."
+    },
+    {
+      "id": 23,
+      "debut": 709.14,
+      "fin": 744.57,
+      "temps_estime": true,
+      "titre": "History: Area 51 prototypes and the X-36",
+      "resume": "Observers reported strange tailless shapes over Area 51 that the video presents as early F-47 prototypes. The design traces to the 1990s X-36 test jet, which showed a fighter could fly without tail fins, improving side-on radar stealth.",
+      "mots_cles": [
+        "history",
+        "Area 51",
+        "tailless aircraft",
+        "X-36",
+        "prototypes",
+        "tail fins",
+        "radar stealth",
+        "secret test programs"
+      ],
+      "texte": "It only gets more intimidating when you look at how it all started. The F-47 has a history that stretches back many years, hidden in the shadows of secret test programs. For a long time, observers reported strange, tailless shapes flying over Area 51. Those were the early prototypes of what would become the F-47. Its design traces back to the X-36, a test jet from the 1990s that proved a fighter could fly without traditional tail fins. Removing the fins made the aircraft much harder to detect from the side on radar - a principle the F-47 takes and amplifies into a lethal, fully operational weapon."
+    },
+    {
+      "id": 24,
+      "debut": 744.57,
+      "fin": 779.68,
+      "temps_estime": true,
+      "titre": "Hidden head start and strategic warning",
+      "resume": "Secret development gave the U.S. a technological lead before rivals knew such stealth and maneuverability was possible. The video calls this hidden history a warning: an enemy that cannot see the jet cannot stop it.",
+      "mots_cles": [
+        "secret development",
+        "technological lead",
+        "rival nations",
+        "stealth advantage",
+        "hidden history",
+        "warning"
+      ],
+      "texte": "The secret development of the F-47 gave the U.S. an untouchable head start. The military kept this program under wraps for years, building a significant technological lead before anyone else even knew such a jet was possible. By the time rival nations realized this kind of stealth and maneuverability was more than just a concept, the U.S was already flying, testing, and perfecting the systems that would define the F-47. This long, hidden history is more than a story - it’s a warning. If the enemy cannot see it coming, they can’t stop it. And the F-47 was designed from the very beginning to exploit that advantage."
+    },
+    {
+      "id": 25,
+      "debut": 779.68,
+      "fin": 799.04,
+      "temps_estime": false,
+      "titre": "90% classified and the leaked photo",
+      "resume": "About 90% of the F-47 program is still classified. The first public glimpse came from official statements and a leaked photograph later confirmed to be heavily edited, as the military wants the jet known to exist but guards how it works.",
+      "mots_cles": [
+        "90% classified",
+        "leaked photograph",
+        "edited photo",
+        "official statements",
+        "program secrecy",
+        "first public glimpse"
+      ],
+      "texte": "Even today, most of it remains a mystery. 90% of the F-47 program is still classified. The first public glimpse only happened because of a handful of official statements and a leaked photograph - later confirmed to be heavily edited. The military wants the world to know the jet exists, but they carefully guard how it actually works."
+    },
+    {
+      "id": 26,
+      "debut": 799.04,
+      "fin": 819.52,
+      "temps_estime": false,
+      "titre": "Estimated cost and statement of intent",
+      "resume": "Each F-47 is estimated to cost $300 to $400 million, which the military says is worth it. The video calls the jet a statement of intent about controlling the skies and hints at a future where pilots might not need to sit in the cockpit.",
+      "mots_cles": [
+        "unit cost",
+        "$300 to $400 million",
+        "statement of intent",
+        "uncrewed future",
+        "control the skies",
+        "technological marvel"
+      ],
+      "texte": "Each F-47 is estimated to cost between $300 to 400 million - and the military says it is worth every cent. The F-47 is not just a technological marvel. It is a statement of intent. It shows exactly how far the military will go to control the skies, and it hints at a future where pilots might not even need to sit in the cockpit at all."
+    },
+    {
+      "id": 27,
+      "debut": 819.52,
+      "fin": 836.36,
+      "temps_estime": true,
+      "titre": "Conclusion: the most advanced and mysterious fighter",
+      "resume": "The F-47 is described as the most advanced and mysterious machine built to fly, with only a handful of people knowing the full truth. It is called a silent predator ready to redefine air combat.",
+      "mots_cles": [
+        "conclusion",
+        "silent predator",
+        "mysterious aircraft",
+        "air combat future",
+        "guarded secrets",
+        "most advanced fighter"
+      ],
+      "texte": "For now, it is the most advanced and mysterious machine ever built to fly. Only a handful of people know the full truth about the jet - and they are keeping it tightly guarded. The F-47 has waited patiently for its moment, a silent predator, ready to dominate the skies and redefine what air combat can be."
+    },
+    {
+      "id": 28,
+      "debut": 836.36,
+      "fin": 842.0,
+      "temps_estime": true,
+      "titre": "Outro: related video promotion",
+      "resume": "The host promotes the video '50 Insane Fighter Jets Facts That Will Shock You!' and suggests clicking another video instead.",
+      "mots_cles": [
+        "outro",
+        "call to action",
+        "50 Insane Fighter Jets Facts",
+        "related video",
+        "Infographics Show"
+      ],
+      "texte": "Now go check out ‘50 Insane Fighter Jets Facts That Will Shock You!’ Or click on this video instead."
+    }
+  ]
+}
