@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "video_id": "RxD7iYQHdqo",
+  "titre_video": "Earth vs Mars - How Do They Compare - Space / Planet Comparison 🌎",
+  "duree_s": 333.0,
+  "avancement": {
+    "lignes_traitees": 86,
+    "fin_traitee_s": 333.0,
+    "nb_lignes_total": 86,
+    "complet": true
+  },
+  "nb_segments": 20,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.97,
+      "fin": 20.34,
+      "temps_estime": false,
+      "titre": "Fascination with Mars and video introduction",
+      "resume": "Mars has fascinated humans for as long as they have existed, with dreams about what lurks there and whether it can sustain life. This episode of The Infographics Show compares Earth with the Red Planet.",
+      "mots_cles": [
+        "Mars",
+        "Earth vs Mars",
+        "Red Planet",
+        "human fascination",
+        "life on Mars",
+        "The Infographics Show",
+        "planet comparison"
+      ],
+      "texte": "For as long as humans existed, the planet Mars has always been an object of fascination. Man has often dreamed about what could be lurking on Mars, or if it is even able to sustain life. We thought it would be fun to compare our own planet to the Red Planet in this episode of The Infographics Show, Earth vs Mars."
+    },
+    {
+      "id": 2,
+      "debut": 20.34,
+      "fin": 36.16,
+      "temps_estime": false,
+      "titre": "Why Mars is called Mars and the Red Planet",
+      "resume": "Mars is named after the Roman god of war, known in Greek as Ares. It is also called the Red Planet because of the brownish-red color of its surface, while Earth is mostly blue and green.",
+      "mots_cles": [
+        "Mars name",
+        "Roman god of war",
+        "Ares",
+        "Red Planet",
+        "surface color",
+        "blue and green Earth",
+        "mythology"
+      ],
+      "texte": "As is commonly known, Mars is named after a mythological figure - the Roman god of war, also known by his Greek name, Ares. In addition to its official name, Mars is sometimes called the Red Planet because of the brownish-red color of its surface, whereas Earth is mostly blue and green."
+    },
+    {
+      "id": 3,
+      "debut": 36.16,
+      "fin": 43.8,
+      "temps_estime": false,
+      "titre": "Distance of Earth and Mars from the Sun",
+      "resume": "Mars orbits farther from the Sun than Earth does. Earth is 93 million miles from the Sun, while Mars is 141 million miles away.",
+      "mots_cles": [
+        "distance from the Sun",
+        "93 million miles",
+        "141 million miles",
+        "Mars orbit",
+        "Earth orbit",
+        "solar system"
+      ],
+      "texte": "Mars is a little further away from the sun than Earth is, with Earth being 93 million miles away and Mars being 141 million miles away."
+    },
+    {
+      "id": 4,
+      "debut": 43.8,
+      "fin": 55.38,
+      "temps_estime": false,
+      "titre": "Size and land area of Mars versus Earth",
+      "resume": "Mars is about half the size of Earth, with a diameter of 4,220 miles compared with Earth's 7,926 miles. Its land area is nevertheless about the same, because oceans cover much of Earth.",
+      "mots_cles": [
+        "size of Mars",
+        "diameter",
+        "4,220 miles",
+        "7,926 miles",
+        "land mass",
+        "oceans",
+        "planet size comparison"
+      ],
+      "texte": "It is also half the size of earth, with a diameter of 4,220 miles compared to earth’s 7,926, though it does have the same amount of land mass, due to the earth’s oceans."
+    },
+    {
+      "id": 5,
+      "debut": 55.38,
+      "fin": 77.02,
+      "temps_estime": false,
+      "titre": "Orbital speeds illustrated with New York to Los Angeles",
+      "resume": "Earth orbits the Sun at 18.5 miles per second, a speed that would cover New York to Los Angeles in about 2 minutes and 12 seconds. Mars orbits at 14.5 miles per second, so the same trip would take a little over 3 minutes.",
+      "mots_cles": [
+        "orbital speed",
+        "18.5 miles per second",
+        "14.5 miles per second",
+        "New York to Los Angeles",
+        "orbit around the Sun",
+        "Earth speed",
+        "Mars speed"
+      ],
+      "texte": "The speed at which Earth orbits the sun is 18.5 miles per second. If one was travelling at that speed from New York to Los Angeles, it would take approximately 2 min and 12 seconds, barely enough time to stow your tables and turn off your electronic devices. Mars orbits the sun at the speed of 14.5 miles per second, so that same trip from NY to LA would take a little over 3 minutes."
+    },
+    {
+      "id": 6,
+      "debut": 77.02,
+      "fin": 87.73,
+      "temps_estime": false,
+      "titre": "Length of a year on Mars",
+      "resume": "Because Mars moves more slowly and is farther from the Sun, a Martian year lasts 687 Earth days. An Earth year lasts 365.25 days.",
+      "mots_cles": [
+        "Martian year",
+        "687 days",
+        "365.25 days",
+        "orbital period",
+        "year length",
+        "Mars orbit"
+      ],
+      "texte": "Because Mars moves slower than Earth and is further away from the sun, a year on Mars is 687 Earth days long compared to Earth’s 365.25 days."
+    },
+    {
+      "id": 7,
+      "debut": 87.73,
+      "fin": 95.65,
+      "temps_estime": false,
+      "titre": "Length of a day on Mars",
+      "resume": "Mars rotates more slowly than Earth, giving it a day of 24 hours and 37 minutes. The speech gives Earth's day as 23 hours and 56 minutes.",
+      "mots_cles": [
+        "Martian day",
+        "24 hours 37 minutes",
+        "23 hours 56 minutes",
+        "rotation",
+        "day length",
+        "planetary rotation"
+      ],
+      "texte": "Due to Mars’ slower rotation, however, a day is 24 hours and 37 minutes long, compared to Earth’s 23 hours and 56 minutes."
+    },
+    {
+      "id": 8,
+      "debut": 95.65,
+      "fin": 102.09,
+      "temps_estime": false,
+      "titre": "Similar axial tilt and four seasons",
+      "resume": "Mars and Earth have very similar axial tilts. As a result, both planets experience winter, spring, summer and fall.",
+      "mots_cles": [
+        "axial tilt",
+        "seasons on Mars",
+        "winter",
+        "spring",
+        "summer",
+        "fall",
+        "Earth and Mars similarity"
+      ],
+      "texte": "Mars and Earth have very similar tilts, which means that both Earth and Mars experience winter, spring, summer and fall."
+    },
+    {
+      "id": 9,
+      "debut": 102.09,
+      "fin": 116.14,
+      "temps_estime": false,
+      "titre": "How cold Mars is compared with Earth",
+      "resume": "Mars is much colder than Earth because it is farther from the Sun: the average temperature is -81 degrees F on Mars against 57 degrees F on Earth. On average, Mars is colder than Antarctica and drier than the Sahara.",
+      "mots_cles": [
+        "Mars temperature",
+        "average temperature",
+        "-81 degrees F",
+        "57 degrees F",
+        "Antarctic",
+        "Sahara",
+        "cold dry planet"
+      ],
+      "texte": "Because Mars is further from the sun, however, it is much colder than Earth. The average temperature on Earth is 57 degrees F, while Mars’ is -81 degrees F. On average, Mars is colder than the Antarctic and dryer than the Sahara."
+    },
+    {
+      "id": 10,
+      "debut": 116.14,
+      "fin": 136.57,
+      "temps_estime": false,
+      "titre": "Gravity, body weight and jump height on Mars",
+      "resume": "Mars has 63% less gravity than Earth, so a 120 lb woman would weigh 44.4 lbs there. The speech says a 2-foot jump on Earth would become a 3.4-foot jump on Mars.",
+      "mots_cles": [
+        "Mars gravity",
+        "weight on Mars",
+        "63% less gravity",
+        "jump height",
+        "44.4 lbs",
+        "low gravity"
+      ],
+      "texte": "As far as gravity is concerned, Mars has 63% less of it than Earth. This means that you will weigh 63% less on Mars; a 120 lbs woman on Earth would weigh 44.4 lbs on Mars. This also means that if you can jump 2 feet on Earth, you could jump 3.4 feet on Mars, assuming you aren't in heels."
+    },
+    {
+      "id": 11,
+      "debut": 136.57,
+      "fin": 155.41,
+      "temps_estime": false,
+      "titre": "Atmospheric composition of Earth and Mars",
+      "resume": "Humans could not survive breathing the atmosphere of Mars, which is 100 times thinner than Earth's. Earth's air is 77% nitrogen, 21% oxygen and 0.038% carbon dioxide, while Mars' atmosphere is 0.15% oxygen and 96% carbon dioxide.",
+      "mots_cles": [
+        "Mars atmosphere",
+        "Earth atmosphere",
+        "carbon dioxide",
+        "oxygen",
+        "nitrogen",
+        "thin atmosphere",
+        "breathing on Mars"
+      ],
+      "texte": "Humans could not survive breathing in Mars’ atmosphere, which is 100 times thinner than that of Earth. While Earth’s atmosphere is a whopping 77% nitrogen and 21% oxygen (with a measly .038% Carbon Dioxide), Mars’ atmosphere is only 0.15% Oxygen and 96% Carbon Dioxide."
+    },
+    {
+      "id": 12,
+      "debut": 155.41,
+      "fin": 167.32,
+      "temps_estime": false,
+      "titre": "Atmospheric pressure on Mars",
+      "resume": "The thin Martian atmosphere produces a pressure of only about 1% of Earth's sea-level pressure. This equals the pressure found 22 miles above Earth's surface.",
+      "mots_cles": [
+        "atmospheric pressure",
+        "Mars pressure",
+        "1 percent",
+        "sea level",
+        "22 miles altitude",
+        "thin atmosphere"
+      ],
+      "texte": "With such a thin atmosphere, the resulting atmospheric pressure on Mars is only about 1% of that found at sea level on Earth. This is the equivalent pressure found at 22 miles above the Earth’s surface."
+    },
+    {
+      "id": 13,
+      "debut": 167.32,
+      "fin": 188.89,
+      "temps_estime": false,
+      "titre": "Olympus Mons, a giant volcano on Mars",
+      "resume": "Olympus Mons is a shield volcano on Mars more than twice the height of Mount Everest, and recent lava evidence suggests it may still be active. It is described as the second highest mountain in the solar system, after the 14-mile Rheasilvia central peak on the asteroid Vesta.",
+      "mots_cles": [
+        "Olympus Mons",
+        "shield volcano",
+        "Mount Everest",
+        "tallest mountain on Mars",
+        "Rheasilvia",
+        "Vesta",
+        "volcanic lava",
+        "solar system"
+      ],
+      "texte": "The tallest mountain on Mars is a shield volcano called Olympus Mons, which is more than twice the height of Mount Everest. Scientists have found a lot of recent evidence of volcanic lava which suggests Olympus Mons may still be active. It is the second highest mountain in the entire solar system, topped only by the Rheasilvia central peak on the asteroid Vesta, which is 14 miles high."
+    },
+    {
+      "id": 14,
+      "debut": 188.89,
+      "fin": 217.94,
+      "temps_estime": false,
+      "titre": "Radiation exposure: Mars mission versus Earth",
+      "resume": "Earth's strong magnetic field protects it from most space radiation, while Mars has no such field. Data from the Curiosity rover put the dose over a 180-day journey at about 300 mSv, equal to 24 CAT scans, compared with 68 mSv for a person living next to the damaged Fukushima reactor.",
+      "mots_cles": [
+        "space radiation",
+        "magnetic field",
+        "Curiosity rover",
+        "300 mSv",
+        "CAT scans",
+        "Fukushima",
+        "radiation dose",
+        "Mars journey"
+      ],
+      "texte": "The radiation level of Earth is drastically different from that of Mars. While Earth is protected from most radiation from space because of its strong magnetic field, Mars has no such field. The Mars rover Curiosity has enabled us to calculate an average dose of radiation over its 180-day journey: it is approximately 300 mSv, the equivalent of 24 CAT scans. By contrast, a person living next to Fukushima’s damaged nuclear reactor received a radiation dose of 68 mSv."
+    },
+    {
+      "id": 15,
+      "debut": 217.94,
+      "fin": 240.28,
+      "temps_estime": false,
+      "titre": "Moons of Earth and Mars: Luna, Phobos and Deimos",
+      "resume": "Earth has one moon, named Luna by the Romans, while Mars has two, Phobos and Deimos, both discovered in 1877. Their names mean fear and dread, after the figures who accompany Ares into battle in Greek mythology.",
+      "mots_cles": [
+        "moons of Mars",
+        "Phobos",
+        "Deimos",
+        "Luna",
+        "1877 discovery",
+        "Greek mythology",
+        "Ares"
+      ],
+      "texte": "In terms of moons, Earth only has one, named Luna by the Romans, whereas Mars has two, named Phobos and Deimos. Both moons were discovered in 1877 and are named after the mythological figures of Phobos (or fear) and Deimos (or dread). In Greek mythology, Phobos and Deimos often accompany their father Ares, the god of war, into battle."
+    },
+    {
+      "id": 16,
+      "debut": 240.28,
+      "fin": 253.51,
+      "temps_estime": false,
+      "titre": "Phobos, a doomed moon spiraling toward Mars",
+      "resume": "Phobos is spiraling inward toward Mars at 1.8 centimeters per year. Within 50 million years it will either collide with the planet or be torn into rubble that forms a ring.",
+      "mots_cles": [
+        "Phobos",
+        "doomed moon",
+        "orbital decay",
+        "collision with Mars",
+        "ring around Mars",
+        "50 million years"
+      ],
+      "texte": "Phobos is a doomed moon because it is spiraling inward at a rate of 1.8 centimeters per year, and within 50 million years, it will either collide with its parent planet or be torn into rubble and scattered as a ring around Mars."
+    },
+    {
+      "id": 17,
+      "debut": 253.51,
+      "fin": 274.31,
+      "temps_estime": false,
+      "titre": "The Martian canals illusion",
+      "resume": "For much of the 19th century, life was believed to exist on Mars, and a false observation of straight lines led some scientists to see irrigation canals built by intelligent beings. More powerful telescopes in the early twentieth century showed the lines were an optical illusion.",
+      "mots_cles": [
+        "Martian canals",
+        "optical illusion",
+        "intelligent life",
+        "telescopes",
+        "19th century",
+        "irrigation",
+        "Mars observation history"
+      ],
+      "texte": "For much of the 19th century, it was believed life existed on Mars. After a false observation of straight lines that appeared to be canals constructed for irrigation purposes, some scientists concluded that they could only be the work of intelligent life. The development of more powerful telescopes in the early Twentieth century determined that these straight lines were merely an optical illusion."
+    },
+    {
+      "id": 18,
+      "debut": 274.31,
+      "fin": 284.07,
+      "temps_estime": false,
+      "titre": "Search for Martian life and age of life on Earth",
+      "resume": "No definitive evidence of biosignatures or organics of Martian origin has been identified so far. Life on Earth, by contrast, is believed to be about 4 billion years old.",
+      "mots_cles": [
+        "biosignatures",
+        "organic molecules",
+        "life on Mars",
+        "life on Earth",
+        "4 billion years",
+        "astrobiology"
+      ],
+      "texte": "As of now, no definitive evidence for biosignatures or organics of Martian origin has been identified. Life on Earth, on the other hand, is believed to be about 4 billion years old."
+    },
+    {
+      "id": 19,
+      "debut": 284.07,
+      "fin": 312.88,
+      "temps_estime": false,
+      "titre": "What would happen to a human on Mars",
+      "resume": "With only 0.6% of Earth's atmospheric pressure, Mars is practically a vacuum for humans: after about 15 seconds a person would lose consciousness, and moisture in the lungs and mouth would boil. Living there would require dramatic terraforming.",
+      "mots_cles": [
+        "human survival on Mars",
+        "vacuum exposure",
+        "loss of consciousness",
+        "boiling saliva",
+        "lungs",
+        "terraforming",
+        "colonizing Mars"
+      ],
+      "texte": "At this point, some of you might be wondering how humans would fare on Mars. Because Mars has only 0.6% of Earth's atmospheric pressure, as far as humans are concerned, the planet might as well be a vacuum. After around 15 seconds on Mars, the human body would use up all of its oxygen and it would lose consciousness. The moisture lining in the lungs, as well as the saliva in the mouth, would boil, in effect rupturing the lungs. Any chance of humans living on Mars would obviously require a dramatic terra-formation of the planet."
+    },
+    {
+      "id": 20,
+      "debut": 312.88,
+      "fin": 333.0,
+      "temps_estime": false,
+      "titre": "Closing question and call to subscribe",
+      "resume": "The closing asks whether humans will ever live on Mars and whether viewers would go. It invites comments, support on Patreon, likes, subscriptions and shares, followed by a subtitle credit to the Amara.org community.",
+      "mots_cles": [
+        "living on Mars",
+        "viewer question",
+        "comments",
+        "Patreon",
+        "subscribe",
+        "outro",
+        "Amara.org"
+      ],
+      "texte": "We hope you enjoyed this brief comparison of Earth and Mars. Do you think that humans will ever be able to live on Mars, and if so would you go? Let us know in the comments! Also, if you like our videos and want to help us make more of them, please head on over to Patreon and show your support. Finally, as always, don’t forget to like, subscribe, and share! Subtitles by the Amara.org community"
+    }
+  ]
+}
