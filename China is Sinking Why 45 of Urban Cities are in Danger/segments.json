@@ -1,0 +1,725 @@
+{
+ "version": 1,
+ "video_id": "UmBn9wmu1vk",
+ "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+ "duree_s": 1611.0,
+ "avancement": {
+  "lignes_traitees": 315,
+  "fin_traitee_s": 1611.0,
+  "nb_lignes_total": 315,
+  "complet": true
+ },
+ "nb_segments": 40,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.24,
+   "fin": 31.72,
+   "temps_estime": false,
+   "titre": "Teaser: urban China is sinking",
+   "resume": "Nearly half of urban China, an area larger than Texas, is sinking, threatening megacities and possibly turning millions into climate refugees. The video sets out to examine why 45% of China's urban landscape is subsiding and whether it can be fixed.",
+   "mots_cles": [
+    "China sinking",
+    "urban China",
+    "45%",
+    "land subsidence",
+    "megacities",
+    "climate refugees",
+    "housing costs"
+   ],
+   "texte": "We all know the struggle of rising rents, but what if the ground itself is jacking up your housing costs? In China, a mind-blowing phenomenon is unfolding: nearly half of urban China, an area larger than Texas, is sinking! That's right, megacities and bustling metropolises are slowly disappearing beneath people's feet. Will millions be forced to become climate refugees in their own country? Or will China find what’s causing this land grab and find a solution? Let's look at what’s causing 45% of China's urban landscape to sink."
+  },
+  {
+   "id": 2,
+   "debut": 31.72,
+   "fin": 92.72,
+   "temps_estime": false,
+   "titre": "Science study of 82 Chinese cities",
+   "resume": "A study published on April 18th in Science, led by Zurui Ao of South China Normal University, used satellite data on 82 major cities from 2015 to 2022. It found 45% sinking faster than 3 mm per year and 16% faster than 10 mm, affecting about 270 million people, including northern and western cities.",
+   "mots_cles": [
+    "Science journal",
+    "Zurui Ao",
+    "satellite measurements",
+    "82 cities",
+    "subsidence rate",
+    "South China Normal University",
+    "270 million people"
+   ],
+   "texte": "With its massive population of 1.4 billion people, China is facing a surprising and pretty concerning problem: the ground under many of its cities is sinking. Recently the buzz about China's major cities sinking has exploded on Chinese social media also recently, thanks to a paper published on April 18th in the scientific journal Science. The paper \"A National Scale Assessment of Land Subsidence in China's Major Cities,\" was put together by a research team led by Zurui Ao, an associate researcher at South China Normal University. Using satellite technology, they measured how the land surface changed in elevation across 82 major cities from 2015 to 2022. The findings are pretty striking, with the study showing that 45% of these cities are sinking faster than 3 millimeters per year, and 16% are going down at a rate faster than 10 millimeters per year, affecting about 270 million people. What’s surprising is that this isn’t just an issue for the eastern coastal cities; it’s also happening in some northern, western, and southwestern cities."
+  },
+  {
+   "id": 3,
+   "debut": 92.72,
+   "fin": 163.28,
+   "temps_estime": false,
+   "titre": "Coastal flooding forecast for 2120",
+   "resume": "By 2120, subsidence combined with sea level rise could leave about 26% of China's coastal land below sea level, affecting around 11% of the coastal population. With over 900 million urban residents, even limited sinking creates major urban problems.",
+   "mots_cles": [
+    "2120 projection",
+    "sea level rise",
+    "coastal land",
+    "below sea level",
+    "climate change",
+    "coastal population",
+    "urban risk"
+   ],
+   "texte": "The paper also makes a worrying prediction. By the year 2120, because of both land subsidence and rising sea levels, around 26% of China’s coastal lands could end up below sea level, impacting about 11% of the coastal population. Zurui Ao pointed out that even though only a small portion of China’s land is sinking, it still poses a big problem. With China’s urban population being over 900 million, even a little bit of sinking land can create major issues for urban life. This research is a wake-up call, showing that the sinking land is a serious threat. The combination of subsiding cities and rising seas means that millions of people might have to deal with the consequences much sooner than anyone expected. Now, think about this happening over a century. If this keeps up, a quarter of China's coastal land could end below sea level. What makes this even scarier is that the sea levels are rising, too, thanks to climate change. So, you've got land sinking on one hand and water levels rising on the other—a double whammy. This isn’t some far-off sci-fi scenario. It’s happening right now, and it’s affecting millions of people in China’s biggest cities. The combination of sinking land and rising seas is a real and present danger, and it’s something that’s starting to demand serious attention."
+  },
+  {
+   "id": 4,
+   "debut": 163.28,
+   "fin": 202.8,
+   "temps_estime": true,
+   "titre": "Suspected causes and economic cost",
+   "resume": "The research paper did not pinpoint causes but hinted at groundwater extraction, heavy buildings, urban development, geology and bedrock depth. Subsidence is said to cost China over 7.5 billion yuan, about 1 billion dollars, every year.",
+   "mots_cles": [
+    "causes of subsidence",
+    "groundwater extraction",
+    "building weight",
+    "bedrock depth",
+    "geology",
+    "7.5 billion yuan",
+    "economic cost"
+   ],
+   "texte": "But one question still remains: why it is happening? Is it just climate change, some geographical factors, or other factors we may not even consider? Although the research paper didn’t pinpoint the exact reasons, it hinted that groundwater extraction, heavy buildings, and urban development are likely to blame. Natural factors like the geological environment and bedrock depth also play a part. Interestingly, the paper didn’t explore the issue of excessive groundwater extraction, which seems to be a big factor. It’s not just an urban problem either, the sinking land costs China over 7.5 billion yuan, which is about $1 billion every year! But it's unclear what that includes."
+  },
+  {
+   "id": 5,
+   "debut": 202.8,
+   "fin": 243.76,
+   "temps_estime": true,
+   "titre": "Experts: subsidence is a national problem",
+   "resume": "Geological engineer Henry Lee explains that subsidence appears locally as slow sinking or sudden collapses caused by voids in compacted ground. Robert Nicholls of the Tyndall Centre calls it a national problem in China that mirrors issues worldwide.",
+   "mots_cles": [
+    "Robert Nicholls",
+    "Henry Lee",
+    "Tyndall Centre",
+    "ground collapse",
+    "voids",
+    "national problem",
+    "University of East Anglia"
+   ],
+   "texte": "A senior geological engineer, Henry Lee, explained that widespread subsidence in urban areas is a big-picture issue. Locally, it might show up as slow sinking or sudden ground collapses, which can cause significant damage. These collapses happen because when the ground compacts, it can create voids that lose water or sediment, making the ground less stable and prone to collapse. This isn’t just a local issue affecting some parts of China, as Robert Nicholls from the Tyndall Centre for Climate Change Research at the University of East Anglia put it: \"It really brings home that this is for China a national problem and not a problem in just one or two places.\" He also pointed out that what’s happening in China is a snapshot of similar issues happening worldwide."
+  },
+  {
+   "id": 6,
+   "debut": 243.76,
+   "fin": 268.56,
+   "temps_estime": true,
+   "titre": "Tianjin's sudden geological disaster",
+   "resume": "In Tianjin, a northern city of over 15 million people, 3,000 residents were evacuated after a sudden geological disaster. Investigators blamed water depletion and the construction of geothermal wells.",
+   "mots_cles": [
+    "Tianjin",
+    "evacuation",
+    "geothermal wells",
+    "water depletion",
+    "geological disaster",
+    "resource extraction"
+   ],
+   "texte": "Take Tianjin, for example. This northern city, with a population of over 15 million people, has been hit hard. Just last year, 3,000 residents had to be evacuated due to a \"sudden geological disaster.\" Investigators found that this disaster was caused by water depletion and the construction of geothermal wells. It’s a reminder of how urban development and resource extraction can lead to serious, unexpected problems."
+  },
+  {
+   "id": 7,
+   "debut": 268.56,
+   "fin": 296.9,
+   "temps_estime": true,
+   "titre": "Warning signs and structural damage",
+   "resume": "2014 research noted that ground collapses are usually preceded by subsidence and underground cracks, offering early warning. Sinking damages foundations, houses, pipelines and well casings, and worsens flooding and storm surges.",
+   "mots_cles": [
+    "warning signs",
+    "underground cracks",
+    "foundation damage",
+    "pipelines",
+    "well casings",
+    "flooding",
+    "storm surge"
+   ],
+   "texte": "But that’s not all. Back in 2014, research pointed out that before the ground collapses, you usually get some warning signs like subsidence and underground cracks. These signs can help give an early heads-up about potential collapses. When the ground sinks, it can lead to problems: building foundations can settle unevenly, houses can crack, underground pipelines can get damaged, and even well casings can shift. Plus, it worsens flooding and storm surges, which is a huge headache for any city."
+  },
+  {
+   "id": 8,
+   "debut": 296.9,
+   "fin": 341.44,
+   "temps_estime": true,
+   "titre": "Lanzhou road and building collapses",
+   "resume": "On April 18th in Lanzhou, Gansu Province, the ground collapsed over a metre deep along about 500 metres, hitting storefronts. Since 2019 the neighbourhood has seen repeated collapses that swallowed cars and damaged buildings, forcing residents to leave.",
+   "mots_cles": [
+    "Lanzhou",
+    "Gansu",
+    "road collapse",
+    "sinkhole",
+    "swallowed cars",
+    "residents leaving",
+    "building collapse"
+   ],
+   "texte": "Take what happened on April 18th in Lanzhou City, Gansu Province. There was a serious road collapse and cracking in the area. Mr. Li, a local resident, said the ground collapsed more than a meter deep over an area around 500 meters long, affecting all the storefronts along that street. Since 2019, the neighborhood and nearby roads have been dealing with continuous collapses, even swallowing cars whole in some instances. And it’s not just the roads. Buildings have been hit, too. In this neighborhood's first phase of development, buildings have also collapsed. One of those buildings has had it particularly bad. Since the beginning of the year, the building and the area outside the main gate have been surrounded by ground collapses. The situation hasn’t gotten any better since, forcing many residents to pack up and leave."
+  },
+  {
+   "id": 9,
+   "debut": 341.44,
+   "fin": 385.3,
+   "temps_estime": true,
+   "titre": "Cracked homes in Lanzhou's Qilihe District",
+   "resume": "In the Dona neighbourhood of Qilihe District, Lanzhou, foundation subsidence has cracked and deformed building walls. Residents describe their fear, widening cracks and unit doors that no longer open.",
+   "mots_cles": [
+    "Qilihe District",
+    "Lanzhou",
+    "cracked walls",
+    "foundation subsidence",
+    "residents' fear",
+    "jammed doors",
+    "December 2022"
+   ],
+   "texte": "Lanzhou has had a series of these subsidence accidents. For instance, in December 2022, similar issues were reported. The Dona neighborhood in Qilihe District, Lanzhou City, has also been dealing with some major stress lately. Foundation subsidence has led to cracks and deformations forming in building walls, making life pretty nerve-wracking for residents. People there are genuinely concerned, with one resident saying: \"It's affecting our lives. I'm so scared. People are really afraid. I’m really scared, too, living up here. You see how the bottom of our building has cracked like this. It's really frightening. Even the walls at home have started to crack.\" Another added, \"The cracks in our building are getting bigger and bigger. The unit doors won't even open, and people can't get out. We're really worried about the situation we're living in.\""
+  },
+  {
+   "id": 10,
+   "debut": 385.3,
+   "fin": 426.68,
+   "temps_estime": true,
+   "titre": "Hohhot road collapse and earlier cave-ins",
+   "resume": "Multiple road collapses in one day in 2016 sent cars into pits and injured pedestrians. On April 15th a road in Hohhot, Inner Mongolia, collapsed into a pit about 10 metres wide and 4 metres deep, narrowly missing a parked bus.",
+   "mots_cles": [
+    "Hohhot",
+    "Inner Mongolia",
+    "road collapse",
+    "pit",
+    "bus near miss",
+    "flowing water",
+    "witnesses"
+   ],
+   "texte": "Back in 2016, multiple road collapses occurred in just one day, with cars falling into pits and pedestrians getting injured. Just recently, on April 15th, a road collapsed in Hohhot, Inner Mongolia, creating a pit about 10 meters wide and 4 meters deep. Witnesses described hearing the sound of flowing water as the ground gave way. One person described a close call, saying, \"That bus was parked by the roadside the whole time. Just as it started moving, the ground where it had been parked suddenly collapsed. I was only 20 meters away from the bus, so I hit the brakes.\" The issues don’t stop at just the ground sinking; it's about feeling like your world is falling apart. It's hard to feel safe when your home is cracking, and you can't even open your door."
+  },
+  {
+   "id": 11,
+   "debut": 426.68,
+   "fin": 442.49,
+   "temps_estime": true,
+   "titre": "Old coal mining districts",
+   "resume": "Subsidence in China is also tied to old coal mining districts left vulnerable by overmining. Authorities often inject concrete into crumbling mine shafts to stop further sinking.",
+   "mots_cles": [
+    "coal mining",
+    "overmining",
+    "mine shafts",
+    "concrete injection",
+    "mining subsidence",
+    "old mining districts"
+   ],
+   "texte": "China's land subsidence issue isn't just about rapidly expanding cities; it's also heavily tied to the country's old coal mining districts. Overmining has left these areas vulnerable, often forcing authorities to inject concrete into the crumbling mine shafts to keep the land from sinking further."
+  },
+  {
+   "id": 12,
+   "debut": 442.49,
+   "fin": 485.44,
+   "temps_estime": true,
+   "titre": "Global subsidence: Jakarta and Tokyo",
+   "resume": "About 6.3 million square kilometres worldwide is at risk of subsidence, and parts of Jakarta are now below sea level. Tokyo sank about 5 metres until banning groundwater extraction in the 1970s; Robert Nicholls also recommends adaptation such as dykes.",
+   "mots_cles": [
+    "global subsidence",
+    "Jakarta",
+    "Indonesia",
+    "Tokyo",
+    "groundwater ban",
+    "dykes",
+    "adaptation"
+   ],
+   "texte": "However, this problem isn't limited to China. A study published in February revealed that about 6.3 million square kilometers, which is 2.4 million square miles of land worldwide, is at risk of subsidence. Indonesia is among the hardest hit, with significant parts of its capital, Jakarta, now sitting below sea level. Robert Nicholls once again highlighted that vulnerable cities could take a page from Tokyo’s playbook. Tokyo sank by about 5 meters (16 feet) until the 1970s when it banned groundwater extraction, a move that has since stabilized the city. Nicholls emphasized the importance of serious subsidence mitigation, but he noted that complete prevention isn’t feasible. This means cities also need to focus on adaptation measures, like building dykes."
+  },
+  {
+   "id": 13,
+   "debut": 485.44,
+   "fin": 508.36,
+   "temps_estime": true,
+   "titre": "Coastal subsidence, Asia and urbanization",
+   "resume": "A 2022 Singapore study found that 30 of 44 major coastal cities suffering subsidence are in Asia. Geophysicist Matt Wei of the University of Rhode Island links it to urbanization, since denser populations extract more water.",
+   "mots_cles": [
+    "Asia",
+    "coastal cities",
+    "Singapore study",
+    "Matt Wei",
+    "urbanization",
+    "population growth",
+    "water extraction"
+   ],
+   "texte": "A 2022 study from Singapore found that of the 44 major coastal cities suffering from subsidence, 30 are in Asia. This ties the issue closely to urbanization and population growth. As Matt Wei, a geophysics expert at the University of Rhode Island, explained, “It is a problem of urbanization and population growth—larger population density means more water is extracted, leading to more subsidence.”"
+  },
+  {
+   "id": 14,
+   "debut": 508.36,
+   "fin": 536.24,
+   "temps_estime": true,
+   "titre": "Hohhot subsidence centres and Tongling sinkhole",
+   "resume": "A 2023 paper identified five major subsidence centres in urban Hohhot, sinking 3.65 mm per year on average. On January 20th a parking lot collapsed in Tongling, Anhui Province, swallowing cars.",
+   "mots_cles": [
+    "Hohhot",
+    "subsidence centres",
+    "Tongling",
+    "Anhui",
+    "parking lot collapse",
+    "sinkhole",
+    "cumulative subsidence"
+   ],
+   "texte": "In a paper published in 2023, they pinpointed five major subsiding centers in the urban area of Hohhot. These centers sank at an average annual rate of 3.65 millimeters, with a total cumulative subsidence of 15.5 millimeters. The effects of this subsidence are getting worse and worse, as seen on January 20th of this year in Tongling, Anhui Province, where a parking lot collapsed, swallowing cars into a sinkhole and causing some sheds to collapse."
+  },
+  {
+   "id": 15,
+   "debut": 536.24,
+   "fin": 575.24,
+   "temps_estime": false,
+   "titre": "Government data on nationwide subsidence",
+   "resume": "Chinese government data released in 2019 showed that by 2015 over 50 cities in 21 provinces had subsidence, double the 2010 figure. More than 12,400 square kilometres sank over 50 mm a year, and about 92,000 had cumulative subsidence above 200 mm.",
+   "mots_cles": [
+    "official data",
+    "2019 report",
+    "21 provinces",
+    "prefecture-level cities",
+    "affected area",
+    "cumulative subsidence",
+    "China statistics"
+   ],
+   "texte": "Official data released by the Chinese government in 2019 revealed some alarming trends. By the end of 2015, over 50 cities at the prefecture level or above in 21 provinces had experienced ground subsidence. That’s double the number compared to the end of 2010. The affected area was massive, with over 12,400 square kilometers experiencing a ground subsidence rate exceeding 50 millimeters yearly. And the problem wasn’t just widespread—it was severe. Around 92,000 square kilometers, an area around the size of Portugal, had cumulative ground subsidence exceeding 200 millimeters, with Tangshan's largest cumulative subsidence point"
+  },
+  {
+   "id": 16,
+   "debut": 575.24,
+   "fin": 608.35,
+   "temps_estime": true,
+   "titre": "Tangshan, the fastest sinking city",
+   "resume": "Tangshan is described as China's fastest sinking city, at over 52 mm per year. Combined with sea level rise of 4.62 mm per year reported by the World Meteorological Organization, large coastal areas only one to three metres high could be underwater in 50 years.",
+   "mots_cles": [
+    "Tangshan",
+    "fastest sinking city",
+    "52 mm per year",
+    "World Meteorological Organization",
+    "sea level rise",
+    "coastal flooding",
+    "low elevation"
+   ],
+   "texte": "Speaking of Tangshan, it's in a tough spot. Among all the sinking cities in China, Tangshan is sinking the fastest, with an average annual sinking rate exceeding 52 millimeters. The World Meteorological Organization chimed in with a report in 2023, noting that the average annual sea level rise from 2013 to 2022 was 4.62 millimeters. If the sinking rate in Tangshan and the sea level rise rate remain unchanged, huge swaths of land along its coast could be underwater in just 50 years. Many areas there have an elevation of only one to three meters."
+  },
+  {
+   "id": 17,
+   "debut": 608.35,
+   "fin": 654.64,
+   "temps_estime": true,
+   "titre": "Country Garden buildings tilt in Tangshan",
+   "resume": "On May 31st, 2023, high-rise buildings in a Country Garden neighbourhood in Tangshan sank, tilted and cracked, forcing over 3,800 residents to move. Subsidence exceeded 2 metres, blamed on long-term groundwater overuse and a 60 square kilometre depression funnel.",
+   "mots_cles": [
+    "Country Garden",
+    "Tangshan",
+    "tilting high-rises",
+    "relocation",
+    "groundwater depression funnel",
+    "Jing'an District",
+    "foundation cracks"
+   ],
+   "texte": "Fast forward to May 31st, 2023, and more trouble hit Tangshan. Several high-rise apartment buildings in the Country Garden neighborhood precinct suddenly started sinking, tilting, and experiencing foundation cracking. The situation was so dire that over 3,800 residents had to relocate urgently. The collapse and deformation of the ground in the community and its surroundings resulted in a maximum subsidence of over 2 meters. This was, once again, all due to long-term excessive groundwater extraction. This wasn’t unprecedented either, in Jing’an District, right where the Country Garden neighborhood sits, a huge groundwater depression funnel was discovered. It’s no small thing either—it formed around 2000, and by 2017, it covered 60 square kilometers. That’s a lot of damage"
+  },
+  {
+   "id": 18,
+   "debut": 654.64,
+   "fin": 698.82,
+   "temps_estime": true,
+   "titre": "Hot water extraction and karst collapse",
+   "resume": "A well near the Country Garden site showed the water level falling from 92 to 145 metres between 2006 and 2017. Henry Lee attributes this to pumping underground hot water from limestone, which weakened karst caves until rock layers collapsed under building weight.",
+   "mots_cles": [
+    "groundwater level",
+    "hot water extraction",
+    "limestone",
+    "karst caves",
+    "Henry Lee",
+    "monitoring well",
+    "rock collapse"
+   ],
+   "texte": "Now, let's dive into the numbers a bit. Monitoring data from a well near the Country Garden neighborhood showed that the water level dropped from 92 meters in 2006 to 145 meters in 2017. That’s a significant drop, averaging about 4.8 meters every year. So, what’s causing this? Henry Lee, a forensic scientist, took a look and figured out the problem. Predictably, he says it’s all about the excessive extraction of underground hot water from the limestone formations in the area, that has led to a decrease in the regional water level. Now, the limestone formation has cast caves that have weakened because of the drop in groundwater pressure. With all the weight from buildings and other infrastructure on the surface, the underground rock layers started collapsing and sinking."
+  },
+  {
+   "id": 19,
+   "debut": 698.82,
+   "fin": 733.64,
+   "temps_estime": true,
+   "titre": "Xiong'an flooding and the Jizhong Depression",
+   "resume": "Videos showed an office building in the Xiong'an area submerged, which some experts link to subsidence. The area sits beside Baiyangdian, the lowest point of the North China Plain, in the faulted Jizhong Depression filled with loose river sediments.",
+   "mots_cles": [
+    "Xiong'an",
+    "Baiyangdian",
+    "North China Plain",
+    "Jizhong Depression",
+    "fault zones",
+    "river sediments",
+    "submerged building"
+   ],
+   "texte": "And if that wasn’t enough, people recently posted videos showing an office building in the Xiang'an area totally submerged in water. Some experts think it’s related to ground subsidence. This is made much worse due to the fact that the Xiang'an area is right next to Baiyangdian, which happens to be the lowest point in the North China Plain. It’s geologically known as the Jizhong Depression—a rift valley-type basin with many tectonic movements and complex fault zones. The upper layer of this depression comprises river sediments, which are pretty loose and prone to subsidence when there’s no groundwater to hold them up."
+  },
+  {
+   "id": 20,
+   "debut": 733.64,
+   "fin": 793.0,
+   "temps_estime": false,
+   "titre": "Beijing and its subway are sinking",
+   "resume": "A study in the Journal of Remote Sensing found large groundwater depression funnels in Beijing, especially affecting Chaoyang and Tongzhou. Six of 15 subway lines deform over 5 mm per year, and the Beijing Plain averaged 8.73 mm of subsidence by 2021.",
+   "mots_cles": [
+    "Beijing",
+    "subway deformation",
+    "Line 1",
+    "Chaoyang",
+    "Tongzhou",
+    "Beijing Plain",
+    "groundwater funnel"
+   ],
+   "texte": "China’s capital isn’t safe either, as pointed out in a May 2022 study published in the Journal of Remote Sensing revealed a stunning fact: Beijing also has these massive groundwater depression funnels, and the whole city is sinking! From April 2010 to December 2019, the subsidence rate in Beijing skyrocketed. We’re talking anywhere from -7.4 to +5.1 millimeters per year. The main trouble spots are in Chaoyang District and Tongzhou District. Even the Beijing Subway system is feeling the effects. Six of the 15 subway lines have an average deformation rate of over 5 millimeters per year. Line 1’s Eastern section takes the cake, with an average deformation rate of 22.5 millimeters per year and a max rate of 96.1 millimeters per year! That’s some serious shifting going on underground. According to the 14th 5-year plan for geological disaster prevention and control in Beijing, by the end of 2021, subsidence in the Beijing Plain area had spread into two major regions: North and South. The average annual subsidence rate is a hefty 8.73 millimeters."
+  },
+  {
+   "id": 21,
+   "debut": 793.0,
+   "fin": 826.64,
+   "temps_estime": false,
+   "titre": "Shanghai's century of sinking",
+   "resume": "Shanghai has been sinking since 1921 and has dropped by more than 2 metres. Rising seas, possibly 5 to 7 cm higher by 2050, worsen the risk for a city averaging only 4 metres in elevation.",
+   "mots_cles": [
+    "Shanghai",
+    "since 1921",
+    "sea level rise",
+    "global warming",
+    "elevation",
+    "2050",
+    "coastal risk"
+   ],
+   "texte": "And now comes the most shocking part. Shanghai—the ground there has been sinking like a rock since 1921! Experts say it’s dropped by more than 2 meters since, and guess what’s making it worse? Yes, good old global warming. As the sea level along the Shanghai coast keeps rising, thanks to global warming, it’s only making the subsidence problem worse. They’re saying it could rise by another 5 to 7 centimeters by 2050. That might not sound like much, but when you’re already sitting at an average ground elevation of only 4 meters, like in Shanghai, every little bit counts."
+  },
+  {
+   "id": 22,
+   "debut": 826.64,
+   "fin": 888.68,
+   "temps_estime": false,
+   "titre": "Xi'an's sinking monuments",
+   "resume": "In Xi'an the Bell Tower has sunk 395 mm and the 1,300-year-old Big Wild Goose Pagoda has tilted 1,198 mm. The subsidence zone has grown to 158 square kilometres since 1959, with 48 exceeding 500 mm.",
+   "mots_cles": [
+    "Xi'an",
+    "Bell Tower",
+    "Big Wild Goose Pagoda",
+    "tilting monuments",
+    "subsidence funnels",
+    "heritage",
+    "since 1959"
+   ],
+   "texte": "Now, let’s talk about Xi’an, a city out in China’s central west. It’s not immune to the sinking blues, either. There’s been some serious subsidence happening there too. You won’t believe it, but even their ancient structures feel the squeeze. The symbolic bell tower has sunk by 395 millimeters! And the Big Wild Goose Pagoda, with over 1,300 years of history, has tilted over by 1,198 millimeters! It’s almost like a real-life version of the Leaning Tower of Pisa! Most of Xi’an’s sinking is happening in urban and suburban areas. Since they started to keep track in 1959, the subsidence zone has grown to a massive 158 square kilometers. And 48 square kilometers of that is experiencing subsidence of over 500 millimeters. That’s no small sinkhole! Large-scale leveling measurements have shown seven big subsidence funnels in the urban planning area. It’s like the ground’s just giving way beneath our feet. With cities sinking and ancient monuments tilting, it’s clear China needs to take serious steps to deal with this sinking situation before it’s too late."
+  },
+  {
+   "id": 23,
+   "debut": 888.68,
+   "fin": 947.45,
+   "temps_estime": true,
+   "titre": "Human demand for groundwater",
+   "resume": "Human activity is the main cause of subsidence, through heavy groundwater pumping. Irrigation, construction work and household use, including rural drinking water, deplete underground reserves.",
+   "mots_cles": [
+    "human causes",
+    "irrigation",
+    "farming",
+    "construction boom",
+    "drinking water",
+    "groundwater depletion",
+    "household use"
+   ],
+   "texte": "But before that, we must know what’s causing all this chaos underground. Well, it turns out, it’s mostly human activities. Yes, the biggest finger gets pointed at our thirst for groundwater. We're talking massive quantities pumped out for everything from watering crops to building skyscrapers. Farming is a thirsty business. Crops need a steady water supply to grow, and groundwater is the primary source in many regions. Large-scale irrigation systems can suck up enormous amounts of water, depleting the underground reserves at an alarming rate. The construction boom in China, particularly in coastal regions, is another major consumer of groundwater. Water is needed for everything from mixing concrete to keeping dust down at construction sites. When multiplied across countless projects, these small demands translate into significant groundwater depletion. Even in our daily lives, we rely on groundwater. In some areas, it's the primary source of drinking water, especially for rural communities. Additionally, household activities like laundry and gardening contribute to the overall demand."
+  },
+  {
+   "id": 24,
+   "debut": 947.45,
+   "fin": 990.85,
+   "temps_estime": true,
+   "titre": "How pumping water compacts the ground",
+   "resume": "Groundwater acts as a support for the soil, so removing it leaves empty spaces and soil particles pack together. The compaction, compared to squeezing a sponge or deflating a beach ball, makes the surface sink.",
+   "mots_cles": [
+    "compaction",
+    "aquifer",
+    "soil support",
+    "sponge analogy",
+    "beach ball",
+    "subsidence mechanism",
+    "pore space"
+   ],
+   "texte": "All that water acts like a natural underground support system for the soil above. When we take it out, the soil gets compacted, like a deflated beach ball, and the ground starts to sink. Let’s simplify it a bit more. Do you know about that giant sponge analogy? When we extract large amounts of groundwater, it's like squeezing the water out of that sponge. The spaces the water once occupied becomes empty, causing the ground above to lose its support structure. This is similar to what happens to a beach ball when you let the air out – it shrinks and collapses. In the case of the Earth's crust, the empty spaces in the ground cause the soil particles to pack together more tightly, leading to compaction. This compaction, in turn, results in subsidence, which is the fancy term for the ground sinking!"
+  },
+  {
+   "id": 25,
+   "debut": 990.85,
+   "fin": 1010.62,
+   "temps_estime": true,
+   "titre": "Consequences including saltwater intrusion",
+   "resume": "Subsidence destabilises buildings, cracks foundations and damages pipelines and sewage systems. In coastal areas it lets seawater seep inland and contaminate freshwater supplies.",
+   "mots_cles": [
+    "consequences",
+    "saltwater intrusion",
+    "sewage systems",
+    "infrastructure damage",
+    "freshwater contamination",
+    "foundations"
+   ],
+   "texte": "As we discussed earlier, the consequences of subsidence can be quite serious. As the ground level drops, buildings can become unstable, foundations can crack, and critical infrastructure like pipelines and sewage systems can be damaged. Furthermore, saltwater intrusion can become a problem in coastal areas as sinking land allows seawater to seep inland, contaminating freshwater supplies."
+  },
+  {
+   "id": 26,
+   "debut": 1010.62,
+   "fin": 1028.56,
+   "temps_estime": true,
+   "titre": "Natural causes: faults and rift basins",
+   "resume": "Nature also contributes to subsidence in China. Xi'an and Tianjin sit on fault zones, basins and rift systems that make the ground prone to sinking.",
+   "mots_cles": [
+    "natural causes",
+    "fault zones",
+    "rift system",
+    "basins",
+    "Xi'an",
+    "Tianjin",
+    "geology"
+   ],
+   "texte": "But it’s not just human activity causing the ground to sink. Mother Nature’s got her hand in the mix, too. Take Xi’an and Tianjin, for example. They’ve got these fault zones and basins that are just asking for trouble. The Rift system in Xi’an and Tianjin? Yeah, that’s a recipe for some serious land subsidence."
+  },
+  {
+   "id": 27,
+   "debut": 1028.56,
+   "fin": 1072.24,
+   "temps_estime": false,
+   "titre": "Urbanization and land revenue",
+   "resume": "Excessive pumping is blamed on accelerated urbanization and real estate construction. Land and tax make up about 70% of housing prices, and land transfers provide over 40% of local governments' long-term fiscal revenue.",
+   "mots_cles": [
+    "urbanization",
+    "real estate",
+    "land transfer revenue",
+    "local governments",
+    "housing prices",
+    "Chinese Academy of Social Sciences",
+    "Ren Ping"
+   ],
+   "texte": "Now, why did all this excessive groundwater extraction happen in the first place? Well, blame it on the accelerated urbanization process. When there’s not enough water to go around, the government starts sucking it out of the ground like there’s no tomorrow. And why’s that? Because they’re all about promoting urbanization, and what better way to do it than by building more and more real estate? According to some data from the Blue Book of Real Estate released by the Chinese Academy of Social Sciences, land and tax account for 70% of the total housing price! As Ren Ping, a well-known economist, put it, it’s like the government’s scraping off 60 to 80% of the cheese from housing prices. And if that’s not enough, the income from land transfers makes up more than 40% of the long-term fiscal revenue of local governments in China."
+  },
+  {
+   "id": 28,
+   "debut": 1072.24,
+   "fin": 1095.2,
+   "temps_estime": false,
+   "titre": "Weight of 600 million buildings",
+   "resume": "China's push for urbanization has produced over 600 million buildings whose weight presses on the ground. Combined with hollowing underground, this causes land to give way.",
+   "mots_cles": [
+    "600 million buildings",
+    "building weight",
+    "load",
+    "urbanization",
+    "ground collapse",
+    "hollow ground"
+   ],
+   "texte": "This breakneck push for urbanization has resulted in China playing host to over 600 million buildings—yeah, 600 million! And you can bet your bottom dollar that all that weight is putting some serious pressure on the ground. So, you’ve got these massive buildings weighing down on the ground, and at the same time, you’ve got the ground hollowing out beneath your feet. It’s no wonder parts of the land just give way and collapse altogether."
+  },
+  {
+   "id": 29,
+   "debut": 1095.2,
+   "fin": 1144.1,
+   "temps_estime": true,
+   "titre": "Explosive urban population growth",
+   "resume": "The speech cites population rising from 172.5 million in 1978 to 1.43 billion in 2024 and urbanization from 17.9% to 65.2%. Beijing's suburban built-up area grew from 491 to 1,469 square kilometres between 2000 and 2020, and its population from 13.8 to 21.9 million.",
+   "mots_cles": [
+    "population growth",
+    "urbanization rate",
+    "Beijing expansion",
+    "built-up area",
+    "1978",
+    "2024",
+    "demographics"
+   ],
+   "texte": "This has all been fueled by the country’s ever growing urban population, skyrocketing from 172.5 million in 1978 to 1.43 billion by 2024—a stunning increase of 1.2 billion people! The urbanization rate has shot up, too, from a humble 17.9% in 1978 to 65.2% in 2024, climbing over 47 percentage points in just over 40 years. Beijing’s growth is a prime example of this urban explosion. Between 2000 and 2020, the built-up area of Beijing's urban suburbs ballooned from 491 square kilometers to 1,469 square kilometers. And the population soared from 13.8 million to 21.9 million. That’s a whole lot of people crammed into one city!"
+  },
+  {
+   "id": 30,
+   "debut": 1144.1,
+   "fin": 1184.28,
+   "temps_estime": true,
+   "titre": "Beijing's severe water stress",
+   "resume": "Beijing has only about 100.9 cubic metres of water per person, far below the 500 alert line for extreme water stress, and draws more than half its water from the ground. Paving stops rain from recharging aquifers.",
+   "mots_cles": [
+    "water scarcity",
+    "Beijing",
+    "water stress",
+    "per capita water",
+    "groundwater reliance",
+    "paving",
+    "aquifer recharge"
+   ],
+   "texte": "But despite all this growth, Beijing’s water resources are in hot water. With an average annual resident population of 21.9 million, each person has access to a mere 100.9 cubic meters of water, way below the internationally recognized extremely water-stressed alert line of 500 cubic meters. And guess what? Beijing’s been guzzling groundwater like it’s going out of style. More than half of its water comes from groundwater resources. But as the urban area keeps expanding, more and more ground gets paved over, making it tough for rainwater to seep in and replenish those groundwater supplies. It’s like trying to fill up a leaky bucket—no matter how much water you pour in, it just keeps draining out!"
+  },
+  {
+   "id": 31,
+   "debut": 1184.28,
+   "fin": 1256.24,
+   "temps_estime": true,
+   "titre": "Riverfront property and the Zhengzhou flood",
+   "resume": "Local officials push high-value river and lake view developments; a hydrologist said altering the Jalur River channel reduced its flood capacity before the July 20th, 2021 Zhengzhou flood. Officials reported 14 deaths on subway Line 5, and the fast floodwater did not recharge groundwater.",
+   "mots_cles": [
+    "Zhengzhou flood",
+    "July 2021",
+    "riverfront real estate",
+    "river channel",
+    "subway Line 5",
+    "hydrologist",
+    "local government"
+   ],
+   "texte": "This is made so much worse by local governors jacking up the land prices by pushing for high-value river-view and lake-view properties. It's like a real estate frenzy out there, with developers scrambling to cash in on those scenic waterfront spots. But at what cost? With groundwater levels plummeting and urban areas expanding faster than ever, it's a recipe for disaster. We saw just that on July 20th, 2021, when a catastrophic flood hit Zhengzhou, and renowned hydrologist had some pretty damning insights about it. He pointed fingers at the local government, accusing them of prioritizing long, picturesque riverfront properties over public safety. They messed with the Jalur River Channel, altering its width and making it yo-yo between wide and narrow. This messed with the river’s flow, choking its capacity to handle floodwaters. As a result, the river couldn’t cope when the flood hit, spilling over its banks and swamping the city. The consequences were dire. Line five of the subway got hit hard, with official figures reporting 14 deaths and five injuries. But the public isn’t buying it, suspecting the authorities of sugarcoating the truth. And those floodwaters didn’t even help replenish the groundwater. They rushed by too fast to seep into the ground, leaving the city high and dry."
+  },
+  {
+   "id": 32,
+   "debut": 1256.24,
+   "fin": 1290.44,
+   "temps_estime": true,
+   "titre": "Dams and reservoirs disrupt groundwater",
+   "resume": "China's dam, reservoir and hydropower building spree disrupts the balance between rivers and groundwater. Keeping reservoirs full leaves no room for rainwater to replenish underground supplies.",
+   "mots_cles": [
+    "dams",
+    "reservoirs",
+    "hydropower",
+    "river management",
+    "groundwater recharge",
+    "water balance"
+   ],
+   "texte": "But that’s not all. China’s river management has been a general hot mess for years. The government’s been on a dam-building spree, throwing up hydroelectric power stations, reservoirs, and dams like there’s no tomorrow. But all these structures mess with the delicate balance between rivers and groundwater. By disrupting the natural flow of water, they’ve thrown the whole system out of whack. To make matters worse, the Chinese government loves to keep those reservoirs brimming with water. Sure, it’s great for hydroelectric power, but it’s terrible news for groundwater. With the reservoirs constantly topped up, there’s no room for rainwater to trickle down and replenish the groundwater."
+  },
+  {
+   "id": 33,
+   "debut": 1290.44,
+   "fin": 1325.3,
+   "temps_estime": true,
+   "titre": "The drying of the Yongding River",
+   "resume": "The Yongding River carried about 2 billion cubic metres a year in the 1950s but only 300 million by the 1980s. Over 100 reservoirs increased evaporation and diverted irrigation water, leaving downstream areas parched.",
+   "mots_cles": [
+    "Yongding River",
+    "reservoirs",
+    "river flow decline",
+    "evaporation",
+    "irrigation",
+    "downstream drought"
+   ],
+   "texte": "In the 1950s, when the Communist Party was finding its feet in China, the Yongding River was gushing with about 2 billion cubic meters of water every year. But fast forward to the 1980s, and that flow had faded to just 300 million cubic meters—a staggering drop of 1.7 billion cubic meters! What happened? Over 100 reservoirs popped up along the Yongding River, turning it into a sprawling lake. Sounds idyllic, right? Wrong. The increased surface area meant more water evaporated into thin air. And to add insult to injury, each reservoir was siphoning off water for irrigation, leaving the downstream areas parched."
+  },
+  {
+   "id": 34,
+   "debut": 1325.3,
+   "fin": 1395.36,
+   "temps_estime": true,
+   "titre": "Water and soil pollution",
+   "resume": "Polluted rivers push regions toward groundwater, which is also contaminated; Ma Jun of the Institute of Public and Environmental Affairs describes nationwide water pollution. Weak laws, small fines, GDP-focused officials and air pollutants aggravate the crisis.",
+   "mots_cles": [
+    "water pollution",
+    "Ma Jun",
+    "environmental laws",
+    "fines",
+    "polluting industry",
+    "groundwater contamination",
+    "smog"
+   ],
+   "texte": "But that’s not the end of the waterworks. Surface water pollution has thrown another wrench into the works. With rivers turning into toxic streams, many regions are pinning their hopes on groundwater. Unfortunately, that’s not in great shape either. Ma Jun, the big cheese at The Institute of Public and Environmental Affairs, has some sobering news: water pollution is a nationwide party, thanks to shady characters in the polluting industry. And when water sources get contaminated, the treatment process just churns out more nasties, creating a vicious cycle. It’s not just the polluters who are to blame—the government’s got some explaining to do, too. With lax environmental laws and paltry fines for violations, many companies see pollution as just another cost of doing business. And with local officials more interested in GDP growth than clean air and water, the problem just keeps spiraling. But let’s not forget about the air. China’s battle with smog and dust storms is legendary, and it’s not just the atmosphere suffering. Pollutants are seeping into the ground, contaminating both surface and groundwater. So, when you peel back the layers, it’s clear: over-extraction of groundwater, unchecked urban expansion, and rampant pollution are all fueling the subsidence crisis."
+  },
+  {
+   "id": 35,
+   "debut": 1395.36,
+   "fin": 1433.54,
+   "temps_estime": true,
+   "titre": "Regulating groundwater extraction",
+   "resume": "Subsidence cannot be fully stopped but can be slowed or reversed in places through strict groundwater rules. Proposed measures include monitoring pumping, usage quotas, permits and penalties.",
+   "mots_cles": [
+    "solutions",
+    "groundwater regulation",
+    "quotas",
+    "permits",
+    "penalties",
+    "aquifers",
+    "sustainable water use"
+   ],
+   "texte": "So, can we stop China from sinking? Well, not exactly, but we can slow down and reverse subsidence in some areas. Let’s discuss some possible strategies. First of all, implementing strict regulations on groundwater extraction is crucial to limit the amount of water being pumped out of the ground. By enforcing clear guidelines and penalties for excessive extraction, authorities can ensure that water resources are used sustainably. This includes monitoring extraction rates, setting quotas for water usage, and requiring permits for groundwater pumping. By controlling the amount of water withdrawn from aquifers, people can help prevent further depletion and mitigate the risk of land subsidence."
+  },
+  {
+   "id": 36,
+   "debut": 1433.54,
+   "fin": 1464.7,
+   "temps_estime": true,
+   "titre": "Desalination and water recycling",
+   "resume": "China could reduce reliance on groundwater by investing in desalination and wastewater recycling. These diversify water supply and help prevent subsidence caused by over-extraction.",
+   "mots_cles": [
+    "desalination",
+    "water recycling",
+    "wastewater",
+    "alternative water sources",
+    "investment",
+    "freshwater"
+   ],
+   "texte": "To depend less on groundwater, China must invest money into other ways of procuring water like desalination and water recovery. These technologies offer long-term ways to meet water needs without using up underground supplies. Desalination takes the salt out of ocean water to make fresh water, and water recycling cleans up wastewater so that it can be used again in different ways. They can protect against land subsidence caused by over-extraction and ease the stress on groundwater supplies by using various water sources and investing in these technologies."
+  },
+  {
+   "id": 37,
+   "debut": 1464.7,
+   "fin": 1499.84,
+   "temps_estime": true,
+   "titre": "Cracking down on illegal practices",
+   "resume": "Unregulated waste disposal and unauthorised construction contaminate groundwater and destabilise land. Stronger enforcement, penalties, monitoring and surveillance are proposed to deter them.",
+   "mots_cles": [
+    "enforcement",
+    "illegal dumping",
+    "unauthorised construction",
+    "environmental regulations",
+    "surveillance",
+    "penalties"
+   ],
+   "texte": "Cracking illegal pollution and construction practices is vital to addressing the root causes of land subsidence. Illegal activities such as unregulated waste disposal and unauthorized construction can contaminate groundwater and destabilize the ground. By enforcing environmental regulations and imposing strict penalties for violations, authorities can deter such practices and protect water quality and land integrity. Additionally, increasing monitoring and surveillance efforts can help identify and address illegal activities more effectively, preventing further environmental damage and mitigating land subsidence."
+  },
+  {
+   "id": 38,
+   "debut": 1499.84,
+   "fin": 1536.0,
+   "temps_estime": true,
+   "titre": "Responsible urban planning",
+   "resume": "Sustainable building practices, land use regulation, soil protection and green infrastructure can limit subsidence. Developers, planners and communities should be involved in planning.",
+   "mots_cles": [
+    "urban planning",
+    "smart growth",
+    "green infrastructure",
+    "land use",
+    "stakeholders",
+    "sustainable building"
+   ],
+   "texte": "Encouraging responsible urban planning is also a key to minimizing the impact of construction on the ground and reducing the risk of land subsidence. This includes adopting sustainable building practices, implementing land use regulations, and incorporating measures to mitigate soil erosion and groundwater depletion. By prioritizing smart growth and green infrastructure initiatives, cities can promote more resilient development patterns that preserve natural resources and protect against subsidence. Engaging stakeholders, including developers, planners, and communities, in the planning process can ensure that urbanization is carried out responsibly and sustainably."
+  },
+  {
+   "id": 39,
+   "debut": 1536.0,
+   "fin": 1569.36,
+   "temps_estime": true,
+   "titre": "Monitoring and early warning systems",
+   "resume": "Satellite imagery, GPS monitoring and ground sensors can detect subsidence risk areas and feed early warning systems. Regular data collection lets authorities evaluate and adjust their interventions.",
+   "mots_cles": [
+    "monitoring",
+    "early warning",
+    "satellite images",
+    "GPS",
+    "ground sensors",
+    "detection",
+    "data collection"
+   ],
+   "texte": "The only way to detect ground subsidence and act quickly to stop it is to improve monitoring and early warning systems. To detect potential regions of subsidence, authorities can use cutting-edge technology like satellite images, GPS monitoring, and ground sensors to be alerted to possible hazards through early warning systems, enabling proactive measures to limit the repercussions of subsidence. It’s essential to gather data and monitor conditions regularly to evaluate the efficacy of interventions and make necessary adjustments to tactics in response to changing subsidence risks."
+  },
+  {
+   "id": 40,
+   "debut": 1569.36,
+   "fin": 1611.0,
+   "temps_estime": false,
+   "titre": "International cooperation",
+   "resume": "Sharing expertise, best practices, technology and funding with governments, organisations and researchers could help tackle groundwater depletion and subsidence. The speaker considers such collaboration unlikely given China's history.",
+   "mots_cles": [
+    "international cooperation",
+    "technology transfer",
+    "funding",
+    "best practices",
+    "research partnerships",
+    "water management"
+   ],
+   "texte": "Although a lot less likely given China’s history, collaborating with international partners would also be beneficial for sharing knowledge and resources to address land subsidence on a global scale. By exchanging best practices, lessons learned, and scientific expertise, countries can benefit from collective efforts to tackle common groundwater depletion and subsidence challenges. International cooperation can facilitate technology transfer, capacity building, and funding opportunities for implementing sustainable water management strategies. Through partnerships with organizations, governments, and research institutions worldwide, the world can leverage collective expertise and resources to develop innovative solutions and address the root causes of land subsidence."
+  }
+ ]
+}
