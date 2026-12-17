@@ -4,12 +4,12 @@
  "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
  "duree_s": 3293.3,
  "avancement": {
-  "lignes_traitees": 1770,
-  "fin_traitee_s": 1826.99,
+  "lignes_traitees": 3211,
+  "fin_traitee_s": 3293.3,
   "nb_lignes_total": 3211,
-  "complet": false
+  "complet": true
  },
- "nb_segments": 42,
+ "nb_segments": 77,
  "segments": [
   {
    "id": 1,
@@ -744,6 +744,603 @@
     "nuclear accident"
    ],
    "texte": "In sixth place is Seafield, located on the west coast of England. It was at Siffield that the plutonium- 239 needed for the UK's first nuclear bomb was produced at the facility in the early 1950s . In 1957, the worst nuclear accident in British history occurred at this plant. The wind-driven fire burned for three days, emitting radioactive gases. It has been linked to 240 cases of cancer. The plant dumps about 8 million liters of contaminated waste into the sea every day, making the Irish Sea the most radioactive sea in the world. And here is one of the largest reserves of unprocessed waste, including 140 tons of civilian plutonium, the largest stockpile in the world, enough to make hundreds of nuclear weapons. Number five is"
+  },
+  {
+   "id": 43,
+   "debut": 1826.99,
+   "fin": 1856.02,
+   "temps_estime": true,
+   "titre": "No. 5: Siberian nuclear weapons complex",
+   "resume": "A Siberian chemical facility holds thousands of liters of liquid and 125,000 tons of solid nuclear waste in uncovered pools. The Guardian reported in 2000 that Russian and American monitors found alarming river contamination near the secret weapons complex.",
+   "mots_cles": [
+    "Siberia",
+    "Russia",
+    "nuclear waste pools",
+    "river contamination",
+    "Guardian",
+    "secret weapons complex"
+   ],
+   "texte": "another facility in Russia. This time it's Siberia, where a chemical facility is filled with nuclear waste. Thousands of liters of liquid waste and 125,000 tons of solid waste lie in uncovered pools. In 2000, the Guardian reported that a joint team of Russian and American radiation monitors had assessed the condition of rivers near a top-secret Russian nuclear weapons complex in Siberia and concluded that contamination had reached alarming levels, the worst ever monitored, and was beyond rational control."
+  },
+  {
+   "id": 44,
+   "debut": 1856.02,
+   "fin": 1887.2,
+   "temps_estime": true,
+   "titre": "No. 4: Mailuu-Suu, Kyrgyzstan",
+   "resume": "From 1946 to 1968 a mining and chemical combine processed over 10,000 tons of uranium ore for the Soviet weapons program. A 2006 Blacksmith Institute report ranked the area among the 10 most polluted places, with 36 waste dumps.",
+   "mots_cles": [
+    "Mailuu-Suu",
+    "Kyrgyzstan",
+    "uranium mining",
+    "Blacksmith Institute",
+    "waste dumps",
+    "USSR"
+   ],
+   "texte": "In fourth place is Milusu, Kyrgyzstan. From 1946 to 1968, the Western Mining and Chemical Combine at Moscow University produced and processed over 10,000 tons of uranium ore, mainly to supply effervescent materials for the USSR's nuclear weapons program. By 2006, it was considered one of the 10 most polluted places on Earth, as mentioned in a Blacksmith Institute report that year. Today, there are 36 waste dumps scattered throughout the territory, storing just under 2 million cubic meters of unprotected radioactive mining waste."
+  },
+  {
+   "id": 45,
+   "debut": 1887.2,
+   "fin": 1915.39,
+   "temps_estime": true,
+   "titre": "No. 3: The Polygon, Kazakhstan",
+   "resume": "The Polygon was the main Soviet nuclear test site during the Cold War, with the world's largest concentration of nuclear explosions. About 700,000 people live in the area, and over 200,000 are estimated to have radiation-related health problems.",
+   "mots_cles": [
+    "Polygon",
+    "Semipalatinsk",
+    "Kazakhstan",
+    "Soviet nuclear tests",
+    "cover-up",
+    "health effects"
+   ],
+   "texte": "In third place is the Polygon in Kazakhstan. This location was the main site for nuclear weapons testing by the Soviet Union during the Cold War and holds the record for the largest concentration of nuclear explosions in the world. The area is home to an alarming number of people— 700,000. And while the effects of radiation were covered up by the Soviet Union until the facility was closed in 1991 , scientists now estimate that more than 200,000 people have health problems caused by radiation."
+  },
+  {
+   "id": 46,
+   "debut": 1915.39,
+   "fin": 1946.09,
+   "temps_estime": true,
+   "titre": "No. 2: Chernobyl",
+   "resume": "The 1986 Chernobyl accident, caused by a flawed reactor design, released 100 times more radiation than the Hiroshima and Nagasaki bombs. It exposed over 6 million people, with death estimates from 4,000 to 93,000.",
+   "mots_cles": [
+    "Chernobyl",
+    "1986",
+    "flawed reactor design",
+    "radiation release",
+    "death toll",
+    "most radioactive places"
+   ],
+   "texte": "In second place is one of the worst and most famous nuclear accidents in the world— Chernobyl. The 1986 Chernobyl nuclear power plant accident was the result of a flawed reactor design . The accident resulted in the release of 100 times more radiation than the bombs dropped on Nagasaki and Hiroshima. It exposed more than 6 million people to radiation, and estimates of the number of deaths that would ultimately occur as a result of the Chernobyl accident range from 4,000 to 93,000. Even today, the word “Chernobyl” conjures up horrific images of human suffering."
+  },
+  {
+   "id": 47,
+   "debut": 1946.09,
+   "fin": 1991.03,
+   "temps_estime": true,
+   "titre": "No. 1: Fukushima",
+   "resume": "In March 2011 an earthquake and tsunami flooded the Fukushima plant, causing meltdown accidents, hydrogen explosions and contaminated water releases. It was the second disaster rated level seven on the International Nuclear Event Scale.",
+   "mots_cles": [
+    "Fukushima",
+    "Japan",
+    "2011",
+    "tsunami",
+    "hydrogen explosion",
+    "contaminated water",
+    "INES level 7"
+   ],
+   "texte": "And finally, in first place is Fukushima, Japan. It is fresh in our memory that in March 2011, a powerful 6.9 magnitude earthquake triggered a tsunami along the east coast of Japan. A tsunami wave flooded the Fukushima nuclear power plant , causing three nuclear accidents, hydrogen-air explosions, and the release of radioactive materials. This led to uncontrolled fires, releases of radioactive steam, and hundreds of thousands of liters of contaminated water. The aftermath of the Fukushima earthquake in Japan is considered the world's longest-lasting nuclear disaster. The Fukushima disaster was the most significant nuclear incident since the Chernobyl disaster and the second disaster to be assigned a level seven event classification on the International Nuclear Event Scale."
+  },
+  {
+   "id": 48,
+   "debut": 1991.03,
+   "fin": 2038.94,
+   "temps_estime": true,
+   "titre": "2017 scuffle over the nuclear football in China",
+   "resume": "On November 8, 2017, a Chinese guard blocked President Trump's military aide carrying the nuclear football at the Great Hall of the People. Chief of Staff John Kelly pushed past, and a Secret Service agent subdued the guard.",
+   "mots_cles": [
+    "nuclear football",
+    "Trump",
+    "China",
+    "John Kelly",
+    "Secret Service",
+    "Great Hall of the People",
+    "altercation"
+   ],
+   "texte": "On November 8, 2017, U.S. Secret Service agents and their Chinese counterparts were involved in a brief altercation over an American nuclear football. While entering China's Great Hall of the People, a Chinese agent blocked President Trump's aide, who was supposed to be carrying a soccer ball , but Chief of Staff and retired U.S. Marine General John Kelly announced, \"We're moving in,\" and walked past the Chinese guards . The guard grabbed Kelly, who quickly pushed the guard away . And immediately, a US Secret Service agent attacked the Chinese guard and subdued him. Although the fight ended instantly, it highlighted the importance of that little black briefcase that must always accompany the president wherever he goes. But what 's inside this top- secret briefcase? Welcome to another infographic episode. Today we ask, what is a nuclear soccer ball? The head of"
+  },
+  {
+   "id": 49,
+   "debut": 2038.94,
+   "fin": 2099.49,
+   "temps_estime": true,
+   "titre": "Why the football must stay near the president",
+   "resume": "China's security chief apologized, not having realized the football must always be within reach of the US president. Separating them in a potential adversary country could prevent a timely response to a preemptive first strike.",
+   "mots_cles": [
+    "nuclear football",
+    "president",
+    "first strike",
+    "Secret Service protocol",
+    "China",
+    "response time"
+   ],
+   "texte": "China's security service apologized for the misunderstanding, as the guards apparently did not realize that assistance with a nuclear soccer ball should always be within easy reach of the US president. While some may believe that the American response was over the top, it only takes a moment to look at it from the intelligence community's perspective to understand why they felt the need to respond immediately and with overwhelming force . The President of the United States has just been removed from a nuclear football while in a foreign country, and a country that is a potential nuclear adversary. If something were to happen to the US president while he was away from the soccer ball, and China launched a preemptive first strike on the US, America would not have the opportunity to respond in time with its own weapons. For some, this is a far-fetched scenario, but U.S. Secret Service agents must constantly consider the most extreme possibilities as potential realities every day. Because this is the only way to prevent a potential and unexpected disaster. Thus, standard operating procedure is that a nuclear soccer ball is never taken out of the immediate physical proximity of the President of the United States."
+  },
+  {
+   "id": 50,
+   "debut": 2099.49,
+   "fin": 2128.59,
+   "temps_estime": true,
+   "titre": "The President's Emergency Bag",
+   "resume": "The nuclear football, officially the President's Emergency Bag, is an aluminum briefcase covered in black leather, believed to be bulletproof. It weighs about 20 kg and carries satellite communications to the Joint Chiefs of Staff.",
+   "mots_cles": [
+    "President's Emergency Bag",
+    "briefcase",
+    "satellite communications",
+    "Joint Chiefs",
+    "20 kg",
+    "command and control"
+   ],
+   "texte": "So what exactly does a nuclear soccer ball do and what's inside it? This nuclear command and control tool is officially known as the President's Emergency Bag and is an aluminum briefcase covered in black leather. Details are difficult to establish, given the extreme secrecy of the device , but it is widely believed to be bulletproof and resistant to explosive damage. It weighs approximately 20 kg and is equipped with powerful satellite communications equipment to ensure constant communication between the president and the Joint Chiefs of Staff."
+  },
+  {
+   "id": 51,
+   "debut": 2128.59,
+   "fin": 2186.08,
+   "temps_estime": true,
+   "titre": "First-strike logic and Kennedy's questions",
+   "resume": "Growing US and Soviet arsenals made a first strike attractive, so the president needed to order an immediate counterattack. After the 1962 missile crisis, Kennedy asked how whoever received his orders would verify them, leading to the modern football.",
+   "mots_cles": [
+    "first strike",
+    "counterattack",
+    "ICBM",
+    "Kennedy",
+    "Cuban Missile Crisis",
+    "order verification",
+    "Cold War"
+   ],
+   "texte": "As nuclear arsenals grew in the Soviet Union and the United States, it became clear that the country that launched first would have an immediate and possibly winning advantage in war. Such a first strike might even render the defending country unable to launch its own nuclear counterattack, making the option of a nuclear first strike extremely attractive to the aggressor. With intercontinental ballistic missiles traveling at thousands of miles per hour, it has become vital that the President of the United States be able to order an immediate nuclear counterattack in the event of a sudden war. However, after the 1962 Caribbean Missile Crisis, President John F. Kennedy asked his staff several questions, doubting the effectiveness of the current nuclear command system. However, his most pressing question was: \"How will the person who received my instructions verify them?\" This one issue led to a complete rethinking of how a US president was supposed to order a nuclear attack or retaliation, and exposed a significant flaw in the system designed to allow the president to do so while outside the White House. Thus was born the modern version of the nuclear ball."
+  },
+  {
+   "id": 52,
+   "debut": 2186.08,
+   "fin": 2266.24,
+   "temps_estime": true,
+   "titre": "What's inside the nuclear football",
+   "resume": "The football holds communications gear, a Black Book of retaliation options from limited to full-scale strikes, a list of secure presidential sites, emergency alert procedures and an authentication code card. An EMP strike option is rumored.",
+   "mots_cles": [
+    "Black Book",
+    "retaliation options",
+    "secure locations",
+    "emergency alert system",
+    "authentication card",
+    "EMP"
+   ],
+   "texte": "The mobile device, the nuclear ball, contains satellite communications equipment that allows the president to stay in touch with the Joint Chiefs of Staff, no matter where in the world he is. It also contains four separate points. The Black Book, as it is called, contains all the retaliation options available to the president. This could include a full-scale nuclear response against one or all of America's enemies, or a limited response that could be as little as a single strike by a cruise missile with a low- yield warhead. Rumor has it that the attack plans also include the option of launching a harmless nuclear strike high above the country in the atmosphere, creating an electromagnetic pulse that destroys much of the country's electrical infrastructure. If you're a fan of conspiracy theories, it could also include a plan to nuke the reptilian aliens hiding on the dark side of the moon. The second book contains a list of secret presidential nuclear storage sites, or places where the president could be taken in the event of a major nuclear emergency. These are usually protected locations deep underground that can withstand direct nuclear strikes. A Manila folder with eight or ten pages containing a description of the procedures for initiating and using the emergency alert system for both early warning and post-strike communication with the country. Finally, a 3x5 inch card with authentication codes printed on it. These codes assure the Joint Chiefs of Staff that the person ordering the nuclear strike is indeed the President of the United States."
+  },
+  {
+   "id": 53,
+   "debut": 2266.24,
+   "fin": 2287.11,
+   "temps_estime": true,
+   "titre": "Reagan and the lost nuclear codes",
+   "resume": "Some presidents, such as Reagan, carried the code card in their pocket. After the assassination attempt on him, his clothes were cut off and the codes were thrown out, later being found in his shoe.",
+   "mots_cles": [
+    "Ronald Reagan",
+    "assassination attempt",
+    "nuclear codes",
+    "authentication card",
+    "shoe"
+   ],
+   "texte": "And while they usually remain inside the soccer ball, some US presidents, such as President Reagan, actually preferred to physically carry their cards in their pocket during the assassination attempt on Reagan, when he was rushed to the hospital. Not only was he physically separated from the soccer ball, but because his clothes were cut during the surgery, the nuclear codes were accidentally thrown out by medical personnel and later found stuck in his shoe."
+  },
+  {
+   "id": 54,
+   "debut": 2287.11,
+   "fin": 2324.05,
+   "temps_estime": true,
+   "titre": "Who can order a strike and the advisory call",
+   "resume": "Only the sitting US president can authorize a nuclear attack, with succession passing to the vice president and down the chain. The president holds a conference call with advisors that may last only 30 seconds if enemy launches are detected.",
+   "mots_cles": [
+    "launch authority",
+    "president",
+    "succession",
+    "conference call",
+    "advisors",
+    "nuclear strike process"
+   ],
+   "texte": "But how does a soccer ball actually work? And what process would a president have to go through to launch or respond to a nuclear strike? First, only the sitting president of the United States has the authority to launch any form of nuclear attack, whether in retaliation or as an escalation in the midst of a full-scale war. If the president is incapacitated or killed, that responsibility falls to the vice president, and so on down the established chain of command. Second, the president joins a conference call with his top civilian and military advisors, who all recommend a further course of action. If enemy launches are detected, this call may last only 30 seconds."
+  },
+  {
+   "id": 55,
+   "debut": 2324.05,
+   "fin": 2358.9,
+   "temps_estime": true,
+   "titre": "Milstar and TACAMO communications",
+   "resume": "Orders travel over the jam-proof Milstar satellite network. After a nuclear attack, the TACAMO fleet of airborne communications aircraft can keep the US linked with its forces.",
+   "mots_cles": [
+    "Milstar",
+    "satellites",
+    "TACAMO",
+    "airborne communications",
+    "jam-proof",
+    "military command"
+   ],
+   "texte": "Communications between the president, his advisers, and senior military leaders are transmitted via the US Milstar satellite network, a jam-proof constellation of satellites that maintains communications between US forces around the world. As a backup option or after a nuclear attack, US military forces can still use the Takamo airborne communications system to maintain communications. Essentially, it's a fleet of aircraft equipped with communications equipment that is also extremely resistant to interference. The Takamo communication system was designed to maintain communication between a country devastated by nuclear war and its military forces around the world."
+  },
+  {
+   "id": 56,
+   "debut": 2358.9,
+   "fin": 2394.58,
+   "temps_estime": true,
+   "titre": "Authenticating and transmitting the launch order",
+   "resume": "A Pentagon war room officer issues a challenge code and the president answers from his card, known as the 'cookie'. The roughly 150-character order with the launch plan and unlock codes is broadcast to all nuclear forces.",
+   "mots_cles": [
+    "authentication",
+    "cookie",
+    "challenge code",
+    "Pentagon war room",
+    "emergency action message",
+    "launch codes"
+   ],
+   "texte": "Once the president has determined the attack plan, a senior officer in the Pentagon's war room must authenticate the president's identity by issuing a call code using the military alphabet, such as Charlie November. The president then refers to his card with authentication codes, known as a cookie, and reads out the appropriate response. The emergency order is broadcast to all U.S. nuclear standby forces via multiple communications networks to ensure receipt. The order is typically about 150 characters, or the length of a Twitter message, and contains a specific launch execution plan and authentication codes needed to unlock the rockets before launch."
+  },
+  {
+   "id": 57,
+   "debut": 2394.58,
+   "fin": 2428.22,
+   "temps_estime": true,
+   "titre": "Crews verify codes in silos and submarines",
+   "resume": "Crews in silos, depots and submarines open safes with sealed authentication codes prepared by the NSA and compare them to the order; any mismatch stops the launch. On submarines, officers authenticate and missiles are ready in about 15 minutes.",
+   "mots_cles": [
+    "sealed authenticator system",
+    "NSA",
+    "submarine launch",
+    "code comparison",
+    "missile crews"
+   ],
+   "texte": "Within seconds, crews around the world, based in missile silos, on duty depots, and in submarines deep underwater, open locked safes containing sealed authentication systems, or SAS codes, prepared by the National Security Agency . They compare their SAS codes with those contained in the launch order to verify its authenticity. Any disagreements will result in no or no nuclear weapons being launched . During launch from a submarine, the captain, chief officer, and two other senior officers authenticate the order . After about 15 minutes, the rockets are ready for launch."
+  },
+  {
+   "id": 58,
+   "debut": 2428.22,
+   "fin": 2472.45,
+   "temps_estime": false,
+   "titre": "Silo launch crews and the two-vote rule",
+   "resume": "Five two-officer crews in separate underground centers control up to 50 missiles and retarget them from ocean to land targets. Simultaneous key turns send five votes, but only two are needed, so mutiny by three crews cannot stop launch.",
+   "mots_cles": [
+    "ICBM",
+    "missile silo",
+    "launch crews",
+    "launch keys",
+    "two votes",
+    "retargeting",
+    "mutiny"
+   ],
+   "texte": "Ground-based ICBMs are housed in underground mines with five launch crews, each of which controls up to 50 missiles. Each launch crew consists of two officers, and the individual teams are stationed many miles apart in highly secured underground complexes to ensure their safety. Each team receives orders and compares their SAS codes with those sent from the warhead. Once authenticated, the teams enter the battle plan number into their launch computers, which redirect the missiles from peaceful targets in the middle of the ocean to military targets on land. At the designated launch time, all teams simultaneously return their launch keys, which sends five votes to launch the rockets. Since missiles only need two votes to launch, failure to authenticate or mutiny by the other three teams will not stop all 50 missiles from launching."
+  },
+  {
+   "id": 59,
+   "debut": 2472.45,
+   "fin": 2510.2,
+   "temps_estime": false,
+   "titre": "Airborne launches and no recall",
+   "resume": "Air crews check codes similarly, and during the Cold War nuclear-ready aircraft flew around the clock. Missiles launch 5-15 minutes after the presidential order and cannot be recalled, disarmed or reprogrammed.",
+   "mots_cles": [
+    "bombers",
+    "air-launched missiles",
+    "Cold War alert",
+    "no recall",
+    "5 to 15 minutes",
+    "launch timeline"
+   ],
+   "texte": "Missiles launched from air platforms follow a similar method, with their individual SAS codes checked against those sent from the warhead. During the Cold War, the United States and Russia kept nuclear-ready forces in the air at all times , 24/7, 365 days a year, and these crews immediately followed a vector to their assigned targets. Once the SAS codes are authorized, the missiles are immediately launched 5-15 minutes after the presidential order is given. Intercontinental ballistic missiles take to the skies to bring death to their intended targets. And once launched, there is no way to recall them, disarm them, or reprogram their trajectories."
+  },
+  {
+   "id": 60,
+   "debut": 2510.2,
+   "fin": 2531.48,
+   "temps_estime": false,
+   "titre": "Criticism of sole launch authority",
+   "resume": "The power entrusted to one person has drawn criticism, and a senior American officer was fired for asking how to know an ordering president is sane. The system is still considered the best way to ensure deterrence.",
+   "mots_cles": [
+    "sole authority",
+    "president sanity",
+    "deterrence",
+    "criticism",
+    "Harold Hering",
+    "nuclear ethics"
+   ],
+   "texte": "The responsibility of carrying a nuclear weapon is staggering, as is the responsibility of the person to whom the United States entrusted its proper use . While many have criticized the entire system, and one high-ranking American general was even fired for asking, “How do I know that a president who orders me to fire his weapons is in his right mind, this remains the best system for ensuring continued nuclear deterrence?”"
+  },
+  {
+   "id": 61,
+   "debut": 2531.48,
+   "fin": 2579.95,
+   "temps_estime": false,
+   "titre": "Public opinion after Fukushima",
+   "resume": "Fukushima became this generation's Chernobyl, and support for nuclear power fell in Europe and the US, where it dropped from nearly 60% to an even split. The health impact was far below the worst predictions, yet fear persists.",
+   "mots_cles": [
+    "Fukushima",
+    "public opinion",
+    "nuclear power support",
+    "Europe",
+    "fear",
+    "health impact"
+   ],
+   "texte": "Fukushima—the name alone is enough to strike fear into the hearts of anyone living along the west coast of North America or the east coast of Asia. For many, Fukushima is our generation's Chernobyl and a reminder of the deadly consequences of using the all-powerful atom to power our modern way of life. Following the nuclear disaster at the Fukushima-1 power plant, some polls have shown that public opinion towards nuclear power in Europe is falling, and many countries are now planning to reduce their reliance on it. In the US, the public remains almost evenly divided after falling from nearly 60% in favor of nuclear power before Fukushima. And yet, while the overall health impact of Fukushima has been much less than expected, and certainly far below the worst predictions of all the alarmists, the world at large continues to be extremely fearful of the nuclear monster."
+  },
+  {
+   "id": 62,
+   "debut": 2579.95,
+   "fin": 2620.72,
+   "temps_estime": false,
+   "titre": "Russia's floating plant Akademik Lomonosov",
+   "resume": "Russia's floating nuclear power plant, the Akademik Lomonosov, drew opposition from Greenpeace over ocean contamination fears. It is 474 feet long with 21,500 tons displacement and is described as the world's only floating plant.",
+   "mots_cles": [
+    "floating nuclear power plant",
+    "Akademik Lomonosov",
+    "Russia",
+    "Greenpeace",
+    "21,500 tons"
+   ],
+   "texte": "However, construction of a Russian floating nuclear power plant, begun shortly before the Fukushima disaster, will be launched this fall. As expected, it has faced stiff international opposition from groups like Greenpeace, who fear another nuclear disaster that would pollute the ocean with radioactive waste. But are these fears justified? And will Russia flirt with a catastrophe that could leave its northern coasts lifeless for a decade or more? Boldly placed on the side, the academic luminaries flaunt a diagram of the atom, the international symbol of nuclear energy, with a hall 474 feet long and a displacement of 21,500 tons. Academic is the world's only floating nuclear power plant."
+  },
+  {
+   "id": 63,
+   "debut": 2620.72,
+   "fin": 2666.15,
+   "temps_estime": false,
+   "titre": "Nuclear power at sea and the Pevek mission",
+   "resume": "Navies have long used nuclear power in icebreakers, carriers and submarines, but Lomonosov exists only to supply electricity. At the Arctic port of Pevek it will replace an aging land-based nuclear plant.",
+   "mots_cles": [
+    "nuclear navy",
+    "icebreakers",
+    "aircraft carriers",
+    "submarines",
+    "Pevek",
+    "Arctic port",
+    "power supply"
+   ],
+   "texte": "Atomic energy has been used at sea before. It is noteworthy that the Soviet Union created battlecruisers and icebreakers powered by nuclear energy. And the US Navy has relied on nuclear power for decades to power its powerful aircraft carriers. Both the Russian and American navies, as well as several other navies, operate nuclear-powered submarines. However, the Academic is different in that its sole purpose is to serve as a floating power plant, not to power the ship on which it is installed. The final destination of the Akademichna is the northern port of Pavets, deep beyond the Arctic Circle. Their power cables will be laid to the ship, and the nuclear reactor will power the port and the city built around it. Although a land-based nuclear power plant already exists there, Akademichna will replace it and allow its outdated reactors to be decommissioned."
+  },
+  {
+   "id": 64,
+   "debut": 2666.15,
+   "fin": 2722.57,
+   "temps_estime": true,
+   "titre": "Plans for a fleet and local resistance",
+   "resume": "Russia plans a fleet of floating plants for ports, remote sites and offshore platforms; one 70 MW ship can power 100,000 people. Opposition forced a route change and Greenpeace gathered over 11,000 signatures, while a 1960s New Jersey project was canceled.",
+   "mots_cles": [
+    "floating plant fleet",
+    "70 megawatts",
+    "offshore platforms",
+    "petition",
+    "New Jersey",
+    "opposition"
+   ],
+   "texte": "However, these are not the only plans of the academic organization, as the Russians plan to place floating nuclear power plants in other port cities and industrial enterprises to provide the necessary electricity. Eventually, Russia plans to build a small fleet of such floating nuclear power plants and use them to power remote facilities and even offshore gas and oil platforms. With an output of 70 megawatts, just one of these ships can provide electricity to 100,000 people. However, even in Russia, there is fierce resistance to the academic organization, and both foreign and even Russian cities have filed complaints about the original route that the academic organization was to choose, forcing it to choose a new route and delay its implementation. Meanwhile, Greenpeace has collected over 11,000 signatures in Russia alone, all of which call for the complete cancellation of the plant's construction. Similar resistance in the US canceled plans to build a floating nuclear power plant off the coast of New Jersey back in the 1960s. But the Russian government showed no signs of closing the academic organization."
+  },
+  {
+   "id": 65,
+   "debut": 2722.57,
+   "fin": 2760.34,
+   "temps_estime": true,
+   "titre": "Could it be a floating Chernobyl?",
+   "resume": "Lomonosov uses upgraded KLT-40 reactors, similar to those on Russian ballistic missile submarines and unlike those at Fukushima or Chernobyl. Such reactors have sunk, been raised and safely reused.",
+   "mots_cles": [
+    "floating Chernobyl",
+    "KLT-40 reactor",
+    "safety",
+    "submarine reactors",
+    "new generation"
+   ],
+   "texte": "So, can an academic organization be a floating Chernobyl? First, the academician uses new- generation nuclear reactors that benefit from significantly upgraded safety systems. The KT40 reactor on board the Akademik is significantly different from the reactors used at the Fukushima-1 power plant or the Chernobyl nuclear power plant, which itself was a disaster caused by completely avoidable human error. In fact, the reactor used aboard the Akademik is similar to those used on Russian nuclear submarines with ballistic missiles. And, as has been shown in the past, these reactors can be sunk to the seabed and raised, then safely put back into operation."
+  },
+  {
+   "id": 66,
+   "debut": 2760.34,
+   "fin": 2813.32,
+   "temps_estime": true,
+   "titre": "Shutdown and cooling safety systems",
+   "resume": "Control rods can halt the chain reaction, and the KLT-40 pressurized water reactor has three more ways to shut down by flooding with borated water. Fukushima's 1960s boiling water reactors had only one.",
+   "mots_cles": [
+    "control rods",
+    "pressurized water reactor",
+    "boron",
+    "boiling water reactor",
+    "redundancy",
+    "containment"
+   ],
+   "texte": "In fact, for a nuclear reactor to pose a serious environmental threat, a series of very specific disasters must occur for the containment to rupture. And the greatest fear an academic faces—a tsunami that will sink the ship he is on— simply could not lead to such a breakthrough. The KT40 reactors aboard the Akademika have the same features as most other nuclear reactors, such as control rods that can be lowered in an emergency to absorb neutrons and thus stop the nuclear chain reaction at the center of the reactor. However, as a pressurized water reactor, the KT40 also has three additional different methods of achieving nuclear fission cessation by flooding the reactor with boron-impregnated cooling water from three different sources. Compare this to the boiling water reactors at Fukushima, which were designed in the 1960s and had only one source and method of cooling the control rods, which stopped nuclear fission."
+  },
+  {
+   "id": 67,
+   "debut": 2813.32,
+   "fin": 2864.44,
+   "temps_estime": true,
+   "titre": "Are Arctic tsunamis possible?",
+   "resume": "The Arctic seabed is very stable with rare earthquakes, and the main threat is underwater landslides, such as a 20 m tsunami 8,200 years ago. Greenland's deadly 2017 tsunami came from a fjord landslide unlike the Pevek setting.",
+   "mots_cles": [
+    "Arctic tsunami",
+    "landslide",
+    "earthquakes",
+    "Greenland 2017",
+    "Pevek",
+    "geology"
+   ],
+   "texte": "But is a tsunami in the Arctic even possible? Given its remoteness, it is not surprising that there is very little data on Arctic tsunamis and their frequency. It is known that the Arctic is considered one of the most stable underwater geological regions in the world with very rare earthquakes, peaking at around 7.5 on the magnitude scale. The greatest threat from tsunamis is posed by underwater landslides. Scientists have found evidence of a particularly powerful tsunami that occurred 8,200 years ago with waves about 20 m high. Other tsunamis have occurred in Arctic regions, such as the 2017 Greenland tsunami that killed four people. However, this tsunami was caused by a huge landslide across the fjord from the village it hit, and it was not caused by underwater activity, as happened at Fukushima, where there are no mountains on the opposite side of the water from the planned location of the academic vessel."
+  },
+  {
+   "id": 68,
+   "debut": 2864.44,
+   "fin": 2896.9,
+   "temps_estime": true,
+   "titre": "Why tsunamis rarely harm ships",
+   "resume": "Offshore, tsunami energy passes beneath the surface and builds into a large wave only near shallow coasts. Divers in December 2004 barely noticed it, so an anchored ship would likely be unaffected.",
+   "mots_cles": [
+    "tsunami physics",
+    "ships",
+    "offshore",
+    "2004 tsunami",
+    "divers",
+    "shallow coast"
+   ],
+   "texte": "There is no risk of such an event hitting the ship. Even if they did happen, tsunamis are very rarely dangerous to ships. And during the famous tsunami of December 2004 that hit East Asia, thousands of divers and even amateur divers a mile or two offshore barely noticed the tsunami passing by. This is because the energy of the tsunami wave passed through a column several feet wide beneath the surface and was channeled into a powerful wave along an increasingly shallow coastline as it approached land. If an academic ship were hit by a tsunami, it would probably barely notice the wave passing under its hull."
+  },
+  {
+   "id": 69,
+   "debut": 2896.9,
+   "fin": 2966.35,
+   "temps_estime": true,
+   "titre": "The case for nuclear power",
+   "resume": "Decades of naval use, including lost ships, support nuclear safety, and the plant avoids fossil fuel power for remote northern ports. Fuel reprocessing could shorten waste storage, and Fukushima should prompt modernization rather than a ban.",
+   "mots_cles": [
+    "nuclear safety",
+    "global warming",
+    "fossil fuels",
+    "spent fuel reprocessing",
+    "renewable energy",
+    "modernization"
+   ],
+   "texte": "After all, nuclear power has been used at sea for decades in much riskier applications, powering warships around the world. Several disasters at sea and the loss of nuclear ships have proven the safety of nuclear power, and these were exclusively ships operating in extreme circumstances. Academics will not need to perform such hardships, and instead will sit peacefully anchored at sea for years. Fears that academics are covering up a nuclear disaster are largely unfounded. And in fact, the use of nuclear power will help ensure that global warming-causing coal, oil, or gas-fired power plants will not be needed to power remote ports along Russia's northern coast. New developments in the field of reprocessing spent nuclear fuel also promise to eliminate almost all of the oldest radioactive elements, requiring the safe storage of spent fuel for decades, rather than centuries or more, as is the case now. As the world grapples with the currently uncertain consequences of global warming, nuclear power holds promise to help fill the gaps between renewable energy sources, and accidents like Fukushima should serve as a call to action to modernize any remaining aging reactors, rather than to ban nuclear power altogether."
+  },
+  {
+   "id": 70,
+   "debut": 2966.35,
+   "fin": 2997.72,
+   "temps_estime": true,
+   "titre": "Supervolcanoes and Yellowstone",
+   "resume": "The largest eruptions were 10,000 times more powerful than the Hiroshima bomb, and supervolcanoes like Toba are rare. Yellowstone sits on a supervolcano with three major eruptions, the first about 2.1 million years ago.",
+   "mots_cles": [
+    "volcano",
+    "supervolcano",
+    "Yellowstone",
+    "Toba",
+    "eruptions",
+    "magma",
+    "Hiroshima comparison"
+   ],
+   "texte": "Volcanoes are nature's nuclear bombs. The largest of these was 10,000 times more powerful than the Hiroshima bomb, a terrifying reminder of what could happen when the Earth blows up its top. And then there are supervolcanoes, which can erupt over 600 cubic miles of magma. Such eruptions are rare, the last of which occurred at Toba in Sumatra, Indonesia, 74,000 years ago. Yellowstone National Park is actually located above a supervolcano. It has experienced three powerful eruptions, the first of which occurred about 2.1 million years ago."
+  },
+  {
+   "id": 71,
+   "debut": 2997.72,
+   "fin": 3036.12,
+   "temps_estime": true,
+   "titre": "The idea of nuking Yellowstone",
+   "resume": "The video asks what would happen if a nuclear bomb detonated in Yellowstone. In 2015 Russian analyst Konstantin Sivkov suggested nuking the supervolcano or the San Andreas fault to attack the US.",
+   "mots_cles": [
+    "nuke Yellowstone",
+    "Konstantin Sivkov",
+    "VPK News",
+    "San Andreas fault",
+    "geopolitics"
+   ],
+   "texte": "So what if we combine this force of nature with a man-made destructive force? That's what we'll learn in this infographic episode. What would happen if we detonated a nuclear bomb in the Yellowstone volcano? In 2015, Russian geopolitical analyst Konstantin Sikov, who at the time was president of the Academy of Geopolitical Problems in Moscow, was quoted in the Russian press VPK News as saying: “The best way to attack the United States is to detonate a nuclear weapon and trigger a supervolcano in Yellowstone National Park or along the San Andreas fault line on the California coast.” It sounds like a Hollywood movie-style tactic, but will it really work?"
+  },
+  {
+   "id": 72,
+   "debut": 3036.12,
+   "fin": 3074.13,
+   "temps_estime": false,
+   "titre": "A surface or air blast on Yellowstone",
+   "resume": "The Yellowstone caldera is 72 km across, and a bomb above a vent could damage the crater rim but not reach the sealed magma chamber. It would create a fireball, landslides and a mushroom cloud.",
+   "mots_cles": [
+    "caldera",
+    "72 kilometers",
+    "vent",
+    "magma chamber",
+    "fireball",
+    "landslides",
+    "mushroom cloud"
+   ],
+   "texte": "Yellowstone National Park is located right on top of a massive volcano. It is classified as a supervolcano. But why ? Well, first of all, the Yellowstone caldera is a crater 72 kilometers across. If a nuclear bomb were detonated over a volcano's vent, it might cause minor damage to the crater rim, but it is unlikely to trigger an eruption because the bomb's blast radius is too small to reach the sealed magma chamber. But the bomb would create a fireball and incinerate everything nearby. And with all the debris created, it's possible that landslides will occur. Eyewitnesses will also witness a characteristic mushroom cloud."
+  },
+  {
+   "id": 73,
+   "debut": 3074.13,
+   "fin": 3103.19,
+   "temps_estime": true,
+   "titre": "Blast effects of a 1-megaton bomb",
+   "resume": "A 1-megaton explosion would topple trees and buildings, with a blast wave about 12 miles out after 50 seconds at around 784 mph. Survivors would receive severe thermal radiation burns.",
+   "mots_cles": [
+    "1 megaton",
+    "shock wave",
+    "blast radius",
+    "thermal radiation",
+    "burns"
+   ],
+   "texte": "And there will be an explosion of high- pressure air that will topple trees and concrete buildings. If a nuclear bomb had a yield of 1 megaton, the explosion radius would be 5,700 feet across, with a shock wave 3 miles beyond it. 50 seconds after the explosion, when the fireball is no longer visible, the blast wave would have traveled about 12 miles at a speed of about 784 mph. And anyone who survived the explosion would receive a lethal dose of thermal radiation, which would lead to skin burns."
+  },
+  {
+   "id": 74,
+   "debut": 3103.19,
+   "fin": 3167.22,
+   "temps_estime": true,
+   "titre": "Detonating inside the magma chambers",
+   "resume": "Yellowstone has a shallow magma chamber with 5-15% melt and a much larger deep one with about 2%. Volcanologist Robin Andrews explains a bomb inside would flash-boil magma into a giant vapor bubble, potentially causing an eruption.",
+   "mots_cles": [
+    "magma chambers",
+    "melt percentage",
+    "Robin Andrews",
+    "volcanologist",
+    "vapor cavity",
+    "eruption trigger"
+   ],
+   "texte": "Okay, that's a bit devastating, but what if the bomb was actually dropped directly into the camera? There are two magma chambers in Yellowstone. Milkisha extends from 3 to about 10 miles below the surface and is about 55 miles long and 25 miles wide. The chamber is mostly solid, with only about 5-15% melt. The deeper chamber extends from 12 to 30 miles below the surface. Although the deeper chamber is about four and a half times larger than the shallow chamber, it contains only about 2% of the melt. If a nuclear bomb were somehow transported and detonated in one of these chambers, it could create enough heat to vaporize the magma and rock inside the chamber, leading to an eruption. Magma is in a semi-solid, semi-liquid state, but the initial flash from the bomb would boil it so quickly . Dr. Robin Andrews, a volcanologist at the University of Otago, New Zealand, explains that it would have heated up so quickly that it would have turned into steam. So you would get a huge vapor cavity, like when you shake a bottle of cola, but it's just one massive bubble instead of lots of little bubbles."
+  },
+  {
+   "id": 75,
+   "debut": 3167.22,
+   "fin": 3204.73,
+   "temps_estime": true,
+   "titre": "Explosives used on Etna in 1992",
+   "resume": "When Etna's lava threatened buildings in 1992, scientists first used concrete blocks and then explosives to carve a new path. The lava stopped short of the town of Zafferana Etnea, which was saved.",
+   "mots_cles": [
+    "Etna",
+    "1992 eruption",
+    "lava diversion",
+    "explosives",
+    "Zafferana",
+    "Sicily"
+   ],
+   "texte": "It's hard to imagine a sane volcanologist coming up with the idea of ​​dropping a bomb on a volcano. However, in 1992, Etna erupted, and its lava posed a serious threat to nearby buildings, one of which was the astronomical observatory. So scientists developed a plan to redirect the flow. First, they used concrete blocks to stop the flow, diverting it around the city. But because the lava storage pools filled up too quickly, they used explosives to create a new path for the lava. Ultimately, the lava ended up 4.5 miles from the small town of Zafarana Etna, located on the slopes of the Sicilian giant, which was saved."
+  },
+  {
+   "id": 76,
+   "debut": 3204.73,
+   "fin": 3259.1,
+   "temps_estime": true,
+   "titre": "Bombing lava flows in Hawaii",
+   "resume": "The US bombed Mauna Loa lava flows in 1935 and 1942 to protect Hilo, without success. Air Force tests in the 1970s showed bombs can break lava tubes but not affect deep magma channels.",
+   "mots_cles": [
+    "Mauna Loa",
+    "Hawaii",
+    "Hilo",
+    "bombing lava",
+    "US Air Force",
+    "lava tube",
+    "shield volcano"
+   ],
+   "texte": "We dug a little more and, surprisingly, found an example of a volcano that had been bombed. Hawaii has several shield volcanoes capable of causing serious harm to the island's inhabitants. The most dangerous is Mount Aloa, the largest terrestrial volcano in the world, which was also quite active in the 20th century. At one point, its lava flows threatened to destroy the city of Hilo, leaving the population without water, as well as destroying the surrounding rainforests growing on the slopes of the volcano. The United States attempted to divert the lava flows by dropping bombs in 1935 and 1942, but neither attempt was successful. Then, in the 1970s, the U.S. Air Force collaborated with scientists from the Hawaiian Volcano Observatory to conduct several test bombings. The bombs were dropped on an old inactive lava field. But experts have concluded that while bombardment may destroy the top of a lava tube, it has no real impact on the deep magma channels."
+  },
+  {
+   "id": 77,
+   "debut": 3259.1,
+   "fin": 3293.3,
+   "temps_estime": false,
+   "titre": "Consequences of a Yellowstone eruption",
+   "resume": "An eruption might be triggered only by a bomb deep inside a magma chamber. Ash would spread hundreds of miles, ruin crops, harm health and disrupt air traffic, and the blast could kill or injure people up to 100 miles away.",
+   "mots_cles": [
+    "Yellowstone eruption",
+    "volcanic ash",
+    "crops",
+    "air traffic",
+    "100 miles",
+    "conclusion"
+   ],
+   "texte": "Okay, it looks like it might be possible to trigger an eruption, but only if a nuclear bomb is somehow magically detonated inside a magma chamber deep underground. If Yellowstone erupted, the problem wouldn't just be lava flow. The ash that spreads for hundreds of miles around is also very dangerous. It would destroy crops and lead to health problems by reducing the amount of oxygen in the atmosphere. It would even disrupt air traffic. And we already mentioned the blast wave. Well, in the case of the Yellowstone supervolcano, it would kill and injure people up to 100 miles from the epicenter."
   }
  ]
 }
