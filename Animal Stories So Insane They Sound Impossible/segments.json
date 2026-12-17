@@ -4,12 +4,12 @@
  "titre_video": "Animal Stories So Insane They Sound Impossible",
  "duree_s": 13518.0,
  "avancement": {
-  "lignes_traitees": 5612,
-  "fin_traitee_s": 11242.8,
+  "lignes_traitees": 6895,
+  "fin_traitee_s": 13518.0,
   "nb_lignes_total": 6895,
-  "complet": false
+  "complet": true
  },
- "nb_segments": 220,
+ "nb_segments": 275,
  "segments": [
   {
    "id": 1,
@@ -4059,6 +4059,1042 @@
     "must keep swimming"
    ],
    "texte": "breathe by filtering oxygen out of the water as they swim. But their gills are structured a little bit differently. You might have heard it said that sharks will suffocate if they stop moving. And while that's not true of all sharks, it is true for a number of shark species. While some species like the wobgong are ambushed predators and have the capability of laying still for long periods of time, most sharks lack a gill pump and breathe through a process called ram ventilation. As long as the shark is moving, water will flow into the gill slits where it rushes over the shark's gill filaments, allowing the oxygen in the water to diffuse into the shark's bloodstream. Now, back to our"
+  },
+  {
+   "id": 221,
+   "debut": 11242.8,
+   "fin": 11324.16,
+   "temps_estime": false,
+   "titre": "Shark senses: blood myth, hearing, eyesight and taste",
+   "resume": "Sharks can detect blood in water, though the Olympic-pool claim is exaggerated, and they hear below the range of human hearing. Eyesight varies: great whites see poorly while hammerheads have a very wide field of view. Great whites are picky eaters that take a test bite and spit out humans, which explains most shark attacks.",
+   "mots_cles": [
+    "shark senses",
+    "great white",
+    "hammerhead",
+    "shark attacks",
+    "test bite",
+    "shark eyesight",
+    "shark hearing",
+    "blood in water",
+    "picky eaters"
+   ],
+   "texte": "central question. Another commonly repeated fact about sharks is that they can locate a single drop of blood in an Olympic size swimming pool worth of water. That might sound impossible, but sharks really do have amazing senses at their disposal that they use to hunt. Sharks have incredibly keen hearing, able to detect sounds below the range of human hearing. Eyeight varies from species. The great white and other species that hunt close to the surface of the water have quite poor eyesight, which is the main reason behind most shark attacks. The hammerhead, in contrast, has an extremely wide field of view owing to its bizarrely shaped head. Sharks also have a very highly developed sense of taste with some species in fact being very picky eaters. Great whites in particular are known for their pickiness even though they're the largest, most powerful and most deadly of the macro predatory sharks. Macrop predatory meaning sharks that eat anything larger than plankton. Great whites normally feed on seals, otter, dolphins, and large fish like tuna and mackerel. But because of their poor eyesight, they rely on smell and movement to hunt and will usually take an initial test bite of whatever prey they found. If the taste isn't to their liking, they'll spit it out and abandon the kill entirely. This is what happens in most shark attacks. Sharks will mistake humans for their regular prey and then leave them after one bite once they realize what they've just chomped on. So, if you're afraid of sharks, maybe you can take a little comfort in knowing that great whites at least don't find people very appetizing. But the most"
+  },
+  {
+   "id": 222,
+   "debut": 11324.16,
+   "fin": 11362.8,
+   "temps_estime": false,
+   "titre": "Directional sense of smell in sharks",
+   "resume": "A shark's two forward-facing nostrils pass water through folds of tissue with millions of sensory cells that detect traces of blood. Each nostril smells separately, so the smell is directional and lets the shark follow a trail to the wounded animal.",
+   "mots_cles": [
+    "shark smell",
+    "nostrils",
+    "directional smell",
+    "blood trail",
+    "sensory cells",
+    "tracking prey",
+    "olfaction"
+   ],
+   "texte": "impressive of a shark's senses is, as we said before, their sense of smell. Sharks have two forward- facing nostrils, which passively take in water as the shark swims. The water is filtered through folds of tissue that contain millions of sensory cells that can pick up even the tiniest trace of blood. That alone is impressive. But what really gives the shark's sense of smell a killer edge is the fact that it's directional, much like our sense of hearing. The position and shape of the nostrils means that each one detects smells separately. So, a shark can tell whether the scent of blood is being picked up by the left or right nostril. Using that information, the shark can follow the trail and hone in on the exact location of the wounded animal that the blood is coming from. On top of"
+  },
+  {
+   "id": 223,
+   "debut": 11362.8,
+   "fin": 11456.72,
+   "temps_estime": false,
+   "titre": "Electroreception, ampullae of Lorenzini and the lateral line",
+   "resume": "Sharks, rays and skates can sense the electric fields that all living animals produce, which travel well through salt water. They use the ampullae of Lorenzini on the snout, connected to the lateral line, to detect those charges directionally. Combined with smell, electroreception lets them pinpoint distressed prey.",
+   "mots_cles": [
+    "electroreception",
+    "ampullae of Lorenzini",
+    "lateral line",
+    "electric field",
+    "salt water conductor",
+    "shark hunting",
+    "rays and skates",
+    "pinpoint prey"
+   ],
+   "texte": "their amazing senses of smell, sharks have another sense that's unique to them as well as their close cousins rays and skates. This sense is called electro reception, and it's exactly what it sounds like, [music] the ability to more or less smell electricity. All animals conduct electricity. It's what allows our muscles to move around. The more we move, the more electricity our muscles release. Air is a poor conductor of electricity. So on land, the ambient charge created by living creatures is simply dissipated into the air or down through our feet into the ground. Water, however, especially salt water, is an excellent conductor. So when animals swim through the water, the tiny charges that our bodies create influence an electrical field that extends far away from us. Sharks using a cluster of specialized pores on the tips of their nose called the ampuli of Laurenini can detect those charges from the field. Like their sense of smell, their sense of electro reception is directional. Because the ampuli of lorenzini is connected to the shark's lateral line. The lateral line is an organ that most fish and amphibians possess. It's a kind of tube that runs along their bellies to the end of their tails that helps them sense things like water pressure and currents. This helps them maintain a sense of direction in the featureless open ocean. A shark's sense of electro reception combined with their extremely keen sense of smell are probably the shark's two greatest weapons when it comes to locating prey. When their noses pick up a trace of blood, they can use their ampuli to sniff out the electric currents being released by whatever distressed animal the blood is coming from. Then, using their directional sense of smell, they follow the scent along with the electrical currents until they're able to pinpoint the exact location of their prey. Because sharks"
+  },
+  {
+   "id": 224,
+   "debut": 11456.72,
+   "fin": 11527.12,
+   "temps_estime": false,
+   "titre": "Shark feeding frenzies and cannibalism",
+   "resume": "Because sharks are usually solitary, a smell of fish guts can draw dozens, and competition escalates into a feeding frenzy as fighting boosts the electrical signals and draws in more sharks. Experts think frenzies are more about defending territory and dominance, with cannibalism and sharks feeding on while mortally wounded.",
+   "mots_cles": [
+    "feeding frenzy",
+    "shark cannibalism",
+    "territory",
+    "dominance",
+    "electrical signals",
+    "battle royale",
+    "solitary predators"
+   ],
+   "texte": "have such keen senses and are excellent trackers, one whiff of fish guts can attract dozens of sharks at a time. And because sharks are usually solitary predators, this can lead to a lot of competition over prey. When competition occurs, it leads to a feeding frenzy. You've probably heard that term used before, and you've probably heard it used many times to refer to Black Friday shoppers or kids at a party when the pizza finally arrives. How it typically goes is a few sharks will be attracted by the large electrical signals being put out by multiple prey in one location. Once they arrive, they'll fight over the prey. The commotion caused by the sharks fighting will add to the electrical signals, making them stronger and attracting even more sharks. Sometimes this can be relatively uneventful, but other times the sharks will start fighting each other, repeating the process, and pretty soon it turns into an allout battle royale. Shark experts theorize that shark feeding frenzies are less about actually feeding and more about defending territory. They often engage in cannibalism as a show of dominance, with bigger sharks taking bites out of smaller ones to reinforce the pecking order. This doesn't seem to bother the small sharks as much as you think, though, as sharks in frenzy mode are so fixated on claiming their share that there have been reports of frenzied sharks continuing to feed even while being mortally wounded by other sharks."
+  },
+  {
+   "id": 225,
+   "debut": 11527.12,
+   "fin": 11609.28,
+   "temps_estime": false,
+   "titre": "Shark frenzies at shipwrecks and cooperative dogfish",
+   "resume": "Some of the biggest recorded frenzies happened at shipwrecks, where human movement, injury and bleeding attract sharks. The USS Indianapolis scene in Jaws is based on a true story, and oceanic whitetips attacked survivors of the steam ship Nova Scotia, where only 192 of about a thousand crew survived. Dogfish are named for hunting cooperatively in packs.",
+   "mots_cles": [
+    "shipwreck",
+    "USS Indianapolis",
+    "Jaws",
+    "oceanic whitetip",
+    "Nova Scotia",
+    "World War II",
+    "dogfish",
+    "pack hunting"
+   ],
+   "texte": "Chillingly, some of the biggest shark feeding frenzies ever recorded happened at sightes of shipwrecks. Because we're not used to swimming, our movements in water require more energy and produce a higher amount of electrical current. Combine that with our large body size relative to most fish and stress of having to tread water while stranded at sea, and the fact that some people in a shipwreck may end up injured and bleeding, and you have the perfect storm to cause a truly epic shark frenzy. And while most sharks don't like the taste of human flesh at all, a frenzied shark will attack and eat anything just so that other sharks won't be able to. You probably remember that scene in Jaws where Captain Quint describes the crew of the USS Indianapolis being picked off by sharks after the ship was torpedoed. Well, that was based on a true story, and it's not even the only one like it from naval history. Oceanic white tip sharks, one of the most common species found in open water, were known to make buffets out of many a sinking ship during the major naval battles of World War I and World War II. The steam ship Nova Scotia sunk during the Second World War and had around a thousand crew members when it went down. Only 192 survived to be rescued. By their accounts, many of the crew who survived but were injured in the initial disaster were devoured by frenzied oceanic white tips. Not all sharks are so viciously territorial. However, the subgroup of sharks known as dogfish are so named because of the fact that they've been seen hunting cooperatively in dog-like packs. Whether they're pack hunters or"
+  },
+  {
+   "id": 226,
+   "debut": 11609.28,
+   "fin": 11663.28,
+   "temps_estime": false,
+   "titre": "Shark decline, fear and conservation",
+   "resume": "Sharks are unique and have filled a vital role in the ocean ecosystem for hundreds of millions of years, but many species are declining. Overfishing, anti-shark nets and culls after attacks all contribute. The narrator urges mindfulness, since far more shark blood is spilled than human blood.",
+   "mots_cles": [
+    "shark conservation",
+    "overfishing",
+    "anti-shark nets",
+    "shark decline",
+    "apex predator",
+    "ocean ecosystem",
+    "fear of sharks",
+    "shark culling"
+   ],
+   "texte": "working alone, gentle filter feeders or frenzy maneaters, whether they're ambush predators or roving assassins, sharks are some of the most unique and fascinating animals on the planet. Their incredible senses make them unparalleled when it comes to tracking their prey. And because of this, they filled a vital role in the ocean's ecosystem for hundreds of millions of years. No other predator is quite as good at what they do as the shark. But unfortunately, many species of shark are on the decline. Over fishing plays a part in this decline, but another part is simply fear and misunderstanding. Sharks can die getting tangled in anti-shark nets, and often if a shark attack occurs in an area, this leads to all the local sharks being killed out of overcautiousness. So, even though it's perfectly natural to be scared of these apex predators, keep in mind that they're just doing what they were made to do. And next time you go fishing or swimming or jet skiing, try to be mindful of the amazing creatures you're sharing the ocean with. Cuz the blood being spilled there is more often theirs than ours. Animals"
+  },
+  {
+   "id": 227,
+   "debut": 11663.28,
+   "fin": 11702.8,
+   "temps_estime": false,
+   "titre": "Intro to the smartest animals list and measuring intelligence",
+   "resume": "The video starts a new list of animals with astonishing intelligence, such as ones that tell Monet from Picasso or deliver drugs. Number 10 is ants. The narrator notes that animal intelligence is hard to measure, but scientists look at problem solving, tool use and self-awareness.",
+   "mots_cles": [
+    "smartest animals",
+    "animal intelligence",
+    "measuring intelligence",
+    "problem solving",
+    "tool use",
+    "self-awareness",
+    "top 10 list",
+    "Monet and Picasso"
+   ],
+   "texte": "that can tell a Monae from a Picasso, animals that can deliver the finest drugs to your doorstep, or animals that can save up ammunition to shoot you down when you least expect it. They all exist, and today you'll see why. Number 10, ants. Okay, so first of all, [music] we should say that measuring intelligence is hard enough in humans, never mind in animals. There is no scale available that could tell us accurately just how smart a [music] certain animal species is. Nonetheless, scientists have observed animals enough to know how good some are at problem solving, how they use tools, and [music] how self-aware they are. So, with that in mind, let's just look at animals that regularly pull off things that seem humanlike [music] in their cleverness. So, let's first"
+  },
+  {
+   "id": 228,
+   "debut": 11702.8,
+   "fin": 11794.56,
+   "temps_estime": false,
+   "titre": "Ants: brain size and navigation",
+   "resume": "Ants have about 250,000 brain cells versus roughly 90 billion in humans, but relatively large brains for their mass. They navigate using panoramas, the sun, light, contours, smells, wind, ground feel and step counting. Australian researchers showed that a displaced ant runs a systematic looping search around the likely nest position.",
+   "mots_cles": [
+    "ants",
+    "ant navigation",
+    "brain cells",
+    "step counting",
+    "systematic search",
+    "displacement experiment",
+    "smartest insect",
+    "Australia"
+   ],
+   "texte": "talk about ants. These little critters are sometimes called the [music] world's smartest insect. Although other folks might say, \"Hold on there. What about bees?\" It's true, bees are also smart. But we love ants so much, we're [music] going to talk about them. The average human might have in the region of 90 billion brain cells. Conversely, the ant might only have about [music] 250,000, which isn't much. But in terms of brain mass, ants actually do have quite large brains. It's not the size, though, as the [music] saying goes. It's what you do with it that matters. And ants do a lot of cool stuff. Just imagine being [music] the size of an ant and trying to get around. Without the ant version of Google Maps, they seem to always know exactly where they're going despite not really knowing the territory around them. That's because they use [music] a bunch of navigational cues. For instance, they look at the panorama around them. They look at the position of [music] the sun, how light is forming around them. They think about contours, smells, wind, what the ground feels like beneath them, and they even count their steps. So, they take in all that information, and then [music] they figure out the best way to get to a certain place. But what if you're a sadistic kid, and we [music] know some of you have been one, and you just picked up an ant and took it to another place that it's never been, say 100 meters from its buddies. It's a long way for an ant. For sure, [music] if it could speak, it would call you. Not a very nice name, but it could still probably get back home. Scientists in Australia did such an [music] experiment, and they found out that the lost ant conducted what the scientists called a systematic search. The researchers wrote, \"The search pattern consisted of loops [music] and was centered on the position where the nest was most likely to be located. At first, it covered a rather small area, but then it gradually extended [music] outwards to cover a larger area. Ants are more than just good navigators, though."
+  },
+  {
+   "id": 229,
+   "debut": 11794.56,
+   "fin": 11820.8,
+   "temps_estime": false,
+   "titre": "Ants detect sick nestmates and socially distance",
+   "resume": "Researchers at the Institute of Science and Technology Austria found that ant colonies detect which foragers have picked up a disease such as a fungal infection. The colony reduces interactions with them, a form of social distancing that protects the colony.",
+   "mots_cles": [
+    "ants",
+    "social distancing",
+    "fungal disease",
+    "foragers",
+    "sick ants",
+    "colony health",
+    "Institute of Science and Technology Austria"
+   ],
+   "texte": "They're also quite good at discriminating [music] who's healthy and who's sick. Researchers at the Institute of Science and Technology Austria and the University of Lan found that when some ants get sick, the colony gets down with [music] a bit of social distancing. Basically, when the foragers go out and collect food, they risk picking up a disease, such as a fungal disease. The last thing a colony needs is everyone to get sick. So they somehow detect which ants [music] had the disease and reduce their interactions with the other ants."
+  },
+  {
+   "id": 230,
+   "debut": 11820.8,
+   "fin": 11858.64,
+   "temps_estime": false,
+   "titre": "Ant colonies as a super organism",
+   "resume": "Ants are described as a super organism that communicates with pheromones, passing alarm messages down long lines. They switch roles, for example foragers becoming fighters. A scientist notes that an individual ant is not bright, but a colony communicating with noises and body movements solves tricky problems.",
+   "mots_cles": [
+    "ant colony",
+    "super organism",
+    "pheromones",
+    "ant communication",
+    "role switching",
+    "collective intelligence",
+    "teamwork",
+    "alarm messages"
+   ],
+   "texte": "But the really special thing about ants is how they work together. [music] With scientists calling the whole group one big super organism. They use pherommones to communicate via smell. So if during the day a predator is threatening the colony, ants can tell each other by passing messages down [music] a very long line. They might say something like, \"Hey John, it's kicking off in the mound. Let's go help.\" Jon might be a forager, not a fighter, but ants often change [music] roles when needed. This teamwork makes them a force to be reckoned with. As one scientist said, \"An individual ant is not very bright. But ants in [music] a colony operating as a collective do remarkable things. With communication, including making noises and body movements, they can also solve pretty [music] tricky problems. In"
+  },
+  {
+   "id": 231,
+   "debut": 11858.64,
+   "fin": 11895.04,
+   "temps_estime": false,
+   "titre": "Ants use soil and sponge to transport honey",
+   "resume": "In an experiment, ants placed in an unfamiliar environment with honey, twigs, pine needles, soil, paper and sponge communicated and began using soil to soak up honey. They tore sponge into carryable pieces and dipped them in honey, testing paper and sponge to see which worked best, solving it quickly.",
+   "mots_cles": [
+    "ants",
+    "honey experiment",
+    "sponge",
+    "soil",
+    "problem solving",
+    "tool use",
+    "ant experiment",
+    "bridge building"
+   ],
+   "texte": "one experiment, researchers took a bunch of ants out of their natural environment and put them in place where [music] the researchers had also put a bunch of honey, twigs, pine needles, grains of soil, and also some non-natural [music] things such as bits of paper and sponge. The ants did a bit of communicating and soon they started using [music] the soil to soak up the honey so they could move it. They also started tearing off bits of sponge just big enough to carry and they dipped [music] them in the honey ready for transportation. Some ants tested doing that with both the paper and the sponge to see which was the best and they figured this all out pretty fast. And we're sure if the ants needed to take any [music] of that stuff across a big drop, they'd have made a bridge out of it themselves. Next, we have an"
+  },
+  {
+   "id": 232,
+   "debut": 11895.04,
+   "fin": 11964.32,
+   "temps_estime": false,
+   "titre": "Pigeons: intelligence and their role in war",
+   "resume": "Pigeons are more intelligent than their reputation suggests, and they saved many lives in the world wars. Julius Caesar used them in Gaul, the US Army Signal Corps had 600 pigeons and the British had 250,000. They fly up to 1,000 miles at about 100 mph, return home, and fly high enough to be hard to shoot down. This is number nine on the list.",
+   "mots_cles": [
+    "pigeons",
+    "war pigeons",
+    "World War I",
+    "World War II",
+    "Julius Caesar",
+    "carrier pigeon",
+    "Signal Corps",
+    "homing",
+    "number nine"
+   ],
+   "texte": "animal that might just be down for eating our super smart ants, but it's pretty clever itself. Number nine, pigeons. If we asked 100 of our viewers what their favorite animal [music] was, we doubt anyone would choose those poop bombing pigeons who vandalize our balconies every day of the week. They might not be the smartest birds. We'll get to them soon. But pigeons are a lot more intelligent than you think. We can't talk about pigeon brains without mentioning war, especially the first and second world wars when pigeons helped [music] to save many, many lives. It wasn't the first time pigeons were used to carry messages during wartime. Even the great Julius Caesar used them to [music] send home messages when he was fighting in Gaul. But in World Wars, they were extremely important. The US Army Signal Corps, for example, had 600 pigeons [music] in World War I and World War II. The British forces had a whopping 250,000 [music] pigeons. So, what's so special about them? The answer is they can travel long distances as far as 1,000 m and sometimes reach an [music] average top speed of around 100 mph. And they can come back to the spot where they left. Attach a [music] little note to them and these guys are a handy device in war. In the World Wars, they flew so high it was hard to shoot them down. And they got their messages [music] where they were needed in quick time. As for how they do it, this is"
+  },
+  {
+   "id": 233,
+   "debut": 11964.32,
+   "fin": 11983.04,
+   "temps_estime": false,
+   "titre": "How pigeons navigate: internal compass and magnetoreception",
+   "resume": "How pigeons find their way is debated, but they are thought to have an internal compass using the sun, landmarks, stars at night, or Earth's magnetic field (magnetoreception). They might also use low-frequency signals.",
+   "mots_cles": [
+    "pigeon navigation",
+    "internal compass",
+    "magnetoreception",
+    "magnetic field",
+    "sun position",
+    "landmarks",
+    "low-frequency signals",
+    "homing pigeons"
+   ],
+   "texte": "debated, but it's thought they have an internal compass. [music] And with that, they know where to go by looking at the position of the sun or looking at landmarks, the stars at night, or perhaps by feeling out the force of the Earth's [music] magnetic field. The latter is called magneto reception. As we said, this is still being debated. They might even use lowfrequency signals to get where they're going. What's not"
+  },
+  {
+   "id": 234,
+   "debut": 11983.04,
+   "fin": 12013.36,
+   "temps_estime": false,
+   "titre": "Pigeons smuggling drugs into prisons",
+   "resume": "Gangs have recently used pigeons to deliver drugs and sometimes small cell phones into prisons. A 2017 headline reported police in Argentina shooting a carrier pigeon that flew drugs into a jail in a backpack, and similar stories occur in other countries.",
+   "mots_cles": [
+    "pigeon drug smuggling",
+    "prison",
+    "Argentina",
+    "carrier pigeon",
+    "heroin",
+    "gangs",
+    "cell phone",
+    "2017 headline"
+   ],
+   "texte": "up for [music] debate is how good pigeons are at it, with them recently being used by gangs to deliver drugs to certain places, including inside prisons, [music] where they might also occasionally deliver a small cell phone. Here's a newspaper headline from 2017. Police shoot carrier pigeon dead as it flies drugs [music] into jail in a backpack. That was in Argentina, but we found similar stories from many other countries. Try asking a sparrow or an owl to do that, and your heroin will end up in a tree [music] someplace. But delivering war messages and the odd bit of prison spice isn't their only talent."
+  },
+  {
+   "id": 235,
+   "debut": 12013.36,
+   "fin": 12064.24,
+   "temps_estime": false,
+   "titre": "Pigeons distinguish Picasso from Monet",
+   "resume": "In a famous study, pigeons were rewarded for pecking when shown Picasso paintings but not Monet paintings. They learned this quickly and then generalized to unseen Picasso and Monet works, and later to other cubist and impressionist artists.",
+   "mots_cles": [
+    "pigeons",
+    "Picasso",
+    "Monet",
+    "cubism",
+    "impressionism",
+    "pecking experiment",
+    "art discrimination",
+    "pigeon study"
+   ],
+   "texte": "One of the most famous pigeon studies involved two renowned painters, [music] Pablo Picasso and Claude Monaet. What's important to know is that these artists had very different styles. Monet was an impressionist, [music] and we're sure you've all seen his paintings of waterlies. Picasso was known for the cubist movement with his often jagged [music] paintings looking a bit scary, such as his famous garna. During the experiments, the pigeon had to peck a device, but they only got food when they pecked the device [music] when a Picasso painting was shown to them. If they tried pecking when a Monae painting was shown, nothing came out of the device. They then learned which paintings paid [music] out. In a short amount of time, they didn't even bother pecking when a Monae painting was above the device. But what's crazy is that they soon started pecking when they were shown Picasso [music] paintings they'd never seen and wouldn't peck when they were shown Monae paintings that they'd never seen. Later, the researchers used other cubist and impressionist artists [music] and the pigeons showed that they could differentiate between those two."
+  },
+  {
+   "id": 236,
+   "debut": 12064.24,
+   "fin": 12113.2,
+   "temps_estime": false,
+   "titre": "Pigeons count, learn words and remember faces",
+   "resume": "Researchers at the University of Otago in 2011 showed pigeons can count from 1 to 9. A 2016 study found they learned 26 to 58 words among 7,832 nonsense strings, and one pigeon memorized 68% of 1978 pictures. Pigeons are also said not to forget a face.",
+   "mots_cles": [
+    "pigeons",
+    "counting",
+    "University of Otago",
+    "word recognition",
+    "pigeon memory",
+    "7,832 words",
+    "pigeon intelligence",
+    "face recognition"
+   ],
+   "texte": "Pigeons are very bright as was proven in 2011 when some [music] scientists at the University of Otago in Deneden, New Zealand showed through a series of tests that pigeons could count from [music] 1 to 9. In 2016, a study using food rewards showed that pigeons were able to learn between [music] 26 and 58 words with real meanings and were able to pick them out among 7,832 words [music] that were just meaningless jumbled letters. Turns out that pigeons have excellent memories with the Guardian saying memory tests put pigeons high in the pecking order. [music] The article talked about another study when one pigeon memorized 68% of 1978 pictures better than most humans [music] could do. Another study concluded the pigeon is one of the smartest, most physically adept creatures in the animal kingdom. So, be nice to pigeons because it seems they [music] don't easily forget a face. Maybe if you get pooped on, you were a target. Next up is man's"
+  },
+  {
+   "id": 237,
+   "debut": 12113.2,
+   "fin": 12183.8,
+   "temps_estime": false,
+   "titre": "Dogs: intelligence, border collies and reading humans",
+   "resume": "Number eight is dogs. Intelligence varies by breed, such as border collies that follow many orders versus a beagle with its head stuck in a boot. Dogs have evolved alongside humans and read moods, tension and threats, sensing sadness and responding to tone of voice.",
+   "mots_cles": [
+    "dogs",
+    "number eight",
+    "border collie",
+    "dog intelligence",
+    "reading human emotions",
+    "domestication",
+    "sheepdogs",
+    "beagle"
+   ],
+   "texte": "best friend. Number eight, dogs. Are dogs intelligent? Sometimes it doesn't feel [music] that way. But on other occasions, our muts surprise us with their intelligence, especially when food is around. As you all know, not all dogs and dog breeds are blessed [music] with the same brains, as can be seen when a border collie straight up follows all kinds of orders. And your beagle can't seem to get through one day without [music] getting its head stuck in a boot. But any kind of canine is pretty clever when it comes to animal intelligence. After all, [music] they can sense the sound of your voice when they're in trouble or about to get a treat. They might salivate at the lips when they hear the dinner bell strike. [music] And when you're sad, they seem to know you need a bit of attention. Border collies are said to have the best brains when [music] it comes to following orders, working things out, and generally getting things done. That's why they're employed as sheep dogs so often. It's because dogs have evolved for so many years alongside humans that they have an extra special ability to read us and read what's going on around us. Unlike most other animals, dogs can often sense when humans [music] are in a bad mood. But they might also know if you have come across someone in the street and you don't like that person or the person is a threat. [music] They can read situations and levels of tension just because they're so familiar with humans. Try [music] looking for sympathy from a pigeon. It won't work in spite of their great intelligence. Dogs also have one of the"
+  },
+  {
+   "id": 238,
+   "debut": 12183.8,
+   "fin": 12215.76,
+   "temps_estime": false,
+   "titre": "Dogs' sense of smell and the bloodhound",
+   "resume": "Dogs have one of the best noses in the animal kingdom and can be trained to find drugs and track criminals. Bloodhounds have around 230 million scent receptors, can track a scent up to 13 days old and follow a trail of about 150 miles.",
+   "mots_cles": [
+    "dog sense of smell",
+    "bloodhound",
+    "scent receptors",
+    "tracking",
+    "detection dogs",
+    "crime scene",
+    "230 million",
+    "13 days"
+   ],
+   "texte": "best noses in the animal kingdom, which [music] is handy when some other senses aren't that great. Dogs can be trained to find all sorts of things, including that China white heroin that pigeons brought into the prison. [music] They can also smell criminals who've been at the crime scene. Dogs don't have the best sense of smell among animals, but they are definitely in the top 10, especially when we're talking about the blood hound. These things, with their 230 million [music] scent receptors, can track a scent that has passed through a place as long as 13 days ago, and they can follow a trail for something in the region of 150 mi. Talking about"
+  },
+  {
+   "id": 239,
+   "debut": 12215.76,
+   "fin": 12239.6,
+   "temps_estime": false,
+   "titre": "Dog homing ability and Bobby the Wonder Dog",
+   "resume": "Like birds, dogs seem to have a homing ability possibly linked to Earth's magnetic field. The famous example is Bobby the Wonder Dog, lost in 1924 while his owners were on vacation, who walked roughly 2,800 miles home in six months.",
+   "mots_cles": [
+    "Bobby the Wonder Dog",
+    "dog homing",
+    "1924",
+    "magnetic field",
+    "lost dog",
+    "2,800 miles",
+    "dog return home"
+   ],
+   "texte": "distance, you [music] might have heard that you can take a dog many miles from its home, and it can somehow get back. It's true because like birds, they have a homing device which is likely related to Earth's [music] magnetic field. Maybe the most famous story about this involved Bobby the Wonderdog who was lost in 1924 while the owners were on vacation in the US. 6 months later, it was pawing at their [music] house door after walking in the region of 2,800 m."
+  },
+  {
+   "id": 240,
+   "debut": 12239.6,
+   "fin": 12262.48,
+   "temps_estime": false,
+   "titre": "Dogs use deception to get treats",
+   "resume": "Dogs can be cunning and manipulative, using deception to get treats. One dog may pretend something is happening outside so the other dogs run to look while it takes the best place on the sofa.",
+   "mots_cles": [
+    "dog deception",
+    "cunning",
+    "manipulative dogs",
+    "treats",
+    "sofa",
+    "pet behavior",
+    "dog social intelligence"
+   ],
+   "texte": "Dogs also demonstrate the ability to be cunning. As some scientists [music] point out, they use deception to get what they want. Our pets can be sneaky and manipulative when they want to maximize the number of tasty [music] treats they get to eat, said one writer. They do this kind of things to other dogs, too. Such as one dog will [music] pretend that something's going on outside the house, and that leads the other dogs to go and have a look. Meanwhile, that sneaky pooch takes the best [music] place on the sofa. It seems"
+  },
+  {
+   "id": 241,
+   "debut": 12262.48,
+   "fin": 12318.72,
+   "temps_estime": false,
+   "titre": "Vienna study: dogs detect unreliable humans",
+   "resume": "A University of Vienna study of 260 dogs used two buckets, one with a treat. After a handler had shown trustworthy pointing, the food was moved while the handler was away, and the dog correctly went to the other bucket despite being told otherwise. Apes and children under five tend to follow the adult, and dogs lose trust in unreliable people.",
+   "mots_cles": [
+    "University of Vienna",
+    "dog experiment",
+    "buckets",
+    "trust",
+    "unreliable handler",
+    "false belief",
+    "260 dogs",
+    "social intelligence"
+   ],
+   "texte": "they also know when we are being deceitful. A study at the University of [music] Vienna used 260 dogs of various breeds for some intelligence experiments. In them, someone who the dog didn't [music] know, a kind of handler, would take the dog to look at two buckets. In one of the buckets was a treat, and in the other was nothing. The handler told the dog to go [music] investigate the bucket with the food in it. Just by pointing and using language cues. When the dog pod some paper above the bucket, it found [music] a treat. Now, a bond of trust had been formed. In the next part of the experiment, the handler went out of the room and someone took the food out of bucket A and put it into B. The dog watched this. When the handler came back in [music] and told the dog to go to bucket A, it didn't. It went for B. The dog knew the handler was wrong. This might sound reasonable to you, but apes [music] and children under the age of five are apt to follow whatever an adult tells them to do in such situations. And that's the thing with dogs. You [music] actually don't have to be unreliable too many times for them to lose trust in you. If you do prove to be unreliable, that can lead to bad behavior in the household. One"
+  },
+  {
+   "id": 242,
+   "debut": 12318.72,
+   "fin": 12346.96,
+   "temps_estime": false,
+   "titre": "Dogs can learn hundreds of words: Betsy the border collie",
+   "resume": "Researchers say dogs have more sophisticated social intelligence than previously thought, evolved over their long history with humans. Some dogs know many words, such as a border collie named Betsy who knew 345 words and would fetch the named object.",
+   "mots_cles": [
+    "dog vocabulary",
+    "Betsy",
+    "border collie",
+    "345 words",
+    "dog words",
+    "social intelligence",
+    "dog learning"
+   ],
+   "texte": "researcher [music] said dogs have more sophisticated social intelligence than we thought. This social intelligence evolved selectively in their long life history with humans. [music] And if that's not already impressive, you need to know that some dogs can learn a long list of words. Sure, you already know that your dogs respond to [music] words like walkies or dinden or something silly like that, but some dogs know a lot of words. You could say any of 345 words to a border collie named Betsy and she would run off and try to find that very thing. Number seven, [music] cats."
+  },
+  {
+   "id": 243,
+   "debut": 12346.96,
+   "fin": 12379.52,
+   "temps_estime": false,
+   "titre": "Cats: the cat versus dog snobbery",
+   "resume": "Number seven is cats. Cat owners tend to see themselves as superior to dog owners and claim cats are smarter, usually based on things like cats not attacking vacuum cleaners or jumping through windows after fake sausages.",
+   "mots_cles": [
+    "cats",
+    "number seven",
+    "cat owners",
+    "dog owners",
+    "cat versus dog",
+    "cat intelligence",
+    "pet ownership"
+   ],
+   "texte": "We guess we have to talk about cats since we've known dogs. In the world of pet ownership, there's a kind of snobbery [music] in which cat owners perceive dog owners as inferior, needy even. While they are far more independent [music] just as their pets are, they scoff at dogs for being stupid and they always have to extol their cats many talents, which in any decent world would be called dogism. But they're right [music] in saying their cat is more intelligent than dogs, which, let's face it, is an assumption crudely based on things such as their cat [music] doesn't attack the vacuum cleaner and won't jump through a window to get a hold of a fake sausage. That dafted"
+  },
+  {
+   "id": 244,
+   "debut": 12379.52,
+   "fin": 12429.2,
+   "temps_estime": false,
+   "titre": "Neuron counts: dogs have twice as many as cats, but brain structure matters",
+   "resume": "Dogs have around 500 million neurons, about twice as many as cats, which are like processing units. Yet neuron count and brain size are not everything: an elephant has more neurons than a human, and how the brain is structured matters.",
+   "mots_cles": [
+    "neurons",
+    "dog brain",
+    "cat brain",
+    "500 million neurons",
+    "brain size",
+    "elephant neurons",
+    "brain structure",
+    "intelligence"
+   ],
+   "texte": "doggy on average has about twice the number of neurons in [music] its brain than the feline counterpart. But that matters. Neurons are like processing units. [music] So when you have more of them, you have more brain power. Dogs have around 500 million neurons and cats around half that. As you already know though, it's not just about the size or the number of neurons. It's more complicated than that. As one scientist said, small animals with absolutely small brains can be [music] surprisingly smart, and large animals with absolutely large brains relatively unintelligent. For instance, an elephant is packing more neurons than a human. But we don't see any [music] elephant sitting around on the savannah discussing their latest developments for self-replicating smart nanoobot weapons and talking about the cosmic futility they feel every morning when they wake up and go on [music] Ellie Tube. It's how the brain is structured that matters, what it's made of, and that's complicated. Size can matter, but we can't just go [music] on size alone. But back to cats. Some"
+  },
+  {
+   "id": 245,
+   "debut": 12429.2,
+   "fin": 12468.48,
+   "temps_estime": false,
+   "titre": "Cats: counting, object permanence and the string test",
+   "resume": "Studies suggest cats can't match dogs at counting and identifying quantities, but they understand object permanence, which human infants lack. In a 2009 experiment, cats couldn't work out which of many strings led to a treat and grabbed at everything.",
+   "mots_cles": [
+    "cats",
+    "object permanence",
+    "counting",
+    "string experiment",
+    "2009",
+    "cat cognition",
+    "treat test"
+   ],
+   "texte": "studies have shown that while they can be clever little animals, they can't keep up with canines when it comes to counting things and identifying [music] quantities. Still, on the upside for cats, they have the ability to know something exists even when it's not there. [music] Even when humans are really young, they don't have that ability. Sometimes referred to as object permanence. Dogs have it too, by the way. But let's just focus on cats right now. On the downside for [music] cats, an experiment in 2009 showed they had trouble with something rats or pigeons would probably find quite [music] easy. that was, they had to pull on a string and a treat came out when they did it. But then they were faced with lots of strings. [music] Some which led to a treat and others that didn't. The poor felines were all over the place. They just grabbed at everything. Stupid cats."
+  },
+  {
+   "id": 246,
+   "debut": 12468.48,
+   "fin": 12496.88,
+   "temps_estime": false,
+   "titre": "Cats persevere while dogs ask for help",
+   "resume": "Cats follow orders less because they've been domesticated for a shorter time than dogs. In problem-solving studies, dogs gave up sooner and looked to humans for help while cats persevered alone, though the narrator concludes dogs are slightly more intelligent overall.",
+   "mots_cles": [
+    "cats vs dogs",
+    "domestication",
+    "problem solving",
+    "perseverance",
+    "independent cats",
+    "dogs ask for help",
+    "cat behavior"
+   ],
+   "texte": "As for why cats [music] don't always follow orders, that's not necessarily related to being clever or being dumb. They just haven't been as domesticated [music] as long as dogs, which is probably why they like to go their own way. This could be a good thing when it comes to solving [music] problems, though. In studies with cats and dogs, both animals were asked to solve problems. Turned out that the dogs gave up faster and looked for help from humans, whereas [music] cats were more prone to persevere and complete the problem by themselves. Overall though, we think dogs [music] are just a bit more intelligent. Now, let's talk about"
+  },
+  {
+   "id": 247,
+   "debut": 12496.88,
+   "fin": 12561.6,
+   "temps_estime": false,
+   "titre": "Elephants: big brains, ritual mourning and empathy",
+   "resume": "Number six is elephants, whose 5 kg brain is smaller than a sperm whale's and a little bigger than a dolphin's. They bury their dead in a ritual way and mourn at graves, behavior seen otherwise only in primates and humans. They have complex frontal lobes, show emotional depth, greet old friends, and become quiet and tense at a dead friend's remains.",
+   "mots_cles": [
+    "elephants",
+    "number six",
+    "elephant mourning",
+    "grief",
+    "empathy",
+    "frontal lobes",
+    "elephant brain",
+    "burial ritual"
+   ],
+   "texte": "that big brain beast we mentioned earlier. Number six, elephants. You already know that elephants have a pretty [music] massive organ in their heads. It's smaller than the brain of a sperm whale and a little bit bigger than the animal we'll soon talk about, the dolphin. But the thing we want to discuss here is what kind of value do [music] elephants get for their 5 kg of brain. They might not be able to develop weapons of mass destruction. But they have some traits that they show that are pretty bright. For one, they bury their dead in a ritualistic kind of way, and they even mourn [music] by their grave. Not many animals do that. In fact, elephants might be the only ones besides primates and us humans. So, what does that tell you about elephants? It tells you [music] they suffer from grief and have a certain amount of empathy. Elephants are said to have complex frontal loes and with that [music] they have emotional depth. They rejoice when meeting with an old friend and they don't forget each other. When they come across a carcass of a past friend, [music] they know who it was and it saddens them. As one researcher said, they stop and become quiet and tense in [music] a different way from anything I've seen in other situations. Elephants aren't alone in being so emotional, but perhaps they stand [music] out a bit among animals. They also have some"
+  },
+  {
+   "id": 248,
+   "debut": 12561.6,
+   "fin": 12606.64,
+   "temps_estime": false,
+   "titre": "Elephants distinguish Masai and Kamba voices",
+   "resume": "A University of Sussex study played recordings to elephants in Kenya and found they can tell age, sex and sometimes ethnicity from a voice. Elephants became scared and huddled when hearing Masai adult men, who have a history of hunting elephants, but stayed calm for Kamba men, Masai women or children.",
+   "mots_cles": [
+    "elephants",
+    "University of Sussex",
+    "Masai",
+    "Kamba",
+    "Kenya",
+    "voice recognition",
+    "elephant hearing",
+    "threat detection"
+   ],
+   "texte": "wicked senses. According to a study undertaken by researchers at the University of Sussex [music] in Brighton, they showed that elephants can hear a voice and detect the age and sex of the person, but in some cases also the [music] ethnicity. That sounds weird, but it doesn't mean any ethnicity. The study involved researchers [music] playing a recorded message to the elephants. The message was the same, but it was spoken by members of two different tribes, the Masai and the Ka of [music] Kenya. Importantly, the Masai has a long history of hunting elephants. So when an adult male from the Masai tribe was heard talking, [music] the elephants got scared and huddled together as if they were in danger. But when they heard the kama guy say the same thing, they just chilled. When children or women from [music] the Masai tribe read the message, the elephants also didn't give a damn because women and kids have never been a threat to them. Elephants [music]"
+  },
+  {
+   "id": 249,
+   "debut": 12606.64,
+   "fin": 12667.92,
+   "temps_estime": false,
+   "titre": "Elephants use tools, paint and play music",
+   "resume": "Elephants have used sticks to scratch and blocks to reach fruit, and plugged water holes to stop evaporation. Elephants in Thailand paint, confirmed by the BBC, probably by learning a series of strokes, and an elephant named Ruby at the Phoenix Zoo got excited at the word paint. They also play instruments, creating near-melodic tunes, and one band ended songs with crescendos.",
+   "mots_cles": [
+    "elephants",
+    "tool use",
+    "elephant painting",
+    "Thailand",
+    "BBC",
+    "Ruby Phoenix Zoo",
+    "elephant music",
+    "crescendo"
+   ],
+   "texte": "have used tools, too, such as sticks with which to scratch themselves and blocks to stand on to get to highanging fruit. Some other elephants have been seen plugging up a water hole with something they made so the water couldn't [music] evaporate. As you know, it's the use of the tools that makes us human as unpopular as we are today in the animal kingdom. Tool use is [music] a good indicator of animal intelligence. Elephants can learn new stuff, too, such as painting pretty [music] pictures. Some people online have said this isn't true, and there's some cheating going on. But when the BBC went to investigate, the elephant was really [music] painting. In fact, they've been doing abstract paintings for years, and it is very much real, as you would know if you lived in parts of Thailand. It's not that the elephants are necessarily being creative, but that they've learned a bunch of strokes. They might even love painting. Every time an elephant named Ruby heard the word paint at the [music] Phoenix Zoo, she would get really excited. Elephants have also been known to play musical instruments, and when they do, they show that they can almost make a melodic tune rather than lots of disjointed [music] noise. One elephant band even finished its songs with crescendos. They are truly amazing"
+  },
+  {
+   "id": 250,
+   "debut": 12667.92,
+   "fin": 12704.64,
+   "temps_estime": false,
+   "titre": "Elephant mimicry and cooperative problem solving",
+   "resume": "Elephants play, show self-awareness and have outstanding memories. They can mimic other animals and humans, such as an elephant in South Korea that made the Korean words for sit, no, yes and lie down. They solve problems by switching methods, cooperate to pull a rope, and in a bucket experiment chose the fullest bucket 74% of the time.",
+   "mots_cles": [
+    "elephants",
+    "mimicry",
+    "Korean words",
+    "cooperation",
+    "rope experiment",
+    "bucket experiment",
+    "74%",
+    "problem solving"
+   ],
+   "texte": "animals, engaging in all kinds of play, showing self-awareness, having [music] an outstanding memory, and at times being able to mimic the noise of other animals, including humans. One [music] elephant in South Korea used a technique with its trunk to make the Korean words sit, no, yes, and lie down. As for [music] problem solving, elephants are animal brainiacs. They can take their time solving a problem, and when one method doesn't work, they switch to another. They've been shown to work [music] together when two elephants are required to pull a rope. And in another experiment, which involved lots of buckets and lots of apples being thrown into them, the elephants stood by and watched. And at the end of 74% [music] of the time, they chose the fullest bucket. Let's now move on to an animal"
+  },
+  {
+   "id": 251,
+   "debut": 12704.64,
+   "fin": 12740.0,
+   "temps_estime": false,
+   "titre": "Pigs: suffering in factory farms and slaughterhouses",
+   "resume": "Number five is pigs, who live hard lives in factory farms and slaughterhouses, which the narrator calls horrendous and cruel. Free range is better than factory farming but still a bad life. Pigs' screeching conveys pain, and the narrator ties this to how bright they are.",
+   "mots_cles": [
+    "pigs",
+    "number five",
+    "factory farming",
+    "slaughterhouse",
+    "animal cruelty",
+    "free range",
+    "pig suffering",
+    "swine"
+   ],
+   "texte": "people love to eat, but don't like thinking about how [music] it gets on their plate. Number five, pigs. Poor pigs. Man, they have a hard life. If you've ever seen what kind of conditions they live in before going to the slaughterhouse, [music] and what happens at the slaughterhouse, well, something you can't unknow once you've seen it. We recommend you Google it for yourself and get informed. It's truly horrendous, [music] cruel, and terrifying, and it's the lives of the most pigs in superdeveloped nations or in less developed nations. Free range is better than factory farm, but it's still a horrible life for the swine. When [music] you see videos of pigs in factory farms or slaughter houses, you can almost feel their pain, hear their pain in their screeching. [music] Part"
+  },
+  {
+   "id": 252,
+   "debut": 12740.0,
+   "fin": 12776.48,
+   "temps_estime": false,
+   "titre": "Pig emotions, personalities and social hierarchies",
+   "resume": "Pigs seem aware of what is happening to them and are emotional animals that feel stress, joy, fear and confusion. They have friendly or stubborn personalities, form social bonds in natural conditions and create hierarchies to keep harmony in the group.",
+   "mots_cles": [
+    "pigs",
+    "pig emotions",
+    "personalities",
+    "social bonds",
+    "hierarchies",
+    "pig awareness",
+    "stress",
+    "pig behavior"
+   ],
+   "texte": "of the reason why this is so hard is that pigs are very bright animals. It's as if they're aware of what's going on and what's going to happen to them. As if right before they're slaughtered, they totally know it. [music] You can see it in their desperation when they try to get away. Anyone who's kept pigs know they are a very emotional animal. It's obvious they feel stress, [music] joy, fear, confusion, and more. They have personalities, too, with some of them being really friendly and some being a bit too stubborn. Well, that's when they're not wasting away in overcrowded farms. If left to live a natural life, they form social bonds with other pigs. [music] And like some other animals we'll talk about later, they form hierarchies. That's to ensure there is some harmony in the group. Pigs"
+  },
+  {
+   "id": 253,
+   "debut": 12776.48,
+   "fin": 12816.96,
+   "temps_estime": false,
+   "titre": "Pigs are clean, communicate and cooperate",
+   "resume": "Left alone, pigs are tidy, choosing one toilet spot and even decorating their quarters with flowers. They wallow in mud only to cool down, avoid sunburn and bugs, and wipe it off with bark. They communicate with many grunts, show emotional contagion, work together to solve problems and sleep nose to nose.",
+   "mots_cles": [
+    "pigs",
+    "pig hygiene",
+    "mud",
+    "grunts",
+    "emotional contagion",
+    "dirty as a pig",
+    "pig communication",
+    "cooperation"
+   ],
+   "texte": "must hate those farms so much given that they [music] have to live in their own poop. Because when left to their own devices, they're really tidy and they choose a spot where everyone goes to the toilet. They even decorate their living quarters, sometimes [music] making them pretty with flowers. The saying dirty as a pig couldn't be more wrong. The only reason they like mud is to keep themselves [music] cool and not get sunburnt or keep bugs away. And they always make sure to use things such as bark to wipe the mud off later. Pigs [music] communicate using a long list of grunts. And that's why when things are bad, all the pigs suffer a kind of emotional contagion. But they can use this communication [music] for the good, showing in studies that they can work together to solve problems. When that's done, they sometimes bed down together nose [music] to nose, looking just like human lovers wrapped up in bed sheets."
+  },
+  {
+   "id": 254,
+   "debut": 12816.96,
+   "fin": 12849.12,
+   "temps_estime": false,
+   "titre": "Pig cognition studies: video game pigs Hamlet, Omelet, Ebony and Ivory",
+   "resume": "A study found pigs outperformed three-year-old children on cognition tasks and did better than any traditional domestic pet. Four pigs named Hamlet, Omelet, Ebony and Ivory played a video game with their snouts, and a researcher told the BBC you can see intelligence when you look a pig in the eye.",
+   "mots_cles": [
+    "pigs",
+    "pig intelligence",
+    "video game",
+    "Hamlet Omelet Ebony Ivory",
+    "BBC",
+    "cognition tasks",
+    "three-year-old child",
+    "snout"
+   ],
+   "texte": "According to one study, pigs were better at completing cognition tasks than a three-year-old [music] child and way better than any traditional domestic pet. In another study, four pigs named Hamlet, Omelet, Ebony, [music] and Ivory played a video game with their snouts, and they did pretty well. One researcher told the BBC, \"They're [music] not playing Minecraft, but they can manipulate a situation to get a reward. It's no surprise at all. When you look at a [music] pig right in the eye, you can tell there's intelligence there.\" So, pigs are skilled, they're compassionate, they're sensitive, and they're just [music] cool. Let's hope one day their existences aren't animal hell on Earth. Now, for an animal you"
+  },
+  {
+   "id": 255,
+   "debut": 12849.12,
+   "fin": 12883.12,
+   "temps_estime": false,
+   "titre": "Crows: Betty the crow makes a hook from wire",
+   "resume": "Number four is crows. A 2019 BBC article described Betty, a crow at Oxford University, who bent a piece of wire into a hook to fish a piece of pig heart out of a tube in her cage.",
+   "mots_cles": [
+    "crows",
+    "number four",
+    "Betty the crow",
+    "Oxford University",
+    "tool making",
+    "wire hook",
+    "BBC 2019",
+    "pig heart"
+   ],
+   "texte": "probably didn't expect to see on this list. Number four, crows. In 2019, the BBC asked a question. Crows could be the [music] smartest animal other than primates. The article started with a story about some Oxford University students and a crow named Betty. Betty had a problem. In [music] her cage, down a little tube was a bit of delicious pig heart. Sorry, pigs, but how could she get at it with just a beak [music] and some claws? Betty thought for a while and suddenly noticed that inside her cage was a bit of wire. So, she grabbed hold of the wire and pushed it against an object, so it was hooked at the end. She then went fishing for the heart and got it. Job well [music] done. Crows"
+  },
+  {
+   "id": 256,
+   "debut": 12883.12,
+   "fin": 12924.88,
+   "temps_estime": false,
+   "titre": "Crow neurons, the water displacement test and self-awareness",
+   "resume": "Crows have compact brains with about one and a half billion neurons. They were the first non-human animals to complete the task of raising floating food by dropping stones into a tube, which most kids can't do until about 7. They use tools in the wild, mourn the dead and, per a 2020 study, show signs of awareness of their own mental states.",
+   "mots_cles": [
+    "crows",
+    "neurons",
+    "water displacement",
+    "stones in tube",
+    "tool use",
+    "self-awareness",
+    "consciousness",
+    "2020 study"
+   ],
+   "texte": "might have tiny brains, but they are compact, having on average one and a half billion neurons. It's those neurons that have made the crows the best at certain [music] tests. They became the first animal outside of humans to complete a task to secure some food floating in water at the bottom [music] of a tube. To get it out, they started picking up stones to displace the water and bring the food to the top. Most kids can't do this until [music] they're about 7 years old. Crows use tools in the wild all the time. They mourn their dead and they also are self-aware, being able, according to a [music] 2020 study, to contemplate what's in their heads. In short, scientists measured their brain stimulus when [music] they're asked to complete a task. It was shown that the birds didn't just complete the task, but they were aware that they had done it. This relates [music] to what we call consciousness. Crows don't forget people"
+  },
+  {
+   "id": 257,
+   "debut": 12924.88,
+   "fin": 12959.28,
+   "temps_estime": false,
+   "titre": "Crows remember human faces and distinguish languages",
+   "resume": "In an experiment, people in masks tagged crows, and later the crows dive-bombed only people wearing the same masks. In another study, crows used to hearing Japanese ignored Japanese recordings but became animated when they heard Dutch voices.",
+   "mots_cles": [
+    "crows",
+    "mask experiment",
+    "face recognition",
+    "dive-bombing",
+    "Japanese",
+    "Dutch",
+    "language discrimination",
+    "crow memory"
+   ],
+   "texte": "either. In another experiment, humans wearing masks [music] tagged some crows and let them fly off. Later, people wearing the same masks walked around and the crows divebombed them, presumably because [music] they didn't much like being tagged. Each crow chose the correct mask to dive bomb rather than just any other humans. Crows might even be [music] able to differentiate between human languages. One study involved crows that were used to Japanese people talking. The researchers played the crow's Japanese voices on a recording. They didn't seem interested at all, perhaps because they'd heard [music] something similar before. But when the recording featured Dutch voices, the crows became animated and seemed enraptured by the voices. Crows are also"
+  },
+  {
+   "id": 258,
+   "debut": 12959.28,
+   "fin": 12995.6,
+   "temps_estime": false,
+   "titre": "Crows deceive, plan ahead and use cars to crack nuts",
+   "resume": "Crows plan for the future by caching food, and when watched they pretend to hide food while hiding it in their feathers. They drop nuts in the street for cars to crack and wait for the green crosswalk sign before safely retrieving the nut.",
+   "mots_cles": [
+    "crows",
+    "food caching",
+    "deception",
+    "plan for the future",
+    "cars crack nuts",
+    "crosswalk",
+    "crow behavior",
+    "feathers"
+   ],
+   "texte": "sly. Many animals plan for the future. As you can see, when [music] intelligent animals such as foxes, rats, and squirrels hide their food. But crows take things a [music] step further. Sometimes they're about to hide something and then they notice another crow is watching and still they carry on pretending to hide the food. They've actually hidden it in their feathers with the plan [music] to hide it when the other crow is busy looking for food that's not there. If that isn't cool, crows also use humans to help them eat. Let's just say they have a nut, but they can't crack it. No problem. They just drop it in the street where they know a car will run over it. They've even been known to wait for the [music] crosswalk sign to go green before they safely stroll across the street to eat the cracked nut. All right, now on to"
+  },
+  {
+   "id": 259,
+   "debut": 12995.6,
+   "fin": 13025.6,
+   "temps_estime": false,
+   "titre": "Rats: small brains but structurally similar to humans",
+   "resume": "Number three is rats, used extensively in experiments from mazes to drug studies and said to be among the brightest animals despite a small brain. A researcher explained that although the rat brain is smaller and less complex, it is remarkably similar to the human brain in structure and function.",
+   "mots_cles": [
+    "rats",
+    "number three",
+    "rat brain",
+    "experiments",
+    "mazes",
+    "neurons",
+    "rat intelligence",
+    "brain similarity"
+   ],
+   "texte": "another of your favorite animals. Number three, rats. We should know damn [music] well rats are clever because we certainly use enough of them for our experiments. From trapping them in mazes to getting them hooked on drugs, rats are said to [music] be some of the brightest animals on the planet. But again, they have a very small brain. A researcher was asked this and she [music] responded, \"Even though the rat brain is smaller and less complex than the human brain, research has shown that the two are remarkably similar in structure and function. Both consist of a vast [music] amount of highly connected neurons that are constantly talking to each other.\" There's the"
+  },
+  {
+   "id": 260,
+   "debut": 13025.6,
+   "fin": 13054.48,
+   "temps_estime": false,
+   "titre": "Rats learn tricks, laugh and free other rats",
+   "resume": "Rats are great at performing tasks as long as they get something out of it, and tickling makes them emit rat laughter, a noise humans can't hear. In studies, some rats freed other rats from cages rather than taking a food reward and leaving them behind.",
+   "mots_cles": [
+    "rats",
+    "rat laughter",
+    "tickling",
+    "prosocial behavior",
+    "freeing rats",
+    "sacrifice",
+    "trainable",
+    "rat studies"
+   ],
+   "texte": "saying, you can't teach an old dog new tricks, but [music] it seems with rats, you can always teach them new tricks. They're one of the best animals at performing tasks humans have asked them to do. But there usually has to be something in it for them. If you give them a stroke after that, they emit a noise that we humans [music] can't hear. But we now know that it's rat laughter. If that doesn't enamor you, studies have also shown rats sacrifice [music] for the greater good. In those studies, some rats chose to free other rats from cages rather than go for a food reward and leave the other rats [music] behind bars. They're definitely smart animals,"
+  },
+  {
+   "id": 261,
+   "debut": 13054.48,
+   "fin": 13089.52,
+   "temps_estime": false,
+   "titre": "Belgian study: rats outperform humans at pattern tasks",
+   "resume": "In a Belgian study, rats and humans were taught to categorize good and bad patterns and then judged new ones. According to study leader Ben Verki, the rats outperformed humans when things got more complex, finding loopholes humans don't think of.",
+   "mots_cles": [
+    "rats",
+    "Belgium study",
+    "pattern recognition",
+    "rats outperform humans",
+    "Ben Verki",
+    "cognitive tasks",
+    "loopholes",
+    "complex tasks"
+   ],
+   "texte": "but in one study in Belgium, they performed even better than humans. The rats and humans were taught to [music] look at certain good and bad patterns, and they were given new patterns to look at and were asked to say if they were good or bad. They weren't asked [music] as in talking, of course, but directed to choose in another way. The study leader Ben Verki said, \"The rats outperformed the humans at one stage in the study when things got more complex, the rats just had a better way [music] of working things out. As one scientist said, although rats may not approach cognitive tasks using strategies observed in human subjects, they are frequently successful [music] on their own terms.\" He said, \"Rats find loopholes to complete a task that humans don't tend to think about.\" All right,"
+  },
+  {
+   "id": 262,
+   "debut": 13089.52,
+   "fin": 13117.76,
+   "temps_estime": false,
+   "titre": "Dolphins: why they are on the list and why they have complex brains",
+   "resume": "Number two is dolphins, chosen over the big-brained whale and the smart octopus. Female dolphins give birth only a few times and spend a lot of time teaching their young in a complex environment, which requires a complex brain including a large neocortex.",
+   "mots_cles": [
+    "dolphins",
+    "number two",
+    "neocortex",
+    "teaching young",
+    "dolphin brain",
+    "sperm whale",
+    "octopus",
+    "complex environment"
+   ],
+   "texte": "it's time we talked about something that lives in the sea. Number two, dolphins. Sure, [music] we could have gone for the bigrained whale, and we might have chosen the incredibly smart octopus. [music] But in the end, we went for dolphins. Female dolphins only give birth a few times in their lives, but [music] when they do, they spend a lot of time teaching their young. These youngsters grow up in a complex environment with many rules. To deal with that, they need a complex brain, and dolphins have one, including a large neoortex, the part of the brain associated with intelligence. [music]"
+  },
+  {
+   "id": 263,
+   "debut": 13117.76,
+   "fin": 13152.4,
+   "temps_estime": false,
+   "titre": "Dolphin play, empathy and the mirror test",
+   "resume": "Dolphins play by making and biting bubbles and sometimes help other species, including humans in trouble, which shows empathy. They are among the few animals that pass the mirror test, noticing a mark on their body in a mirror, which could indicate self-awareness.",
+   "mots_cles": [
+    "dolphins",
+    "mirror test",
+    "self-awareness",
+    "play",
+    "bubbles",
+    "empathy",
+    "helping humans",
+    "dolphin behavior"
+   ],
+   "texte": "Dolphins, like elephants, engage in complex play, such as making bubbles in the water and biting them for fun. They might even help other species when they're in trouble, which they've done with humans a few times when humans are looking like they're in trouble. Not many animals do that, which shows empathy as well as intelligence. Dolphins are also one of the few animals [music] to pass something called the mirror test, which could mean they are self-aware. Basically, the test entails putting a mark on an animal when it's unconscious or [music] at least not aware of what's going on. It then gets a mirror shoved in front of it, and if it notices the mark, often a red [music] blotch, it has seen the change and so is self-aware. As for problem solving, in"
+  },
+  {
+   "id": 264,
+   "debut": 13152.4,
+   "fin": 13180.48,
+   "temps_estime": false,
+   "titre": "Dolphin problem solving and teaching: Kelly and the sponge",
+   "resume": "A dolphin named Kelly was rewarded with fish for bringing waste paper, and learned to hide a piece under a rock and tear it into smaller pieces to get more fish. Dolphins pass knowledge on with sounds, such as adults teaching the young to use sponges on their snouts to avoid injury while foraging.",
+   "mots_cles": [
+    "dolphins",
+    "Kelly the dolphin",
+    "problem solving",
+    "sponge tool",
+    "teaching",
+    "foraging",
+    "dolphin culture",
+    "fish reward"
+   ],
+   "texte": "one experiment, a [music] dolphin named Kelly was given some fish treats every time she brought a piece of waste paper to a human. She wanted more [music] fish, so of course she soon learned to get one piece, hide it under a rock, rip it up, and take the humans much smaller [music] pieces each time. That meant more fish. Dolphins are also really good at passing on such knowledge using various [music] sounds. They're excellent teachers, as is seen when adults teach the young that if they go foraging with a bit of sponge on their snouts, they'll get hurt less when hitting various [music] sharp objects."
+  },
+  {
+   "id": 265,
+   "debut": 13180.48,
+   "fin": 13214.48,
+   "temps_estime": false,
+   "titre": "Dolphin social brains and why human cooperation matters",
+   "resume": "Dolphins are emotional, with large brains for their size and a paralimbic system that lets them live in large groups with complex relationships. The narrator argues that group cooperation is what makes humans powerful, and that animals need hierarchies and social systems to avoid chaos.",
+   "mots_cles": [
+    "dolphins",
+    "paralimbic system",
+    "social groups",
+    "cooperation",
+    "hierarchies",
+    "emotional animals",
+    "human collaboration",
+    "complex relationships"
+   ],
+   "texte": "And if dolphins look like emotional creatures, it's because they are. For their size, they have really big brains. And a part of that brain is something called the paralytic system. Scientists say this is why dolphins can live [music] in large groups and have complex relationships with all the members. The ability to work together in groups [music] is what makes humans so powerful. But for most animals, it's just not possible. Animals have to form hierarchies and social systems to be successful. Otherwise, you can have total chaos. It's this collaboration that humans [music] have that's the reason you're watching this video right now. It took a lot of work to get from the days when we were grunting at [music] each other in caves to now."
+  },
+  {
+   "id": 266,
+   "debut": 13214.48,
+   "fin": 13247.36,
+   "temps_estime": false,
+   "titre": "Primates introduction: apes, chimpanzees and orangutans",
+   "resume": "Number one is primates, which have over 500 species ranging from fist-sized to King Kong-like, living in trees or on the ground in groups of about 15 to 150. The apes, not the monkeys, are the most intelligent primates, namely orangutans and chimpanzees, with very different lifestyles. Chimps live in groups with a strict dominance hierarchy.",
+   "mots_cles": [
+    "primates",
+    "number one",
+    "apes vs monkeys",
+    "chimpanzees",
+    "orangutans",
+    "500 species",
+    "dominance hierarchy",
+    "social order"
+   ],
+   "texte": "Which brings us to the number one spot on this list. Number one, primates. Which primates do [music] we choose? Since there are over 500 species from ones only as big as your fist to ones that look like King Kong. Some of them live in trees and small groups and [music] some live mostly down on the ground in groups of around 15 to 150. It's the apes, not the [music] monkeys, that are the most intelligent primates. That's namely orangutans and chimpanzees which actually [music] have very different habits and lifestyles while also being very similar. Chimps live in groups and they have a strict social order revolving around the dominance hierarchy we just talked about. Without"
+  },
+  {
+   "id": 267,
+   "debut": 13247.36,
+   "fin": 13293.12,
+   "temps_estime": false,
+   "titre": "Chimp hierarchy: alpha males, violence and grooming",
+   "resume": "Chimps sometimes beat up or kill members of their own group, apparently linked to problems in the hierarchy, and a good alpha male needs respect as well as fear. They also show kindness, mourn their dead and spend much time grooming, which signals group membership and is as important as violence.",
+   "mots_cles": [
+    "chimpanzees",
+    "alpha male",
+    "dominance hierarchy",
+    "grooming",
+    "chimp violence",
+    "mourning",
+    "kindness",
+    "group membership"
+   ],
+   "texte": "this order, they wouldn't be successful at [music] survival. But it does sometimes seem brutal for what looks like no good reason they beat up and rip apart a member of their own group. It doesn't seem like an intelligent thing [music] to do given that the chimp you've just killed could have your back one day. It also doesn't look great to some of the other chimps who might fear and distrust the instigator of [music] the beatdown. Remember that a good alpha male isn't just tough. It's also fair and needs respect just as much as fear from the group. It's not always clear why [music] chimps kill their own, but at the end of the day, it has to be something to do with a problem in the hierarchy. Some chimps [music] still need kicking out and that usually means a lot of blood being spilled. Still, they also show great kindness and they mourn for their dead. With primates, much time is spent grooming [music] each other, which shows you are a solid member of the group. So, the love they show is as important as any [music] violence. If there was a chimp social"
+  },
+  {
+   "id": 268,
+   "debut": 13293.12,
+   "fin": 13328.56,
+   "temps_estime": false,
+   "titre": "Chimp group strategies, food sharing and leadership styles",
+   "resume": "Chimps forage and fight in groups, sometimes using battle strategies, and share meat from hunts with members who did not take part. Leadership varies: harsh rulers may be overthrown, so some tough love and grooming work better than threats of violence.",
+   "mots_cles": [
+    "chimpanzees",
+    "group hunting",
+    "food sharing",
+    "leadership",
+    "overthrown leaders",
+    "battle strategies",
+    "iron fist",
+    "tough love"
+   ],
+   "texte": "media platform, everyone would write, \"Relationship complicated.\" But that just shows how clever they are. They forage in groups and they fight in groups, [music] sometimes showing battle strategies other animals would not be able to come up with. If chimps have been on a hunt and [music] tore apart some poor monkey, they're usually sharing the food with the others who haven't been part of the hunt. How they share also shows their cunning and kindness. [music] It's all part of a larger scheme in the game of life. They are complex when it comes to leadership, too. Some chimps rule with an iron [music] fist and others are fairer and do a lot more grooming. In some cases, the ones who've been harsh get overthrown, [music] so it pays to show some tough love and not just rule with a threat of violence."
+  },
+  {
+   "id": 269,
+   "debut": 13328.56,
+   "fin": 13350.64,
+   "temps_estime": false,
+   "titre": "Chimp communication and tool use",
+   "resume": "Chimps communicate with grunts, screams and body language. They fish for termites and ants with sticks and learn from older chimps to use a rock as an anvil to crack nuts. All sorts of tools are used by chimps, including weapons.",
+   "mots_cles": [
+    "chimpanzees",
+    "communication",
+    "body language",
+    "termite fishing",
+    "anvil",
+    "nut cracking",
+    "tool use",
+    "learning from elders"
+   ],
+   "texte": "They use grunts and screams [music] and other noises to communicate, and they use all kinds of body language to put across how they feel. They fish for termites and ants using sticks [music] and stocks. And after looking at how the older chimps do it, they can learn how to use a rock as an anvil and smash a nut on another rock or tree branch. It's pretty ingenious for an animal, but all sorts of tools are used by chimps. [music] They use weapons, too. At"
+  },
+  {
+   "id": 270,
+   "debut": 13350.64,
+   "fin": 13388.08,
+   "temps_estime": false,
+   "titre": "Zoo chimp stockpiles rocks at night; chimps build ladders",
+   "resume": "At Furuvik Zoo in Sweden, a chimp collected rocks at night and made secret ammunition piles to throw at visitors when they returned, showing he planned attacks ahead. Chimps have also built makeshift ladders to escape their enclosures, building them first and taking them down at night. They are the closest animals to humans, for better and worse.",
+   "mots_cles": [
+    "chimpanzees",
+    "Furuvik Zoo",
+    "Sweden",
+    "rock throwing",
+    "ammunition piles",
+    "planning ahead",
+    "makeshift ladders",
+    "zoo escape"
+   ],
+   "texte": "Ferufic Zoo in Sweden, one chimp didn't much like the crowds upsetting his peace, so he started throwing rocks at people. The zookeepers had no idea where the chimp had gotten so many [music] rocks, so they filmed him during the night. Turned out he collected rocks and made secret ammunition piles, which he' used when he knew visitors were coming back. It's not that unusual for chimps to throw things at people. It's just part of them [music] wanting to look dominant. But what's amazing here is how this chimp planned his attacks the night before or days before. [music] They've also been known to construct makeshift ladders to get out of their enclosures, building them first and taking them down at night. We could add more, but [music] you get the picture. These animals are the closest we have to ourselves, the good, the bad, and the ugly. As for"
+  },
+  {
+   "id": 271,
+   "debut": 13388.08,
+   "fin": 13414.96,
+   "temps_estime": false,
+   "titre": "Orangutans: timid, solitary and no hierarchy",
+   "resume": "Orangutans are less unpredictable than chimps and fairly timid, mostly because they don't live in hierarchies. They are quite solitary, males don't raise the young, and the alpha shows up only if there is a problem. It's debatable whether they are more intelligent than chimps.",
+   "mots_cles": [
+    "orangutans",
+    "solitary",
+    "no hierarchy",
+    "timid",
+    "males don't raise young",
+    "orangutans vs chimps",
+    "alpha male",
+    "temperament"
+   ],
+   "texte": "orangutans, they aren't [music] quite as unpredictable as chimps, so there's little chance one would pull off your face for no obvious reason. Orangutans are [music] fairly timid most of the time, but that's mostly because they don't live in hierarchies like chimps. Orangutans are also quite solitary and the males don't bring up the young. Although they will hang out together from time to time and if push comes to shove, the alpha would turn up and sort out a problem. It's debatable if orangutans are more intelligent [music] than chimps, although we know who we'd prefer to spend a quiet afternoon with."
+  },
+  {
+   "id": 272,
+   "debut": 13414.96,
+   "fin": 13450.32,
+   "temps_estime": false,
+   "titre": "Orangutan tool kits and calculated reciprocity",
+   "resume": "Orangutans rarely eat meat, spend a lot of time relaxing and use complex tools, even tool kits with each tool for a specific task. In captivity they have used hammers and saws. They are the first animal shown to manage gift exchanges using calculated reciprocity, weighing up what they receive.",
+   "mots_cles": [
+    "orangutans",
+    "tool kits",
+    "hammers and saws",
+    "calculated reciprocity",
+    "gift exchange",
+    "captivity",
+    "complex tools",
+    "foraging"
+   ],
+   "texte": "They spend a lot of time chilling, and when they [music] go out foraging, they don't often eat meat. They might use any number of really complex tools. In some instances, they've been seen to have [music] not just tools, but often have tool kits with each tool used for specific tasks. In captivity, they've used things such as hammers and saws. Although, they won't be getting hired to fix your deck anytime soon. They [music] can match chimps in many ways, but they are the first animal in the world to show they can manage gift exchanges using something called calculated reciprocity. That's because you're thinking, \"Well, he gave me a crap gift for Christmas, so he's getting something equally rubbish back.\" Orangutans have their gift exchanges weighed up. What's"
+  },
+  {
+   "id": 273,
+   "debut": 13450.32,
+   "fin": 13484.16,
+   "temps_estime": false,
+   "titre": "Orangutan mothers delay alarm calls, talking about the past",
+   "resume": "Researchers dressed as predators and observed orangutan mothers staying silent while danger passed, then telling their young afterward. Orangutans may be the first animal to communicate about the past, showing consciousness rather than instinct.",
+   "mots_cles": [
+    "orangutans",
+    "alarm calls",
+    "displaced reference",
+    "talking about the past",
+    "predator experiment",
+    "orangutan mother",
+    "consciousness",
+    "hoot"
+   ],
+   "texte": "more, they might be the first animal to talk about the past. We know this because scientists observed orangutan mothers who when danger was [music] passing by. She didn't move or make a noise. But when the danger had passed, she went over to her kids and in an orangutan speech said [music] something like, \"Watch out, kiddo. That damn cloud of leopard's back again.\" We should say that to conduct this experiment, the researchers [music] dressed up as predators. All kinds of primates use a special kind of hoot when dangerous lurking. But what hadn't been seen before is animals waiting several minutes and then sounding [music] the alarm. It shows a good deal of consciousness rather than a natural instinctive reflex. So, we can't say"
+  },
+  {
+   "id": 274,
+   "debut": 13484.16,
+   "fin": 13510.08,
+   "temps_estime": false,
+   "titre": "Which ape is smartest? The screwdriver anecdote",
+   "resume": "The narrator can't name the smartest ape because each is good at different things related to its lifestyle. A zookeeper's anecdote says gorillas and chimps sniff, taste and discard a screwdriver while an orangutan examines it, hides it and uses it at night to dismantle his cage.",
+   "mots_cles": [
+    "smartest ape",
+    "gorilla",
+    "chimpanzee",
+    "orangutan",
+    "screwdriver",
+    "zookeeper anecdote",
+    "cage escape",
+    "ape comparison"
+   ],
+   "texte": "which is the smartest ape because they're all good at different things and what they're good at relates to how they live their life. But, we do like this bit of information passed on by a zookeeper. Give a gorilla a screwdriver and he will sniff it, taste it, and then discard it. Give the screwdriver to a chimp and he will sniff it, taste it, and then discard it. Give the screwdriver to an orangutan and he will examine it, hide it, and at night use it to disassemble his [music] cage. While a chimp might use the stab your eyes out, which we guess is also very human."
+  },
+  {
+   "id": 275,
+   "debut": 13510.08,
+   "fin": 13518.0,
+   "temps_estime": false,
+   "titre": "Outro and next video suggestions",
+   "resume": "The video ends with a sign-off and suggestions to watch a video about what if animals went to world war with humans or why you wouldn't survive a town full of ants.",
+   "mots_cles": [
+    "outro",
+    "next videos",
+    "animals world war",
+    "town full of ants",
+    "video end",
+    "sign-off"
+   ],
+   "texte": "That's it for today. Now you need to watch [music] what if animals went to world war with humans or have a look at why you wouldn't survive a town full of ants."
   }
  ]
 }
