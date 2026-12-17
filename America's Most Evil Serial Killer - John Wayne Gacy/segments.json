@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "video_id": "U0ErDYZRs9I",
+  "titre_video": "America's Most Evil Serial Killer - John Wayne Gacy",
+  "duree_s": 58.85,
+  "avancement": {
+    "lignes_traitees": 60,
+    "fin_traitee_s": 58.85,
+    "nb_lignes_total": 60,
+    "complet": true
+  },
+  "nb_segments": 4,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.12,
+      "fin": 24.93,
+      "temps_estime": false,
+      "titre": "Gacy's respectable public image and Pogo the Clown",
+      "resume": "John Wayne Gacy was a well-known, popular figure in the suburbs north of Chicago, with a successful construction business, regular church attendance, a second wife and two stepdaughters. He threw lavish neighborhood parties where he entertained children dressed as his clown alter ego, Pogo the Clown.",
+      "mots_cles": [
+        "John Wayne Gacy",
+        "killer clown",
+        "Pogo the Clown",
+        "Chicago suburbs",
+        "construction business",
+        "church",
+        "stepfather",
+        "neighborhood parties"
+      ],
+      "texte": "This is why the real killer clown John Wayne Gay was America's worst serial killer. John Wayne Gay was a well-known and popular figure in the suburbs north of Chicago. He owned a successful construction business , attended church faithfully, was married to his second wife, and appears to have been a devoted stepfather to her two daughters. He even threw lavish neighborhood parties where he dressed up as Pogo the Clown, his clown alter ego, to entertain the children."
+    },
+    {
+      "id": 2,
+      "debut": 24.93,
+      "fin": 35.93,
+      "temps_estime": false,
+      "titre": "Hidden life as a serial killer and sex offender",
+      "resume": "Behind the respectable facade, Gacy was a brutal serial killer and sex offender, and people began to disappear around him as his murderous urges grew. It is likely that some of his victims were as young as 9 years old.",
+      "mots_cles": [
+        "serial killer",
+        "sex offender",
+        "disappearances",
+        "murderous urges",
+        "young victims",
+        "John Wayne Gacy",
+        "double life"
+      ],
+      "texte": "However, behind all this was a brutal serial killer and sex offender. People began to disappear around Gaia as his murderous urges grew. It is likely that he even killed victims as young as 9 years old. When"
+    },
+    {
+      "id": 3,
+      "debut": 35.93,
+      "fin": 44.63,
+      "temps_estime": false,
+      "titre": "Arrest on drug charges and false confession",
+      "resume": "When Gacy was arrested on drug charges, he confessed to a single murder committed in self-defense. Police breaking into the underground crawl space of his house found a completely different story.",
+      "mots_cles": [
+        "arrest",
+        "drug charges",
+        "confession",
+        "self-defense",
+        "underground crawl space",
+        "police search",
+        "John Wayne Gacy"
+      ],
+      "texte": "Gaye was finally arrested on drug charges, he confessed to one murder in self- defense. However, when officers broke into Geia's underground, it told a completely different story."
+    },
+    {
+      "id": 4,
+      "debut": 44.63,
+      "fin": 58.85,
+      "temps_estime": false,
+      "titre": "Victims, death sentence and execution in 1994",
+      "resume": "Gacy killed at least 32 young men for sexual pleasure and buried many of them under his house. He was sentenced to death and executed by lethal injection in 1994, and his reputation as a murderer still hurts clowns.",
+      "mots_cles": [
+        "32 victims",
+        "young men",
+        "buried under house",
+        "death sentence",
+        "lethal injection",
+        "1994 execution",
+        "clowns",
+        "John Wayne Gacy"
+      ],
+      "texte": "He killed at least 32 young men for sexual pleasure and buried many of them under his house. Gayle was sentenced to death for his numerous crimes and executed by lethal injection in 1994. His reputation as a murderer still hurts clowns."
+    }
+  ]
+}
