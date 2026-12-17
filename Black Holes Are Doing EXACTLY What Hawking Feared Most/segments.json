@@ -1,0 +1,541 @@
+{
+  "version": 1,
+  "video_id": "Aduvkhp-stg",
+  "titre_video": "Black Holes Are Doing EXACTLY What Hawking Feared Most",
+  "duree_s": 1003.2,
+  "avancement": {
+    "lignes_traitees": 205,
+    "fin_traitee_s": 1003.2,
+    "nb_lignes_total": 205,
+    "complet": true
+  },
+  "nb_segments": 31,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.24,
+      "fin": 23.91,
+      "temps_estime": true,
+      "titre": "Intro: black holes as cosmic destroyers",
+      "resume": "Black holes are presented as terrifying objects that warp time, break physics and erase information. The episode of The Infographics Show promises to explain how a black hole will delete the whole universe over trillions of years.",
+      "mots_cles": [
+        "black holes",
+        "information erasure",
+        "universe deletion",
+        "The Infographics Show",
+        "intro",
+        "warp time"
+      ],
+      "texte": "Black holes are the most terrifying things in existence - silent monsters that warp time and shatter physics. They don’t just swallow stars and planets - they erase information itself. Over trillions of years, they’ll consume everything we know… and then, they’ll vanish too. On today’s episode of The Infographics Show, we’re explaining how a black hole will delete our entire universe"
+    },
+    {
+      "id": 2,
+      "debut": 23.91,
+      "fin": 67.52,
+      "temps_estime": true,
+      "titre": "Massive star collapse and the singularity",
+      "resume": "A star at least 20 times the Sun's mass runs out of fuel and its core collapses in under a second as gravity beats nuclear fusion. Matter compresses to a singularity of infinite density, with a teaspoon weighing as much as Mount Everest.",
+      "mots_cles": [
+        "massive star",
+        "core collapse",
+        "nuclear fusion",
+        "gravity",
+        "singularity",
+        "infinite density",
+        "teaspoon Mount Everest"
+      ],
+      "texte": "When a star at least 20 times more massive than our Sun runs out of fuel, it faces a crisis. For millions of years, the star has been in perfect balance - nuclear fusion pushing outward from the core, gravity pulling inward. But once the fuel is gone… that balance collapses. Without fusion to hold it up, gravity wins. The star's core collapses in less than a second, compressing matter so dense that a teaspoon would weigh as much as Mount Everest. But the collapse doesn't stop there… or ever, really. The matter keeps compressing until it becomes a \"singularity\" - a point of infinite density where physics breaks down completely. This creates a gravitational field so intense it warps spacetime itself."
+    },
+    {
+      "id": 3,
+      "debut": 67.52,
+      "fin": 98.56,
+      "temps_estime": false,
+      "titre": "Spacetime, event horizon and Earth as a black hole",
+      "resume": "Spacetime is compared to a rubber sheet that a black hole punches through. The event horizon is the point of no return where escape velocity exceeds light speed, and Earth compressed into a black hole would be smaller than a marble.",
+      "mots_cles": [
+        "spacetime",
+        "rubber sheet",
+        "event horizon",
+        "escape velocity",
+        "speed of light",
+        "Earth black hole",
+        "marble"
+      ],
+      "texte": "Imagine spacetime as a stretched rubber sheet. A bowling ball makes a dip in the sheet. A black hole? Well that punches a hole straight through. The \"event horizon\" is the point of no return, the boundary where escape velocity exceeds the speed of light. Cross that line, and you're not just doomed, you're actually deleted, at least from the universe's perspective. If Earth somehow collapsed into a black hole that event horizon would be less than an inch across. An entire planet's worth of matter, compressed into a sphere smaller than a marble."
+    },
+    {
+      "id": 4,
+      "debut": 98.56,
+      "fin": 116.0,
+      "temps_estime": false,
+      "titre": "Black holes are invisible and detected indirectly",
+      "resume": "Black holes emit no light and are detected only through their effects, such as stars orbiting invisible partners and matter heated to millions of degrees before disappearing.",
+      "mots_cles": [
+        "invisible black holes",
+        "detection",
+        "orbiting stars",
+        "accretion heating",
+        "stealth predators"
+      ],
+      "texte": "And here's the most unsettling part - black holes are completely invisible. They're the ultimate stealth predators. We can only detect them by watching what they do to everything around them - stars orbiting invisible partners, matter heating to millions of degrees before vanishing forever into the void."
+    },
+    {
+      "id": 5,
+      "debut": 116.0,
+      "fin": 168.0,
+      "temps_estime": false,
+      "titre": "Stellar-mass black holes and V616 Monocerotis",
+      "resume": "Stellar-mass black holes form from dying massive stars and weigh 5 to 50 solar masses. The Milky Way holds about 100 million, and the closest known, V616 Monocerotis, is 3,000 light-years away and feeding on a companion star.",
+      "mots_cles": [
+        "stellar-mass black hole",
+        "V616 Monocerotis",
+        "Milky Way",
+        "companion star",
+        "3000 light-years",
+        "5 to 50 solar masses"
+      ],
+      "texte": "Black holes basically come in three versions - each one more terrifying than the last. Stellar-Mass Black Holes are your run-of-the-mill void destroyers. They’re the most common type, but that doesn’t make them any less terrifying. Born from the violent death of massive stars, they typically weigh in at 5 to 50 times the mass of our Sun. They’re like soul-sucking landmines scattered throughout every galaxy. Our Milky Way alone contains an estimated 100 million of these invisible killers drifting silently through space. The closest one we know about, called V616 Monocerotis, sits just 3,000 light-years away. In cosmic terms, that's practically next door. It's currently feeding on a companion star, slowly stripping away its partner's atmosphere and essence in a process that will take millions of years. The victim star has no escape - it's being eaten alive in slow motion."
+    },
+    {
+      "id": 6,
+      "debut": 168.0,
+      "fin": 198.64,
+      "temps_estime": false,
+      "titre": "Supermassive black holes and Sagittarius A*",
+      "resume": "Supermassive black holes weigh millions to billions of solar masses and sit at the center of every major galaxy. Sagittarius A*, 26,000 light-years away and 4 million solar masses, is currently quiet.",
+      "mots_cles": [
+        "supermassive black hole",
+        "Sagittarius A*",
+        "galactic center",
+        "Milky Way",
+        "4 million solar masses",
+        "26000 light-years"
+      ],
+      "texte": "Then there’s supermassive black holes. These are the real monsters of the universe. They weigh anywhere from millions to billions of times more than our Sun. Every major galaxy has one lurking at its center, including our own. Sagittarius A* sits at the heart of our Milky Way, about 26,000 light-years from Earth. It weighs 4 million times more than our Sun and could swallow our entire solar system. Right now, it's relatively quiet - just occasionally snacking on gas clouds and a star that wanders too close."
+    },
+    {
+      "id": 7,
+      "debut": 198.64,
+      "fin": 231.84,
+      "temps_estime": false,
+      "titre": "Primordial black holes",
+      "resume": "Primordial black holes are theoretical objects from the early Big Bang that could range from microscopic to mountain-sized. Scientists are unsure they exist, but some could be atom-sized with asteroid mass and drifting through the solar system.",
+      "mots_cles": [
+        "primordial black holes",
+        "Big Bang",
+        "theoretical",
+        "microscopic",
+        "asteroid mass",
+        "solar system"
+      ],
+      "texte": "Venture further into space and you run into primordial black holes, essentially the wild cards of the black hole hierarchy. These theoretical objects could range from microscopic to mountain-sized, formed in the chaotic early moments after the Big Bang. Scientists are not actually sure they exist - but if they do, they could be lurking everywhere. Which is… more than a little unsettling. Some might be smaller than atoms but weigh as much as asteroids. Others could be drifting through our solar system right now - completely invisible and instantly lethal to anything that strays too close."
+    },
+    {
+      "id": 8,
+      "debut": 231.84,
+      "fin": 243.92,
+      "temps_estime": false,
+      "titre": "Black holes almost never lose mass",
+      "resume": "Every piece of matter that falls in makes a black hole bigger and more dangerous, and black holes are described as incredibly patient.",
+      "mots_cles": [
+        "black hole growth",
+        "mass accumulation",
+        "patient",
+        "matter infall",
+        "dangerous"
+      ],
+      "texte": "What makes Black Holes so terrifying is that they almost never lose weight. Every piece of matter that falls in just makes them bigger and more dangerous. And worst of all? They’re incredibly patient."
+    },
+    {
+      "id": 9,
+      "debut": 243.92,
+      "fin": 277.36,
+      "temps_estime": false,
+      "titre": "Time dilation near the event horizon",
+      "resume": "An observer would see an object approaching the event horizon slow down, redden, dim and appear to freeze there. In reality the object crosses in normal time, unaware that the outside universe sees it frozen.",
+      "mots_cles": [
+        "time dilation",
+        "event horizon",
+        "redshift",
+        "frozen object",
+        "gravitational time",
+        "observer perspective"
+      ],
+      "texte": "When you get close to black holes, time doesn't just slow down - it gets tortured. If you watched an object approaching a black hole’s event horizon, you’d see it slow down - becoming redder, dimmer, and more distorted. From your perspective, it would appear to freeze at the edge, its final moment stretched across eternity. You’d literally watch it fade away over billions of years… never quite crossing the line. But in reality, the object fell through the event horizon in normal time, completely unaware that the outside universe sees them as frozen."
+    },
+    {
+      "id": 10,
+      "debut": 277.36,
+      "fin": 315.76,
+      "temps_estime": false,
+      "titre": "Spaghettification",
+      "resume": "Tidal forces stretch an infalling object because gravity pulls the lower half much harder than the upper half. Around stellar-mass black holes this happens outside the horizon, while around supermassive ones you may cross the horizon intact.",
+      "mots_cles": [
+        "spaghettification",
+        "tidal forces",
+        "stellar-mass",
+        "supermassive",
+        "singularity",
+        "stretching"
+      ],
+      "texte": "\"Spaghettification\" might sound like a made-up word, but it’s real. As an object falls into a black hole, the gravitational pull on its lower half becomes much stronger than on the upper half. That difference stretches it like cosmic taffy, pulling it into a thin stream of atoms spiraling helplessly toward the singularity. For a stellar-mass black hole, this happens well before you reach the event horizon. You'd be spaghettified while still technically \"outside\" the black hole itself. For supermassive black holes, the event horizon is so large that you might cross it while still intact - only to be torn apart closer to the center. Either way, you don't stay \"you\" for very long."
+    },
+    {
+      "id": 11,
+      "debut": 315.76,
+      "fin": 357.12,
+      "temps_estime": false,
+      "titre": "The information paradox",
+      "resume": "Quantum mechanics says information cannot be created or destroyed, yet matter falling into a black hole seems to erase it. Physicists call this the information paradox, implying quantum mechanics, black hole theory or reality itself is wrong or incomplete.",
+      "mots_cles": [
+        "information paradox",
+        "quantum mechanics",
+        "information conservation",
+        "black holes",
+        "quantum state",
+        "physics violation"
+      ],
+      "texte": "Ironically, getting sucked in is where black holes seem to break physics in the most fundamental way possible. Quantum mechanics has one absolute rule - information cannot be created nor destroyed. The quantum state of every particle, every interaction, every moment of history must be preserved somehow, somewhere. But black holes seem to violate this rule completely. When something falls into a black hole, all information about it appears to be erased forever. This creates what physicists call the \"information paradox.\" Either quantum mechanics is wrong, our understanding of black holes is incomplete, or reality itself works in ways we can't comprehend. And all three are more than plausible."
+    },
+    {
+      "id": 12,
+      "debut": 357.12,
+      "fin": 383.52,
+      "temps_estime": false,
+      "titre": "Proposed resolutions of the information paradox",
+      "resume": "Proposed solutions include information encoded in Hawking radiation, written on the black hole's surface, or stored in a higher-dimensional realm if spacetime is an illusion.",
+      "mots_cles": [
+        "Hawking radiation",
+        "information encoding",
+        "event horizon surface",
+        "holographic",
+        "higher dimensions",
+        "spacetime illusion"
+      ],
+      "texte": "Some theorists think that information is somehow encoded in the Hawking radiation that black holes emit. This is residual thermal energy named after the famous first proponent of the information paradox, Stephen Hawking. Others suggest it's written on the black hole's surface particle interactions like a deep-space hard drive. But, some think spacetime itself might be an illusion, and information exists in some higher-dimensional realm we can't access."
+    },
+    {
+      "id": 13,
+      "debut": 383.52,
+      "fin": 401.44,
+      "temps_estime": false,
+      "titre": "What if black holes destroy information",
+      "resume": "If no solution works, every human life, thought and moment could be permanently erased, not only from existence but from the possibility of having existed.",
+      "mots_cles": [
+        "information destruction",
+        "erasure of history",
+        "existential",
+        "black holes",
+        "consciousness",
+        "permanent loss"
+      ],
+      "texte": "But what if none of these solutions work? What if black holes really do destroy information? Then everything that ever happened - every human life, every thought, every moment - could theoretically be permanently erased. And not just from existence, but from the possibility of ever having existed."
+    },
+    {
+      "id": 14,
+      "debut": 401.44,
+      "fin": 426.32,
+      "temps_estime": false,
+      "titre": "Hawking's 1974 discovery of black hole evaporation",
+      "resume": "In 1974 Stephen Hawking applied quantum mechanics to curved spacetime near black holes and found that black holes are not eternal but slowly dying, emitting particles.",
+      "mots_cles": [
+        "Stephen Hawking",
+        "1974",
+        "Hawking radiation",
+        "black hole evaporation",
+        "quantum mechanics",
+        "curved spacetime"
+      ],
+      "texte": "In 1974, Stephen Hawking made a discovery that would fundamentally change our understanding of black holes. Before this, black holes were thought to trap everything that entered them, with no way for anything to escape. Then Hawking applied quantum mechanics to the curved spacetime around black holes and discovered something extraordinary. These supposedly eternal monsters are actually dying, one particle at a time."
+    },
+    {
+      "id": 15,
+      "debut": 426.32,
+      "fin": 477.2,
+      "temps_estime": false,
+      "titre": "Small black holes are hotter than large ones",
+      "resume": "Hawking's equations show smaller black holes are hotter and evaporate faster. A solar-mass black hole is about 60 billionths of a degree above absolute zero, colder than the CMB, while a mountain-mass one is as hot as the Sun's surface and a paperclip-mass one reaches billions of degrees.",
+      "mots_cles": [
+        "black hole temperature",
+        "Hawking radiation",
+        "solar mass",
+        "absolute zero",
+        "mountain mass",
+        "paperclip",
+        "evaporation rate"
+      ],
+      "texte": "Hawking's equations revealed something counterintuitive and deeply unsettling: smaller black holes are actually hotter than large ones, and hot objects evaporate faster than cool ones. A black hole with the mass of our Sun has a temperature of about 60 billionths of a degree above absolute zero. That's colder than the microwave background radiation left over from the Big Bang. These black holes are so cold they're actually gaining mass by absorbing background radiation faster than they lose it through Hawking evaporation. But shrink that black hole down to the mass of a mountain, and suddenly it's as hot as our Sun's surface. That’s the principle of Hawking radiation in action. Make it the mass of a car, and it becomes hot enough to vaporize any material we know of. A black hole with the mass of a paperclip would have a temperature of billions of degrees."
+    },
+    {
+      "id": 16,
+      "debut": 477.2,
+      "fin": 497.84,
+      "temps_estime": false,
+      "titre": "Runaway evaporation and the final explosion",
+      "resume": "Evaporation creates a feedback loop: black holes lose mass, get hotter, evaporate faster and shrink further. The final moments are an explosion with the energy of millions of hydrogen bombs.",
+      "mots_cles": [
+        "evaporation feedback loop",
+        "final explosion",
+        "hydrogen bombs",
+        "Hawking radiation",
+        "black hole death"
+      ],
+      "texte": "This creates a devastating feedback loop. As black holes evaporate and lose mass, they get hotter. As they get hotter, they evaporate faster. As they evaporate faster, they get smaller and hotter still. The final moments of a black hole's death are explosive - a tiny remnant that would detonate with the energy of millions of hydrogen bombs."
+    },
+    {
+      "id": 17,
+      "debut": 497.84,
+      "fin": 532.72,
+      "temps_estime": false,
+      "titre": "Black holes still grow because the universe is warmer",
+      "resume": "Large black holes are colder than the cosmic microwave background (about 2.7 K), so they absorb more than they emit. They will not start shrinking until the universe cools below their temperature, thousands or millions of times its present age.",
+      "mots_cles": [
+        "cosmic microwave background",
+        "2.7 Kelvin",
+        "supermassive black hole temperature",
+        "growth",
+        "cooling universe",
+        "evaporation delay"
+      ],
+      "texte": "Right now, the largest black holes in the universe are still growing because they're colder than their surroundings. The cosmic microwave background that fills all space has a temperature of about 2.7 Kelvin above absolute zero, or -454 degrees Fahrenheit (-270 degrees Celsius). A supermassive black hole has a temperature millions of times lower. This means black holes won’t start shrinking until the universe cools so completely that the cosmic background temperature drops below their own. For the largest ones, that won't happen until the universe is thousands - or even millions - of times older than it is today."
+    },
+    {
+      "id": 18,
+      "debut": 532.72,
+      "fin": 560.96,
+      "temps_estime": false,
+      "titre": "Black holes as immortal residents of the cosmos",
+      "resume": "The universe is compared to a city where black holes are the only immortal residents, growing while stars come and go. The Milky Way's central black hole gains about an Earth mass every thousand years while the galaxy forms a few stars a year.",
+      "mots_cles": [
+        "immortal black holes",
+        "central black hole growth",
+        "Milky Way star formation",
+        "Earth mass",
+        "long game"
+      ],
+      "texte": "The universe is like a massive city where black holes are the only immortal residents. Everyone else ages, dies, and gets replaced - but the black holes just keep getting bigger and more powerful. In the early days, black holes grow slowly and are vastly outnumbered. The Milky Way forms only a few new stars each year. Meanwhile, its central black hole gains roughly the mass of Earth once every thousand years. For now, the stars are winning. Over the next billion years, the pace picks up."
+    },
+    {
+      "id": 19,
+      "debut": 560.96,
+      "fin": 583.92,
+      "temps_estime": false,
+      "titre": "Galaxy collisions and merging supermassive black holes",
+      "resume": "Over the next billion years galaxy collisions become more common, and the central supermassive black holes of merged galaxies spiral into each other. The Milky Way will collide with Andromeda in 4.5 billion years.",
+      "mots_cles": [
+        "galaxy mergers",
+        "supermassive black hole merger",
+        "Andromeda collision",
+        "4.5 billion years",
+        "galaxy clusters",
+        "cosmic expansion"
+      ],
+      "texte": "Galaxy collisions become more common as cosmic expansion slows the most distant objects while nearby galaxy clusters continue their gravitational dance. When galaxies merge, their central supermassive black holes eventually spiral into each other, creating even more monstrous entities. The Milky Way's scheduled collision with Andromeda in 4.5 billion years will be just the beginning."
+    },
+    {
+      "id": 20,
+      "debut": 583.92,
+      "fin": 612.88,
+      "temps_estime": false,
+      "titre": "End of star formation and the last red dwarfs",
+      "resume": "About 100 trillion years from now star formation stops as hydrogen runs out and the universe slides into darkness. A quadrillion years from now the last red dwarf stars burn out.",
+      "mots_cles": [
+        "end of star formation",
+        "100 trillion years",
+        "red dwarfs",
+        "quadrillion years",
+        "hydrogen depletion",
+        "darkness"
+      ],
+      "texte": "100 trillion years from now is when things will start to get interesting. Star formation grinds to a halt as galaxies drift apart and the universe's hydrogen supply runs low. No new stars means no new sources of light, heat, or heavy elements. The universe begins its slide into permanent darkness. A quadrillion years from now is when the last red dwarf stars - the universe’s most efficient fusion reactors - finally burn out after lifespans that dwarf the current age of the cosmos."
+    },
+    {
+      "id": 21,
+      "debut": 612.88,
+      "fin": 622.64,
+      "temps_estime": false,
+      "titre": "Stellar corpses and black holes as the only game left",
+      "resume": "Only white dwarfs, neutron stars and black holes remain, and black holes begin growing faster than ever as galaxies collide and their supermassive black holes merge. Timestamps for lines 127-129 in the source are unreliable.",
+      "mots_cles": [
+        "white dwarfs",
+        "neutron stars",
+        "stellar corpses",
+        "black hole growth",
+        "galaxy collisions",
+        "black hole mergers"
+      ],
+      "texte": "Now we're left with stellar corpses: white dwarfs cooling like cosmic embers, neutron stars spinning in the dark, and black holes that have been patient all this time. Now the black holes are beginning to be the only game left in town. They start growing faster than ever before. When galaxies collide - and they will repeatedly as cosmic expansion slows and gravity takes over - their supermassive black holes merge into even larger monsters."
+    },
+    {
+      "id": 22,
+      "debut": 622.64,
+      "fin": 681.28,
+      "temps_estime": false,
+      "titre": "Black holes devour dead stars and planets",
+      "resume": "Dead stars become black hole food: white dwarfs spiral in, neutron stars (matchbox-size, about 3 billion tons) are swallowed and surviving planets are eventually delivered to black holes. A final flash of gamma rays releases as much energy as the Sun's lifetime output, over a timescale of the universe's age squared a trillion times.",
+      "mots_cles": [
+        "white dwarfs",
+        "neutron stars",
+        "planets swallowed",
+        "gamma ray flash",
+        "feeding frenzy",
+        "final flash",
+        "timescale"
+      ],
+      "texte": "The real feeding frenzy happens on smaller scales. Every dead star becomes potential black hole food. White dwarfs, those Earth-sized stellar corpses that could shine dimly for trillions of years, eventually spiral into their dark neighbors. Neutron stars - matter so dense that a matchbox-sized piece would weigh about 3 billion tons - get swallowed whole. Planets don't escape either. Those that survive wander through space until gravitational interactions eventually deliver them to hungry black holes. Jupiter, Earth, every asteroid and comet are all destined for the same fate. Then comes the final moment: a brilliant, terminal flash of gamma rays and particles - releasing as much energy in an instant as our Sun produces over its entire lifetime. The universe’s last firework. But by then, there will be no one left to witness the show. This slow-motion apocalypse would take longer to complete than the current age of the universe multiplied by itself a trillion times over."
+    },
+    {
+      "id": 23,
+      "debut": 681.28,
+      "fin": 694.48,
+      "temps_estime": false,
+      "titre": "Black holes are still the minority for now",
+      "resume": "Black holes are currently outnumbered by stars, planets and gas clouds, but they are playing the ultimate long game.",
+      "mots_cles": [
+        "black holes outnumbered",
+        "normal matter",
+        "long game",
+        "stars planets gas",
+        "minority"
+      ],
+      "texte": "So for now, black holes are outnumbered. They're the minority in a universe dominated by normal matter: stars, planets, gas clouds, and all the everyday stuff that makes up galaxies. But they're playing the ultimate long game."
+    },
+    {
+      "id": 24,
+      "debut": 694.48,
+      "fin": 727.76,
+      "temps_estime": false,
+      "titre": "The Black Hole Era",
+      "resume": "At around ten octillion years the universe is alien and nearly absolute zero, with no stars, planets or chemistry. The only activity is the slow merging of black holes across distances light needs longer than the universe's age to cross.",
+      "mots_cles": [
+        "Black Hole Era",
+        "ten octillion years",
+        "absolute zero",
+        "black hole mergers",
+        "no stars",
+        "cosmic dance"
+      ],
+      "texte": "Let’s now fast-forward to ten octillion years and the Black Hole Era. The universe has become unrecognizably alien. There are no stars twinkling in the sky because there is no sky, and there are no stars. No planets orbit, no chemistry occurs, no complex structures can form. The temperature hovers just above absolute zero. The only remaining activity is the slow, silent merging of black holes - a cosmic dance unfolding across distances so vast that light would take longer to cross them than the entire age of our universe."
+    },
+    {
+      "id": 25,
+      "debut": 727.76,
+      "fin": 772.48,
+      "temps_estime": false,
+      "titre": "Hierarchy of survivors: black hole lifetimes",
+      "resume": "The smallest black holes evaporate first in bursts of energy, then stellar-mass ones. A billion-solar-mass black hole takes ten octodecillion years to evaporate, and the largest could last ten unquinquagintillion years, a googol times the universe's age.",
+      "mots_cles": [
+        "black hole lifetime",
+        "octodecillion years",
+        "unquinquagintillion",
+        "googol",
+        "evaporation timescale",
+        "supermassive survivors"
+      ],
+      "texte": "Just as there is a hierarchy of black holes, there would be a hierarchy of survivors. The smallest black holes - those with just a few solar masses - would be the first to disappear, going out in spectacular bursts of energy. The stellar-mass black holes would follow over timescales that make the current age of the universe seem like a fleeting moment. But the supermassive black holes are in it for the long haul. A black hole with a billion solar masses would take ten octodecillion years to completely evaporate. The largest theoretical black holes could survive for ten unquinquagintillion years. That’s a timespan so vast that you could fit the entire age of our universe inside it a googol times over - that’s a 1 followed by 100 zeroes."
+    },
+    {
+      "id": 26,
+      "debut": 772.48,
+      "fin": 826.48,
+      "temps_estime": false,
+      "titre": "Isolation of the last black holes",
+      "resume": "In perfect darkness cosmic expansion isolates each black hole in its own bubble of emptiness until they can no longer interact gravitationally. A neighbor's 'hello' would take longer than the universe's age to arrive.",
+      "mots_cles": [
+        "isolated black holes",
+        "cosmic expansion",
+        "loneliest existence",
+        "gravitational isolation",
+        "absolute zero",
+        "universe cold"
+      ],
+      "texte": "It is the loneliest possible existence - in perfect darkness. The temperature of empty space is so close to absolute zero that the difference is meaningless. No chemistry is possible. No complex structures can form. As cosmic expansion continues, even these final black holes become increasingly isolated. The universe grows even larger and colder, stretching space itself until each black hole sits alone in its own expanding bubble of emptiness. The cruel mathematics of expansion mean that eventually, black holes become so far apart they can no longer interact gravitationally. Each black hole becomes a universe unto itself, the only source of gravitational disturbance in its local region of spacetime. The concept of \"nearby\" becomes meaningless. Your nearest neighbor is so far away that even if you could somehow communicate at the speed of light, a simple \"hello\" would take longer to reach them than our universe has existed."
+    },
+    {
+      "id": 27,
+      "debut": 826.48,
+      "fin": 880.8,
+      "temps_estime": false,
+      "titre": "2023 research: all massive objects may evaporate",
+      "resume": "In 2023 researchers explored whether Hawking radiation is not limited to black holes and whether gravity could make all massive objects evaporate. Even elementary particles like electrons might eventually fade away, though the work is preliminary.",
+      "mots_cles": [
+        "2023 research",
+        "Hawking radiation",
+        "evaporation of all matter",
+        "elementary particles",
+        "gravity quantum effects",
+        "electrons"
+      ],
+      "texte": "There’s one more terrifying future - albeit an abstract one - we should also explore. In 2023, researchers began exploring whether Hawking radiation might not be limited to black holes. Their calculations suggest that gravity itself might cause all massive objects to eventually evaporate through quantum effects. This means that even after the last black holes evaporate, even after the universe becomes nothing but a cold, dark expanse populated by elementary particles, the deletion process might continue. Anything with mass - including the fundamental particles themselves - might emit their own form of Hawking-like radiation and slowly fade away. The research is still preliminary, but the implications are staggering. Every electron, every photon, every neutrino that survives the black hole era might itself be temporary, doomed to evaporate over timescales that make black hole lifetimes look brief."
+    },
+    {
+      "id": 28,
+      "debut": 880.8,
+      "fin": 930.48,
+      "temps_estime": false,
+      "titre": "Beyond heat death: absolute nothingness",
+      "resume": "Heat death, a state of maximum entropy where nothing can happen, may not be the end. The new theory suggests the universe continues toward absolute nothingness, with even the CMB and quantum vacuum energy possibly exhausted.",
+      "mots_cles": [
+        "heat death",
+        "maximum entropy",
+        "absolute zero",
+        "cosmic microwave background",
+        "quantum vacuum energy",
+        "nothingness"
+      ],
+      "texte": "Physicists have long predicted that the universe would end in \"heat death\" - a state of maximum entropy where all energy is evenly distributed and no work can be done. What that basically becomes is a type of cosmic equilibrium where nothing interesting can ever happen again. But the new theoretical work suggests something even more final than heat death. After all massive particles evaporate and all energy gradients disappear, the universe might continue its relentless march toward absolute nothingness. Even the tiny amount of energy represented by the cosmic microwave background might eventually dissipate through processes we don't yet understand. The universe's final temperature would approach absolute zero not just practically, but theoretically. In that state, even the quantum vacuum energy that drives virtual particle creation might be exhausted."
+    },
+    {
+      "id": 29,
+      "debut": 930.48,
+      "fin": 943.12,
+      "temps_estime": false,
+      "titre": "If information is destroyed, meaning is forgotten",
+      "resume": "If black holes truly destroy information, then consciousness, memory and meaning are temporary illusions, and everything is not only dead but forgotten.",
+      "mots_cles": [
+        "information destruction",
+        "consciousness",
+        "memory",
+        "meaning",
+        "forgotten universe",
+        "existential"
+      ],
+      "texte": "If black holes truly destroy information, then consciousness, memory, and meaning are all temporary illusions. The universe in this hypothetical becomes a place where everything not only dies, but is forgotten."
+    },
+    {
+      "id": 30,
+      "debut": 943.12,
+      "fin": 986.95,
+      "temps_estime": true,
+      "titre": "Reassurance: the timescales are unimaginably long",
+      "resume": "These processes occur over timescales that make forever look brief. The Sun becomes a red giant in 6 billion years and the Milky Way merges with Andromeda in 4.5 billion years, long before black holes dominate.",
+      "mots_cles": [
+        "red giant",
+        "Sun",
+        "Andromeda collision",
+        "6 billion years",
+        "timescales",
+        "human future"
+      ],
+      "texte": "Before existential dread sets in, these processes unfold on timelines so vast they make the concept of \"forever\" seem like the blink of an eye. In about 6 billion years, our Sun will expand into a red giant, rendering Earth uninhabitable. It’ll be gone long before black holes pose any real threat to our solar system. Meanwhile, the Milky Way is on a slow-motion collision course with the Andromeda galaxy - set to merge in 4.5 billion years. Surprisingly, most star systems, including ours, will remain undisturbed. But by the time black holes begin to dominate the cosmos, humanity - if we still exist - will have changed so much that we might not even recognize ourselves. We’re talking about a future so distant that stars will have formed, burned out, and vanished… trillions of times over."
+    },
+    {
+      "id": 31,
+      "debut": 986.95,
+      "fin": 1003.2,
+      "temps_estime": true,
+      "titre": "Conclusion: black holes erase meaning; teaser for White Hole video",
+      "resume": "Black holes will erase not just matter but meaning, and the narrator asks what happens when the universe gives us the opposite. The video points to What Is a White Hole? (Opposite of Black Hole).",
+      "mots_cles": [
+        "erase meaning",
+        "cosmic destroyers",
+        "white hole",
+        "outro",
+        "black holes",
+        "opposite of black hole"
+      ],
+      "texte": "In the end, black holes won’t just erase matter - they’ll erase meaning. If black holes are the ultimate cosmic destroyers, then what happens when the universe gives us the opposite? Find out in What Is a White Hole? (Opposite of Black Hole). Or click on this video instead."
+    }
+  ]
+}
