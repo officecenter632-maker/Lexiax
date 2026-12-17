@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "video_id": "zioZ8g98UUU",
+  "titre_video": "How Many People Would Die If There Was a Nuclear War Tomorrow",
+  "duree_s": 25.84,
+  "avancement": {
+    "lignes_traitees": 6,
+    "fin_traitee_s": 25.84,
+    "nb_lignes_total": 6,
+    "complet": true
+  },
+  "nb_segments": 3,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.28,
+      "fin": 9.7,
+      "temps_estime": false,
+      "titre": "Princeton study of a US-Russia nuclear war",
+      "resume": "A Princeton study is used to estimate the human toll of a nuclear war. The scenario is a war between the world's two nuclear superpowers, the United States and Russia.",
+      "mots_cles": [
+        "nuclear war",
+        "Princeton study",
+        "United States",
+        "Russia",
+        "nuclear superpowers",
+        "war scenario"
+      ],
+      "texte": "Thankfully, Princeton has done a study on this. Let’s say the war was between earth’s two nuclear superpowers: The US and Russia."
+    },
+    {
+      "id": 2,
+      "debut": 9.7,
+      "fin": 17.52,
+      "temps_estime": false,
+      "titre": "Immediate casualties in the first hours",
+      "resume": "In the first few hours of a US-Russia nuclear war, around 34.1 million people would be dead. A further 57.4 million would be seriously injured.",
+      "mots_cles": [
+        "nuclear war deaths",
+        "34.1 million dead",
+        "57.4 million injured",
+        "first hours",
+        "immediate casualties",
+        "death toll"
+      ],
+      "texte": "In the first few hours of this nuclear war, around 34.1 million people would be dead, with a further 57.4 million people seriously injured."
+    },
+    {
+      "id": 3,
+      "debut": 17.52,
+      "fin": 25.84,
+      "temps_estime": false,
+      "titre": "Slow deaths from radiation and infrastructure collapse",
+      "resume": "Those killed first are described as the lucky ones. Radiation sickness and the total collapse of infrastructure worldwide would cause slow deaths for hundreds of millions more.",
+      "mots_cles": [
+        "radiation sickness",
+        "infrastructure collapse",
+        "slow deaths",
+        "hundreds of millions",
+        "global consequences",
+        "nuclear aftermath"
+      ],
+      "texte": "The lucky ones would be dead first, as radiation sickness and total infrastructural collapse across the globe lead to slow deaths for hundreds of millions more!"
+    }
+  ]
+}
