@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "video_id": "_ckEBDfBMmA",
+  "titre_video": "Biggest Threats to the Global Economy",
+  "duree_s": 61.04,
+  "avancement": {
+    "lignes_traitees": 31,
+    "fin_traitee_s": 61.04,
+    "nb_lignes_total": 31,
+    "complet": true
+  },
+  "nb_segments": 4,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.0,
+      "fin": 17.18,
+      "temps_estime": true,
+      "titre": "Inflation and out-of-control prices",
+      "resume": "Inflation is presented as a major threat for large and small economies in 2023, as governments struggle with out-of-control prices for essential goods. It makes basics like groceries hard to afford and slows big markets such as housing.",
+      "mots_cles": [
+        "inflation",
+        "global economy 2023",
+        "rising prices",
+        "essential goods",
+        "groceries",
+        "housing market",
+        "cost of living"
+      ],
+      "texte": "Here are the biggest threats to the global economy in 2023. Inflation continues to be a major threat for economies both large and small as governments battle with out of control prices for many essential goods. This can not only make it hard to buy basics like groceries, but it can slow the market in big money industries like housing."
+    },
+    {
+      "id": 2,
+      "debut": 17.18,
+      "fin": 33.31,
+      "temps_estime": true,
+      "titre": "Strikes and labor shortages",
+      "resume": "Labor strikes have brought many industries to a halt and risk disrupting essential infrastructure such as railroads. This is linked to labor shortages, which have caused massive problems in the airline industry.",
+      "mots_cles": [
+        "labor shortage",
+        "strikes",
+        "railroads",
+        "infrastructure",
+        "airline industry",
+        "labor action",
+        "supply disruption"
+      ],
+      "texte": "Another major problem for the economy is labor shortage and action. Many industries have seen themselves grind to a halt due to strikes with some risking the disruption of essential infrastructure like railroads. This is linked to another issue, labor shortages which have caused massive issues in the airline industry."
+    },
+    {
+      "id": 3,
+      "debut": 33.31,
+      "fin": 44.43,
+      "temps_estime": true,
+      "titre": "War as the biggest threat: Russia and Ukraine",
+      "resume": "War is named as potentially the biggest threat to the global economy. Russia's war in Ukraine directly involves two countries but has cascading effects, as Russia targets Ukrainian grain exports.",
+      "mots_cles": [
+        "war",
+        "Russia",
+        "Ukraine",
+        "grain exports",
+        "cascading effects",
+        "global economy",
+        "food supply"
+      ],
+      "texte": "But the biggest threat to the global economy may be war. Right now, Russia's war in Ukraine only directly involves two countries, but has had cascading effects as Russia targets Ukrainian grain exports."
+    },
+    {
+      "id": 4,
+      "debut": 44.43,
+      "fin": 61.04,
+      "temps_estime": true,
+      "titre": "Possible China invasion of Taiwan and semiconductors",
+      "resume": "A Chinese invasion of Taiwan could magnify the economic effects of war 100-fold by shutting down Taiwan's key semiconductor exports. This would hit manufacturing, countries' power grids and countless other essential industries, creating a global domino effect.",
+      "mots_cles": [
+        "China",
+        "Taiwan",
+        "semiconductors",
+        "invasion",
+        "chip exports",
+        "manufacturing",
+        "power grids",
+        "domino effect"
+      ],
+      "texte": "If China invades Taiwan, this effect could be seen 100-fold as exports of Taiwan's incredibly key semiconductor industry could shut down. This would not only affect manufacturing, but even countries' power grids and countless other essential industries creating a global domino effect."
+    }
+  ]
+}
