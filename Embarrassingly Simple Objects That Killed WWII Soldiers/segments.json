@@ -1,0 +1,583 @@
+{
+ "version": 1,
+ "video_id": "1nkWxvUtYuA",
+ "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+ "duree_s": 1141.56,
+ "avancement": {
+  "lignes_traitees": 244,
+  "fin_traitee_s": 1141.56,
+  "nb_lignes_total": 244,
+  "complet": true
+ },
+ "nb_segments": 32,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.24,
+   "fin": 27.52,
+   "temps_estime": false,
+   "titre": "Intro: everyday objects turned into WWII booby traps",
+   "resume": "Armies in World War II turned war souvenirs, butterflies and rats into weapons that maimed and killed long after battles ended. The Infographics Show introduces ten booby traps that made soldiers afraid to touch anything.",
+   "mots_cles": [
+    "World War II",
+    "booby traps",
+    "everyday objects",
+    "hidden weapons",
+    "Infographics Show",
+    "top ten"
+   ],
+   "texte": "A war souvenir that turns into a fiery explosion. Harmless-looking butterflies that can tear someone apart. And a rat that could bring down an entire factory…. During World War II, armies turned everyday objects into weapons that maimed and killed long after the battle ended. On today’s episode of the Infographics Show, we’re delving into the ten most insane booby traps that made World War II soldiers afraid to touch anything."
+  },
+  {
+   "id": 2,
+   "debut": 27.52,
+   "fin": 59.68,
+   "temps_estime": false,
+   "titre": "German tripwires at ankle and chest height",
+   "resume": "The tripwire, usually linked to a grenade or mine, was the most common booby trap of World War II. German forces strung wires across doorways at ankle height, then added a second wire at chest height to catch soldiers who stepped over the first.",
+   "mots_cles": [
+    "tripwire",
+    "grenade trap",
+    "mine",
+    "German forces",
+    "doorway",
+    "chest-height wire",
+    "ruined buildings"
+   ],
+   "texte": "10. The tripwire was the most common booby trap of World War II. Usually, it was connected to a grenade or a mine. Sounds simple enough, right? Well… that’s where you’d be wrong.The real genius was in the placement. German forces would string them across doorways at ankle height, knowing exhausted Allied troops stumbling through bombed-out buildings wouldn't see them until it was too late. Things got a bit nasty when they started placing the wire at chest height too. So even if a soldier spotted the low wire and carefully stepped over it, they’d walk right into the higher one."
+  },
+  {
+   "id": 3,
+   "debut": 59.68,
+   "fin": 82.74,
+   "temps_estime": true,
+   "titre": "Japanese jungle tripwires in the Pacific",
+   "resume": "Japanese forces rigged trees so that one wire dropped a massive log or released grenades hung in the canopy. Marines learned that unnaturally clear jungle paths were the most dangerous ones.",
+   "mots_cles": [
+    "Japanese",
+    "Pacific War",
+    "jungle trap",
+    "tripwire",
+    "falling log",
+    "suspended grenades",
+    "US Marines"
+   ],
+   "texte": "The Japanese took tripwires and mines to another level in the Pacific. They'd rig them to entire trees in the jungle, turning the forest itself into a weapon. One wire could bring down a massive log or release a bundle of grenades suspended in the canopy above. Marines learned quickly that if the jungle looked too clear, like, unnaturally clear, that was exactly where you didn't want to walk."
+  },
+  {
+   "id": 4,
+   "debut": 82.74,
+   "fin": 104.8,
+   "temps_estime": true,
+   "titre": "Allied tripwire detection training and its trade-off",
+   "resume": "By mid-1943 Allied training manuals had sections on tripwire detection: move slowly, look for disturbed vegetation and watch for wire glints. Moving slowly exposed soldiers longer to sniper fire.",
+   "mots_cles": [
+    "tripwire detection",
+    "Allied training manuals",
+    "1943",
+    "wire glint",
+    "disturbed vegetation",
+    "sniper fire"
+   ],
+   "texte": "By mid-1943, Allied training manuals had entire sections on tripwire detection. Soldiers were taught to move slower, look for disturbed vegetation, and check for wire glints. But slowing down meant more exposure to sniper fire. It was a classic lose-lose situation. But ordinary tripwires and wired explosives were child’s play compared to where we’re headed next."
+  },
+  {
+   "id": 5,
+   "debut": 104.8,
+   "fin": 152.4,
+   "temps_estime": false,
+   "titre": "German bait traps: helmets, rifles and door handles",
+   "resume": "German Sprengfallen and Minenfallen exploited soldiers' urge to take enemy gear. Helmets, rifles, chocolate bars, farmhouse door handles and lamps in liberated villages could be wired to bombs.",
+   "mots_cles": [
+    "Sprengfallen",
+    "Minenfallen",
+    "souvenir hunting",
+    "rigged helmet",
+    "rigged rifle",
+    "door handle bomb",
+    "chocolate bar",
+    "liberated villages"
+   ],
+   "texte": "9. What’s the one thing a soldier can’t resist taking? The enemy’s gear. And sometimes, it’s the last thing they ever touch. The Germans knew this and weaponized it to great effect throughout the war. Their Sprengfallen and Minenfallen turned curiosity into carnage. Helmets, rifles, even bars of chocolate became delivery vehicles for unexpected instruments of death. Allied soldiers entering liberated European villages were walking into a literal death trap. Sure, the Nazis were gone, but their presence lingered in the most dangerous way possible. That helmet lying in the dirt? Rigged to a bomb. That rifle propped against a wall? Rigged to a bomb. The door handle of that newly empty farmhouse? Definitely hiding a bomb. Even the lamp beside it could mean an untimely end."
+  },
+  {
+   "id": 6,
+   "debut": 152.4,
+   "fin": 179.2,
+   "temps_estime": false,
+   "titre": "Retreating Wehrmacht traps and Afrika Korps ammo boxes",
+   "resume": "The retreating Wehrmacht left binoculars on desks, open maps and ammunition boxes containing grenades with half-pulled pins. In North Africa, lifting the lid of an abandoned Afrika Korps box yanked the pins out.",
+   "mots_cles": [
+    "Wehrmacht retreat",
+    "Afrika Korps",
+    "North Africa",
+    "ammunition box",
+    "grenade pins",
+    "binoculars",
+    "maps",
+    "human behavior"
+   ],
+   "texte": "Germany’s genius lay in predicting human behavior. As the Wehrmacht retreated, it littered Europe with explosives. They left binoculars on desks, maps spread invitingly open, and ammunition boxes with pins half-pulled from grenades inside. In North Africa, the Afrika Korps made a game of it. They’d leave behind “abandoned” ammo boxes. When an Allied soldier flipped the lid, the movement yanked loose the pins, leaving only a few seconds to realize the mistake."
+  },
+  {
+   "id": 7,
+   "debut": 179.2,
+   "fin": 194.0,
+   "temps_estime": false,
+   "titre": "The crooked picture frame aimed at officers",
+   "resume": "Germans left a framed photograph hanging crooked in captured houses, reasoning that only an officer would straighten it. Moving it triggered a detonator hidden behind the frame.",
+   "mots_cles": [
+    "crooked picture frame",
+    "officer trap",
+    "hidden detonator",
+    "captured house",
+    "German booby trap"
+   ],
+   "texte": "One trick involved a framed photograph left hanging crooked on the wall of a captured house. The Germans reasoned that only an officer would bother to straighten it. When he did, the concealed detonator behind the frame rewarded his neatness with a flash and a bang."
+  },
+  {
+   "id": 8,
+   "debut": 194.0,
+   "fin": 213.2,
+   "temps_estime": false,
+   "titre": "Traps against engineers and recycled duds",
+   "resume": "Some landmines carried a second hidden charge to kill the engineer disarming them. Unexploded grenades, mortar rounds and bombs were recycled into delayed devices that punished souvenir and spare-part hunters.",
+   "mots_cles": [
+    "landmine",
+    "hidden second charge",
+    "combat engineers",
+    "disarming",
+    "duds",
+    "unexploded ordnance",
+    "delayed device"
+   ],
+   "texte": "Sometimes, the traps targeted engineers. A landmine might be fitted with a second, hidden charge designed to kill the man trying to disarm it. Even “duds,” or the Allied grenades, mortar rounds, bombs that failed to go off, were recycled into delayed devices - ready to punish anyone poking around for souvenirs or spare parts."
+  },
+  {
+   "id": 9,
+   "debut": 213.2,
+   "fin": 246.32,
+   "temps_estime": false,
+   "titre": "Wired food, soap and blankets, and the fear they caused",
+   "resume": "Food and water caches, blankets, utensils and bars of soap were fitted with detonators. Allied soldiers stopped trusting abandoned gear, safe houses and even corpses, and learned to fear curiosity itself.",
+   "mots_cles": [
+    "exploding soap",
+    "rigged food",
+    "water cache",
+    "blankets",
+    "psychological warfare",
+    "paranoia",
+    "rigged corpses"
+   ],
+   "texte": "But the cruellest inventions were those that preyed on comfort or survival. This included food and water caches wired to explode, blankets, utensils, even bars of soap fitted with detonators. The bait traps worked. Allied troops stopped trusting everything. Abandoned gear, safe houses, even corpses might hide a trap. The physical damage was bad enough, but the psychological toll was worse. By war’s end, men had learned to fear curiosity itself. And if you think that's cruel, wait until you hear what they did with wounded soldiers…"
+  },
+  {
+   "id": 10,
+   "debut": 246.32,
+   "fin": 278.4,
+   "temps_estime": false,
+   "titre": "Wounded and dead soldiers used as booby traps",
+   "resume": "German forces sometimes wired their own dead and, in the Hürtgen Forest, turned wounded men into traps. A wounded man's cries drew medics, and moving him detonated a hidden charge, in violation of the rules of war.",
+   "mots_cles": [
+    "Hürtgen Forest",
+    "human booby trap",
+    "wounded soldier",
+    "dead bodies",
+    "medics",
+    "war crime",
+    "hidden charge"
+   ],
+   "texte": "8. This one is straight-up evil, and it basically violated every rule of warfare that existed at the time. From time to time German forces were known to wire their own dead soldiers as booby traps. It’s pretty grim. But in the dense woods of the Hürtgen Forest, a group of German soldiers took cruelty to another level, turning wounded men into alluring traps. The idea was as simple as it was monstrous. A wounded man’s cries would draw medics or rescuers; the instant they tried to move him, a hidden charge would detonate."
+  },
+  {
+   "id": 11,
+   "debut": 278.4,
+   "fin": 324.08,
+   "temps_estime": false,
+   "titre": "Private Edwards is turned into a human bomb",
+   "resume": "Private William H. Edwards of the US 4th Infantry Division lost his right foot to a mine during a night patrol. Germans looted him and wired explosives under his back so that any rescue would set them off.",
+   "mots_cles": [
+    "William H. Edwards",
+    "4th Infantry Division",
+    "Hürtgen Forest",
+    "mine injury",
+    "wired explosives",
+    "night patrol",
+    "human bomb"
+   ],
+   "texte": "Private William H. Edwards of the U.S. 4th Infantry Division became the guinea pig for this horrific experiment during a night patrol gone wrong in the forest. He stepped on a mine that tore off his right foot - but somehow survived the blast, left helpless and exposed near German lines. At dawn he shouted for help, drawing two American medics to his position along with a group of unfriendly German soldiers nearby. The medics came under fire and were forced to retreat. Later that night, three Germans approached the wounded American. At first, Edwards hoped for mercy; instead, they looted his pockets, stole his jacket and cigarettes, and began wiring explosives beneath his back. When they finished, he was the centerpiece of a human booby trap. One twitch, one attempted rescue, and he’d take his saviors with him."
+  },
+  {
+   "id": 12,
+   "debut": 324.08,
+   "fin": 358.32,
+   "temps_estime": false,
+   "titre": "Edwards survives 70 hours and guides his rescue",
+   "resume": "Edwards lay under gunfire and artillery for nearly three days, smoking to stay awake, then told two infantrymen how to cut each wire. The tactic made medics approach wounded men with poles, ropes or dread.",
+   "mots_cles": [
+    "William H. Edwards",
+    "rescue",
+    "70 hours",
+    "cutting wires",
+    "compassion as weapon",
+    "medics",
+    "survival story"
+   ],
+   "texte": "Edwards lay trapped for nearly three days, bullets shredding the trees above him, artillery bursting nearby. He stayed awake by smoking the few cigarettes the Germans had missed, terrified that if he lost consciousness, some well-meaning rescuer would die trying to help. When two fellow infantrymen finally found him, Edwards warned them to keep clear and calmly directed how to cut each wire. After 70 hours of agony, Edwards was freed. The tactic was pure evil. It made compassion lethal, and mercy suspect. By the end of the war, medics approached the wounded with poles, ropes, or dread."
+  },
+  {
+   "id": 13,
+   "debut": 358.32,
+   "fin": 396.48,
+   "temps_estime": false,
+   "titre": "Bouncing Betty: how the German S-mine worked",
+   "resume": "The German S-mine, nicknamed Bouncing Betty, was triggered by pressure or tripwire. A small charge launched it about waist high before the main charge sprayed shrapnel in all directions.",
+   "mots_cles": [
+    "S-mine",
+    "Bouncing Betty",
+    "bounding mine",
+    "shrapnel",
+    "German landmine",
+    "tripwire",
+    "launch charge"
+   ],
+   "texte": "We’ll stick with the Germans, who were the poster-children of overkill booby traps. Here’s another weapon that gave Allied soldiers nightmares decades after the war ended. 7. The German S-mine, nicknamed \"Bouncing Betty\" by Allied forces, was an engineering masterpiece designed for maximum carnage. It worked by stepping on its trigger or tripwire. That's strike one. Unlike a traditional mine, it didn’t explode immediately. Instead, a small charge was ignited, which launched the mine about 3-4 feet (0.9 - 1.2 meters) into the air - roughly waist height. Then the main charge detonated, spraying 360 degrees of shrapnel at the abdomen and chest."
+  },
+  {
+   "id": 14,
+   "debut": 396.48,
+   "fin": 430.96,
+   "temps_estime": false,
+   "titre": "Bouncing Betty lethality and the fatal click",
+   "resume": "Germany deployed millions of S-mines, each able to wound or kill within 65 feet and take out a squad. Victims had a few seconds between the click and the launch, too little to escape by running or lying flat.",
+   "mots_cles": [
+    "Bouncing Betty",
+    "S-mine",
+    "blast radius",
+    "click",
+    "squad casualties",
+    "psychological terror"
+   ],
+   "texte": "The Germans deployed millions of these across Europe, and they were absolutely devastating. The blast radius could wound or kill anyone within 65 feet (20 meters). Just one could take out an entire squad. In another game of psychological gymnastics, soldiers who triggered one had a few seconds between the initial \"click\" and the launch - about enough time to know you were about to die or be catastrophically injured, but not enough time to do anything about it. Some soldiers tried running. That didn't work. Others tried to lie flat and the mine would bounce right over them and detonate anyway."
+  },
+  {
+   "id": 15,
+   "debut": 430.96,
+   "fin": 458.96,
+   "temps_estime": false,
+   "titre": "S-mine legacy and Allied mine rollers",
+   "resume": "Modified S-mines were used in Korea and Vietnam, and unexploded ones still turn up on European construction sites. Allied mine rollers pushed by tanks detonated pressure mines but did not help infantry.",
+   "mots_cles": [
+    "S-mine",
+    "Korea",
+    "Vietnam",
+    "unexploded mines",
+    "bomb disposal",
+    "mine roller",
+    "tanks"
+   ],
+   "texte": "These mines were so effective that they remained in use long after WW2. Modified versions were deployed in Korea, Vietnam, and beyond. Even today, unexploded S-mines are still discovered in European construction sites, requiring careful disposal by bomb squads. Allied forces eventually developed \"mine rollers” to mitigate against their danger. These giant drums pushed ahead of tanks to detonate pressure mines. But in infantry combat, there was no good answer to the Bouncing Betty."
+  },
+  {
+   "id": 16,
+   "debut": 458.96,
+   "fin": 525.04,
+   "temps_estime": false,
+   "titre": "Topfmine: the minimal-metal mine and Tarnsand paint",
+   "resume": "By 1944 Germany fielded the Topfmine, a blast mine made of wood pulp, cardboard, tar and glass to defeat Allied metal detectors. German troops could still find it thanks to Tarnsand, a slightly radioactive paint read by a Geiger counter.",
+   "mots_cles": [
+    "Topfmine",
+    "minimal-metal mine",
+    "Tarnsand",
+    "metal detector",
+    "Geiger counter",
+    "Teller mine",
+    "1944"
+   ],
+   "texte": "6. By 1944 German mine warfare had stopped being merely crude metallic rounds thrown into earthen pits and started looking like something you see out of a top secret weapons lab. The old Teller mines were still ubiquitous (and brutal), but the Nazis stepped up their game with a different kind of German engineering. Enter the Topfmine. At first glance it was an utterly unremarkable flat, circular blast mine. Up close it was something far more sinister and sophisticated. Built from compressed wood-pulp, cardboard, tar and the occasional glass plug, the Topfmine was a “minimal-metal” device expressly designed to fool Allied metal detectors. Often the only metal in the entire apparatus was the detonator itself. To help their own troops locate minefields, German engineers coated some mines with a gritty black paint called Tarnsand. While Allied mine detectors struggled to pick up its signal, German ones had no trouble - Tarnsand was slightly radioactive, and their detectors included a crude Geiger counter. The result was a mine that hid from your enemy’s tools but not from those of its makers."
+  },
+  {
+   "id": 17,
+   "debut": 525.04,
+   "fin": 557.44,
+   "temps_estime": false,
+   "titre": "Panzer-Stabmine 43: a buried anti-tank rocket",
+   "resume": "The Panzer-Stabmine 43 was a buried Panzerfaust warhead triggered when a tank bent its rod. Its shaped charge punched through about 100 millimeters of belly armor, a danger even for heavy tanks.",
+   "mots_cles": [
+    "Panzer-Stabmine 43",
+    "anti-tank mine",
+    "Panzerfaust warhead",
+    "shaped charge",
+    "tank belly armor",
+    "tilt rod"
+   ],
+   "texte": "At the same time German engineers pushed the idea of attacking armor from below. They came up with the Panzer-Stabmine 43, basically a buried rocket launcher disguised as a mine. It looked like a small rod sticking up from the ground. When a tank rolled over it, the rod bent sideways, triggering a powder charge that launched a Panzerfaust warhead straight into the tank’s belly. The mine got the 5 inch (125 millimeter) shaped charge to punch clean through a patch of 4 inches (100 millimeters) armor that an ordinary infantryman could never hope to reach. Even heavy tanks couldn’t shrug that off."
+  },
+  {
+   "id": 18,
+   "debut": 557.44,
+   "fin": 605.36,
+   "temps_estime": false,
+   "titre": "Hohl-Sprung 4672 jumping mine and its late arrival",
+   "resume": "The Hohl-Sprung 4672 popped its warhead upward before detonating to hit a tank's thin underbelly. These rocket mines came too late in a collapsing Germany, and only about 59,000 were built before 1945 production ended.",
+   "mots_cles": [
+    "Hohl-Sprung 4672",
+    "jumping anti-tank mine",
+    "rocket mine",
+    "Wunderwaffen",
+    "tank underbelly",
+    "1945 production"
+   ],
+   "texte": "Its evil twin, the Hohl-Sprung 4672, added an even nastier trick. That mine, like the Bouncing Betty, jumped before exploding. A buried charge would pop the warhead upward before detonation, hitting the tank's vulnerable thin underbelly as opposed to its tracks and rollers. They were clever, terrifying, and ahead of their time. But like other German Wunderwaffen, these innovations came too late. Germany was collapsing, factories were in ruins, and the warheads themselves were more valuable as Panzerfausts for desperate infantry. Only about 59,000 of these “rocket mines” were built before production stopped in 1945. If you think that is crazy, Germany had an even more sinister innovation up their sleeve, a device that made bomb disposal experts seriously reconsider their career choices."
+  },
+  {
+   "id": 19,
+   "debut": 605.36,
+   "fin": 649.84,
+   "temps_estime": false,
+   "titre": "Anti-lifting devices and delay igniters",
+   "resume": "By 1942 the Allies were good at defusing mines, so Germany added anti-lifting devices that killed engineers pulling mines from the ground. A delay igniter fired about 30 seconds after disturbance, long enough for comrades to gather.",
+   "mots_cles": [
+    "anti-lifting device",
+    "anti-handling",
+    "delay igniter",
+    "secondary fuze",
+    "mine clearing",
+    "combat engineers",
+    "1942"
+   ],
+   "texte": "5. By 1942, Allied forces had gotten pretty good at defusing German mines and booby traps. They had the techniques, the tools, and the training to keep infantrymen relatively safe - when the situation allowed it. But soon, the Germans raised the stakes. They introduced what became known as “anti-lifting devices” turning ordinary mines from passive hazards into lethal booby traps - ready to kill any engineer who thought he could simply pull one out of the ground. One simple but effective measure was the delay igniter. This secondary fuze was wired to a mine that only fired after a longer than usual pause - typically around 30 seconds when the mine was disturbed. That delay was purposely long enough to pull in comrades who would be in the blast radius."
+  },
+  {
+   "id": 20,
+   "debut": 649.84,
+   "fin": 684.96,
+   "temps_estime": false,
+   "titre": "Dummy tripwires and booby-trapped Bouncing Betties",
+   "resume": "A visible fake tripwire hid a second underground wire attached to a stake that pulled the fuze. Germans also linked extra charges to Bouncing Betty mines so lifting one detonated another.",
+   "mots_cles": [
+    "dummy tripwire",
+    "hidden wire",
+    "pull fuze",
+    "Bouncing Betty",
+    "linked charges",
+    "stake trap"
+   ],
+   "texte": "Then came the dummy tripwire trick. Imagine a fake tripwire stretched across the ground. Obvious, right? You cut it, confident you’ve neutralized the trap. But underground, a second hidden wire connects the mine to a stake. Tug the stake even a little, and the hidden wire yanks a pull-fuze. Game over. The infamous “Bouncing Betty” got its own upgrade. Germans wired extra charges to it, so lifting one mine could detonate another hidden beside it. Some versions even had wooden stakes with tiny explosives wired in, basically, an “explode-if-you-breathe-on-it” setup."
+  },
+  {
+   "id": 21,
+   "debut": 684.96,
+   "fin": 710.88,
+   "temps_estime": true,
+   "titre": "Pressure-release mines and new clearing tactics",
+   "resume": "A pressure-release mine sat on a spring rod held down by its own weight, so lifting it freed the striker. Engineers adapted with ropes, pulleys and explosives used to destroy mines from a distance.",
+   "mots_cles": [
+    "pressure-release",
+    "spring rod",
+    "striker",
+    "mine clearance",
+    "ropes and pulleys",
+    "remote detonation"
+   ],
+   "texte": "And then there was the pressure-release system. The mine literally sat on a spring rod. Its own weight kept the striker locked. Pick it up, the rod pops up, releases the striker, and boom. It was like setting off a grenade by removing your own safety pin. These traps turned mine-clearing into pure nightmare fuel. Engineers had to invent new tactics with ropes, pulleys, and even at times using other explosives to blow mines from a distance."
+  },
+  {
+   "id": 22,
+   "debut": 710.88,
+   "fin": 758.08,
+   "temps_estime": true,
+   "titre": "Japanese spider holes in the Pacific",
+   "resume": "Japanese soldiers hid in camouflaged one- or two-man spider holes, even in the middle of cleared paths. They let Allied troops pass, threw modified grenades and vanished underground, and sometimes booby-trapped the entrances.",
+   "mots_cles": [
+    "spider holes",
+    "Japanese soldiers",
+    "camouflage",
+    "Pacific Theater",
+    "ambush",
+    "grenades",
+    "booby-trapped entrance"
+   ],
+   "texte": "4. Technically spider holes themselves weren't booby traps. They were camouflaged fighting positions. But what the Japanese did WITH them absolutely qualifies. In the Pacific Theater, Japanese forces often dug elaborate tunnel systems and spider holes that fit one or two soldiers. These holes were nearly invisible, covered with jungle vegetation and located in areas where you'd never think to look - even right in the middle of cleared paths. The Japanese tactic was to wait in these holes until Allied forces passed over or near them. Then, instead of shooting - which would give away their position - they'd rig grenades with modified fuses and toss them at passing troops before disappearing back underground. Some would even booby-trap the entrance to their own spider holes, so if Marines discovered the position and tried to clear it, grenades would detonate."
+  },
+  {
+   "id": 23,
+   "debut": 758.08,
+   "fin": 791.52,
+   "temps_estime": false,
+   "titre": "Iwo Jima tunnels and Marine clearing methods",
+   "resume": "More than 11 miles of tunnels, many booby-trapped, were found on Iwo Jima. Marines threw gasoline or satchel charges into holes, and the ground's constant threat strained American morale as Japan intended, though the strategy backfired.",
+   "mots_cles": [
+    "Iwo Jima",
+    "tunnel warfare",
+    "satchel charge",
+    "gasoline",
+    "US Marines",
+    "morale",
+    "attrition"
+   ],
+   "texte": "On Iwo Jima alone, over 11 miles (18 km) of tunnels were discovered, many of them booby-trapped. Marines developed a grim protocol to clear these dens of death. They’d dump gasoline or satchel charges into any hole they found and detonate first, asking questions never. The psychological impact of tunnel warfare was ruthless by Japanese design. American soldiers couldn't trust the ground beneath their feet. They couldn't trust cleared areas. The Japanese wanted to force the Americans to fight on their own terms in the hopes of attriting Allied morale. Instead, the strategy backfired."
+  },
+  {
+   "id": 24,
+   "debut": 791.52,
+   "fin": 813.39,
+   "temps_estime": true,
+   "titre": "Japanese holdouts and the atomic bomb decision",
+   "resume": "Spider holes, some still occupied, were found months after islands were declared secure. According to the video, tunnel warfare convinced strategists Japan would never surrender, and Truman chose the atomic bombs over an invasion.",
+   "mots_cles": [
+    "Japanese holdouts",
+    "Truman",
+    "atomic bomb",
+    "invasion of Japan",
+    "surrender",
+    "tunnel warfare"
+   ],
+   "texte": "Even after islands were declared \"secure,\" spider holes were still being discovered months later, some still occupied by Japanese soldiers who didn't know the war was virtually over. Resorting to tunnel warfare convinced many Allied strategists that Japan would never accept defeat. Rather than face similarly desperate tactics in an invasion of Japan itself, Truman opted instead to drop the atomic bombs."
+  },
+  {
+   "id": 25,
+   "debut": 813.39,
+   "fin": 865.28,
+   "temps_estime": true,
+   "titre": "SD 2 butterfly bomb: design and arming",
+   "resume": "The German SD 2 butterfly bomblet was a 2 kg submunition dropped in clusters, with spring wings that spun an arming spindle in mid-air. It landed live and threw deadly fragments within 10 meters.",
+   "mots_cles": [
+    "SD 2",
+    "butterfly bomb",
+    "cluster bomblet",
+    "Luftwaffe",
+    "spring wings",
+    "arming spindle",
+    "fragmentation"
+   ],
+   "texte": "3. We return to our normal “German” programming with another cruel entry. Imagine a tiny metal can that opens like a little butterfly as it falls from the sky and then hides itself in plain sight. That was the SD 2 “butterfly” bomblet, a German submunition dropped in clusters which was expressly designed to wound but also terrorize and booby-trap entire Allied neighborhoods. When the SD 2 container opened, dozens of these 4.4 pound (2 kg) cylinders spun as their spring wings flipped out. That motion wound an arming spindle such that after a few turns the internal fuze armed in mid-air. By the time the bomblet hit the ground, it was a fully live and highly sensitive little grenade. Small, cheap to mass-produce, and absolutely lethal. Each one exploded into hundreds of razor-sharp fragments - deadly within 33 feet (10 meters) and dangerous far beyond."
+  },
+  {
+   "id": 26,
+   "debut": 865.28,
+   "fin": 915.6,
+   "temps_estime": false,
+   "titre": "Mixed fuzes paralysed rescue and disposal teams",
+   "resume": "Butterfly bombs carried impact, clockwork delay or anti-handling fuzes, mixed deliberately in one cluster. Nobody could tell a dud from a trap, which forced evacuations and cordons lasting hours or days.",
+   "mots_cles": [
+    "butterfly bomb",
+    "fuze types",
+    "time delay",
+    "anti-handling fuze",
+    "unexploded bomblet",
+    "evacuation",
+    "bomb disposal"
+   ],
+   "texte": "Butterfly bombs were nearly perfect booby traps because of their variety and unpredictability. Each bomblet could be fitted with a different fuze - one that detonated on impact or a few seconds after arming, a clockwork time-delay that waited minutes before killing, or a cruel anti-handling fuze that turned any attempt to remove it into a death sentence. Luftwaffe crews deliberately mixed fuze types in the same cluster. So after a raid people couldn’t tell whether a dud on the street was a delayed killer or a trap set for the rescue team. That deadly admixture achieved two goals simultaneously. They caused physical casualties and treatment paralysis. A single unexploded butterfly bomblet meant others were almost certainly nearby. So households, emergency crews, and ordnance teams would spend hours or days evacuating, cordoning, and nervously waiting for the next explosion."
+  },
+  {
+   "id": 27,
+   "debut": 915.6,
+   "fin": 929.6,
+   "temps_estime": false,
+   "titre": "Butterfly bomb casualties in British towns",
+   "resume": "During 1943 raids on Britain, butterfly bombs killed civilians in Ipswich, Grimsby and Cleethorpes. Unexploded bomblets are still found and occasionally kill decades later.",
+   "mots_cles": [
+    "butterfly bomb",
+    "Ipswich",
+    "Grimsby",
+    "Cleethorpes",
+    "1943 air raids",
+    "civilian deaths",
+    "unexploded ordnance"
+   ],
+   "texte": "The bombs left a long tail of danger. They caused civilian deaths in places like Ipswich, Grimsby and Cleethorpes during bomb raids over Britain in 1943. Unexploded bomblets have turned up and still occasionally kill decades later."
+  },
+  {
+   "id": 28,
+   "debut": 929.6,
+   "fin": 988.16,
+   "temps_estime": false,
+   "titre": "Punji pits: sharpened stakes smeared to infect",
+   "resume": "Japanese defenders in Burma, Bataan and other Pacific areas dug camouflaged punji pits lined with sharpened bamboo, wood or metal. Stakes could be smeared with feces or rot to cause sepsis and gangrene.",
+   "mots_cles": [
+    "punji pit",
+    "punji stakes",
+    "bamboo spikes",
+    "Japanese",
+    "Burma",
+    "Bataan",
+    "sepsis",
+    "gangrene"
+   ],
+   "texte": "The next entry is often associated with jungle warfare in the Vietnam war but found equal application in the Pacific theater during World War II. 2. If you want a booby trap that’s equal parts primitive and horribly effective, meet the punji pit. It’s an almost stupidly simple trap to set. Troops would dig a shallow pit, line it with sharpened stakes - bamboo, wood, even sharpened metal - then camouflage the top with foliage or a thin mat, and wait. When a soldier falls in, the stakes do the rest, tearing flesh, breaking bones, and turning a battlefield wound into a nightmare to treat. Japanese defenders used punji pits all over the Pacific, including Burma, Bataan, and countless other islands. They were cheap, quiet, and brutal. What made them especially sickening was the follow-up to the initial injury. Stakes could be smeared with feces or decaying contaminants that all but ensured sepsis and gangrene. A seemingly minor puncture easily became limb-threatening as medics in the jungle scrambled to stave off infection."
+  },
+  {
+   "id": 29,
+   "debut": 988.16,
+   "fin": 1017.52,
+   "temps_estime": false,
+   "titre": "Punji defences designed to immobilise soldiers",
+   "resume": "Punji traps were combined with tripwires and placed in chokepoints to funnel squads into them. Shallow nail beds aimed to maim, since an injured soldier drained a unit's medical resources and morale.",
+   "mots_cles": [
+    "punji trap",
+    "chokepoint",
+    "tripwire",
+    "nail bed",
+    "maiming",
+    "medical burden",
+    "morale"
+   ],
+   "texte": "Punji defenses were often integrated with tripwires along likely avenues of approach, or set inside narrow chokepoints so squads would funnel into them. Some pits were shallow nail beds meant to maim and slow rather than kill outright. The Japanese knew that an immobilized soldier was a huge drain on the medical resources and morale of a unit watching a comrade suffer. Primitive, cheap, and devastating, punji pits were strong reminders that sometimes the worst weapons were the simplest."
+  },
+  {
+   "id": 30,
+   "debut": 1017.52,
+   "fin": 1056.96,
+   "temps_estime": false,
+   "titre": "SOE's exploding rats for German boilers",
+   "resume": "Britain's Special Operations Executive stuffed dead lab rats with plastic explosive, to be left in coal near German boilers so a worker would throw one into the fire. SOE bought about a hundred rats, one officer posing as a student.",
+   "mots_cles": [
+    "exploding rat",
+    "SOE",
+    "Special Operations Executive",
+    "plastic explosive",
+    "boiler sabotage",
+    "coal",
+    "British intelligence"
+   ],
+   "texte": "1. The exploding rat sounds like a prank - but members of Britain’s Special Operations Executive (SOE), the real-life inspiration for James Bond’s gadget shop, took it deadly seriously. They spent part of their wartime labors skinning lab rats, packing their bodies with plastic explosives, and carefully sewing them up. The plan was to stick a rat among coal in a German boiler room where a disgusted worker might throw it on the fire and unsuspectingly blow the boiler to pieces. SOE bought about a hundred of the rodents and prepared them for clandestine use. On one occasion, an officer even posed as a student to buy them. And it almost worked."
+  },
+  {
+   "id": 31,
+   "debut": 1056.96,
+   "fin": 1090.4,
+   "temps_estime": false,
+   "titre": "Intercepted rats caused a German panic",
+   "resume": "German authorities intercepted a container of explosive rats before it reached the continent and exhibited them at military schools. The resulting search for rat carcasses was judged by SOE a much greater success than actual use.",
+   "mots_cles": [
+    "exploding rat",
+    "SOE",
+    "interception",
+    "German paranoia",
+    "rumors",
+    "psychological sabotage"
+   ],
+   "texte": "Almost. One container of explosive rats was intercepted by German authorities before it reached the continent. Yet the disappointing seizure somehow produced an unexpected strategic win. The Germans exhibited the mutilated rodents at military schools and headquarters, sparking a continent-wide paranoia. Soldiers and sailors were ordered to search for dozens of rat carcasses the enemy believed were scattered everywhere. SOE later reported that the moral panic the discovery caused was “a much greater success” than if the rats had been used as intended. In other words, rumors sabotaged them."
+  },
+  {
+   "id": 32,
+   "debut": 1090.4,
+   "fin": 1141.56,
+   "temps_estime": false,
+   "titre": "Aston House's other disguised explosives",
+   "resume": "Aston House designers made explosive coal, celluloid Chianti bottles, hollowed bicycle pumps and Balinese woodcarvings made of explosive to disrupt industry and occupation. The video closes by pointing to another episode on weird World War II weapons.",
+   "mots_cles": [
+    "Aston House",
+    "SOE gadgets",
+    "explosive coal",
+    "Chianti bottle bomb",
+    "bicycle pump bomb",
+    "Balinese woodcarving",
+    "sabotage"
+   ],
+   "texte": "Exploding rats weren’t a lone piece of eccentricity. The boffins at Aston House also designed explosive “coal” that could wreck furnaces, Chianti bottles made of celluloid and packed with plastic explosives, bicycle pumps hollowed out and wired to detonate, and Balinese woodcarvings cast entirely from explosive material to be sold to enemy troops. These small, deceptive devices weren’t meant for mass casualties. They were meant to disrupt - to wreck boilers, halt production, and tie up repair crews. When everyday objects could hide a bomb, occupation became costly, slow, and full of doubt. And that uncertainty was exactly the point. Those World War II booby traps were ingenious - but the weapons some nations built were even stranger. Watch Weirdest World War 2 Weapons You Never Heard Of to see the bizarre inventions that actually made it to the battlefield. Or click on this video instead"
+  }
+ ]
+}
