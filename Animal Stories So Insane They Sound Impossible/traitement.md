@@ -10,3 +10,4 @@ Départ : début de la vidéo (aucun segments.json existant). speech.json : 6895
 
 ## Tranches
 - Tranche 1 : lignes 1 à 926 (0 à 32,8 min, 1969,44 s), 46 segments (id 1 à 46). Fin de tranche sur la mort de la tigresse de Champawat. Suite attendue : ligne 927 (bilan de 436 victimes, théorie de Corbett sur le stress de la tigresse).
+- Tranche 2 : lignes 927 à 1828 (32,8 à 63,6 min, fin 3818,64 s), 33 segments (id 47 à 79). Contenu : fin de l'histoire du tigre de Champawat et de Corbett, masques d'Halloween du delta du Gange, top 10 des animaux les plus venimeux, histoire d'Antoine Yates et du tigre Ming (Harlem, 2003), intro du top 10 des espèces éteintes par l'homme et quagga (n°10). Suite attendue : ligne 1829 (n°9, crapaud doré).
