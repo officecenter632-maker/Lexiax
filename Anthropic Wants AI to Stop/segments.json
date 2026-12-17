@@ -1,0 +1,415 @@
+{
+ "version": 1,
+ "video_id": "vu_-NTR_Pr4",
+ "titre_video": "Anthropic Wants AI to Stop",
+ "duree_s": 925.97,
+ "avancement": {
+  "lignes_traitees": 200,
+  "fin_traitee_s": 925.97,
+  "nb_lignes_total": 200,
+  "complet": true
+ },
+ "nb_segments": 22,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.24,
+   "fin": 43.62,
+   "temps_estime": true,
+   "titre": "Anthropic's slowdown call: safety or strategy?",
+   "resume": "Anthropic says it calls for responsible scaling of frontier AI to prevent human extinction, but a cynical reading holds that a global slowdown would lock in today's leaders and hold back open-source competitors. The timing is notable: a record fundraise, an IPO filing and a warning report arrived within days in May 2026.",
+   "mots_cles": [
+    "Anthropic",
+    "AI slowdown",
+    "responsible scaling",
+    "open source",
+    "market leaders",
+    "strategy vs safety",
+    "extinction risk"
+   ],
+   "texte": "People think Anthropic is calling for “responsible scaling” of frontier AI to prevent human extinction. At least, that’s what the company says. But there’s a more cynical, more strategic viewpoint. A global slowdown wouldn’t just slow AI’s march. It would also slow the market, locking in today’s leaders. It would make it harder for open-source competitors to reach Anthropic’s capabilities. The timing isn’t a coincidence. In May 2026, Anthropic just closed a record private fundraising round with a trillion dollar valuation then filed for a public listing. Just 3 days later, it released a report warning that AI may be out of control and urged governments to consider slowing the entire industry. To some, it’s caution. To others, it looks like strategy disguised as safety."
+  },
+  {
+   "id": 2,
+   "debut": 43.62,
+   "fin": 83.94,
+   "temps_estime": true,
+   "titre": "Trillion-dollar round and IPO filing",
+   "resume": "On May 28, 2026, Anthropic closed its eighth investment round, led by investors including Altimeter and Sequoia, at roughly $1 trillion, above JPMorgan Chase. Days later it told regulators it plans to go public, possibly before the end of 2026.",
+   "mots_cles": [
+    "Anthropic valuation",
+    "funding round",
+    "IPO",
+    "JPMorgan Chase",
+    "Sequoia",
+    "Altimeter",
+    "public listing"
+   ],
+   "texte": "Chapter 1: The Kill Switch All it took was a week for the entire AI industry to be rocked. On May 28th 2026, Anthropic closed a new round of investment, its eighth since it emerged in 2021. The investors, Altimeter, Dragoneer, Greenoaks, and Sequoia, valued the company at roughly $1 trillion. It was a staggering amount. On paper, a company less than 5 years old now sits above JPMorgan Chase in valuation, a bank built over 2 centuries. Days later, the company told regulators it plans to go public, perhaps before the end of 2026. The listing would be one of the biggest in market history. Not a single share has even been priced yet."
+  },
+  {
+   "id": 3,
+   "debut": 83.94,
+   "fin": 111.52,
+   "temps_estime": true,
+   "titre": "Report: When AI Builds Itself",
+   "resume": "On June 4, Marina Favaro of the Anthropic Institute and co-founder Jack Clark released 'When AI builds itself'. It warns that AI systems are close to improving themselves with barely any human help and that the world should hit the brakes.",
+   "mots_cles": [
+    "When AI builds itself",
+    "Jack Clark",
+    "Marina Favaro",
+    "Anthropic Institute",
+    "self-improving AI",
+    "AI pause",
+    "warning report"
+   ],
+   "texte": "Then came the bombshell. On June 4th, a report called \"When AI builds itself\" was released. It was co-authored by Marina Favaro, who leads the Anthropic Institute, and Jack Clark, the company's co-founder. Their warning was stark. AI systems are getting close to improving themselves with barely any human help. It’s reaching the point of no return and the world needs to hit the brakes before it’s too late. Anthropic were the guiding light in the industry, willing to sacrifice themselves for the greater good."
+  },
+  {
+   "id": 4,
+   "debut": 111.52,
+   "fin": 142.64,
+   "temps_estime": false,
+   "titre": "A conditional pause that favors the leader",
+   "resume": "Anthropic would only back an industry-wide slowdown if all major labs across countries pause together under verifiable rules. Critics see a contradiction: the company is going public while asking for a coordinated freeze that would leave it the locked-in leader.",
+   "mots_cles": [
+    "verifiable pause",
+    "coordinated slowdown",
+    "Anthropic IPO",
+    "contradiction",
+    "locked-in leader",
+    "AI race",
+    "global agreement"
+   ],
+   "texte": "At least that’s what it seemed like. Anthropic would only back an industry-wide slowdown under one condition: all major labs across countries agree to pause at the same time under verifiable rules. Until then, the race goes on. It’s a glaring contradiction. The most valuable AI startup in the world is about to go public, and at the same time wants governments to coordinate a pause that would freeze every rival in place. Anthropic would become the locked-in leader of the AI industry. That isn’t a prediction. The evidence is in its own code."
+  },
+  {
+   "id": 5,
+   "debut": 142.64,
+   "fin": 172.8,
+   "temps_estime": false,
+   "titre": "Claude writes over 80% of Anthropic's code",
+   "resume": "In May 2026, more than 80% of the code going into Anthropic's systems was written by Claude, up from low single digits before Claude Code launched in February 2025. Anthropic engineers now ship eight times as much code per day as in 2024.",
+   "mots_cles": [
+    "Claude Code",
+    "AI-written code",
+    "80 percent",
+    "developer productivity",
+    "Anthropic engineers",
+    "automation",
+    "Claude"
+   ],
+   "texte": "Chapter 2: Eighty Percent In May 2026, more than 80% of the code going into Anthropic's own systems was written by Claude, the company's own AI. Before Claude Code launched in February 2025, that figure sat in low single digits.In just under 15 months, Claude went from writing almost none of the company’s code to writing most of it. At the same time, Anthropics engineers increased their production. They now ship 8 times as much code per day as in 2024. A week's worth of work can be done in a day."
+  },
+  {
+   "id": 6,
+   "debut": 172.8,
+   "fin": 202.65,
+   "temps_estime": true,
+   "titre": "Engineers become reviewers",
+   "resume": "Jack Clark has said Anthropic believes AI could write 100% of its code by 2028. Engineers then stop being authors and become reviewers, and a slowdown at that point would leave competitors permanently behind.",
+   "mots_cles": [
+    "100 percent AI code",
+    "2028",
+    "Jack Clark",
+    "code review",
+    "future of software engineering",
+    "competitors",
+    "slowdown"
+   ],
+   "texte": "Jack Clark has stated publicly that the company believes it can reach 100% AI written code by 2028. AI could soon be responsible for nearly all of its own code, even Anthropic executives are issuing warnings about the tech. This changes what it means to be an engineer at the company. When the machine writes the code, the human is no longer the author. They become the reviewer. It’s not about how fast someone can type but how quickly they can read. If a slowdown is implemented, competitors are left permanently trying to catch up. That’s what Anthropic wants."
+  },
+  {
+   "id": 7,
+   "debut": 202.65,
+   "fin": 305.97,
+   "temps_estime": true,
+   "titre": "Sponsor: Incogni data removal",
+   "resume": "Sponsored segment for Incogni, a service that sends removal requests to data brokers and people-search sites and tracks them on a dashboard. It mentions phishing and identity theft risks, the Custom Removals feature and the code TIS for 60% off.",
+   "mots_cles": [
+    "Incogni",
+    "sponsor",
+    "data brokers",
+    "personal data removal",
+    "privacy",
+    "phishing",
+    "identity theft",
+    "promo code"
+   ],
+   "texte": "But first we want to thank the sponsor of today’s video — Incogni. Have you ever searched your own name online and found way more than you expected? Your home address, phone number, email, even information about your relatives can end up on people-search sites and data broker databases. And once that information is out there, it can be used for phishing scams, identity theft, harassment, or worse. That’s why I decided to try Incogni. Getting started was simple. I created my account, selected whose personal data I wanted removed, and gave Incogni permission to work on my behalf. From there, Incogni contacts data brokers for you, sends removal requests, deals with objections, and keeps you updated along the way. What I really like is the dashboard, because it makes the whole process feel real. You can actually see the requests going out and track the progress over time. And after more than a week, it’s much easier to see just how much work Incogni is doing for you behind the scenes. This feels especially important right now because major data breaches keep exposing personal information, and that data can be used to make scam emails, calls, and texts seem much more convincing. I recently got one of those text messages saying a package couldn’t be delivered and that I needed to click a link to fix it. And because I was actually expecting a package, it looked way more legitimate than it should have. Even one profile left up can create real risks. Incogni also has a new Custom Removals feature on the Unlimited and Family Unlimited plans. So if you find your information on a specific people-search site or another website, you can flag it, and one of Incogni’s privacy agents will handle the rest for you. Go to incogni.com/tis and use code TIS for an exclusive 60% off. Again, that’s incogni.com/tis, code TIS, for 60% off. Click the link below and get your personal data off the market with Incogni."
+  },
+  {
+   "id": 8,
+   "debut": 305.97,
+   "fin": 369.68,
+   "temps_estime": true,
+   "titre": "METR: AI task length doubles fast",
+   "resume": "METR found that the length of tasks frontier models can finish on their own doubled about every 7 months from 2019, then about every 4 months since 2023. AI Digest suggested agents could handle month-long tasks by 2027.",
+   "mots_cles": [
+    "METR",
+    "task horizon",
+    "doubling time",
+    "AI agents",
+    "autonomy",
+    "AI Digest",
+    "capability trend",
+    "2027"
+   ],
+   "texte": "Chapter 3: The Loop There have been a number of concerns surrounding the implementation of AI since it was first introduced. And one of the major worries has been the speed in which it’s developing. The independent research group METR measures if and when AI systems will become a threat to society. In one study, they asked a simple question: How long can an AI finish a task on its own before it slips up? They tested a number of frontier models going back to 2019, and discovered a pattern. Models could handle increasingly longer tasks, with capacity doubling roughly every 7 months. The trend held for 6 years straight. Then, it accelerated. METR's newer estimate puts the doubling time, since 2023, at roughly 4 months. AI Digest also looked at the data and suggested that if the pace holds, AI agents could handle month long tasks by 2027. And there’s no ceiling. A couple of years ago, these systems could barely manage tasks of a few minutes. Now they can hold a thread of work that takes human engineers a day. If this rate holds up, and the timescale shifts from day to weeks and months."
+  },
+  {
+   "id": 9,
+   "debut": 369.68,
+   "fin": 409.52,
+   "temps_estime": true,
+   "titre": "Toward AI building its successor",
+   "resume": "Anthropic said in April 2026 that Claude made more than 800 fixes in a month, cutting one class of system errors by a factor of 1,000. With enough compute, machines could design their own replacements, which Anthropic says has not happened and is not inevitable.",
+   "mots_cles": [
+    "Claude bug fixes",
+    "recursive self-improvement",
+    "AI successor",
+    "compute",
+    "system errors",
+    "April 2026",
+    "not inevitable"
+   ],
+   "texte": "In April 2026, Anthropic said Claude made more than 800 fixes, reducing one class of system errors by a factor of 1,000. A human team might take years to clear something like that. The model did it in a single month. Give the system enough computing power, and machines could design and build their own replacements. Humans wouldn’t be needed. While Anthropic is sounding the alarm, it’s also careful to say that this hasn’t happened. It’s \"not inevitable.\" But it \"could come sooner than most institutions are prepared for.\" If the model is building its successor, the industry needs a rulebook, something that decides when to keep going and when to stop. It just so happens Anthropic already has one."
+  },
+  {
+   "id": 10,
+   "debut": 409.52,
+   "fin": 459.28,
+   "temps_estime": true,
+   "titre": "Responsible Scaling Policy thresholds",
+   "resume": "Anthropic's Responsible Scaling Policy sets Capability Thresholds that trigger extra protections; the October 2024 version covers chemical, biological and nuclear weapons and autonomous AI research. Nearing a threshold leads to more testing and stronger safeguards rather than a shutdown.",
+   "mots_cles": [
+    "Responsible Scaling Policy",
+    "Capability Thresholds",
+    "CBRN weapons",
+    "Autonomous AI R&D",
+    "safeguards",
+    "AI safety testing",
+    "RSP"
+   ],
+   "texte": "Chapter 4: The Trigger The Responsible Scaling Policy reads like a warning. Something that all of humanity should be aware of. The core idea is simple: an AI model can become powerful enough to be genuinely dangerous, and at that point, extra protections have to kick in. Anthropic calls those trigger points Capability Thresholds. The October 2024 version of the policy begins with the obvious risks: chemical, biological, and nuclear weapons. Then it adds one more, that an AI that can conduct its own AI research, with little human help. The policy groups this under Autonomous AI Research and Development. When a model nears that line, the guidelines don’t suggest pulling the plug. Instead it calls for more intensive testing and speeds up work on stronger safeguards. Put simply, the company has built a structured way to handle the possibility of an AI that starts improving AI itself."
+  },
+  {
+   "id": 11,
+   "debut": 459.28,
+   "fin": 485.36,
+   "temps_estime": false,
+   "titre": "California's proposed frontier model law",
+   "resume": "A California bill applied a similar idea to models costing over $100 million to train, requiring more safety checks and external testing. Fines would start at 10% of a training run and reach 30% for repeat violations.",
+   "mots_cles": [
+    "California AI bill",
+    "state regulation",
+    "frontier models",
+    "training cost",
+    "external audits",
+    "fines",
+    "safety checks"
+   ],
+   "texte": "This is more than an internal memo. A similar idea almost made it into law. California tried to do at a state level what this policy does inside one company. It focused only on the biggest models, the ones costing over $100 million to train, and asked them to meet a higher bar. That meant more safety checks and external testing. Breaking the rules would mean heavy fines, starting at 10% of a training run, rising to 30% for repeat violations."
+  },
+  {
+   "id": 12,
+   "debut": 485.36,
+   "fin": 541.04,
+   "temps_estime": true,
+   "titre": "Compliance costs burden startups",
+   "resume": "Andreessen Horowitz warned the rules would burden startups and small developers, since fines, audits and specialist teams are affordable only for the richest firms. Governor Gavin Newsom vetoed the proposal in September 2024, but similar ideas keep returning and Anthropic's policy risks becoming the baseline.",
+   "mots_cles": [
+    "Andreessen Horowitz",
+    "compliance cost",
+    "startups",
+    "Gavin Newsom veto",
+    "regulatory burden",
+    "baseline rules",
+    "small developers"
+   ],
+   "texte": "But there was pushback. And critics saw an opening. The venture firm Andreessen Horowitz warned the rules wouldn’t stop at the industry heavyweights. Over time, it said, they would hurt “startups and burden small developers.\" The reason is cost. The paperwork, the audits, the legal exposure all land hardest on the companies with the least money. A fine worth 10 to 30% of a training run is pocket change for a trillion dollar company. For a startup, that equates to the entire company. The rules would mean a dedicated team of specialists to oversee the models. Only the firms with the deepest pockets can carry that cost. California’s proposal never became law. Governor Gavin Newsom vetoed it in September 2024. But it never really went away. It keeps coming back in various guises, in other states and countries. Meanwhile, Anthropic’s Responsible Scaling Policy remains in place. When one company starts defining the rules, those rules tend to become the baseline for everyone else to clear."
+  },
+  {
+   "id": 13,
+   "debut": 541.04,
+   "fin": 594.48,
+   "temps_estime": true,
+   "titre": "Revenue surge and pulling up the ladder",
+   "resume": "Anthropic's revenue hit $47 billion in May 2026, against about $9 billion at the end of 2025, and its valuation rose from $183 billion to about $965 billion in eight months. The argument is that a global slowdown would benefit Anthropic, which is pulling up the ladder as it lists.",
+   "mots_cles": [
+    "Anthropic revenue",
+    "valuation growth",
+    "profitability",
+    "Wall Street Journal",
+    "Tesla",
+    "pulling up the ladder",
+    "IPO timing"
+   ],
+   "texte": "Chapter 5: The Ladder In May 2026, Anthropic’s revenue hit $47 billion. At the end of 2025, it was around $9 billion. The Wall Street Journal expects another 130% increase, which would push the company into profitability for the first time. Those numbers are reflected in the valuation. In September 2025, the company was worth $183 billion. By May 2026, it was almost $965 billion. It more than doubled in a single quarter. That puts the company in the same range as Tesla, which took 16 years to reach a $1.5 trillion valuation. Anthropic earned its first dollar less than three years ago. Since then, its revenue has been growing more than tenfold each year. That’s why the global AI slow down would only benefit one company. The timing of the public listing and the public warning isn’t a coincidence. Anthropic is pulling up the ladder at the right time."
+  },
+  {
+   "id": 14,
+   "debut": 594.48,
+   "fin": 619.4,
+   "temps_estime": true,
+   "titre": "Leaders writing the standard",
+   "resume": "Anthropic's report suggests leading labs should coordinate how AI development proceeds. In practice the companies at the front would help define the constraints for everyone behind them, using their own most advanced systems as the standard.",
+   "mots_cles": [
+    "lab coordination",
+    "standard setting",
+    "moat",
+    "frontier labs",
+    "industry constraints",
+    "competition",
+    "Anthropic report"
+   ],
+   "texte": "Chapter 6: The Moat Anthropic’s report describes how fast things are moving and also suggests that leading labs should coordinate how development proceeds. In practice, that means the companies at the front end up helping define the constraints for everyone behind them. The most advanced systems become the new standard everyone else has to meet. Except that standard isn’t written from a neutral position. It’s where the leading AI companies are at that point."
+  },
+  {
+   "id": 15,
+   "debut": 619.4,
+   "fin": 674.88,
+   "temps_estime": true,
+   "titre": "LeCun and Sacks allege regulatory capture",
+   "resume": "Yann LeCun, Meta's chief AI scientist, argues that companies overplay AI risks, notably after an Anthropic cyberattack study was cited by a US senator. David Sacks likewise accuses Anthropic of using fear to shape regulation that smaller labs cannot meet.",
+   "mots_cles": [
+    "Yann LeCun",
+    "David Sacks",
+    "regulatory capture",
+    "fear-based regulation",
+    "AI cyberattack study",
+    "US senator",
+    "small labs",
+    "Meta"
+   ],
+   "texte": "This isn’t a fringe argument. It’s coming from senior figures in the industry. Yann LeCun, Meta’s chief AI scientist and a Turing Award winner, has been one of the most vocal critics. He is worried that companies are overplaying AI risks in ways that push regulators toward restricting certain models. After Anthropic published a study claiming its system had been used in a cyberattack with minimal human involvement, a US senator cited it as evidence for tighter AI laws. LeCun hit back hard, saying critics were being “played” and warned that fear-based claims could end up shaping regulation in ways that lock out smaller players. David Sacks, an AI advisor in Washington, has made a similar point, accusing Anthropic of using fear of risk as a way to shape regulation in its favor. If regulations do align with the bigger companies' outlook, everyone else is trying to catch up to a standard they didn’t help set. A frontier lab can support restrictions that it is already able to pass. Smaller labs and independent researchers can’t."
+  },
+  {
+   "id": 16,
+   "debut": 674.88,
+   "fin": 696.4,
+   "temps_estime": false,
+   "titre": "A global pause needs the US and China",
+   "resume": "Anthropic acknowledges that a real pause would require the US, China and other AI powers to enforce it together, which may never happen. Meanwhile calls for restraint and continued acceleration coexist.",
+   "mots_cles": [
+    "US China",
+    "global enforcement",
+    "international agreement",
+    "AI pause",
+    "acceleration",
+    "geopolitics",
+    "restraint"
+   ],
+   "texte": "But it's not that simple. Anthropic itself acknowledges that a real global pause would require the US and China - and other major AI powers - to enforce it together. It’s an ask that might never be met. But in the meantime, nothing has to stop. So you end up with calls for restraint on one side, and continued acceleration on the other. Both exist at the same time, without resolving each other."
+  },
+  {
+   "id": 17,
+   "debut": 696.4,
+   "fin": 728.24,
+   "temps_estime": false,
+   "titre": "Open source resists a pause",
+   "resume": "The loudest objections come from the open-source camp: Meta releases its Llama models for free, and they have been downloaded hundreds of millions of times. From this view a pause looks like economic warfare against openly usable models.",
+   "mots_cles": [
+    "open source AI",
+    "Meta Llama",
+    "free models",
+    "open weights",
+    "economic warfare",
+    "AI pause opposition",
+    "paywall"
+   ],
+   "texte": "Chapter 7: The Resistance Not everyone is buying the case for a pause, and the loudest objections come from one corner of the industry. Open Source. For years, Meta has released its most capable models for free, so anyone could download and use them. Its Llama models have been downloaded hundreds of millions of times, and some companies now build their products directly on top of them. That’s the version of AI the open-source camp is pushing for: models that aren’t locked behind a paywall, but available for anyone to use and modify. A pause looks less like a protective measure and more like economic warfare."
+  },
+  {
+   "id": 18,
+   "debut": 728.24,
+   "fin": 764.15,
+   "temps_estime": true,
+   "titre": "Regulating research would wall off open models",
+   "resume": "Yann LeCun calls regulating AI research, rather than specific harmful uses, counterproductive. Danger thresholds and data limits would make open models harder to release and split a handful of fast firms from everyone else.",
+   "mots_cles": [
+    "Yann LeCun",
+    "regulate uses not research",
+    "open models",
+    "danger thresholds",
+    "data access",
+    "concentration",
+    "global rules"
+   ],
+   "texte": "Yann LeCun wants the opposite. He says regulating AI research itself, rather than specific harmful uses, is \"extremely counterproductive.\" He says it’s built on \"false ideas about the potential dangers of AI.\" His deeper concern is what happens to open-source AI. Set a danger threshold or limit who can access the data makes it harder to release an open model. So the pushback is about more than the right to give software away. It is about stopping a wall from going up between two groups. The handful of firms that can run at the new speed. And everyone who can’t. Once something like that is written into global rules, it doesn’t usually come back down."
+  },
+  {
+   "id": 19,
+   "debut": 764.15,
+   "fin": 794.72,
+   "temps_estime": true,
+   "titre": "Entry-level coding jobs disappear",
+   "resume": "If human review of AI-written code becomes the industry standard, the workforce shrinks, starting with junior coding work whose cost has fallen to almost nothing. This could lock a generation of coders out of the profession.",
+   "mots_cles": [
+    "junior developers",
+    "entry-level jobs",
+    "job displacement",
+    "code review",
+    "engineering careers",
+    "automation",
+    "workforce"
+   ],
+   "texte": "Chapter 8: The Shockwave Up to now this has been about Anthropic’s code. But it’s bigger than that. It eventually affects everyone… And their paycheck. Anthropic has already admitted engineers don’t write most of the code. They review it. The moment that becomes the industry standard, the human workforce collapses. The first jobs to feel it sit at the bottom of the ladder. Junior coding work has always been built on volume and the cost of one more block of code has fallen to almost nothing. That closes the door into the industry. An entire generation of coders and engineers are locked out."
+  },
+  {
+   "id": 20,
+   "debut": 794.72,
+   "fin": 835.04,
+   "temps_estime": false,
+   "titre": "Data on junior hiring and tech layoffs",
+   "resume": "Stanford Digital Economy Lab data shows employment for coders aged 22 to 25 fell nearly 20% from its late 2022 peak while it grew for those over 30. Salesforce froze junior hiring, Google and Meta cut graduate intake, and 2026 tech layoffs passed 140,000 within months.",
+   "mots_cles": [
+    "Stanford Digital Economy Lab",
+    "tech layoffs 2026",
+    "junior hiring freeze",
+    "Salesforce",
+    "Google",
+    "Meta",
+    "new graduates",
+    "AI job losses"
+   ],
+   "texte": "The Stanford Digital Economy Lab tracked real employer data through 2025 and the evidence is alarming. For coders aged 22 to 25, jobs fell nearly 20% from the late 2022 peak. Workers over 30 in the same roles saw their numbers grow. The entry positions are being culled. It’s happening across the industry. Salesforce froze junior hiring for a year. Google and Meta took on roughly half as many new graduates as in 2021. Total tech layoffs soared past 140,000 in the opening months of 2026 alone. That pace runs about 40% ahead of the same stretch in 2025. More and more companies are naming AI as the reason for this."
+  },
+  {
+   "id": 21,
+   "debut": 835.04,
+   "fin": 866.33,
+   "temps_estime": true,
+   "titre": "A pause cannot undo existing AI",
+   "resume": "Even if every major lab stopped training frontier models, Claude Code and AI agents would keep running inside thousands of companies. Economic effects are already underway, and the open question is how far current systems can go.",
+   "mots_cles": [
+    "pause limits",
+    "existing models",
+    "Claude Code",
+    "AI agents",
+    "economic impact",
+    "frontier training",
+    "workplace AI"
+   ],
+   "texte": "A pause or slow down can't undo what has already happened. E Even if every major AI company stopped training new frontier models tomorrow, the tools already exist. Claude Code would still be writing code. AI agents would still be running inside thousands of companies. That matters because the economic effects are already underway. The question is no longer whether AI will enter the workplace, because it’s already here. The question is how far the current generation of systems can go before the next one arrives. Today's models can’t go back in the box. They’re here to stay."
+  },
+  {
+   "id": 22,
+   "debut": 866.33,
+   "fin": 925.97,
+   "temps_estime": true,
+   "titre": "AI is already building the next AI",
+   "resume": "Existing systems would keep writing code and helping build the next generation even under a training pause, and the company urging caution is also measuring the acceleration. The video closes by promoting another one about AI researchers quitting.",
+   "mots_cles": [
+    "AI building AI",
+    "recursive improvement",
+    "Anthropic paradox",
+    "training pause",
+    "acceleration",
+    "conclusion",
+    "AI researchers quitting"
+   ],
+   "texte": "Chapter 9: The New DNA There’s no denying that AI performance has exploded. AI systems are taking on longer and more complex tasks. At the same time, Anthropic is handing over its coding tasks to Claude, reducing the human element to a reviewer. Even if the largest labs agreed to stop training bigger models, the systems they already have would keep working. They would keep writing code and help build the next generation of tools. That's what makes the whole debate so strange. The company calling for caution is also showing how fast the technology is improving. The same research that sounds the alarm is measuring the acceleration. Maybe a global agreement arrives. Maybe it doesn't. Either way, AI is already building the next generation of AI. The future people are arguing about is not somewhere ahead of us. It's already here. The AI problem is getting bigger with each passing day. And it’s not just the public that are getting worried. The corridors of Silicon Valley are starting to feel the pressure. Find out what’s going on in ‘Why AI Researchers Are Quitting and Panicking on the Way Out’. Or watch this."
+  }
+ ]
+}
