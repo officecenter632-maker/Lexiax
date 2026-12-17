@@ -4,12 +4,12 @@
  "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
  "duree_s": 12766.4,
  "avancement": {
-  "lignes_traitees": 5337,
-  "fin_traitee_s": 11265.96,
+  "lignes_traitees": 6019,
+  "fin_traitee_s": 12766.4,
   "nb_lignes_total": 6019,
-  "complet": false
+  "complet": true
  },
- "nb_segments": 211,
+ "nb_segments": 240,
  "segments": [
   {
    "id": 1,
@@ -3691,6 +3691,516 @@
     "party"
    ],
    "texte": "and he wouldn't have been the only passenger traveling in style there's a large area under the Airbus not meant for any passenger well any human one the prince ordered a large compartment under the plane for some very expensive cargo his rollsroyce these incredibly expensive cars need to be treated carefully and the prince's accommodation for his precious vehicle was likely very different from a standard cargo hold it seems like like a lot for a private jet but that may be a bit of a misnomer most private jets are designed to carry only a specific individual and their chosen passengers but the prince's Mega plane had a much bigger capacity it could hold several hundred passengers including staff which makes it far bigger than any standard passenger plane so in a world without the financial crisis the prince wasn't just traveling in style he was hosting the biggest party the high Skies had ever seen you may not be surprised"
+  },
+  {
+   "id": 212,
+   "debut": 11265.96,
+   "fin": 11322.8,
+   "temps_estime": false,
+   "titre": "Craigslist began as an email list",
+   "resume": "Craig Newmark, credited by Forbes with 1.6 billion dollars, lost his job and, living on severance, emailed contacts a list of San Francisco art and tech events. The first email on March 1st 1995 went to 10 or 12 people.",
+   "mots_cles": [
+    "Craig Newmark",
+    "Craigslist origin",
+    "email list",
+    "San Francisco events",
+    "1995",
+    "side project",
+    "job loss"
+   ],
+   "texte": "to hear that Craiglist was started by a man named Craig full named Craig Newark you could say this person turned a very small idea into something beyond anything he could have imagined from sending emails to his friends in the city where he lived his business now covers 70 countries that little idea he had to keep email buddies updated about what's going on in San Francisco has turned him into a household name and according to Forbes has netted him $1.6 billion but how exactly did this happen according to Forbes after losing his job Newark wanted to give something back to the community he had had a bit of cash from his Severance Bay and so wasn't in any rush to get himself reemployed instead he decided to create an email list from his contacts and list a bunch of Art and Technology events that were coming up in San Francisco he sent that first email on March 1st 1995 he was aged 43 in an interview with inc.com he was asked how many people that first email went to his answer was 10 or 12"
+  },
+  {
+   "id": 213,
+   "debut": 11322.8,
+   "fin": 11369.17,
+   "temps_estime": true,
+   "titre": "From email list to website, without investors",
+   "resume": "A former IBM developer, Newmark spotted a niche, put the list online a year later with more categories, and it was popular by 1997. He turned down investors to keep full control of the business.",
+   "mots_cles": [
+    "Craig Newmark",
+    "Craigslist website",
+    "niche",
+    "turning down investors",
+    "full control",
+    "bootstrapping",
+    "IBM"
+   ],
+   "texte": "Newark was already Tech savy having worked at IBM as a developer for 17 years he understood very well how the internet could quickly connect people but still sending out details of events to friends didn't seem at the time something that might make someone incredibly rich but it was popular and Newark saw a niche people liked being informed about what was happening and the internet was far more convenient than listing and looking at events and newspapers a year later he took his idea online as a website and added more categories than art and Tech events Craiglist as we know it was born but much smaller than today of course by 1997 it was already very popular and that caught the attention of investors and other big names in Tech but Newark turned away from people dying to give him money knowing that he was on to a good thing and doing it himself would give him full control over his Enterprise"
+  },
+  {
+   "id": 214,
+   "debut": 11369.17,
+   "fin": 11418.7,
+   "temps_estime": true,
+   "titre": "Keep it simple: no bells and whistles",
+   "resume": "Newmark says he listened to what people wanted and gave the community plain information without fancy features. The basic site became a hit, especially with people looking for tech jobs.",
+   "mots_cles": [
+    "simplicity",
+    "listen to users",
+    "no bells and whistles",
+    "community",
+    "job listings",
+    "product design"
+   ],
+   "texte": "he's humble too don't give me too much credit he said in a 2016 interview he said it was just a simple idea and indeed all he wanted to do was give something to the community it just turned out that the community really liked being informed about what was going on he also said he spent time listening to people about what information they wanted to see first in the email and then on the site another important thing he said was creating something without bells and whistles just give the community the information and be done with it in his own words he said the idea is that people often times do not want the fancy stuff they want to get something done and get on with their lives he was right too Craigslist was basic and people were happy with it just the way it was it became a hit with people looking for jobs especially in a city where Tech related positions were a plenty and people needed a place to look for them"
+  },
+  {
+   "id": 215,
+   "debut": 11418.7,
+   "fin": 11478.99,
+   "temps_estime": true,
+   "titre": "Jim Buckmaster and Craigslist's expansion",
+   "resume": "In 2000 Newmark quit freelancing and built a team of nine, including Jim Buckmaster, later CEO, who added search, user posting, flagging, forums and personals. The site spread across the USA, then to Canada, England, Ireland and Australia.",
+   "mots_cles": [
+    "Jim Buckmaster",
+    "Craigslist expansion",
+    "search feature",
+    "forums",
+    "personals",
+    "international growth",
+    "CEO"
+   ],
+   "texte": "by 2000 he really knew he was on to something big and he quit the freelance programming work he'd been doing and got a team of nine together to work on Craigslist from his apartment in the city one of those people was Jim Buckmaster hired as Chief technical officer he would later become chief executive officer and still is today this man helped transform the site making it not just San Francisco based but covering cities all around the USA he also added a search feature ways people could add their own posts a flagging feature forums and the very popular personals part of the site it can't be understated how Buckmaster had a massive impact on the popularity of Craigslist but newark's vision and humble way of doing business was always pushing the site along if you go to the actual Craigslist website and look at how quickly it expanded it's nothing short of amazing the site basically took the USA by storm then starting in 2001 it crept into Canada and then in 2004 made the trip to England Ireland and Australia it just had to happen it was what the people wanted"
+  },
+  {
+   "id": 216,
+   "debut": 11478.99,
+   "fin": 11522.83,
+   "temps_estime": true,
+   "titre": "Craigslist's blow to newspapers and global reach",
+   "resume": "Craigslist's rise hurt newspapers that relied on classified ads and led many to close. By 2005 it had ads from Bangkok to Buenos Aires, offering a simple place to buy, meet people, rent and find jobs.",
+   "mots_cles": [
+    "newspapers decline",
+    "classified ads",
+    "media closures",
+    "global expansion",
+    "2005",
+    "apartments",
+    "jobs"
+   ],
+   "texte": "the downside was that a lot of smaller traditional newspapers were negatively affected by this meteoric rise as they relied heavily on classified advertising as a source of income over the years many of these media Outlets would close their doors so while Craigslist was always a helpful thing it did create some unforeseen negatives in terms of people having decent places to read news but Craigslist was Unstoppable and in 2005 you could find ads from Bangkok to Bangalore to Beijing to Birmingham to buen osaris thereafter for the next few years hundreds of cities were added all over the globe new Mark was right people wanted to be connected they wanted to know what was going on they wanted a simple site where they could buy things meet people find apartments for rent look for jobs see what's happening near them"
+  },
+  {
+   "id": 217,
+   "debut": 11522.83,
+   "fin": 11609.94,
+   "temps_estime": true,
+   "titre": "Craigslist's size, value and revenue",
+   "resume": "Craigslist covers 70 countries and about 570 cities with only 50 staff. Estimates value it at 3 to 10 billion dollars, with revenue of 694 million in 2016 and possibly 1.34 billion in 2018, though the private company discloses nothing.",
+   "mots_cles": [
+    "Craigslist valuation",
+    "revenue",
+    "50 employees",
+    "570 cities",
+    "private company",
+    "estimates"
+   ],
+   "texte": "so in terms of success what has happened since Newark sent that first email to 10 or 12 of his buddies right now it said Craigslist covers 70 countries in around 570 cities it employs only 50 staff and yet according to Alexa is the 116th most visited website in the world as for the current value of the company conservative estimates tell us about 3 billion but reading some sources we hear it could go for as much as 5 billion One Source said even 10 but that might be pushing it a bit if you look for yearly Revenue it's hard to find a recent number for 2018 but in 2016 we were told the company took in $694 million and netted 500 million in a CNBC article though written in 2019 one researcher was cited as saying the company Revenue was closer to $1 billion in 2018 this is despite some new competition from Facebook Marketplace and the fact that Craigslist was forced to pull its extremely popular personal ads part of the site for reasons we won't go into today in fact the aim Media Group said that things have never been so good stating that it believes in 2018 craigslist's Revenue was $1.34 billion which was a huge increase from 2016 we might also add that it's thought that in 2003 the site was only bringing in 7 million all these numbers are guesses because Craigslist doesn't disclose what it makes it doesn't have to of course as it's owned by New Market Buckmaster"
+  },
+  {
+   "id": 218,
+   "debut": 11609.94,
+   "fin": 11703.96,
+   "temps_estime": true,
+   "titre": "How Craigslist makes money",
+   "resume": "Most ads are free, but Craigslist charges 7 to 75 dollars for job postings, some rentals, ticket sales, dealer car listings and massage ads. Overheads are very small: 50 staff, servers, offices and legal bills.",
+   "mots_cles": [
+    "monetization",
+    "paid job postings",
+    "rental ads",
+    "low overhead",
+    "business model",
+    "free classifieds"
+   ],
+   "texte": "okay so now to the question how does it make all this money it's a question you might have asked yourself as for the most part it's free to post an ad and it seems that the site isn't making any cash from banner ads when contacted the two main men in charge wouldn't even say how the site made money but one spokesperson did say we don't comment on numbers that are bandied around by the media analysts or others and never have hm okay so how exactly is this cash cow getting milked first of all this is no ordinary business in fact people have often thought it operated for free it doesn't but we can say for sure the owners aren't greedy and could have potentially made many many more Millions but as it stands a lot of the money comes from charging for job postings only in the USA there are other paid categories too such as renting properties in certain areas ticket sales cars posted for sale by dealers and even a section for massage that charges Forbes tells us these paid for posts can cost anything from $7 to $75 a former employee of Craigslist said in the same article that money was rolling in from these ads back in the day in San Francisco as much as $440,000 every day just for ads for renting apartments one group tells us that these days it's about $35 million that's made from job postings alone it's just these small markets where Craigslist makes all its money and the amazing thing is there are very few overheads only 50 staff have to be paid servers must be paid for office space and Equipment some legal bills perhaps beer and sandwiches at the annual Craigslist Christmas Bash but there isn't much else"
+  },
+  {
+   "id": 219,
+   "debut": 11703.96,
+   "fin": 11775.7,
+   "temps_estime": true,
+   "titre": "Newmark's modest life and money left behind",
+   "resume": "Newmark is said to live modestly, gives to charity, journalism, voting, women's rights and veterans. He says that by how he monetized Craigslist in 1999 he gave up 90 percent or more of his potential net worth, so small businesses could keep their money.",
+   "mots_cles": [
+    "philanthropy",
+    "journalism",
+    "veterans",
+    "modest lifestyle",
+    "generosity",
+    "forgone wealth",
+    "small businesses"
+   ],
+   "texte": "one could argue that Craig Newark with his simple-minded stubbornness and refusal to innovate made himself billiant said one expert nonetheless he's said to live a modest life still contributes to various Charities and has started to put money back into journalism something he has disrupted this self-described fullon nerd has said in interviews he still believes in doing some good in society it's just doing good has been good to him too he's helped Empower people to vote worked to improve women's rights helped veterans and donated money all over the place when he's not having meetings and doing work stuff he said he enjoys listening to podcasts and reading fiction as well as watching TV with his wife by monetizing Craigslist the way I did in 1999 I probably gave away all ready 90% or more of my potential net worth He said in another interview he added the rationale is that if you're a small businessman trying to put food on the table I'd like you to keep the hundred bucks or whatever for a classified rather than me taking it and maybe giving back someday maybe a buck well he didn't need to take the hundred bucks from the little guy and it didn't matter in terms of how much money he would make he still made enough money by anyone's standards and he didn't have to change the business model as the company was his"
+  },
+  {
+   "id": 220,
+   "debut": 11775.7,
+   "fin": 11807.41,
+   "temps_estime": true,
+   "titre": "Newmark disputes his billionaire status",
+   "resume": "Newmark says the 1.6 billion dollar figure is a huge overestimate, that he is worth nearer 400 million and that revenue is lower than experts claim. He maintains it was never about money and is committed to customer service.",
+   "mots_cles": [
+    "net worth overestimate",
+    "400 million",
+    "customer service",
+    "not about money",
+    "Craig Newmark",
+    "experts"
+   ],
+   "texte": "as for the 1.6 billion he said to be worth He said on record that this figure is a huge overestimation he said he's worth more in the region of 400 million and also said the site's Revenue isn't as much as some so-called experts say saying that when other media has reached out to him to talk about the money he's declined to comment do you believe him or the experts talking about him that's the question he maintains it has never been about the cash once telling a crowd at an event I am committed to customer service for the rest of my life death is my exit strategy"
+  },
+  {
+   "id": 221,
+   "debut": 11807.41,
+   "fin": 11891.0,
+   "temps_estime": true,
+   "titre": "Herbert Wertheim's childhood and dyslexia",
+   "resume": "Herbert Wertheim, a former optometrist billionaire, was born in 1939 to Jewish immigrants who fled Nazi Germany and grew up above the family bakery in Hollywood, Florida. Undiagnosed dyslexia made school hard and he was called dumb.",
+   "mots_cles": [
+    "Herbert Wertheim",
+    "dyslexia",
+    "Great Depression",
+    "Jewish immigrants",
+    "Florida bakery",
+    "school struggles",
+    "optometrist"
+   ],
+   "texte": "if you were out and about in Miami Beach Florida and you happen to encounter an older man in a red Fedora wearing a pair of wire rimmed glasses you probably wouldn't think too much about him as soon as he was out of sight you never guessed that unassuming man was worth billions of dollars and that he started out as a simple optometrist but how does an eye doctor with no family money become a billionaire meet Herbert vertime the greatest inventor you've never heard of ver time's parents were Jewish immigrants who LED Nazi Germany and settled in Philadelphia there vertime was born in 1939 at the tail end of the Great Depression in 1945 the family moved to Hollywood Florida where they opened a bakery the family's home was a small apartment right above their business Herbert struggled in school his dyslexia providing him with a hurdle that interfered with his success at the time dyslexia was not understood nearly as well and would not be categorized as an official learning disability until 1963 or receive an official IAL definition until the World Federation of Neurology research group on developmental dyslexia and World literacy in 1968 so the resources available to Herbert at the time were very limited he described his difficult experiences at school in a 2019 interview with Forbes in those days they just called you dumb I would sit in the corner sometimes with a Dun cap on"
+  },
+  {
+   "id": 222,
+   "debut": 11891.0,
+   "fin": 11936.86,
+   "temps_estime": true,
+   "titre": "Truancy and the choice of the US Navy",
+   "resume": "With school frustrations and an abusive father, Wertheim ran away, skipped school, and hunted and fished in the Everglades, selling frog legs and picking fruit. Taken to court for truancy at 16, he chose the Navy over a reformatory and enlisted at 17.",
+   "mots_cles": [
+    "truancy",
+    "US Navy",
+    "abusive father",
+    "running away",
+    "Everglades",
+    "frog legs",
+    "judge"
+   ],
+   "texte": "in the 1950s as he entered his teen years a combination of frustrations with school and an abusive father at home caused ver time to act out running away from home and skipping school regularly rather than spend his time at school or at home he spent his time hunting and fishing in the Everglades he would sell whatever game he caught including frog legs to locals his extracurricular Antics didn't end there he would hitchike around Florida picking oranges and grapefruits finally his absences got too much and when he was 16 years old ver time was forced to appear in court in front of a judge to answer for charges of truancy the judge gave him two options State Reformatory or the US Navy to ver time the choice was clear at only 17 years old he enlisted in the US Navy and was stationed in San Diego"
+  },
+  {
+   "id": 223,
+   "debut": 11936.86,
+   "fin": 11957.63,
+   "temps_estime": true,
+   "titre": "The Navy reveals Wertheim's talent",
+   "resume": "Navy tests placed Wertheim near the top of a class of 135, especially in mechanics and organization. Feeling smart for the first time, he studied physics and chemistry and worked in naval aviation.",
+   "mots_cles": [
+    "confidence",
+    "aptitude tests",
+    "US Navy",
+    "physics",
+    "naval aviation",
+    "turning point",
+    "self-belief"
+   ],
+   "texte": "it was then fatime told Forbes that his life changed he said they give you tests all the time to see how smart you are and out of 135 in our class I think I was at the top especially in mechanics and organization for the first time ver time felt smart his confidence skyrocketed and he threw himself into studying physics and chemistry then began working in Naval Aviation"
+  },
+  {
+   "id": 224,
+   "debut": 11957.63,
+   "fin": 12031.83,
+   "temps_estime": true,
+   "titre": "First investment: Lear stock and regular investing",
+   "resume": "At 18 Wertheim used his Navy stipend to buy stock in Lear, the aerospace electronics maker, after meeting founder Bill Lear at a Sikorsky factory. He then invested part of every paycheck, showing the value of consistency.",
+   "mots_cles": [
+    "first stock",
+    "Lear",
+    "Bill Lear",
+    "aerospace stocks",
+    "regular investing",
+    "consistency",
+    "paycheck investing"
+   ],
+   "texte": "this is also the period of his life where ver time began to invest in stocks specifically at this point the American economy was finally fully recovered from the disastrous crash of 1929 and stocks were on the rise particularly Aerospace stocks at 18 years old vertime used his Navy stipend to buy Learjet stock Learjet at the time called Lear Incorporated was known for Aerospace instruments and electronics as well as the development of radio Direction finders autopilots and the first ever fully automatic aircraft Landing system during a visit to a Sikorski aircraft Factory in Conneticut where the Navy's s58 helicopters were built vertime met the company's founder Bill leer in person vertime was impressed by lear's Innovations in the Aerospace and electronics fields and felt compelled to make the company the first investment of his adult life from there vertime had been bitten by the proverbial stock market bug regularly every time he was paid he would invest a portion of that paycheck into the stock market if you noticed we said he invested regularly because consistency is super important when it comes to investing however consistency is only one small part of the big picture for your financial plan"
+  },
+  {
+   "id": 225,
+   "debut": 12031.83,
+   "fin": 12105.96,
+   "temps_estime": true,
+   "titre": "Sponsor: Facet financial planning",
+   "resume": "Advertisement for Facet, a membership with certified financial planners covering investments, career, benefits and retirement. It charges a flat fee, not a percentage of assets, with no minimum to invest.",
+   "mots_cles": [
+    "Facet",
+    "sponsor",
+    "advertisement",
+    "financial planning",
+    "flat fee",
+    "certified financial planner"
+   ],
+   "texte": "luckily for you fcet is here to help with all of your financial planning needs including Investment Management saving you from the potential headache that can come along with the trial and error of DIY investing with a facet membership you'll work with a team of certified financial planner professionals and experts across Investments career benefits retirement planning and more to build your unique financial plan revealing choices you didn't know you had and ensuring you're making the right ones they'll also work with you to execute your plan and unlike traditional financial advisers facet doesn't charge you a percentage of your Investments and there are no minimum assets required to invest with them their flat fee membership means when you make more on your Investments you keep more facets ongoing Dynamic strategies will evolve with you so you never have to make a financial decision alone again head to fet.my offer and while you're there check out their financial Wellness quiz it takes less than 5 minutes and will unlock insights into what you're doing right and what could still be better when it comes to your money and now let's hear more about how vertime cracked the investing code before facet was around to help"
+  },
+  {
+   "id": 226,
+   "debut": 12105.96,
+   "fin": 12157.8,
+   "temps_estime": true,
+   "titre": "From NASA to an optometry practice",
+   "resume": "After selling encyclopedias and studying engineering, Wertheim worked at NASA on instruments for manned flight, which drew him to the human eye. A 1963 scholarship took him to the Southern College of Optometry, then he opened a practice in South Florida.",
+   "mots_cles": [
+    "NASA",
+    "engineering",
+    "optometry school",
+    "Memphis",
+    "human eye",
+    "career change",
+    "encyclopedias"
+   ],
+   "texte": "after the Navy fatime maintained his industrious Spirit he traveled door to-door selling encyclopedias from there he attended bravard community college and studied engineering at the University of Florida though he was studying engineering there he never received his degree instead he found a new passion the human eye while taking his engineering classes vertime worked for a fledgling Federal agency you may have heard of NASA at Nasa vertime worked with a department dedicated to improving instrumentation for man flights there he became fascinated by instruments optimized for vision which led him to an interest in the study and the health of the eye itself in 1963 he received the opportunity to formally study his new interest in the form of a scholarship to the Southern College of Optometry in Memphis he took the chance and after finishing his degree he moved back to South Florida and opened an optometry practice there"
+  },
+  {
+   "id": 227,
+   "debut": 12157.8,
+   "fin": 12211.72,
+   "temps_estime": true,
+   "titre": "Invention of a UV-filtering lens tint",
+   "resume": "Wertheim's working-class patients sometimes paid in mangoes and avocados, and he invented in the evenings. In 1969 he created a UV-absorbing tint for plastic lenses and sold it for a 22,000 dollar royalty deal he never received because of contract disputes.",
+   "mots_cles": [
+    "UV tint",
+    "plastic lenses",
+    "cataracts",
+    "inventor",
+    "royalty deal",
+    "contract dispute",
+    "optometry"
+   ],
+   "texte": "he served mostly working-class patients some of whom could not pay their bills with money and instead compensated the doctor with fresh fruit like mangoes and avocados ver time saw patience during the day and worked in the evenings on another one of his personal passions inventing like the department at Nasa so many years ago he wanted to innovate and create new technology that would help people see better in 1969 he was finally successful he invented an eyeglass tint for plastic lenses that filtered and absorbed UV rays helping to prevent the development of cataracts as the Vietnam War raged on and Plastics became the go-to material for glasses the demand for a tent like ver time had invented was rather high he sold it in a royalty deal for $22,000 which he would never see due to a series of contract disputes but he was not discouraged from inventing instead"
+  },
+  {
+   "id": 228,
+   "debut": 12211.72,
+   "fin": 12301.01,
+   "temps_estime": true,
+   "titre": "Brain Power Inc and optical tints",
+   "resume": "Wertheim founded Brain Power Inc in 1970, mixed a neutralizer in a coffee can that removes dye from lenses, and made it one of the largest optical tint makers, supplying Zeiss, Bausch & Lomb and Polaroid. It nets around 10 million dollars a year, which fuels his investing.",
+   "mots_cles": [
+    "Brain Power Inc",
+    "BPI",
+    "lens neutralizer",
+    "optical tints",
+    "inventions",
+    "Zeiss",
+    "Polaroid"
+   ],
+   "texte": "he doubled down in 1970 he set up brain power Inc a technology consulting firm that quickly became home to more of his inventions at brain power Inc he developed tint dyes and other eyewear technology he was still seeing patience while conducting experiments and developing new technology in a little laboratory space one year after establishing brain power ink he managed to mix up a chemical formula that could remove dyes from plastic lenses restoring them to their original clear State he mixed this neutralizer in a coffee can and showed some to his wife Nicole this he told her was going to make them millionaires as it turned out he was right in addition to the neutralizer ver time invented aesthetically driven lens tints for UV protection and tints to help ease the symptoms of dis ERS such as epilepsy with all of these products on offer BPI quickly became one of the world's largest Optical tint manufacturers they sold their products to companies such as Zeiss Bashan LOM and Polaroid in addition to the neutralizers and tints the company began manufacturing cleaners lab equipment and other useful accessories for optometrists and opthalmologists in recent years BPI has manufactured colored dieses that have been used to diagnose and Aid in the treatment of conditions such as dyslexia Parkinson's related kinesia and childhood migraines now with more than 100 patients under his belt BPI has an annual net income of around $10 million this has given him plenty of money to continue his habit of investing"
+  },
+  {
+   "id": 229,
+   "debut": 12301.01,
+   "fin": 12353.72,
+   "temps_estime": true,
+   "titre": "Warren Buffett's value investing",
+   "resume": "Forbes compares Wertheim to Buffett, Peter Lynch and Jack Bogle. Buffett follows Benjamin Graham's value investing, buying securities priced below intrinsic worth after judging performance, debt, margins, reliance on commodities and price.",
+   "mots_cles": [
+    "Warren Buffett",
+    "value investing",
+    "Benjamin Graham",
+    "intrinsic value",
+    "profit margins",
+    "company debt"
+   ],
+   "texte": "Forbes has compared ver time's investment strategy to that of Warren Buffett Peter Lynch and Jack Bogle before we continue to examine vertime strategy let's take a closer look at these three iconic investors and their strategies Warren Buffett is one of the wealthiest men in the entire world and his vast wealth has been attributed to his investment strategy Buffett follows the Benjamin Graham School of value investing essentially value investors look for Securities with prices that are unjustifiably low based on what their intrinsic worth would indicate he evaluates companies on their merits as a whole rather than focusing on the minutia of their stocks he considers factors such as company performance company debt and Company profit margins value investors like Buffett also consider whether companies are public or private how Reliant the company is on Commodities and how cheap the stocks are"
+  },
+  {
+   "id": 230,
+   "debut": 12353.72,
+   "fin": 12421.2,
+   "temps_estime": true,
+   "titre": "Peter Lynch: invest in what you know",
+   "resume": "Peter Lynch ran Fidelity's Magellan fund for 13 years from 1977, favored familiar, undervalued growth stocks, diversification and the price to earnings growth ratio. His 1989 book One Up on Wall Street advises using your own specialized knowledge, as Wertheim did with Lear.",
+   "mots_cles": [
+    "Peter Lynch",
+    "Magellan fund",
+    "invest in what you know",
+    "PEG ratio",
+    "One Up on Wall Street",
+    "diversification"
+   ],
+   "texte": "Peter Lynch is the former manager of the mellin fund at Fidelity a major investment brokerage he's regarded as one of the most successful investors of all time he took over the fund in 1977 at 33 and ran it for 13 years before retiring in 1990 at the age of 46 his investment strategy included selecting stocks from familiar companies and then further evaluating them based on business models competitive Landscapes and growth potential he recommends diversification of one stock portfolio and emphasizes the profitability of undervalued stocks with great growth potential he's known for inventing the price to earnings growth ratio which allows investors to more accurately determine whether a stock is inexpensive compared to its growth potential he also has recommended prioritizing companies with below average price to earnings ratios for their industry combined with the potential to perform well Peter Lynch wrote in his 1989 book one up on Wall Street about the value of investing in what you know this meant using any specialized knowledge that an individual might have to influence their chosen Investments his investment in Lear was exactly what vertime was doing"
+  },
+  {
+   "id": 231,
+   "debut": 12421.2,
+   "fin": 12452.07,
+   "temps_estime": true,
+   "titre": "John Bogle and index investing",
+   "resume": "Vanguard founder John Bogle is credited with index investing, a passive buy and hold approach that tracks a broad market index. It reduces stock picking biases and makes investing easier and cheaper for average investors.",
+   "mots_cles": [
+    "John Bogle",
+    "Vanguard",
+    "index funds",
+    "passive investing",
+    "buy and hold",
+    "low cost"
+   ],
+   "texte": "John Bogle was the founder of the Vanguard group one of the largest investment firms in the world he's also credited with creating index investing a passive investment technique that attempts to generate returns similar to a broad market index it involves the Buy and Hold strategy which is ex exactly what it sounds like index investing has several advantages such as eliminating some of the biases and uncertainties that can arise in a stock picking strategy index investing was intended to make investing easier and less costly for the average investor"
+  },
+  {
+   "id": 232,
+   "debut": 12452.07,
+   "fin": 12470.47,
+   "temps_estime": true,
+   "titre": "Picking stocks by patent portfolios",
+   "resume": "Wertheim reads patents 12 hours a week and, with his research background, judges companies by their patent portfolios. Holdings chosen this way include IBM, 3M and Intel.",
+   "mots_cles": [
+    "patent analysis",
+    "patent portfolios",
+    "IBM",
+    "3M",
+    "Intel",
+    "stock research",
+    "Wertheim strategy"
+   ],
+   "texte": "their time often invests in stocks based on their company's patent portfolios he spends 12 hours a week reading various patents due to his research background and his work as an investor he's able to evaluate these patents effectively some of the stocks he's chosen to invest in based on patent portfolios include IBM 3M and Intel"
+  },
+  {
+   "id": 233,
+   "debut": 12470.47,
+   "fin": 12497.69,
+   "temps_estime": true,
+   "titre": "Buy more on dips and almost never sell",
+   "resume": "Wertheim sticks with stocks he believes in: if he liked one at 13 dollars he likes it more when cheaper and buys more. His goal is to buy and almost never sell, letting positions appreciate and using dividends.",
+   "mots_cles": [
+    "buy and hold",
+    "buy the dip",
+    "conviction",
+    "dividends",
+    "never sell",
+    "averaging down"
+   ],
+   "texte": "he told Forbes that he believes in sticking with a stock you truly believe in if you like something at $13 a share you should like it at $12 $11 or $10 a share if a stock continues to go down and you believe in it and did your research you buy more you're actually getting a better deal he continued my goal is to buy and almost never sell I let it appreciate as much as it can and use the dividends to move forward"
+  },
+  {
+   "id": 234,
+   "debut": 12497.69,
+   "fin": 12525.78,
+   "temps_estime": true,
+   "titre": "Microsoft and Apple holdings",
+   "resume": "Wertheim has held Microsoft since 1986 after seeing Windows could rival Apple, and the shares are worth over 160 million dollars. Apple stock bought in 1980 and during 1990s drops is worth 195 million.",
+   "mots_cles": [
+    "Microsoft stock",
+    "Apple stock",
+    "long-term holding",
+    "dividends",
+    "1986",
+    "compounding"
+   ],
+   "texte": "one example of a stock that he has treated this way is Microsoft which he has held stock in since 1986 when the Windows operating system was released in 1985 he realized that it could compete with apple the shares have been paying dividends since 2003 and are now worth more than $160 million he also purchased shares of Apple in 1980 and then more when the stock had fallen in value in the 1990s and today his Apple stock Holdings are worth $195 million"
+  },
+  {
+   "id": 235,
+   "debut": 12525.78,
+   "fin": 12569.07,
+   "temps_estime": true,
+   "titre": "Selling losers and the danger of leverage",
+   "resume": "Wertheim usually sells a position that reverses 25 percent, as with BlackBerry, and uses limited margin on high yield stocks, offset by dividends. In 1982, when Paul Volcker raised rates and the market fell, leverage cost him 50 million dollars.",
+   "mots_cles": [
+    "stop loss",
+    "BlackBerry",
+    "leverage",
+    "margin",
+    "Paul Volcker",
+    "1982 crash",
+    "risk management"
+   ],
+   "texte": "of course not every stock stock he's invested in has paid off in the same way if a position reverses by 25% he will usually sell the stock for example after he invested in Blackberry he watched it continue to drop and drop until he realized that it needed to be abandoned when buying High yielding stocks he'll use leverage in a limited capacity he told Forbes by using the dividends to offset margin interest the government is helping you increase your portfolio value blackberry's failure was not the only loss that vertime had encountered over the years in 1982 Federal Reserve chairman Paul vulker raised the federal funds rate from 12 to 20% and the market dipped by 20% this was a reminder of the dangers of Leverage to the tune of $50 million"
+  },
+  {
+   "id": 236,
+   "debut": 12569.07,
+   "fin": 12585.98,
+   "temps_estime": true,
+   "titre": "Turning losses into tax benefits",
+   "resume": "With a large loss in a stock he still likes, Wertheim buys two to three times the original amount, waits 30 days, then sells the original shares to book the tax loss.",
+   "mots_cles": [
+    "tax loss harvesting",
+    "wash sale",
+    "30 days",
+    "losses",
+    "double down",
+    "tax strategy"
+   ],
+   "texte": "he also learned how to make losses work for him if I have a large loss in a stock I like he told Forbes I will purchase more usually twice to three times the original purchase and wait the 30 days to sell the original position and book the tax loss"
+  },
+  {
+   "id": 237,
+   "debut": 12585.98,
+   "fin": 12639.55,
+   "temps_estime": true,
+   "titre": "The HEICO investment and strong management",
+   "resume": "Wertheim looks for strong management, such as at Florida aerospace firm HEICO, turned around by Laurans Mendelson into an FAA-approved replacement parts maker, with Lufthansa taking a stake in 1997. His 5 million dollars grew to over 800 million.",
+   "mots_cles": [
+    "HEICO",
+    "Laurans Mendelson",
+    "strong management",
+    "aircraft parts",
+    "Lufthansa",
+    "FAA",
+    "big winner"
+   ],
+   "texte": "another strategy vertime uses to find companies to invest in is looking for companies with strong management one example is hio an aerospace and electronics company based in Hollywood Florida lawren Mendelson was a real estate investor who worked to take over the failing hio at the time hio was making jet engine combustors but after melon took it over it expanded its range of products to include additional replacement parts in 1997 Germany's luftansa acquired a minority stake in the company and its stocks Rose in price sixfold Not only was hio now on the map but they were one of the few FAA approved airplane replacement parts manufacturers hio continued to expand its range of products and as air travel demand increased its profits also increased today hio stocks are $80 and ver time's original investment of $5 million has grown to a worth of over 800 million"
+  },
+  {
+   "id": 238,
+   "debut": 12639.55,
+   "fin": 12661.91,
+   "temps_estime": true,
+   "titre": "Wertheim in his 80s",
+   "resume": "Now in his 80s, Wertheim spends time with family, travels on The World, a residential ship circling the globe, and keeps investing, in BP's hydrogen fuel cells and General Electric, whose 3D printing patents excite him.",
+   "mots_cles": [
+    "retirement",
+    "The World ship",
+    "residential cruise",
+    "hydrogen fuel cells",
+    "General Electric",
+    "3D printing patents"
+   ],
+   "texte": "now in his 80s Herbert vertime spends most of his spare time with his family and frequently takes voyages on the world the Earth's largest luxury residential ship that circumnavigates the globe regularly he also continues to invest his money buying stock in BP's hydrogen fuel cells and General Electric General Electric's patents are exciting to him particularly those for 3D printing engine parts"
+  },
+  {
+   "id": 239,
+   "debut": 12661.91,
+   "fin": 12728.48,
+   "temps_estime": true,
+   "titre": "Giving Pledge and university donations",
+   "resume": "Wertheim signed the Giving Pledge to give away at least half his money, mainly to public education. Gifts include 50 million dollars to Florida International University, where a medical college bears his name, and 100 million to University of Florida Health.",
+   "mots_cles": [
+    "Giving Pledge",
+    "Herbert Wertheim College of Medicine",
+    "FIU",
+    "University of Florida",
+    "UC San Diego",
+    "public education",
+    "philanthropy"
+   ],
+   "texte": "ver was not only inspired by Buffett in terms of his investing strategy he also signed the Bill Gates and Warren Buffett giving pledge and has committed to giving away at least half of his money primarily to public education when he signed the pledge he wrote I I would not have achieved the education and opportunities that I have had without the help of our Public University education system at Florida International University's main campus the impact of his philanthropy can be seen plainly there is the Herbert vertime College of Medicine the Nicole vertime College of Nursing and Health Sciences the Herbert and Nicole vertime Performing Arts Center and the vertime conservatory he gave 50 million to FIU and pledged to donate to UC San Diego in order to help establish a school of Public Health there in October 2022 he donated $100 million to the University of Florida Health's scripts Institute which was renamed the Herbert fatime UF scripts Institute for biomed Innovation and technology these University buildings contain state-of-the-art technology such as laser Imaging which can help measure the retinal temperature of the eye"
+  },
+  {
+   "id": 240,
+   "debut": 12728.48,
+   "fin": 12766.4,
+   "temps_estime": true,
+   "titre": "Wertheim Family Foundation",
+   "resume": "Chaired by Wertheim since 1977, the foundation supports hundreds of educational, cultural and health groups, including zoo projects in Miami, a public radio station in Vail and a PBS contract for National Geographic. He is presented as a model of smart investing and giving back.",
+   "mots_cles": [
+    "family foundation",
+    "grants",
+    "Miami zoo",
+    "public radio",
+    "PBS",
+    "National Geographic",
+    "giving back"
+   ],
+   "texte": "he's also been chairman of the Dr Herbert and Nicole vertime Family Foundation since 1977 which supports hundreds of educational cultural and Healthcare organizations with donations and grants for example the foundation helped found the koala and Asian river otter projects at the Miami Metro zoo built the public radio station in Vale Colorado and funded a 5-year PBS contract for National Geographic not only is Herbert fer time an example of how to invest one's money smartly but he also exemplifies how to give back and use that wealth to make the world a better place not bad for an eye doctor from humble beginnings"
   }
  ]
 }
