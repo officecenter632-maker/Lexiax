@@ -4,12 +4,12 @@
  "titre_video": "Animal Stories So Insane They Sound Impossible",
  "duree_s": 13518.0,
  "avancement": {
-  "lignes_traitees": 4685,
-  "fin_traitee_s": 9410.48,
+  "lignes_traitees": 5612,
+  "fin_traitee_s": 11242.8,
   "nb_lignes_total": 6895,
   "complet": false
  },
- "nb_segments": 188,
+ "nb_segments": 220,
  "segments": [
   {
    "id": 1,
@@ -3470,6 +3470,595 @@
     "unable to walk"
    ],
    "texte": "days go on, you pretend you didn't hear a word of that secret [music] conversation, and three of you hike through the forest, joking and making merry. But eventually, the camaraderie starts to break [music] down. You can't help but notice the passive aggressive undertone during conversations and the awkward [music] silences. Worried they'll betray their promise and abandon you in the forest, you start to sleep with one eye open. Then one day, the three of you are ambushed by a tribe again. Jeez, what is it with [music] those guys? What did anyone ever do to them? Your two kindly volunteers, Tweedled D and Tweedle Dumb, don't hesitate to throw you roughly [music] to the floor. And then they pull out their weapons as if they're hoping one last knock will do you [music] in. And next thing you know, you wake up unconscious in the middle of the forest with a banging headache and some burning wounds. What just happened? An ambush. For [music] a second, you're worried the tribe kidnapped you, but you seem to be alone. Where on earth are your companions? It doesn't take [music] long for you to put two and two together. They must have used the attack as a convenient excuse to take off and leave you for dead. Charming. If only they could see you now, still alive and thriving like the absolute beast you are. But the smuggness wears off when"
+  },
+  {
+   "id": 189,
+   "debut": 9410.48,
+   "fin": 9457.76,
+   "temps_estime": false,
+   "titre": "Hugh Glass crawls alone with a broken leg",
+   "resume": "Left without weapons, food or medical supplies but covered in a bear hide, Glass sets his own broken leg and starts crawling along the river toward the next base, about 200 miles away according to what he overheard.",
+   "mots_cles": [
+    "Hugh Glass",
+    "broken leg",
+    "crawling",
+    "river",
+    "abandoned",
+    "survival",
+    "bear hide",
+    "fur trapper"
+   ],
+   "texte": "you realize the true gravity of your situation. You can't walk. And now there's nobody to carry you. And where is all your stuff? They must have taken them. Now you have no weapons, no food, and shoot, no medical supplies. But hey, at least they covered you up with this cozy bear hide. So, you wrap yourself up in the fur and get to thinking about how to make the best of a bad situation. You set your broken leg and weigh up your likelihood of making it. [music] Thinking back to a conversation your loyal companions were having about the journey that lay ahead, you remember you're about 200 m away from the next base. It's far but doable, and the river is just over there. As long as you should follow it, you should be able to get back. You puff your chest up and you crawl because your leg is broken [music] and there's no other way of moving available. That's got to be painful on the knees. After a few hours, it becomes"
+  },
+  {
+   "id": 190,
+   "debut": 9457.76,
+   "fin": 9499.2,
+   "temps_estime": false,
+   "titre": "Glass uses maggots to clean his infected wounds",
+   "resume": "Worried about infection, Glass finds maggots in his wounds and realizes they eat dead tissue, so he leaves them and adds more. This maggot therapy helps fight the infection.",
+   "mots_cles": [
+    "maggot therapy",
+    "infected wounds",
+    "Hugh Glass",
+    "dead tissue",
+    "gangrene",
+    "survival medicine",
+    "debridement"
+   ],
+   "texte": "apparent that being covered in open wounds could soon cause a big problem. If those sores get infected, it's game over. You could end up [music] with gang green and who knows what else. At first, you try to wash your wounds in the river, but you can tell [music] it's not quite cutting it. Forgive the pun. Then you feel a wiggling sensation in one of your leg wounds. Ew. Is that a Yep, it's a maggot. Your instinct is to yank it off and exact your revenge, but then you have a Eureka moment. Maggots [music] eat dead tissue. So, if you leave them on your wounds, they'll eat all the infected stuff and help to fight off the infection. Oh, what the heck? You're going all in. You grab a handful of maggots that just so happen to be resting nearby and put them on all your wounds. What else is a man to do? A few"
+  },
+  {
+   "id": 191,
+   "debut": 9499.2,
+   "fin": 9549.52,
+   "temps_estime": false,
+   "titre": "Glass builds a log raft and travels downriver",
+   "resume": "Crawling for days eating berries and roots, Glass builds a makeshift raft from logs and plants and paddles along the river. After six weeks he reaches a camp, in a mock happy ending.",
+   "mots_cles": [
+    "makeshift raft",
+    "logs",
+    "river travel",
+    "berries and roots",
+    "six weeks",
+    "Hugh Glass",
+    "survival"
+   ],
+   "texte": "days pass like this with you crawling along the riverside with a few dozen maggots eating [music] your rotting flesh and you drink the water as you go and scavenge all the berries and roots you can find along the way. So far, you're still alive, but you're not getting anywhere fast. And your knees really hurt at this point. You need a plan, a big move to up the pace and get going. And that's when you have your second Eureka moment. You notice [music] a few good-sized logs nearby. Are you thinking what I'm thinking? In the classic Big Boss fashion, you make a makeshift [music] raft using the logs and a few pieces from plants. Noah would be proud. And on you go, paddling along. It's not the most comfortable boat in the world, but anything is better than crawling at this point. After six long weeks, somehow, against all odds, you make it. There were cheers and hugs all around, and emotions were high, and they all lived [music] happily ever after."
+  },
+  {
+   "id": 192,
+   "debut": 9549.52,
+   "fin": 9610.08,
+   "temps_estime": false,
+   "titre": "The 1,000 mile journey and the denied confrontation",
+   "resume": "Glass finds the camp deserted with a note saying the group moved, and keeps going until reaching the fort in 1824 after about 1,000 miles. He forgives the younger companion but the older man, now a soldier with government protection, is shielded, and Glass vows to wait for revenge.",
+   "mots_cles": [
+    "Hugh Glass",
+    "1,000 miles",
+    "1824",
+    "deserted camp",
+    "revenge",
+    "confrontation denied",
+    "soldier protection",
+    "fort"
+   ],
+   "texte": "Oh, wait, wait, wait. I'm getting this mixed up with something else. Actually, you arrive at a deserted camp. Typical. And instead [music] of your companions, you find a hastily written note saying that the whole group relocated to a new camp. Most people would give up, but not you, not Hugh Glass. You can just keep paddling and scavenging along for a few hundred miles more like it's nothing. Finally, in 1824, having covered around 1,000 mi in total, you reach [music] the base where your ex companions are staying. I'd love to hear that conversation. Why'd you leave me for dead and steal from me, bro? A innocent mistake. You decide not to cast blame on the younger companion. He's inexperienced and was probably easy to influence in such an [music] extreme high pressure situation. The older guy, on the other hand, he knew exactly what he was doing. So, one day you walk into the fort where you know the man is based and demand a confrontation. your mind dizzy at the thought of finally extracting your [music] revenge. Unfortunately, he'd become a soldier, meaning he had government protection, so your request was denied. But you vow you'll wait as long as it takes until you can finally give him what he deserves. [music]"
+  },
+  {
+   "id": 193,
+   "debut": 9610.08,
+   "fin": 9647.44,
+   "temps_estime": false,
+   "titre": "The Revenant and the unverified versions of the story",
+   "resume": "The real story differs from The Revenant with Leonardo DiCaprio, and nobody really knows what happened. Alternate accounts say his wounds healed, French trappers picked him up, or a grizzly licked his wounds, and the narrator admits adding his own details.",
+   "mots_cles": [
+    "The Revenant",
+    "Leonardo DiCaprio",
+    "Hugh Glass legend",
+    "discrepancies",
+    "French trappers",
+    "unverified accounts",
+    "Hollywood",
+    "embellishment"
+   ],
+   "texte": "It's quite the tale, right? If you ever watch The Revenant, you might have picked up on a few discrepancies between the story that's just unfolded and what happened to Leonardo DiCaprio. And that's [music] because a Hollywood and B we basically have no idea what really happened. Some say that Glass's wounds healed halfway through [music] the expedition, he was able to walk again. Others claim he was picked up by French trappers on his way back. And one story alleges he once woke up to find a grizzly bear licking his infected wounds. Because that all sounds believable. To be honest, I [music] figure if everyone else was rewriting history, then I may as well join in. And I added a few of my own spicy details into the story. [music] Hugh Glass was a"
+  },
+  {
+   "id": 194,
+   "debut": 9647.44,
+   "fin": 9692.4,
+   "temps_estime": false,
+   "titre": "What we really know about Hugh Glass",
+   "resume": "Hugh Glass was a real explorer, fur trapper and hunter in his early 40s who probably joined the expedition and was abandoned. Glass wrote nothing himself, and the accounts come secondhand from contemporaries, including an anonymous author who turned out to be an editor's brother.",
+   "mots_cles": [
+    "Hugh Glass real person",
+    "historical sources",
+    "secondhand accounts",
+    "anonymous author",
+    "abandoned by companions",
+    "fur expedition",
+    "legend vs fact"
+   ],
+   "texte": "real person, that's for sure. He was certainly an explorer, a fur trapper, a trader, and a hunter. And he was in his early 40s. Chances are he really did join the fur expedition [music] and then ended up getting abandoned by his companions in one way or another. But the legend of him [music] crawling through the forest in such a dramatic fashion might be questionable. The thing is Glass himself didn't write anything about his experiences. The majority of the information we have written is by his contemporaries [music] which they claim to have acquired from conversations with Glass. So not only are we trusting in Glass and his honesty, we're also trusting in the honesty of the writers. One of the best accounts of the tale is a story published in a journal by an anonymous author, [music] but he later turned out to be the brother of the publication's editor. So yeah, make [music] of that what you will. And if the story about"
+  },
+  {
+   "id": 195,
+   "debut": 9692.4,
+   "fin": 9728.56,
+   "temps_estime": false,
+   "titre": "Glass's other legends: pirates and adoption by a tribe",
+   "resume": "According to some accounts, Glass was captured by pirates and lived as a buccaneer for a year before escaping by swimming through shark-infested water. Another tale says a tribe about to kill him adopted him as a son, explaining his survival skills.",
+   "mots_cles": [
+    "Hugh Glass pirates",
+    "buccaneer",
+    "adopted by tribe",
+    "legends",
+    "survival skills",
+    "Hugh Glass tall tales",
+    "captured"
+   ],
+   "texte": "the grizzly bear and the crawling seems unbelievable to you, then get a load of this. According to some accounts, whilst working as a sailor, [music] Glass was seized by pirates and forced to either join the gang or die. He then spent the next year living as a buccaneer before escaping by swimming through an [music] infested sea to safety. Another tale is that Glass was captured by a tribe who were about to kill him, but at the last minute, he convinced them to uh adopt him as their [music] son. He then lived amongst the tribe for years in peace and prosperity. I mean, I guess that explains how he learned all the survival skills needed to survive in the woods by himself. So, how did a man seemingly so"
+  },
+  {
+   "id": 196,
+   "debut": 9728.56,
+   "fin": 9749.84,
+   "temps_estime": false,
+   "titre": "How Hugh Glass died, and the transition to genuine survival stories",
+   "resume": "Glass reportedly died in an attack by the Arikara near the Yellowstone River, though this may only be legend, like being told Santa Claus isn't real. The video moves on to genuine survival stories.",
+   "mots_cles": [
+    "Hugh Glass death",
+    "Arikara",
+    "Yellowstone River",
+    "legend",
+    "genuine survival stories",
+    "campfire tale"
+   ],
+   "texte": "invincible eventually die? Glass was eventually killed by an attack near the same Yellowstone River by the Anara tribe. Or that's how the story goes anyway. It's probably all just a nice legend to tell by the campfire. It's like being told Santa Claus isn't real all over again. However, [music] it goes without saying that the world has seen some incredible genuine survival stories. I've been asked time and again,"
+  },
+  {
+   "id": 197,
+   "debut": 9749.84,
+   "fin": 9799.04,
+   "temps_estime": false,
+   "titre": "Shark attack survivor: memory of the great white's eye",
+   "resume": "A survivor recalls being in a shark's jaws, with both arms between its teeth, and realizing he was just meat. He says people tell him he shouldn't be alive.",
+   "mots_cles": [
+    "shark attack survivor",
+    "great white shark",
+    "teeth around arms",
+    "eye of the shark",
+    "I shouldn't be alive",
+    "survival story",
+    "just meat"
+   ],
+   "texte": "\"What was it like when it had its teeth around you?\" I've relived that moment far too many times, but I still couldn't tell you with clarity what I was thinking. There was adrenaline and fear, but what still burns in my memory was its eye, with my own eyes being just inches away. that pure, perfect, impassive aggression as it had both of my arms between its [music] jagged teeth, shearing my flesh from the bone, snapping those bones with such ease. And I think what went through my mind was an unconscious realization that I was just meat. [music] This was all in a day's work and it was nothing personal. It was hungry and I was there. As it ripped my limbs from my body, I think [music] I accepted my fate. I was seafood and it was a bad day to go surfing. Do you know what they say about me now? They say I shouldn't be alive, but I am. And here's"
+  },
+  {
+   "id": 198,
+   "debut": 9799.04,
+   "fin": 9854.08,
+   "temps_estime": false,
+   "titre": "October 2014: surfing off Esperance, Western Australia",
+   "resume": "The narrator goes to a remote beach off Esperance in Western Australia with his girlfriend, living for surfing and ignoring the risks. He's searching for a perfect, remote break and gets in the water around 8 a.m.",
+   "mots_cles": [
+    "Esperance",
+    "Western Australia",
+    "surfer",
+    "October 2014",
+    "remote beach",
+    "girlfriend",
+    "surfing passion",
+    "shark risk"
+   ],
+   "texte": "[music] my story. It was October 2014, and my girlfriend and I decided to go to the beach. [music] This was off the coast of Espurns in Western Australia. Some of the most beautiful and enchanting coastline in the country. [music] But I was there for the surfing, not so much the views. You could say surfing was my life. It was what I was put here to do. Morning, afternoon, day in, day out. That's what I did when I wasn't working. I never thought about the dangers. If you did, you'd never get in the water. Statistically, there is little chance you'll get seriously injured surfing. [music] Never mind die. I knew it happened to some people. I knew people had lost their lives to sharks, lost limbs, had their stomachs ripped [music] open. But I never thought it would happen to me. When I wasn't working, that's all I did. Surf. I traveled the coast looking for the perfect break. [music] Traveling far and wide in an attempt to discover some hidden gem, my own private surfing paradise. The more remote, the better. And on that fateful day, I'd found such a place. [music] It was about 8:00 a.m."
+  },
+  {
+   "id": 199,
+   "debut": 9854.08,
+   "fin": 9917.36,
+   "temps_estime": false,
+   "titre": "Surfing ecstasy and unheeded shark warnings",
+   "resume": "Surfing feels like religious ecstasy to him, but locals knew about shark sightings, and two great whites had been seen a week earlier. His girlfriend sunbathes while he paddles out alone.",
+   "mots_cles": [
+    "surfing",
+    "great white sightings",
+    "locals warned",
+    "girlfriend sunbathing",
+    "isolated beach",
+    "shark sightings",
+    "religious ecstasy"
+   ],
+   "texte": "when I first got in the water. The waves were perfect. The forecast for the day in my mind was another brilliant day with the waves, [music] the elements, the closest thing you can get to walking on water. That's what people might not realize about surfing. [music] The majesty of being carried along the waves, the sublime feeling of being lost in the moment. For me, that was my [music] religious ecstasy. It was my answer to futility. Everything made sense to me when I was in the water. I was on an isolated stretch of beach, a place where you'd find few [music] surfers. What I didn't know was that the locals were all well aware there had been a lot of shark sightings there before [music] I ended up starting out on the horizon with my board. Two great whites had been spotted just over a week before I went in that water. In [music] fact, I later saw photos of one of those beasts right behind a guy who was surfing. This I knew nothing about at the time. My girlfriend was always wary of sharks, but for me, I simply put them out of my mind. That day, she said she was going to lie back and do a bit of sunbathing. I spent some of my morning trying to teach her this great skill, but she got fed up of that, and then it was time for me to go it alone. The"
+  },
+  {
+   "id": 200,
+   "debut": 9917.36,
+   "fin": 10051.44,
+   "temps_estime": false,
+   "titre": "The great white attacks: three charges",
+   "resume": "The surfer is hit like by a submarine; the shark has bitten both legs below the knee. It circles and attacks again, taking a chunk of the board, and a third time it surfaces and seizes him as he stares into its eye.",
+   "mots_cles": [
+    "shark attack",
+    "great white bite",
+    "legs bitten",
+    "surfboard bite",
+    "third attack",
+    "shark's eye",
+    "paddling to shore"
+   ],
+   "texte": "conditions were right for a shark attack, a large swell [music] and poor visibility in the water. But, as I said, I never worried about such things. I paddled out away from my girl, someone who would never see me completely whole again. The sun shone down on her as I paddled further away into the water, the waves eclipsing my body, now a soundless image to my lover. There I was, pretty much isolated, ready to take on [music] the surf. And then it struck like being hit by a vehicle, slammed by a submarine. Immediately, I felt something snap, as if whatever hit me had dislocated my knee. When that happens, you need to think rationally, but in the [music] panic, the pain, the shock, it overrides reason. That's when I saw the thing, a great white shark, and it wasn't [music] done with me in the slightest. I tried to paddle, but not to splash around too much. What I didn't [music] know is that the pain I felt wasn't a break or a dislocation from an impact. It was a bite. That beast had bitten right into both my legs just below the knee. I would have already been gushing blood, but my only concern was not getting hit again. I headed to the shore, but this thing [music] just kept circling around me. I've never felt so vulnerable in my life, so small, so weak, [music] and at the mercy of something else. And then again, it came. Rushing in so fast I was completely helpless. I tried to push myself up on the board, guard myself against its [music] rage, its hunger. It worked. That time, it took a chunk of the board instead of a chunk of me. [music] There was perhaps hope now. The shark moved farther away, and I paddled slowly towards the shore where my girlfriend was sitting completely unaware of what was happening to me, but the shark was only setting itself up for another charge. It had me in its sights, and it came from behind. Third time, unlucky. I tried to do the same and flip myself around and defend myself with the board. It [music] was too fast, too strong. And this time, it emerged from the water. And those teeth, those eyes were right on me. It grabbed me in its mouth and swung me to the side. And that's when my eyes met its eye. Something I will never be able to delete from my memory. Looking into that polished orb, [music] the darkest and blackest thing I've ever looked into. A glaring stare, cruel and cold, and perfectly natural. To [music] this day, I can't even think of that sight without shivering at the horror of what I saw. I remember vividly how the"
+  },
+  {
+   "id": 201,
+   "debut": 10051.44,
+   "fin": 10134.72,
+   "temps_estime": false,
+   "titre": "Both arms bitten off; second shark; waves carry him away",
+   "resume": "The shark mauls both arms, strips flesh from one and takes the other hand, and the loss of limbs may have saved him from drowning. A second shark hits him, but breaking waves carry him toward shore.",
+   "mots_cles": [
+    "arms mauled",
+    "limb loss",
+    "two sharks",
+    "waves carry him",
+    "body surfing",
+    "blood in water",
+    "drowning averted",
+    "shark attack survival"
+   ],
+   "texte": "shutter of its eye closed as it bit down on me. This is my recurring real life nightmare and I play it out a lot even now. Both my arms are now in its mouth and it's violently shaking me trying to rip them off, wanting me, needing me as merely another meal in its daily routine. It dragged me down and I had to hold my breath. There was [music] no way I was getting away from it. Not until it had some of my meat. Next thing I knew, I was back with my head above water now stained by my own blood. Not entirely whole, I thrashed in [music] this red sea, alive, but close to death. The shark had ripped off most of the flesh of one of my arms. So much so, it looked like a chicken bone stripped down of all its flesh. It also had my other hand. I tried to get away, even as disabled as I was, I [music] tried to swim. The irony of it all is that if it hadn't taken those limbs as a snack, it would have likely kept me under the water and drowned me. I lost some pieces, but that saved me in the end. I tried to paddle again toward the beach in shock, but intent to survive this ordeal. My surfboard [music] was gone, floating further out to sea. And then bang, I'm hit again, but not by the same shark. There are two of them now, and all I could do is kick my legs. I saw one of the sharks heading in for another attack. But then, mother nature literally got my back. A wave broke behind me, and I could just [music] about body surf it and get away from the sharks. And then another wave came and I rode that, too. About this time, my"
+  },
+  {
+   "id": 202,
+   "debut": 10134.72,
+   "fin": 10227.44,
+   "temps_estime": false,
+   "titre": "Rescue on the beach and flight to Perth",
+   "resume": "His girlfriend sees him mangled, two families with first aid training tie tourniquets to all four limbs and use a surfboard as a stretcher. He is conscious, jokes about his mother, and is flown to Perth for life-saving surgery.",
+   "mots_cles": [
+    "rescue",
+    "tourniquets",
+    "first aid",
+    "surfboard stretcher",
+    "Perth surgery",
+    "bystanders",
+    "conscious",
+    "shark attack aftermath"
+   ],
+   "texte": "girlfriend saw me riding that wave. She stood up and when I couldn't stand [music] myself, she witnessed my lopsided, mangled body dripping blood, shredded. I got lucky again because two cars of people arrived at this isolated [music] bit of beach. Some people in those families had first aid training, which was another stroke of luck. The authorities were called. We've got a shark attack here. Come immediately. I was still trying to get through the shallows to the beach. And then a couple of guys from those families came out to get me. I was at that point on my back, eyes closed, close to death. I remember them grabbing me and pulling me back to the beach. [music] They pulled me partly by my torso, having lost one arm and some of the other. After they got me to the beach, they surveyed my injuries. Both my legs and both my arms had to be tied with a tourniquet, or else I would have bled out. I was actually conscious of all of this going on. I even said to my girlfriend, \"I don't think mom is going to be happy about this.\" My attempt, I guess, at very dark humor. I told her I loved her because I was aware I might not ever see her again. I survived only because of those people on the beach who made sure I didn't bleed out. [music] I survived because waves broke and carried me away from those animals. I survived out of love for my girlfriend, for my family. I also survived because at the beach, [music] those people had made a makeshift stretcher out of a surfboard. It was hard to breathe. I was fighting for my life and part of me thought this could be it. The end. The medics found [music] me conscious and talking. I said to the guy, \"Please, just stop this pain.\" Ravaged, I was taken to the hospital where I would receive multiple blood and plasma infusions. They later flew me to Perth for life-saving surgery. [music]"
+  },
+  {
+   "id": 203,
+   "debut": 10227.44,
+   "fin": 10286.64,
+   "temps_estime": false,
+   "titre": "Recovery with prosthetics",
+   "resume": "With 95 stitches and 45 staples, he lost most of his left arm and right hand and endured months of depression. Thanks to prosthetic limbs he learned to drive, cook and drink beer again, married his girlfriend, and visited the families who saved him.",
+   "mots_cles": [
+    "prosthetic limbs",
+    "recovery",
+    "95 stitches",
+    "45 staples",
+    "depression",
+    "marriage",
+    "amputee",
+    "rehabilitation"
+   ],
+   "texte": "In the end, my body was a patchwork of 95 stitches and 45 staples holding it together. I lost most of my left arm and my right hand. My tendons and my legs were so badly damaged, [music] the road to walking again was a long one. At the beginning, it was just hard to get out of bed. What was merely a meal to those beasts became months and months of mental torment for me. There were a lot of bad days. Trust me, not being able to tie your shoelaces has an effect on you. But thanks to prosthetic limbs, I'm able to do most basic things now. [music] I learned to live again. And the days of depression were outnumbered by the good days. I learned to drive with this new partly mechanical body. I cooked food. I drank beers with my mates. And I can't tell you how good it felt just to be able to hold a bottle again. how great it felt just to brush my own teeth. My girlfriend has stood by me. She's never left my side. And this year, we [music] got married. I even had the chance to visit those families who no doubt saved my life. I am eternally in debt to those people. [music] Just 4 years after the"
+  },
+  {
+   "id": 204,
+   "debut": 10286.64,
+   "fin": 10323.12,
+   "temps_estime": false,
+   "titre": "From shark attack to Paralympic snowboarding",
+   "resume": "Four years after the attack he represented Australia in snowboarding at the 2018 Winter Paralympics, finishing fifth, and won a bronze at the 2019 World Para Snowboard Championships. He says snow is toothless and he's fine without the water.",
+   "mots_cles": [
+    "Paralympic snowboarding",
+    "2018 Winter Paralympics",
+    "bronze medal 2019",
+    "snowboard cross",
+    "shark attack survivor",
+    "amputee athlete",
+    "Australia"
+   ],
+   "texte": "attack, I represented Australia in the 2018 Winter Olympics on the Paris snowboarding team. I came fifth in the men's banked slalom splinth in the men's snowboard cross SBU. [music] It's not bad, but I wanted to do better and I did. In 2019, I got my first medal, which was a bronze in the men's snowboard cross UL at the World Paris Snowboard Championships. You could ask me now if I miss the [music] water, the sublimity of riding the waves, the majesty of the ocean on a sunny day. My answer would be that I'm okay with the snow. [music] For the most part, it's toothless, and I doubt I'll be snowboarding into a bear anytime soon."
+  },
+  {
+   "id": 205,
+   "debut": 10323.12,
+   "fin": 10338.16,
+   "temps_estime": false,
+   "titre": "Teaser: Jon is eaten by tiger sharks from a raft",
+   "resume": "Four survivors on a raft watch tiger sharks in a feeding frenzy eat their friend Jon alive. The story rewinds to five days earlier.",
+   "mots_cles": [
+    "tiger sharks",
+    "feeding frenzy",
+    "raft survivors",
+    "Jon",
+    "shipwreck",
+    "teaser",
+    "five days earlier"
+   ],
+   "texte": "One short scream, and Jon was under the waves. From their vantage point on the raft, four survivors watch in horror as tiger sharks rip their friend apart. The sharks are in a feeding frenzy and begin to eat Jon while he's still alive and struggling to surface for air. 5 days"
+  },
+  {
+   "id": 206,
+   "debut": 10338.16,
+   "fin": 10435.52,
+   "temps_estime": false,
+   "titre": "The Trashman sails into a storm; Meg cuts her leg",
+   "resume": "In 1982 five experienced sailors deliver the 18 m yacht Trashman from Maine to Florida. A storm grows to 20 ft waves, and Meg Mooney gashes her leg on rigging, unaware her bleeding will doom them.",
+   "mots_cles": [
+    "Trashman yacht",
+    "1982",
+    "Maine to Florida",
+    "storm",
+    "Meg Mooney",
+    "Deborah Scaling",
+    "Captain John Lippoth",
+    "deep leg wound"
+   ],
+   "texte": "earlier, the skies are clear and the sea is calm. It's perfect weather for sailing and Deborah Scal and Kylie, her friends Brandt Kavanaaugh and Mark Adams and Captain John Lipoth along with his girlfriend Meg Mooney are all enjoying cutting through the low waves aboard the Trashman, an 18 m luxury yacht decked out with all the luxuries of 1982. The five have been hired by a billionaire to sail his yacht from Maine to its new owner down in Florida. And the experienced sailors are making great time. It's a total cake job. The weather is wonderful. The yacht is pretty plush. Plus, she's a speed demon and zips through the waves like a hot knife through butter. The trashman is worth every dollar spent on her. And Deborra can't believe she's actually being paid to basically take a pleasure cruise down to sunny Florida with some of her closest friends. The group is having a blast and thoroughly enjoying their adventure, sailing through the first night and into yet another perfect sunrise. But later in the day, clouds start brewing. At first, the group thinks it'll just be another late season storm. Some wind, some showers, rough seas, but nothing of any real concern. Plus, the crew is made up of veteran sailors trained and experienced in handling stormy seas. The calm waves begin to grow as the rain pours down and wind gusts. Normally 6 to 8 ft, the waves are now peaking at 20 ft. The trashman handles them no problem, though the big dips and crests throw the crew around some. Me Mooney accidentally slashes her leg on some rigging. The cut's not life-threatening, but it is deep and large. She struggles to bandage it as best as she can as the waves only continue to grow in intensity. She has no idea that cutting her leg open has just doomed her [music] friends to a horrible fate. The boat struggles"
+  },
+  {
+   "id": 207,
+   "debut": 10435.52,
+   "fin": 10509.12,
+   "temps_estime": false,
+   "titre": "The yacht sinks and the crew escape in a Zodiac",
+   "resume": "In 40 to 50 ft waves the Trashman takes on water and sinks, and the five free an 11 ft Zodiac raft just in time with nothing else. Meg's wound is bleeding into the ocean, and something has noticed.",
+   "mots_cles": [
+    "yacht sinking",
+    "Zodiac raft",
+    "40 to 50 ft waves",
+    "no supplies",
+    "Meg's bleeding",
+    "shipwreck",
+    "Atlantic"
+   ],
+   "texte": "through what's now becoming a full-blown tropical storm. And as nightfalls, the waves are reaching a whopping 40 to 50 ft. The trashman struggles through the gale force winds and massive waves, but she's taking on water. The bailing pumps are working overtime, but it's an obviously losing battle. The small yacht is being swamped. Then, as another massive wave breaks over the ship, it's too late. The trashman is taking on too much water and is starting to slip beneath the waves. There's no time to grab supplies. Going below decks is a death sentence. Instead, the crew hurries to free an 11 ft Zodiac raft from the sinking yacht. It's their only chance to survive, and they desperately tug at the ropes holding [music] it in place, even as the ship begins to drag it under. With a final desperate tug, the raft pops free just in time. All five crew members tread water and watch as the lights on the sinking trashmen blink off. The yacht sinking to the bottom. But in that brief flicker of light, Deborah thinks she sees something. It's shaped like a torpedo, a large fish of some sort. Me is running on pure adrenaline as she struggles to get onto the raft. Her leg is bleeding profusely. The stress of trying to get off the sinking ship having torn free the bandage she had wrapped around the wound. For several minutes, Me's leg has been bleeding freely into the Atlantic Ocean. And something has noticed it. The"
+  },
+  {
+   "id": 208,
+   "debut": 10509.12,
+   "fin": 10577.04,
+   "temps_estime": false,
+   "titre": "Tiger sharks swarm the raft",
+   "resume": "Dozens of tiger sharks, the garbage cans of the sea known for aggression and feeding frenzies, are drawn by the sinking ship and Meg's blood. They ram the raft repeatedly trying to knock someone overboard.",
+   "mots_cles": [
+    "tiger sharks",
+    "feeding frenzy",
+    "garbage cans of the sea",
+    "ramming raft",
+    "blood in water",
+    "aggressive sharks",
+    "shipwreck survivors"
+   ],
+   "texte": "crew have to fight the massive waves to pull themselves up onto the raft. As he kicks against the water to lift himself up, Mark feels something hit his leg with considerable force. He calls out in surprise, and Deborah leans over to look at the water below Mark, her face draining white in panic. There, just a few feet below Mark, is that familiar torpedo-shaped body. And beyond it, more like it, dozens of them. Sharks. Tiger sharks to be exact. The most dangerous shark in the ocean known as the garbage cans of the sea. Tiger sharks eat anything they come across. Incredibly aggressive, tiger sharks will even kill and eat prey just to deny it to another shark. And they're known to swarm the location of wounded prey and even attack each other while in the midst of a mindless feeding frenzy. Mortally wounded tiger sharks have been documented still eating prey. And now the sound of the sinking ship and the smell of Magg's blood in the water has drawn two dozen tiger sharks to the raft's location. The sharks are anxious and as the crew fights the waves, the blood cray sharks begin to ram into the raft, trying to knock it over and force someone overboard. Over and over again, the sharks attack the Zodiac, smashing into it at high speed, driven into a frenzy by Mag's bleeding wound. Luckily"
+  },
+  {
+   "id": 209,
+   "debut": 10577.04,
+   "fin": 10652.64,
+   "temps_estime": false,
+   "titre": "Stranded in the Gulf Stream with no rescue beacon",
+   "resume": "The storm ends but the sharks stay, and the five are in a rarely used shipping lane in the Gulf Stream off North Carolina, with no food, water or distress call. Meg's wound is infected and discolored.",
+   "mots_cles": [
+    "Gulf Stream",
+    "North Carolina",
+    "no distress call",
+    "no rescue beacon",
+    "infected wound",
+    "stranded at sea",
+    "sharks circling"
+   ],
+   "texte": "for the shipwrecked 5, the storm eventually blows itself out, as do the sharks. And as dawn comes, the sea is calm once again. But as Deborah and her friends look out across the waves, they see dozens of fins cutting through the water. The sharks are still there. And to make matters [music] worse, there's no sign of land or another ship. And they've been blown into the Gulfream off the coast of North Carolina into a lane of ocean rarely frequented by normal shipping. They didn't even get a chance to radio off a Mayday before the ship sank. And there's no rescue beacon technology in the early 80s. In fact, the group of five has absolutely [music] nothing with them but the clothes on their backs. No food, no water, an ocean full of sharks, and nobody knows the trashman has sunk. The group tries to keep each other's [music] spirits up. They know they're off the coast of North Carolina somewhere, and the east coast of the United States is one of the busiest stretches of ocean in the world. It's only a matter of time before somebody spots them. [music] Be it a merchant vessel or even a US Navy ship. They feel relieved at first, but Mag isn't doing very well. She's lost a lot of blood, but even worse, it's clear her wound is becoming infected. Even now, it's turning purplish and bruising. And the sight of the fins in the water is an ever constant reminder of what lurks just past a few inches of hard rubber raft. Dawn of the second day stranded at"
+  },
+  {
+   "id": 210,
+   "debut": 10652.64,
+   "fin": 10704.56,
+   "temps_estime": false,
+   "titre": "Day two: dehydration, infection and bailing bloody water",
+   "resume": "Dehydration, sun and thirst worsen while Meg's wound grows infected and she gets very sick. The water they bail from the raft is full of her blood and pus, effectively chumming the sharks.",
+   "mots_cles": [
+    "dehydration",
+    "infected wound",
+    "bailing raft",
+    "chumming sharks",
+    "second day",
+    "blood and pus",
+    "sun exposure"
+   ],
+   "texte": "sea. Dehydration is starting to take a serious toll on the crew. There's no cover from the sun above their heads. And now Deborah and her friends are wishing for [music] a new storm. At least then there'd be cloud cover to shield them from the brutal sun's rays. And even better, sweet, sweet rain water to drink. The five are growing weak and hungry, but dehydration is getting the worst of them. Me's wound is definitely infected, and she's growing very sick. There's nothing they can do for her. There's no food, no water, no medical supplies, nothing but their rubber raft in the vast open ocean all around them. Also, the sharks, incredibly, though, their numbers have dwindled somewhat, the tiger sharks have stuck with the raft. It's probably because the water the crew bail out of the bottom of the raft is full of Meg's blood and now pus. They're basically chumming the waters around them. [music] But they have no other option. If they don't continuously bail water, this raft will sink just like the trashmen. By the dawn of their"
+  },
+  {
+   "id": 211,
+   "debut": 10704.56,
+   "fin": 10792.56,
+   "temps_estime": false,
+   "titre": "Jon drinks seawater, hallucinates and swims to a phantom shore",
+   "resume": "On day three Mark and Jon drink seawater, which accelerates dehydration through the salt load on the kidneys. Jon hallucinates land and jumps in, and tiger sharks drag him under.",
+   "mots_cles": [
+    "seawater drinking",
+    "dehydration",
+    "hallucination",
+    "Jon killed by sharks",
+    "phantom shore",
+    "tiger shark attack",
+    "sodium kidneys"
+   ],
+   "texte": "third day stranded at sea, Mark and Jon can't take it anymore. Dehydration has impaired their judgment. And even as Deborah and Brad pull at them and scream for them to stop, Mark and Jon lean over the edge of the raft and begin gulping down briney sea water. This is a fatal mistake. The salt laden sea water might have cured their thirst temporarily, but the ingestion of so much sodium forces their kidneys to work overtime in a bid to expel the lethal salt. Mark and Jon are actually urinating out more water than they're taking in, exponentially accelerating their dehydration. It only takes hours for the hallucinations to begin. Jon shouts out in happy surprise when he spots land on the horizon. But there's only one problem. It's a dehydration inspired hallucination. Brad and Deborah try to talk Jon down, telling him he's hallucinating and there's nothing out there. But he only grows agitated at the two. Finally, he decides his only chance is to swim for the safety of the phantom shore that only he can see. Weak and severely dehydrated themselves, there's nothing Deborah and Brad can do as Jon jumps into the water. The sharks have been waiting. They're on him in seconds. One tiger shark strikes him in the leg, sinking his teeth deep into his flesh. Jon screams and then goes quiet as a second tiger shark then drags him under the waves. Jon does not surface again. The tigers are feeding with such ferocity that they keep his body under. Deborah turns away in horror. She's [music] too shell shocked and dehydrated to cry. The only sound is the vigorous splashing of sharks as they snatch up any stray bits of Jon floating about. They'll eat again real soon. A few hours"
+  },
+  {
+   "id": 212,
+   "debut": 10792.56,
+   "fin": 10825.28,
+   "temps_estime": false,
+   "titre": "Mark falls overboard and is killed",
+   "resume": "A delirious Mark thinks he's home, walks off the side of the raft and is killed by sharks, which slam the raft as they feed.",
+   "mots_cles": [
+    "Mark Adams",
+    "delirium",
+    "fell overboard",
+    "sharks",
+    "raft pummeled",
+    "feeding frenzy",
+    "dehydration"
+   ],
+   "texte": "later, Mark begins acting peculiar. He's clearly unaware of his surroundings. It's as if he doesn't even realize he's on a raft in the middle of the ocean. In fact, he clearly thinks he's back home, and he needs to make a run to the store. Just like that, Mark stands up, takes a step, and falls right off the side of the boat. Bam! The force of the attack slams Mark's body into the bottom of the raft. Then, another massive blow from below as yet another shark tears into Mark. [music] The raft is pummeled by sharks as big as the raft itself, and the feeding frenzy goes into overdrive just inches underneath Deborah and Brad. Mark is gone, but the sharks aren't."
+  },
+  {
+   "id": 213,
+   "debut": 10825.28,
+   "fin": 10872.72,
+   "temps_estime": false,
+   "titre": "Meg dies of infection",
+   "resume": "The sharks keep circling, Deborah and Brad bail the raft, and Meg, with her leg turning black from infection, becomes catatonic and dies. The question is what to do with her body.",
+   "mots_cles": [
+    "Meg dies",
+    "infection",
+    "sepsis",
+    "bailing raft",
+    "sharks circle",
+    "Deborah and Brad",
+    "raft death"
+   ],
+   "texte": "Despite having eaten two of their friends, [music] the sharks continued to circle the raft, occasionally nudging it as if testing it to see if it might sink soon. Deborah and Brad continue to bail water through the rest of the horrible day. Me, far too sick to do anything. She's hardly conscious anymore. The infection has begun to turn her leg black as it aggressively spreads through her bloodstream. The bottom of the raft is filled with a mixture of urine, blood, and pus, and Mag is now catatonic and unresponsive. As night falls, Deborah and Brad try to get what sleep they can. careful to maintain a grip so a wave doesn't pitch them over the side and into the jaws of the hungry tigers below them. A few hours later, the two wake up from their fitful sleep. It's still dark, but under moonlight, it's become clear Mag is dead. The infection has spread through her body and shut down her organs. The only question is what to do with her. The two are"
+  },
+  {
+   "id": 214,
+   "debut": 10872.72,
+   "fin": 10964.17,
+   "temps_estime": false,
+   "titre": "Cannibalism considered; a prayer and burial at sea",
+   "resume": "Starving, the two consider cannibalism but decide Meg is too infected to eat. They remove her jewelry, Deborah recites Psalm 23, and they push her body overboard to the waiting sharks.",
+   "mots_cles": [
+    "cannibalism",
+    "survival cannibalism",
+    "Psalm 23",
+    "burial at sea",
+    "Meg's body",
+    "infected body",
+    "starvation",
+    "taboo"
+   ],
+   "texte": "starving, and both are intimately familiar with the stories of sailors committing cannibalism in order to survive. It's a bonafide taboo of the worst kind. But a stranded sailor lost at sea is always forgiven for committing what to many is the most horrific act imaginable, eating human flesh. Brad begins to consider how to best begin to eat me. But Deborah warns him. Me is too infected to eat. Her body is still boiling with an outofcrol infection that's now consuming it from the inside out. Despite their starvation, eating Mag could prove fatal. But they can't keep the body in the raft with them. The filthy water they have to continuously bail is filled with her bodily fluids, and the smallest nick could see them infected as well. There's just one thing to do. The two remove Me's jewelry in her shirt, hoping to give it to a family member should they survive the ordeal. Then, with grim determination, they move the naked body onto the side of the raft and prepare to push it over. Despite intense dehydration and near delirium, though, the two stop. It doesn't feel right to [music] just dump me over without saying something. So Deborah improvises and she recites the Lord's Prayer in Psalm 23. Thou preparest the table before me in the presence of mine enemies. Thou [music] anointest my head with oil. My cup runth over. Surely goodness and mercy shall follow me all the days of my life, and I will dwell in the house of the Lord forever. [music] And with a splash, they push Mag's body overboard. The sharks were waiting. Physically, mentally, and emotionally exhausted, the two simply roll back over to the edge of the raft and settle into the murky bottom. They close their eyes and drift off to sleep as the sharks devour their dead friend. Dawn breaks on"
+  },
+  {
+   "id": 215,
+   "debut": 10964.17,
+   "fin": 11016.4,
+   "temps_estime": false,
+   "titre": "Rescue by a Soviet cargo ship on day five",
+   "resume": "Brad and Deborah, near death and covered in staph infections, see a ship on the fifth day, and a Soviet cargo vessel hundreds of miles from the US coast rescues them. They recover in the US but will always remember the sharks eating their friends.",
+   "mots_cles": [
+    "Soviet cargo ship",
+    "rescue",
+    "day five",
+    "staph infection",
+    "survivors",
+    "Brad Kavanaugh",
+    "Deborah Scaling",
+    "hundreds of miles off coast"
+   ],
+   "texte": "the fifth day. Brad and Deborah are [music] close to death, and they know it. Their bodies are covered in staff infections. Their mind on the edge of full-blown delirium, even as their organs begin to shut down, and the sharks are still there. Then, suddenly, there's something on the horizon, a ship. Brad wipes his eyes and looks again, [music] then blinks and looks a third time. He can't believe it, but it's real. And even more incredibly, the distant ship seems to be sailing straight for them. The two leap [music] up to their feet and begin yelling as loud as they can and waving their arms around. Miraculously, a deck hand spots them and begins waving back. A Soviet cargo vessel rescues the two hundreds of miles from the American coast. The ship's [music] medic immediately begins to treat their serious infections as the crew brings them water and food to eat. A few days later, the two will be back in the US where they'll be hospitalized as they recover from their ordeal. But the haunting memory of sharks eating their friends alive will be with them until the day they die. You're at the"
+  },
+  {
+   "id": 216,
+   "debut": 11016.4,
+   "fin": 11094.72,
+   "temps_estime": false,
+   "titre": "Sharks: ancient predators and their reputation",
+   "resume": "Sharks are ancient vertebrates older than dinosaurs, around 420 million years old, with species from cookie cutter sharks to whale sharks. Movies like Jaws made them seem homicidal, but they have adaptations like smelling blood from miles away.",
+   "mots_cles": [
+    "sharks",
+    "420 million years",
+    "cookie cutter shark",
+    "whale shark",
+    "Jaws",
+    "shark reputation",
+    "sense of smell",
+    "ocean hunter"
+   ],
+   "texte": "beach one day going for a pleasant swim under the hot sun. It's a perfect day to spend floating lazily in the ocean. Aside from that cut in your hand you got from a nasty barnacle on an underwater rock. But you don't pay much attention to it. You're too busy relaxing out in the water. So relaxed, in fact, that you don't even notice the fin cresting out of the water toward you. Just because you haven't been paying attention to the cut on your hand doesn't mean nobody has. In fact, to some residents of the ocean, you smell downright delicious. Sharks. They're some of the oldest vertebrates on the planet, having lived even before the dinosaurs. From the tiny parasitic cookie cutter shark to the massive filterfeeding whale shark to the majestic but deadly great white, the shark family has dominated the ocean for the past 420 million years. They've been feared, respected, and even woripped by seafaring civilizations for thousands of years and in recent times have been unfairly targeted out of fear due to movies like Jaws and Deep Blue Sea portraying sharks as homicidal monsters. It's easy to see where that reputation comes from. Even though sharks only rarely target humans, they possess a number of adaptations that make them the ocean's perfect killers. Probably the most famous and feared of these adaptations is a shark's ability to smell blood in the water from miles away. But that's just one part of the amazing biology that makes the shark the greatest hunter in the ocean. Before we"
+  },
+  {
+   "id": 217,
+   "debut": 11094.72,
+   "fin": 11127.28,
+   "temps_estime": false,
+   "titre": "Shark anatomy: cartilage skeletons",
+   "resume": "The roughly 500 shark species belong to the elasmobranch (Selachimorpha) group with rays, whose skeletons are cartilage rather than bone. Cartilage is flexible and low density, letting sharks be buoyant without a swim bladder.",
+   "mots_cles": [
+    "shark skeleton",
+    "cartilage",
+    "elasmobranch",
+    "500 species",
+    "swim bladder",
+    "buoyancy",
+    "rays",
+    "fish anatomy"
+   ],
+   "texte": "answer our main question, let's take a quick crash course in why sharks are incredible 101. There are 500 species of shark and all are members of the salaki morpha family, a group that also includes rays. This family is unique among fish because unlike other vertebrates who have skeletons composed of bone, sharks and rays have skeletons composed of cartilage, the same material that forms the structure of your ears and nose. Cartilage is sturdy but also flexible and much lower density than bone, allowing sharks to be buoyant in water without needing a swim bladder like other marine animals. In addition"
+  },
+  {
+   "id": 218,
+   "debut": 11127.28,
+   "fin": 11187.36,
+   "temps_estime": false,
+   "titre": "Shark fins and swimming like fighter jets",
+   "resume": "Sharks' fin layout of a large dorsal fin, side pectoral fins and a vertical tail fin maximizes speed and maneuverability. Without a swim bladder, sharks act like fighter jets, diving and turning on a dime, unlike swim-bladder fish that act like hot air balloons.",
+   "mots_cles": [
+    "shark fins",
+    "dorsal fin",
+    "pectoral fins",
+    "maneuverability",
+    "fighter jet comparison",
+    "swim bladder",
+    "speed",
+    "hydrodynamics"
+   ],
+   "texte": "to this lack of a swim bladder, sharks also have a very specific pattern of fin placement. Ask anyone to draw a shark and they'll know where to place the fins. [music] A large dorsal fin on the back, a fin on either side, and a vertical fin on the end of the tail. It's no mistake that pretty much all shark species have this fin configuration. It's the perfect arrangement to maximize speed and maneuverability. Fish that have swim bladders are kind of like hot air balloons. They can only change depth by squeezing out some of the gas stored in their swim bladders, which then refills over time as they take in oxygen from the water around them. But because sharks don't need a swim bladder to stay afloat, they're more like a fighter jet, able to dive up and down in the water using only the propulsion of their back fins. That's why the arrangement of a shark's fins looks like little wings on an airplane. The two side fins are used to change direction while the upper dorsal fin acts as a stabilizer. So unlike other fish, sharks can cruise at high speeds, stop quickly, swim directly up or down, and turn on a dime. This makes it very easy for them to chase their prey. Sharks are also unique from"
+  },
+  {
+   "id": 219,
+   "debut": 11187.36,
+   "fin": 11208.88,
+   "temps_estime": false,
+   "titre": "Dermal denticles: sharks' toothlike skin",
+   "resume": "Shark skin is rough like sandpaper because it is covered in tiny teeth called dermal denticles instead of scales. They provide light armor and reduce drag, making sharks very hydrodynamic.",
+   "mots_cles": [
+    "dermal denticles",
+    "shark skin",
+    "sandpaper texture",
+    "drag reduction",
+    "armor",
+    "scales",
+    "hydrodynamic"
+   ],
+   "texte": "other fish in the texture of their skin. Despite what you might think, sharks aren't smooth. Instead of having scales like other fish, they're actually covered in small teeth called dentacles, which gives their skin a rough texture like sandpaper. These dentacles provide a layer of lightweight armor, but are arranged in a way that minimizes drag while swimming, making sharks extremely hydrodnamic. Like all fish, sharks"
+  },
+  {
+   "id": 220,
+   "debut": 11208.88,
+   "fin": 11242.8,
+   "temps_estime": false,
+   "titre": "How sharks breathe: ram ventilation",
+   "resume": "Sharks breathe by filtering oxygen from water through gills, and many species must keep swimming to suffocate-proof themselves, using ram ventilation. Ambush species like the wobbegong can lie still because they have gill pumps.",
+   "mots_cles": [
+    "shark breathing",
+    "ram ventilation",
+    "gills",
+    "wobbegong",
+    "gill pump",
+    "suffocate if they stop",
+    "oxygen",
+    "must keep swimming"
+   ],
+   "texte": "breathe by filtering oxygen out of the water as they swim. But their gills are structured a little bit differently. You might have heard it said that sharks will suffocate if they stop moving. And while that's not true of all sharks, it is true for a number of shark species. While some species like the wobgong are ambushed predators and have the capability of laying still for long periods of time, most sharks lack a gill pump and breathe through a process called ram ventilation. As long as the shark is moving, water will flow into the gill slits where it rushes over the shark's gill filaments, allowing the oxygen in the water to diffuse into the shark's bloodstream. Now, back to our"
   }
  ]
 }
