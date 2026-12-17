@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "video_id": "BxnQXhyF1-8",
+  "titre_video": "AI Just Decoded the 'Unreadable' Herculaneum Scrolls. The Buried Library",
+  "duree_s": 882.64,
+  "avancement": {
+    "lignes_traitees": 186,
+    "fin_traitee_s": 882.64,
+    "nb_lignes_total": 186,
+    "complet": true
+  },
+  "nb_segments": 26,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.16,
+      "fin": 37.04,
+      "temps_estime": false,
+      "titre": "A lump of coal that is really ancient scrolls",
+      "resume": "The video opens with what looks like a lump of coal but is actually a bundle of blackened, fused ancient scrolls that crumble to dust when anyone tries to open them. For nearly 2,000 years they have been unreadable. Host Josh of The Infographics Show announces that AI has now decoded the Herculaneum Scrolls without touching them, after first explaining how they became sealed.",
+      "mots_cles": [
+        "Herculaneum scrolls",
+        "charred scrolls",
+        "lump of coal",
+        "crumble to dust",
+        "unreadable",
+        "AI decoding",
+        "The Infographics Show",
+        "ancient library"
+      ],
+      "texte": "You spot something lying on the ground… a lump of coal. You kick it aside, but it isn’t coal at all. It’s a bundle of ancient scrolls, blackened and fused together, and they come with a kind of curse. The moment anyone tries to open them, they crumble into dust. For nearly 2,000 years these scrolls have been mocking us. Everyone knows they contain the lost thoughts of the ancient world, written just before it was wiped off the map… but no one has ever been able to read them. Until now. I'm Josh, and on today’s episode of The Infographics Show, we’ll explain how AI just decoded the unreadable Herculaneum Scrolls. Before we dive into how AI has unlocked this ancient book without ever touching it, we first need to understand how it became sealed in the first place. And why it looks more like a charred lump than a document."
+    },
+    {
+      "id": 2,
+      "debut": 37.04,
+      "fin": 88.24,
+      "temps_estime": false,
+      "titre": "Vesuvius 79 CE: how Herculaneum was buried and preserved",
+      "resume": "When Vesuvius erupted in 79 CE, Pompeii was buried under 14 to 17 feet of ash and pumice, while Herculaneum, about 12 miles northwest on the Bay of Naples, was sealed under 60 feet of hardened material by a pyroclastic flow at roughly 400 °C. Unlike in Pompeii, where organic materials decayed, coal-like substances formed in Herculaneum and resisted decay. Wooden furniture, food, textiles and scrolls survived.",
+      "mots_cles": [
+        "Vesuvius",
+        "79 CE eruption",
+        "Pompeii",
+        "Herculaneum",
+        "pyroclastic flow",
+        "volcanic ash",
+        "preservation",
+        "organic materials"
+      ],
+      "texte": "When Vesuvius exploded in 79 CE, it rained down 14 to 17 feet (4.3 - 5 meters) of ash, pumice, and debris. Pompeii’s residents, buildings and streets were buried, frozen in time. But around 12 miles (20 kilometers) northwest of Pompeii, along the Bay of Naples lay a very different city… Herculaneum. Unlike Pompeii, Herculaneum wasn’t simply buried in ash. Instead, super-heated volcanic gas, ash, and rock known as a pyroclastic flow rushed down the slopes of Vesuvius at roughly 400 °C (752 °F), sealing the entire town under 60 feet (18 meters) of hardened volcanic material. This made a difference. In Pompeii, organic materials like wood, cloth, and paper mostly vanished or decayed over time. But in Herculaneum coal-like substances formed that resisted decay over time. That’s why wooden furniture, food, textiles, and even scrolls survived to the present day."
+    },
+    {
+      "id": 3,
+      "debut": 88.24,
+      "fin": 129.28,
+      "temps_estime": false,
+      "titre": "The Villa of the Papyri and its 1,800 scrolls",
+      "resume": "The Villa of the Papyri, believed to belong to Julius Caesar's father-in-law, held one of the only complete libraries of the Greco-Roman world. Tunneling archaeologists found around 1,800 papyrus scrolls in the 1750s, charred into tight blackened bundles that were first mistaken for charcoal. Opening them shatters the carbonized layers, so they remained a puzzle for 270 years.",
+      "mots_cles": [
+        "Villa of the Papyri",
+        "Julius Caesar",
+        "father-in-law",
+        "1,800 scrolls",
+        "1750s excavation",
+        "Greco-Roman library",
+        "carbonized papyrus",
+        "270 years"
+      ],
+      "texte": "At the Villa of the Papyri, believed to belong to Julius Caesar’s father-in-law, archaeologists uncovered one of the only complete libraries from the Greco-Roman world. When they tunneled into the buried villa in the 1750s, archaeologists found around 1,800 papyrus scrolls. They were intact but charred into tight, blackened bundles. At first, scholars mistook them for charcoal. Any attempt to open them physically would shatter the fragile, carbonized layers into dust. For 270 years, the scrolls were one of archaeology’s greatest puzzles. The scrolls promised philosophical and literary treasures. Works by renowned thinkers, along with unknown riches of lost knowledge that once filled the villa’s library. This is where the tragedy begins."
+    },
+    {
+      "id": 4,
+      "debut": 129.28,
+      "fin": 175.12,
+      "temps_estime": false,
+      "titre": "Chemically transformed papyrus and the invisible ink problem",
+      "resume": "The heat of the pyroclastic flow drove off moisture and altered the molecular structure of the papyrus, leaving brittle carbon blocks with twisted, fused layers. Early CT scans could not separate the black carbon-based ink from the charred papyrus because both absorb X-rays almost identically. For centuries historians could only guess at the contents of what is likely the richest surviving cache of lost ancient literature.",
+      "mots_cles": [
+        "chemically transformed papyrus",
+        "carbon-based ink",
+        "early CT scans",
+        "X-ray absorption",
+        "fused layers",
+        "brittle carbon blocks",
+        "lost ancient literature",
+        "ink density"
+      ],
+      "texte": "These papyri aren’t just old. They’re chemically transformed. How were the scrolls preserved? Normal papyrus is made from plant pith, but the heat of the pyroclastic flow rapidly drove off moisture and altered their molecular structure. The scrolls became brittle carbon blocks with twisted, fused layers. Traditional scanning technologies like early CT scans couldn’t distinguish the ink from the carbonized papyrus because both absorb X-rays in the same way. In antiquity, scholars used black carbon-based ink, which is almost identical in density to the charred papyrus. For centuries, historians could only guess what was inside the Herculaneum scrolls. Even though this single cache likely represents the richest surviving source of lost ancient literature in the world. Technology has changed that."
+    },
+    {
+      "id": 5,
+      "debut": 175.12,
+      "fin": 205.44,
+      "temps_estime": false,
+      "titre": "Virtual unrolling and scrolls as fossils of information",
+      "resume": "Ultra-high-resolution X-rays and AI let researchers virtually unroll the charred scrolls and read text hidden for two millennia. The narrator frames the problem by asking why a lump of burnt charcoal resisted every attempt, and suggests treating the papyri as fossils of information, with ancient data trapped inside a carbon shell.",
+      "mots_cles": [
+        "virtual unrolling",
+        "ultra-high-resolution X-rays",
+        "AI",
+        "fossils of information",
+        "carbon shell",
+        "Herculaneum papyri",
+        "scientific nightmare",
+        "hidden text"
+      ],
+      "texte": "Using ultra-high-resolution X-rays and AI, researchers can now virtually unroll the charred scrolls and read text locked away for 2 millennia. Before we dive into how AI reads the scrolls, we first need to understand the scientific nightmare that made them unreadable. Why has something that looks like a lump of burnt charcoal resisted every attempt to read it? To understand that, we need to stop thinking of the Herculaneum papyri as books. Instead, we need to treat them as fossils of information, with ancient data trapped inside a carbon shell."
+    },
+    {
+      "id": 6,
+      "debut": 205.44,
+      "fin": 237.68,
+      "temps_estime": false,
+      "titre": "Carbonization without oxygen: the marshmallow analogy",
+      "resume": "The pyroclastic flow superheated Herculaneum and instantly sucked the oxygen out of the air in the Villa of the Papyri. Without oxygen the scrolls did not burn to ash but were carbonized, like a marshmallow left too long in the fire that turns to charcoal. That charcoal once held philosophy, poetry and science.",
+      "mots_cles": [
+        "carbonization",
+        "oxygen",
+        "pyroclastic flow",
+        "marshmallow analogy",
+        "charcoal",
+        "papyrus scrolls",
+        "philosophy and poetry",
+        "79 AD"
+      ],
+      "texte": "When Mount Vesuvius erupted in 79 AD, it didn’t just bury Herculaneum. It superheated it. The pyroclastic flow blasted through the town. Inside the Villa of the Papyri, the air was instantly sucked of oxygen. That was crucial. Without oxygen, the papyrus scrolls didn’t burn to ash… they were carbonized. Imagine a marshmallow left too long in the fire. It doesn’t disappear, it just turns into charcoal. That’s what happened here. Only this “charcoal” was once filled with philosophy, poetry, and science. And that was a problem."
+    },
+    {
+      "id": 7,
+      "debut": 237.68,
+      "fin": 266.08,
+      "temps_estime": false,
+      "titre": "Carbon ink and carbon papyrus look the same to X-rays",
+      "resume": "Carbonized papyrus and carbon-based ink absorb radiation almost identically, so there is no visual shadow of the words hidden inside. This is why physical attempts disintegrated the scrolls and early scans showed only a blur of black. The information was not gone, it was invisible behind a veil of carbon.",
+      "mots_cles": [
+        "carbonized ink",
+        "radiation absorption",
+        "early scans failed",
+        "invisible information",
+        "blur of black",
+        "disintegration",
+        "unreadable scrolls",
+        "Herculaneum"
+      ],
+      "texte": "The carbonized papyrus and the carbon-based ink absorb radiation almost identically. There’s no visual shadow of the words hidden inside. This is why early scans and physical attempts failed. Every time someone tried to open one, it disintegrated. Every time scientists tried to image one, they saw only a blur of black. It wasn’t that the information was gone; it was that the information was invisible. The scrolls have remained intact but unreadable, mocking us from behind a veil of carbon. Scientists had to look deeper."
+    },
+    {
+      "id": 8,
+      "debut": 266.08,
+      "fin": 282.48,
+      "temps_estime": true,
+      "titre": "AI detects microscopic papyrus fiber patterns",
+      "resume": "Artificial intelligence made it possible to look at microscopic details, such as how the structure of the papyrus fibers changes where ink sits on top, and to tell one layer of carbon from another. This opened the way to unlocking the scrolls' mysteries. The narrator then sets up the competition that drove the effort.",
+      "mots_cles": [
+        "artificial intelligence",
+        "papyrus fibers",
+        "microscopic details",
+        "ink on papyrus",
+        "layer separation",
+        "carbon layers",
+        "machine learning",
+        "decipherment"
+      ],
+      "texte": "That’s where artificial intelligence comes in. For the first time, technology could look at the microscopic details, such as how the structure of the papyrus fibers changes when ink sits on top of it, and start telling one layer of carbon from another. And once this was done, the scrolls' mysteries could finally be unlocked."
+    },
+    {
+      "id": 9,
+      "debut": 282.48,
+      "fin": 331.12,
+      "temps_estime": true,
+      "titre": "The Vesuvius Challenge launches with a $1 million prize",
+      "resume": "The Vesuvius Challenge, a multi-year global competition that began in March 2023, offered a prize pool exceeding $1 million to anyone who could read the carbonized Herculaneum scrolls without opening them. It was framed as a scientific treasure hunt to recover words lost for millennia.",
+      "mots_cles": [
+        "Vesuvius Challenge",
+        "March 2023",
+        "$1 million prize",
+        "global competition",
+        "read without opening",
+        "Herculaneum scrolls",
+        "scientific treasure hunt",
+        "lost words"
+      ],
+      "texte": "But where would a race to decipher the Herculaneum scrolls be without a little competition? Enter the Vesuvius Challenge In the world of ancient mysteries and modern technology, there are breakthroughs… and there are quests. No quest captures the imagination quite like the one to read the unreadable scrolls of Herculaneum. It is a scientific treasure hunt, complete with the kind of prize people would kill for. In this case the treasure is words that have been lost for millennia, and a prize pool exceeding $1 million. It began with the creation of something utterly unique in the history of classics and computation. A global competition designed to decipher the Herculaneum Scrolls. This was known as the Vesuvius Challenge, a multi-year initiative that started in March 2023. The money was set aside to reward anyone who could solve the puzzle of how to read carbonized scrolls without opening them."
+    },
+    {
+      "id": 10,
+      "debut": 331.12,
+      "fin": 365.84,
+      "temps_estime": false,
+      "titre": "Cash incentives for students and hobbyist coders",
+      "resume": "Unlike most scientific awards, the Vesuvius Challenge offered real money to attract top machine learning and imaging talent worldwide. Students, researchers and hobbyist coders studied images of blackened scrolls and tried to teach computers to see what no human eye could. The scrolls became a holy grail for both classical scholarship and computer science.",
+      "mots_cles": [
+        "cash prize",
+        "machine learning",
+        "imaging",
+        "hobbyist coders",
+        "students and researchers",
+        "holy grail",
+        "classical scholarship",
+        "computer science"
+      ],
+      "texte": "Unlike most scientific awards, this wasn’t a medal or honorary title. It was real hard cash to incentivize the brightest minds in machine learning and imaging from around the world. Imagine the scene: students, researchers, even hobbyist coders poring over images of blackened scrolls, trying to teach computers to see what no human eye ever could. These scrolls had defied every attempt to read them. Mount Vesuvius had seemed to lock away the ancient knowledge contained within the scrolls and throw the key away. The Herculaneum Scrolls became the holy grail of classical scholarship and computer science at the same time."
+    },
+    {
+      "id": 11,
+      "debut": 365.84,
+      "fin": 387.6,
+      "temps_estime": false,
+      "titre": "Luke Farritor, the unexpected competitor",
+      "resume": "The answer came from Luke Farritor, an undergraduate at the Jeffrey S. Raikes School of Computer Science and Management at the University of Nebraska. He was neither a seasoned archaeologist nor an experienced AI researcher, but had a passion for code and curiosity about the ancient world. He became one of the competition's most important figures.",
+      "mots_cles": [
+        "Luke Farritor",
+        "University of Nebraska",
+        "Raikes School",
+        "undergraduate",
+        "Vesuvius Challenge",
+        "underdog",
+        "coder",
+        "ancient world"
+      ],
+      "texte": "The answer came from an unexpected source. Luke Farritor. He wasn’t a seasoned archaeologist or an experienced AI researcher. Farritor was an undergraduate at the Jeffrey S. Raikes School of Computer Science and Management at the University of Nebraska. But he had a passion for code and a curiosity about the ancient world. Over the course of this competition, he would become one of its most important figures."
+    },
+    {
+      "id": 12,
+      "debut": 387.6,
+      "fin": 433.6,
+      "temps_estime": false,
+      "titre": "Farritor decodes the Greek word for \"purple\"",
+      "resume": "In late 2023 Farritor became the first person in the modern era to decode a Greek word from one of the scrolls, using machine learning models he trained himself to detect tiny differences between carbonized ink and carbonized papyrus. The word was \"purple\". It served as a proof of concept that the scrolls can be read without physically unrolling them.",
+      "mots_cles": [
+        "Luke Farritor",
+        "Greek word",
+        "purple",
+        "machine learning model",
+        "carbonized ink",
+        "proof of concept",
+        "late 2023",
+        "first decoded word"
+      ],
+      "texte": "In late 2023, long before most people had even heard of the Vesuvius Challenge, Farritor achieved what many experts had thought impossible. He became the first person in the modern era to decode a Greek word from one of the scrolls. His breakthrough wasn’t found in a dusty library or a remote archaeological dig. It was discovered in lines of computer code. Using machine learning models he trained himself, Farritor taught a computer to detect the tiny, almost imperceptible differences between carbonized ink and carbonized papyrus. The result? He uncovered the ancient Greek word for “purple.” A simple color that could be worth a million dollars. That one word was more than just a semantic victory. It was a proof of concept. It showed that it was possible to read these scrolls without physically unrolling them."
+    },
+    {
+      "id": 13,
+      "debut": 433.6,
+      "fin": 454.16,
+      "temps_estime": true,
+      "titre": "The $40,000 prize and worldwide press coverage",
+      "resume": "Farritor's single-word discovery earned him $40,000 from the Vesuvius Challenge organizers, a significant sum for a college student. News outlets around the world celebrated it as a moment when ancient history met cutting-edge technology.",
+      "mots_cles": [
+        "$40,000",
+        "first letters prize",
+        "Farritor",
+        "news coverage",
+        "college student",
+        "Vesuvius Challenge",
+        "ancient history",
+        "technology"
+      ],
+      "texte": "For most people, finding a single lost word in a 2,000-year-old manuscript would be the crowning achievement of a lifetime. Farritor’s success earned him not just acclaim but $40,000 from the organizers of the Vesuvius Challenge. A significant sum for a college student. News outlets around the world celebrated what they called a moment when ancient history met cutting-edge technology."
+    },
+    {
+      "id": 14,
+      "debut": 454.16,
+      "fin": 517.63,
+      "temps_estime": true,
+      "titre": "From one word to passages and the $700,000 grand prize",
+      "resume": "Farritor kept refining his machine learning methods, moving from a single word to sequences of text, a technically monumental step. In February 2024 the Vesuvius Challenge named him one of three co-winners of the $700,000 grand prize, which required digitally deciphering at least four distinct passages. This showed his methods were scalable.",
+      "mots_cles": [
+        "$700,000 grand prize",
+        "February 2024",
+        "three co-winners",
+        "four passages",
+        "scalable methods",
+        "Farritor",
+        "machine learning",
+        "Vesuvius Challenge"
+      ],
+      "texte": "But if you think a breakthrough like that would make someone rest on their laurels, think again. Farritor didn’t stop at one word. He continued refining and expanding his machine learning methods, pushing further into the tangled darkness of the scrolls. For him, the challenge wasn’t just to extract another word, but to unlock entire passages. His work advanced from a single word to sequences of text, a transition that was technically monumental. And with each success, the stakes rose higher, both scientifically and financially. By February 2024, nearly a year into the competition’s public phase, Farritor’s efforts had paid off on an even grander scale. The Vesuvius Challenge named him one of the three co-winners of its $700,000 grand prize. It was reserved for competitors who could digitally decipher at least four distinct passages from the ancient Greek scrolls. That wasn’t just a testament to a single breakthrough; it was proof that Farritor’s methods were scalable as well. His name, once known only on a Midwestern campus, is now recognized worldwide for turning an ancient puzzle into a solvable computational problem."
+    },
+    {
+      "id": 15,
+      "debut": 517.63,
+      "fin": 546.88,
+      "temps_estime": true,
+      "titre": "An underdog merging forensic science and AI",
+      "resume": "The deeper story is not the prize money: Farritor had no army of supercomputers or decades of specialized training. He was a coder who dove into unfamiliar territory, merging forensic science with artificial intelligence to teach an algorithm to see what humans could not. His journey is presented as curiosity meeting AI to solve a long-standing historical mystery.",
+      "mots_cles": [
+        "underdog",
+        "Luke Farritor",
+        "forensic science",
+        "artificial intelligence",
+        "curiosity",
+        "algorithm",
+        "historical mystery",
+        "coder"
+      ],
+      "texte": "Yet, with all the prize money and accolades, the deeper story isn’t just about the cash. Luke Farritor wasn’t equipped with an army of supercomputers or decades of specialized training. He was an underdog. He was a coder who had to dive into unfamiliar territory, merging forensic science with artificial intelligence. He had to teach an algorithm to see what humans could not after centuries of effort. His journey is the story of curiosity meeting artificial intelligence to solve one of history’s most enduring mysteries."
+    },
+    {
+      "id": 16,
+      "debut": 546.88,
+      "fin": 585.04,
+      "temps_estime": true,
+      "titre": "What the scrolls reveal: the only complete ancient library",
+      "resume": "After 2,000 years the scrolls can be deciphered, revealing a lost world of thought, philosophy and debate from the last days of the Roman Republic. The AI-powered scans show the only complete library from the Greco-Roman world. Before the 18th-century discovery, the oldest surviving manuscripts were medieval copies, whereas these papyri came from the philosophers' own time.",
+      "mots_cles": [
+        "Herculaneum scrolls contents",
+        "only complete ancient library",
+        "Roman Republic",
+        "Greco-Roman world",
+        "medieval copies",
+        "ancient manuscripts",
+        "lost philosophy",
+        "18th-century discovery"
+      ],
+      "texte": "What was written in the Herculaneum Scrolls? After 2,000 years of silence, we’re now able to decipher what the scrolls of Herculaneum say. And what they’ve revealed is an entire lost world of thought, philosophy, and debate from the last days of the Roman Republic. The AI-powered scans reveal that inside lies the only complete library from the ancient Greco-Roman world. Before these scrolls were discovered in the 18th century, the oldest surviving manuscripts were medieval copies, thousands of years removed from the originals. These papyri came straight from the hands of philosophers who walked the streets of ancient Greece and Rome, or contemporary copies of those works."
+    },
+    {
+      "id": 17,
+      "debut": 585.04,
+      "fin": 611.32,
+      "temps_estime": true,
+      "titre": "Epicurus and his work On Nature",
+      "resume": "Researchers have identified hundreds of Greek philosophical works in the scrolls, many from the school of Epicurus, the 4th-century BCE thinker who taught that happiness lies in understanding nature and embracing simple pleasures. The scrolls include portions of his magnum opus On Nature, covering atoms, the cosmos, sensation and the limits of human knowledge.",
+      "mots_cles": [
+        "Epicurus",
+        "On Nature",
+        "Epicureanism",
+        "Greek philosophy",
+        "atoms and cosmos",
+        "sensation",
+        "4th century BCE",
+        "simple pleasures"
+      ],
+      "texte": "So far, researchers have identified hundreds of Greek philosophical works within the fragile rolls. Many come from the school of Epicurus, the 4th-century BCE thinker who taught that the key to happiness lay in understanding nature and embracing simple pleasures. Among the Herculaneum scrolls are portions of Epicurus’s magnum opus “On Nature.” In this, he explores everything from atoms and the cosmos to the nature of sensation and the limits of human knowledge."
+    },
+    {
+      "id": 18,
+      "debut": 611.32,
+      "fin": 645.84,
+      "temps_estime": true,
+      "titre": "Philodemus of Gadara and a newly revealed text",
+      "resume": "Many scrolls belong to Epicurus's later followers, including Philodemus of Gadara, a 1st-century BCE poet and philosopher who taught in Naples. Passages from his ten-volume treatise On Vices and Virtues examine greed, arrogance and flattery. Recent AI scans of unopened scrolls revealed a previously unknown text by Philodemus on pleasure, music and food.",
+      "mots_cles": [
+        "Philodemus of Gadara",
+        "On Vices and Virtues",
+        "Epicureans",
+        "Naples",
+        "greed arrogance flattery",
+        "pleasure music food",
+        "unknown text",
+        "AI scans"
+      ],
+      "texte": "But Epicurus wasn’t the only voice trapped inside the carbonized papyri. Many of the scrolls belong to his later followers, including Philodemus of Gadara, a poet and philosopher who lived in the 1st century BCE and taught in Naples. Newly discovered passages are from his treatise On Vices and Virtues, a sprawling ten-volume examination of human behavior covering greed, arrogance, and flattery. Recent AI scans of the unopened scrolls just revealed a completely unknown text by Philodemus discussing pleasure, music, and food. Now, entirely new sentences, paragraphs, and chapters are emerging."
+    },
+    {
+      "id": 19,
+      "debut": 645.84,
+      "fin": 674.88,
+      "temps_estime": true,
+      "titre": "Stoic references and the hope of recovering Chrysippus",
+      "resume": "The scrolls also reference the rival Stoic school, including possible works by Chrysippus of Soli, who ancient sources say wrote over 700 books, none of which survives complete. Fragments of his work were found in physically unrolled scrolls decades ago. Scholars hope AI will resurrect complete works of a philosopher who shaped Western ethics and logic.",
+      "mots_cles": [
+        "Chrysippus of Soli",
+        "Stoicism",
+        "700 books",
+        "lost works",
+        "unrolled scroll fragments",
+        "Western ethics",
+        "logic",
+        "rival school"
+      ],
+      "texte": "It doesn’t stop there. The scrolls also contain references to the rival Stoic school, including possible works by Chrysippus of Soli, one of history’s most prolific thinkers. Ancient sources say Chrysippus wrote over 700 books… yet not a single complete one has survived to the present. That might have changed. While fragments of his work were found in physically unrolled scrolls decades ago, scholars hope AI will resurrect complete lost works of a philosopher who shaped the foundations of Western ethics and logic."
+    },
+    {
+      "id": 20,
+      "debut": 674.88,
+      "fin": 710.24,
+      "temps_estime": true,
+      "titre": "Scale: only 5% of one scroll read, and a possible second library",
+      "resume": "The Villa of the Papyri is believed to have housed about 1,800 scrolls, yet what has been scanned and read so far is roughly 5% of a single scroll. Many more remain buried in the villa's lower levels. Some archaeologists suspect a second library beneath it, possibly of Latin works, which could transform understanding of Roman culture, science and politics.",
+      "mots_cles": [
+        "5% of a single scroll",
+        "1,800 scrolls",
+        "buried lower levels",
+        "second library",
+        "Latin works",
+        "Roman culture",
+        "archaeology",
+        "Villa of the Papyri"
+      ],
+      "texte": "What makes this discovery so astonishing is its sheer scale. The Villa of the Papyri, where the Herculaneum Scrolls were found, is believed to have housed around 1,800 scrolls. But what has been scanned and read so far represents roughly 5% of a single scroll. Many more remain buried deep under the volcanic rock, still trapped in the ancient villa’s lower levels. Experts believe that the villa’s library might not even be the only one. Some archaeologists suspect there may be a second library beneath it, possibly filled with Latin works rather than Greek. This could further transform our understanding of Roman culture, science, and politics."
+    },
+    {
+      "id": 21,
+      "debut": 710.24,
+      "fin": 740.64,
+      "temps_estime": false,
+      "titre": "X-ray tomography and AI recognition reveal Greek letters",
+      "resume": "Researchers have identified entire passages, author names and book titles, including Philodemus's signature and fragments of his literary critiques. High-energy X-ray tomography detects density differences of a few microns, thinner than a human hair. AI pattern recognition turns those tiny distortions into legible Greek letters.",
+      "mots_cles": [
+        "X-ray tomography",
+        "microns",
+        "pattern recognition",
+        "Greek letters",
+        "Philodemus signature",
+        "book titles",
+        "density differences",
+        "legible text"
+      ],
+      "texte": "In just the last few years, researchers have managed to identify entire passages, author names, and book titles, including Philodemus’s signature and fragments of his literary critiques. The precision of modern imaging has become mindblowing. Using high-energy X-ray tomography, scientists can detect density differences as small as a few microns. That’s thinner than a human hair. With AI’s pattern recognition, those tiny distortions turn into legible Greek letters. What was once a blur of black carbon has become a readable text."
+    },
+    {
+      "id": 22,
+      "debut": 740.64,
+      "fin": 759.76,
+      "temps_estime": false,
+      "titre": "If half the remaining scrolls can be read",
+      "resume": "The story is described as only the beginning. Scholars estimate that if even half the remaining scrolls can be read, hundreds of lost works could become accessible, including plays, poems, scientific treatises and philosophical dialogues thought lost forever.",
+      "mots_cles": [
+        "remaining scrolls",
+        "hundreds of lost works",
+        "lost plays",
+        "lost poems",
+        "scientific treatises",
+        "philosophical dialogues",
+        "future discoveries",
+        "estimates"
+      ],
+      "texte": "As incredible as this is, it’s only the beginning. The story is far from over. Scholars estimate that if even half the remaining scrolls can be successfully read, we could gain access to hundreds of lost works. Plays, poems, scientific treatises, and philosophical dialogues thought to be lost forever. What else will we find?"
+    },
+    {
+      "id": 23,
+      "debut": 759.76,
+      "fin": 794.0,
+      "temps_estime": false,
+      "titre": "Speculation: lost plays, Aristotle and ancient scientists",
+      "resume": "With only 5% of one scroll read, the contents of the rest are unknown. Scholars speculate the scrolls or other yet-undiscovered ones could hold lost plays by Sophocles or Euripides, missing volumes of Aristotle's Politics or Poetics, and treatises by Archimedes, Hippocrates or Hero of Alexandria revealing technologies lost to antiquity.",
+      "mots_cles": [
+        "Sophocles",
+        "Euripides",
+        "Aristotle Politics Poetics",
+        "Archimedes",
+        "Hippocrates",
+        "Hero of Alexandria",
+        "lost technologies",
+        "speculation"
+      ],
+      "texte": "So if we've only uncovered 5% of a single scroll, what could be waiting in the rest? The truth is, we don’t know. At least not yet. What we might find could reshape the way we understand the entire ancient world. Some scholars speculate that the remaining scrolls - or others yet to be discovered - could contain works known only in fragments or rumors. They might include lost plays by Sophocles or Euripides, missing volumes of Aristotle’s Politics or Poetics, or scientific treatises by Archimedes, Hippocrates, or Hero of Alexandria that reveal technologies lost to antiquity."
+    },
+    {
+      "id": 24,
+      "debut": 794.0,
+      "fin": 815.83,
+      "temps_estime": true,
+      "titre": "Lost historians, Roman poets and a possible Latin library",
+      "resume": "Others hope for original manuscripts by lost historians such as Livy or Sallust, or by early Roman poets silenced by time. If a second library holding Latin works lies beneath the villa's lower levels, it might yield personal letters, government records or scientific works that survive nowhere else.",
+      "mots_cles": [
+        "Livy",
+        "Sallust",
+        "lost historians",
+        "early Roman poets",
+        "Latin library",
+        "personal letters",
+        "government records",
+        "second library"
+      ],
+      "texte": "Others hope for something even more profound. There could be original manuscripts of lost historians like Livy or Sallust, or writings from early Roman poets whose voices were silenced by time. And if there really is a second library beneath the lower levels of the villa that holds a Latin library, we might even discover personal letters, government records, or scientific works that survived nowhere else."
+    },
+    {
+      "id": 25,
+      "debut": 815.83,
+      "fin": 851.76,
+      "temps_estime": true,
+      "titre": "Ancient debates and what reopening the scrolls could mean",
+      "resume": "The scrolls already read show a civilization thinking deeply about morality, pleasure and the natural world, wrestling with questions still asked today such as what makes life good and what is knowledge. If other scrolls include Stoics, Platonists or Aristotelians, the very debates that shaped Western philosophy could be recovered, perhaps even new dialogues by Plato's students and lost Greek tragedies.",
+      "mots_cles": [
+        "ancient philosophy",
+        "morality and pleasure",
+        "Stoics Platonists Aristotelians",
+        "Western philosophy",
+        "Plato's students",
+        "Greek tragedies",
+        "virtue and knowledge",
+        "lost debates"
+      ],
+      "texte": "The scrolls that have already been read show us a civilization thinking deeply about morality, pleasure, and the natural world. They reveal minds wrestling with the same questions we still ask today. What makes life good? What is knowledge? What is virtue? If the other scrolls contain works from rival schools like the Stoics, Platonists, or Aristotelians, we could be on the verge of recovering the very debates that shaped Western philosophy. Imagine opening a scroll and finding new dialogues written by Plato’s students, lost tragedies from the golden age of Greek theatre, or treatises describing technologies centuries ahead of their time."
+    },
+    {
+      "id": 26,
+      "debut": 851.76,
+      "fin": 882.64,
+      "temps_estime": false,
+      "titre": "Conclusion: from hopelessly lost to readable, and outro",
+      "resume": "Reading a charred lump of papyrus sounded like fantasy until AI made it real, which the narrator calls the historic moment. In a few years the Herculaneum Scrolls went from seemingly hopeless to readable, with AI models from the Vesuvius Challenge turning archaeology's greatest frustration into its greatest promise. The video ends by recommending two related videos on the Roman Empire's collapse and a vanished ancient civilization.",
+      "mots_cles": [
+        "conclusion",
+        "Vesuvius Challenge AI models",
+        "Herculaneum Scrolls",
+        "historic moment",
+        "archaeology",
+        "AI breakthrough",
+        "Roman Empire collapse",
+        "The Infographics Show"
+      ],
+      "texte": "It sounds like fantasy. But so did reading a charred lump of papyrus, until AI made it real. And that’s what makes this moment historic. In just a few years, we’ve gone from believing the Herculaneum Scrolls were hopelessly lost to reading them. The AI models developed through the Vesuvius Challenge have turned what was once archaeology’s greatest frustration into its greatest promise. Now watch “What Caused the Roman Empire to Collapse?” Or check out “How An Advanced Ancient Civilization Mysteriously Vanished And More Civilization Questions Answered.”"
+    }
+  ]
+}
