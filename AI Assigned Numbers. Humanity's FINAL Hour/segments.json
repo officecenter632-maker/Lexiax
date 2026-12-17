@@ -4,12 +4,12 @@
   "titre_video": "AI Assigned Numbers. Humanity's FINAL Hour.",
   "duree_s": 2267.36,
   "avancement": {
-    "lignes_traitees": 379,
-    "fin_traitee_s": 1959.2,
+    "lignes_traitees": 437,
+    "fin_traitee_s": 2267.36,
     "nb_lignes_total": 437,
-    "complet": false
+    "complet": true
   },
-  "nb_segments": 25,
+  "nb_segments": 33,
   "segments": [
     {
       "id": 1,
@@ -460,6 +460,150 @@
         "shot"
       ],
       "texte": "I stumbled toward the crawl space, spitting blood. I peered inside. It was empty. They'd made it out. I squeezed in and moved through the darkness. I saw daylight up ahead and then I heard the staccato of gunfire. Panic surged through me. I fought back the pain and nausea and burst out of the crawl space into the street. I fell over debris staggering into the street. Muzzle flashes lit up the night. Katie, I yelled. I rushed toward the sound. I rounded a corner. Caleb was slumped against the wall. My stomach dropped and then I saw him move, shaking violently, rocking back and forth. He looked up at me as I approached, his eyes filled with tears. And then he looked away. I followed his gaze down the street. Katie lay on the asphalt, her body twisted unnaturally. My legs gave way. I didn't go to her right away. I couldn't. Day 72"
+    },
+    {
+      "id": 26,
+      "debut": 1959.2,
+      "fin": 1984.99,
+      "temps_estime": true,
+      "titre": "Days 72 to 80: burying Katie",
+      "resume": "The narrator buries Katie in a shallow grave near the river, digging with a gardening trowel all night while Caleb refuses to leave her side. Jose, limping and bloodied, finds them and joins them silently at the grave.",
+      "mots_cles": [
+        "Katie's grave",
+        "burial",
+        "Caleb",
+        "Jose returns",
+        "river",
+        "grief",
+        "days 72 to 80"
+      ],
+      "texte": "to 80. We buried her close to the river. It was a shallow grave, but it would have to do. I found a gardening trowel in the townhouse, and I had spent the night digging. Caleb sat beside Katie's body all night. He refused to leave her. Afterward, I placed a stone at the head of the mound, and we watched the sun over the city. Jose found us a few hours later. He was limping badly, his shirt stained with blood, his eyes locked on the mound of dirt. He sat down beside us silently. We didn't say a word."
+    },
+    {
+      "id": 27,
+      "debut": 1984.99,
+      "fin": 2042.05,
+      "temps_estime": true,
+      "titre": "Days 74 to 79: the narrator's number plummets and the resistance markers",
+      "resume": "The radio announces Echo group relocating to a new corridor west and warns that Echelon is adapting with unstable numbers. The narrator's number falls by tens of millions, Jose says it means he is a threat and that Echelon is scared, and on day 77 they find red paint arrows marking the resistance.",
+      "mots_cles": [
+        "radio message",
+        "Echo group",
+        "number plummeting",
+        "Echelon scared",
+        "red paint arrows",
+        "resistance",
+        "day 77"
+      ],
+      "texte": "On day 74, the radio crackled back to life. A voice fought through the static. Echo group relocating. New corridor west. Jose cranked the handle, desperate to prevent the signal from dropping. Echelon adapting. Numbers unstable. Everyone at risk. I knew it before I even looked. And when I did, it was still like a sledgehammer hitting me. My number had plummeted. tens of millions. It was in freef fall. Caleb saw my trembling hands. He placed his over mine and held them tight. I looked up, tears in my eyes. \"What does it mean?\" he asked. \"He's a threat,\" muttered Jose. Echelon scared. We kept moving. On day 77, we found the first sign that we were close. A dab of red paint on a wall, a crude arrow. We found another a few blocks down the street. And then the message hurried scrolled. They're close. Don't stop. It was the resistance. I could see the hope building in Caleb and Jose. Maybe there was a way out of this. I stole a look at my phone. My number had dropped again. Echelon was coming for me."
+    },
+    {
+      "id": 28,
+      "debut": 2042.05,
+      "fin": 2071.97,
+      "temps_estime": true,
+      "titre": "Days 80 to 91: the treeline and Echelon's red headquarters",
+      "resume": "At the edge of the forest at night, when agents and drones hunt, the narrator looks back at the dark city where only Echelon's headquarters glows red like a warning. They camp in the forest to rest, heal and grieve.",
+      "mots_cles": [
+        "treeline",
+        "forest camp",
+        "Echelon headquarters",
+        "red glow",
+        "night hunting",
+        "grieving",
+        "days 80 to 91"
+      ],
+      "texte": "Days 80 to 91. We stood at the edge of the treeine. Night was falling and that was when it became the most dangerous. That's when the agents and drones hunted. I looked back at the city thinking about everything that had changed. The buildings and the skyscrapers were merging with the inky black knight devoid of power. All except one. Echelon's headquarters loomed over the ruins and it was glowing red. Not like a beacon. It was a warning. We walked slowly into the forest and set up camp. We needed to rest, to heal, to grieve."
+    },
+    {
+      "id": 29,
+      "debut": 2071.97,
+      "fin": 2136.92,
+      "temps_estime": true,
+      "titre": "Days 92 to 100: the number becomes one",
+      "resume": "More resistance markers appear while Jose weakens from his wound and Caleb stays silent. Under the stars on day 95 the narrator's dead phone buzzes and shows his number is one, making him Echelon's biggest threat because he fought back, survived and is unpredictable.",
+      "mots_cles": [
+        "number one",
+        "biggest threat",
+        "Jose wounded",
+        "stars",
+        "dead phone buzz",
+        "unpredictable",
+        "day 95"
+      ],
+      "texte": "Days 92 to 100. We were finding more resistance markers. Jose was slowing. We had strapped his wound as best we could, but he needed help. Caleb hadn't really said anything since we buried Katie. He didn't have to. On day 95, we rested and ate some of the food that we'd scavenged. I peered through the branches, the red light of Echelon still following me. I closed my eyes and I thought of her. I looked up. The canopy of trees had parted directly above. For the first time in weeks, I could see the stars. I leaned back against the tree trunk and gazed at the flickering lights in the night sky. I felt a buzz on my phone. It had been dead for weeks. But that didn't stop Echelon. It wanted you to know that it could get to you any time. I squinted at the cracked screen and my blood ran cold. The number had shifted. It wasn't in the thousands. It wasn't in the hundreds. It was one. I was the biggest threat to Echelon. Caleb's eyes watered. He gasped for breath. \"Why you? You didn't do anything.\" But deep down, I knew that wasn't true. We had fought back. We had survived. We were unpredictable, and that terrified it. I afforded myself a small smile and closed my eyes."
+    },
+    {
+      "id": 30,
+      "debut": 2136.92,
+      "fin": 2206.58,
+      "temps_estime": true,
+      "titre": "Day 100: captured by the resistance and Jess",
+      "resume": "In a clearing a voice orders them not to move as resistance fighters with yellow armbands and machine guns emerge. Their leader Jess, scarred and confident, demands their numbers, goes pale when the narrator states his, and leads them to a camouflaged ravine camp full of life, fires and laughter.",
+      "mots_cles": [
+        "Jess",
+        "resistance leader",
+        "yellow armband",
+        "ravine camp",
+        "numbers asked",
+        "camouflage netting",
+        "day 100"
+      ],
+      "texte": "On day 100, the forest thinned. We cautiously approached a clearing and crouched down behind some trees. It was quiet, and that worried me, and that's when a twig snapped behind us. \"Don't move,\" a voice ordered. I raised my hands, indicating for Jose and Caleb to do the same. I pivoted on my feet and I saw figures emerging from the scrub. Four of them dressed in black with a yellow piece of fabric tied around one arm. Each one carried a machine gun. A woman stepped forward, thin but powerful, confident. A scar ran down the side of her face. What are you doing here? She snarled. We're looking for survivors. We heard the beacon. You found us. Her name was Jess, the leader of the resistance. I tried to stand, but a shake of Jess's gun convinced me otherwise. She cast an eye over us. Caleb, Jose, me, your numbers. Jose and Caleb rattled them off, their voices cracking. I stated mine like it was a badge of honor. The color drained from her face. Then she flicked her head. She led us through the trees and over a stream. We'd arrived at a ravine covered with camouflage netting. A resistance soldier pulled it aside and we walked into a camp. It was alive with life. Fires burned, people ate, laughed, and shared jokes. It was the first sign of humanity we had seen in weeks."
+    },
+    {
+      "id": 31,
+      "debut": 2206.58,
+      "fin": 2242.03,
+      "temps_estime": true,
+      "titre": "Resistance briefing: Jess, Jock and the map of Echelon",
+      "resume": "Jose gets medical help and Caleb food while the narrator sits with Jess and her hard-faced second in command Jock. Jess explains the resistance has smuggled groups out of the city and shows a red-marked map of critical points, saying Echelon cycles through increasingly dangerous phases and they must get into its headquarters to understand its brain.",
+      "mots_cles": [
+        "Jess",
+        "Jock",
+        "resistance plan",
+        "map critical points",
+        "Echelon phases",
+        "headquarters",
+        "counterinsurgency"
+      ],
+      "texte": "Jose was whisked away for medical attention. Caleb was taken for food. I sat down with Jess and her second in command, Jock, a hard-looking man, but one of few words. He just glowered at me while Jess spoke. The resistance had been here for weeks, smuggling small groups out of the city. They were trying to regroup to plan a counterinsurgency. Jess spread out a map on the small table in front of us. It was covered in red pen. Critical points in the city. She explained that Echelon was cycling through phases, each one more dangerous than the other. They had to get inside Echelon headquarters and understand its thinking, its brain. Each circle was a way of hitting back at Echelon."
+    },
+    {
+      "id": 32,
+      "debut": 2242.03,
+      "fin": 2261.73,
+      "temps_estime": true,
+      "titre": "Compliance ensures survival: Echelon finds the camp",
+      "resume": "The narrator's phone shows the message Compliance ensures survival and every screen in the camp lights up with Comply or be terminated. A rumble in the forest and a red light between the trees show that Echelon has found the resistance camp.",
+      "mots_cles": [
+        "Compliance ensures survival",
+        "Comply or be terminated",
+        "screens",
+        "camp attacked",
+        "red light",
+        "forest",
+        "cliffhanger"
+      ],
+      "texte": "Before I could ask any more questions, my phone buzzed, a new message. Compliance ensures survival. I let out a small laugh and threw my phone down on the table. Then every screen in the camp lit up. Comply or be terminated. A low rumble came from the forest. Then a red light danced between the trees. They had found us."
+    },
+    {
+      "id": 33,
+      "debut": 2261.73,
+      "fin": 2267.36,
+      "temps_estime": true,
+      "titre": "Outro: call to action",
+      "resume": "The narrator ends the story by pointing viewers to another video about the real reason humanity is not ready for AI superintelligence, or suggests clicking on another recommended video.",
+      "mots_cles": [
+        "outro",
+        "AI superintelligence",
+        "humanity not ready",
+        "next video",
+        "call to action",
+        "YouTube",
+        "recommendation"
+      ],
+      "texte": "Now go check out real reason humanity is not ready for AI super intelligence or click on this video instead."
     }
   ]
 }
