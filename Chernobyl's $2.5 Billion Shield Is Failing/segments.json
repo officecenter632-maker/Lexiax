@@ -1,0 +1,614 @@
+{
+ "version": 1,
+ "video_id": "Eh3xXKar2uM",
+ "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+ "duree_s": 1118.04,
+ "avancement": {
+  "lignes_traitees": 239,
+  "fin_traitee_s": 1118.04,
+  "nb_lignes_total": 239,
+  "complet": true
+ },
+ "nb_segments": 34,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.16,
+   "fin": 22.4,
+   "temps_estime": false,
+   "titre": "The $2.5 billion tomb over Reactor 4",
+   "resume": "In 2016 the world spent 2.5 billion dollars on a massive steel tomb over Chernobyl Reactor 4, meant to suffocate the radiation for 100 years. Sealing it may not have ended the danger, as something inside appears to be waking up.",
+   "mots_cles": [
+    "Chernobyl",
+    "Reactor 4",
+    "steel tomb",
+    "2.5 billion dollars",
+    "100 years",
+    "radiation containment"
+   ],
+   "texte": "In 2016, the world spent 2.5 billion dollars (€2.1 billion) to build a massive steel tomb over Chernobyl Reactor 4. It was supposed to suffocate the radiation for 100 years. The nightmare was over. Or so people thought. By sealing the reactor tight, they didn't kill the problem. They’d built a mausoleum… now, something inside is waking up. Something they might not be able to contain."
+  },
+  {
+   "id": 2,
+   "debut": 22.4,
+   "fin": 45.12,
+   "temps_estime": false,
+   "titre": "Rising neutrons in Room 305/2",
+   "resume": "Room 305/02, a sealed vault of extremely radioactive waste inside the ruins of Chernobyl, was believed to be frozen in time. Recent spikes in neutron levels there point to a slow-motion crisis.",
+   "mots_cles": [
+    "Room 305/2",
+    "neutron spikes",
+    "toxic waste",
+    "sealed vault",
+    "Chernobyl ruins",
+    "nuclear crisis"
+   ],
+   "texte": "The problem lies within the ruins of Chernobyl. In Room 305/02. It’s a sealed vault of toxic waste, so radioactive, it can kill anything that enters the room. For years, scientists have monitored the plant, and Room 305 in particular. The chamber was believed to be locked in time. But recently, there have been spikes in neutron levels. Now we’re hurtling toward a slow motion crisis."
+  },
+  {
+   "id": 3,
+   "debut": 45.12,
+   "fin": 89.12,
+   "temps_estime": false,
+   "titre": "Building the 1986 sarcophagus",
+   "resume": "The original sarcophagus, called the Shelter Object, was built over reactor 4 in 1986 under extreme radiation, Soviet secrecy and immense pressure by badly paid workers. The media did not mention that the dangerous waste inside still posed a threat.",
+   "mots_cles": [
+    "sarcophagus",
+    "Shelter Object",
+    "1986",
+    "Soviet secrecy",
+    "liquidators",
+    "workers",
+    "radiation exposure"
+   ],
+   "texte": "And it’s been a catastrophe decades in the making. In 1986, the original sarcophagus, then called the Shelter Object, was built over reactor 4 at the Chernobyl Nuclear Power Plant. It was thought the danger was over. To some extent, it was. But as always, the truth was more complicated. The sarcophagus was constructed under extreme circumstances. It was cobbled together in a radioactive hell under a blanket of Soviet secrecy. Badly paid workers were attempting to contain the ruins of a nuclear reactor, working in places where hanging around for too long could become a death sentence. It was immense pressure. When the roof over this pit of radioactive carnage was secured, the media failed to mention that the “most dangerous waste in the world” still posed a threat to anything that lived and breathed."
+  },
+  {
+   "id": 4,
+   "debut": 89.12,
+   "fin": 103.27,
+   "temps_estime": true,
+   "titre": "Scale of the original sarcophagus",
+   "resume": "Workers moved about 400,000 cubic meters of concrete and 7,300 tons of metal framework to build the original sarcophagus. The achievement was impressive, but the structure was never meant to last forever.",
+   "mots_cles": [
+    "sarcophagus construction",
+    "concrete",
+    "metal framework",
+    "7,300 tons",
+    "temporary structure",
+    "1986 cleanup"
+   ],
+   "texte": "Still, what those workers had done was nothing short of a miracle. They’d moved over 14 million cubic feet (400,000 cubic meters) of concrete and 7,300 tons of metal framework that made up the original sarcophagus. It was impressive but it was never meant to last forever."
+  },
+  {
+   "id": 5,
+   "debut": 103.27,
+   "fin": 131.14,
+   "temps_estime": true,
+   "titre": "The old shelter starts to crumble",
+   "resume": "Within a decade the sarcophagus was deteriorating: rain corroded it and its giant support beams had started moving. A collapse could have released a second catastrophic radioactive cloud, and the waste was too dangerous even to measure.",
+   "mots_cles": [
+    "sarcophagus collapse",
+    "corrosion",
+    "rain leaks",
+    "support beams",
+    "radioactive cloud",
+    "structural failure",
+    "1990s"
+   ],
+   "texte": "The world was too busy clapping to see the holes in the story. And there were literal holes. Within a decade, the shelter was crumbling. The giant beams holding it up had started moving as the structure was corroded by rain. The whole thing was in danger of collapsing. It would be an engineering disaster that would have spewed a second catastrophic cloud of radiation across the world. No one knew just how radioactive the waste was. It was too dangerous to even measure. In other words, humanity was staring at a ticking bomb."
+  },
+  {
+   "id": 6,
+   "debut": 131.14,
+   "fin": 164.24,
+   "temps_estime": true,
+   "titre": "45 countries fund the giant arch",
+   "resume": "45 countries raised billions of dollars to build a new tomb, with parts shipped from Italy to Ukraine in 18 ships and 2,500 trucks. The arch is 257 meters wide and 108 meters high, large enough to cover the Statue of Liberty.",
+   "mots_cles": [
+    "international funding",
+    "45 countries",
+    "giant arch",
+    "Italy",
+    "Ukraine",
+    "Statue of Liberty",
+    "engineering",
+    "dimensions"
+   ],
+   "texte": "Something had to be done before this radioactive nightmare became a reality. The world forgot its political differences. 45 countries together came up with billions of dollars in funding to build the giant tomb that exists today. The parts, from locations all around the world, were shipped from Italy and exported in 18 ships and 2,500 trucks to Ukraine. When it was finished, the giant arch stretched 843 feet (257 meters) across, and 354 feet (108 meters) into the sky. You could put the Statue of Liberty underneath it and there’d still be plenty of free space above."
+  },
+  {
+   "id": 7,
+   "debut": 164.24,
+   "fin": 191.76,
+   "temps_estime": false,
+   "titre": "Sliding the arch over the reactor",
+   "resume": "Radiation was too high to build directly over the reactor, so in November 2016 the 36,000-ton arch was slid over the crumbling sarcophagus. Around 180 tons of volatile nuclear fuel and large amounts of radioactive dust remain trapped underneath.",
+   "mots_cles": [
+    "arch sliding",
+    "November 2016",
+    "36,000 tons",
+    "nuclear fuel",
+    "180 tons",
+    "radioactive dust",
+    "New Safe Confinement"
+   ],
+   "texte": "Impressive sure, but there were issues. The tomb couldn’t be built directly over the reactor. The radiation levels were just too high. It’s always been the problem with Chernobyl. It’s still a problem right now. In November 2016, they slid the entire 36,000-ton coffin over the top of the old crumbling sarcophagus. Trapped underneath the coffin lurks around 180 tons of volatile nuclear fuel and mountains of lethal radioactive dust."
+  },
+  {
+   "id": 8,
+   "debut": 191.76,
+   "fin": 232.42,
+   "temps_estime": true,
+   "titre": "Elephant's Foot and radioactive lava",
+   "resume": "The buried fuel includes core fragments and radioactive lava formed during the meltdown, most famously the Elephant's Foot, a black mass of reactor fuel, concrete and sand. In 1986 a few minutes beside it could be fatal, and it is still dangerous today.",
+   "mots_cles": [
+    "Elephant's Foot",
+    "corium",
+    "radioactive lava",
+    "meltdown",
+    "reactor core fragments",
+    "lethal radiation",
+    "DNA damage"
+   ],
+   "texte": "And the fuel buried down there isn’t like anything else on earth. There are shattered fragments of the original core, all covered in microscopic particles. Then there’s the radioactive lava created during the meltdown While there are several of these hostile mounds but the most infamous is the “Elephant's Foot” – a hideous, twisted black mass of molten reactor fuel, concrete, sand that seeped into the rooms beneath Reactor 4 before cooling down. Back in 1986, it was reported that if you stood next to it for just a few minutes, you’d be going home in a body bag. Even today, you wouldn’t want to hang around. If you did, you’d more or less melt from the inside as radiation ripped through the cells in your body, damaging DNA and destroying tissues."
+  },
+  {
+   "id": 9,
+   "debut": 232.42,
+   "fin": 257.2,
+   "temps_estime": true,
+   "titre": "The threat of radioactive dust",
+   "resume": "Radioactive dust can become airborne, enter lungs, settle on skin and reach grazing land or the water table. A structural collapse could release particles into the atmosphere and poison workers and surroundings, which is why the tomb was built.",
+   "mots_cles": [
+    "radioactive dust",
+    "airborne particles",
+    "contamination",
+    "lungs",
+    "water table",
+    "collapse",
+    "health risk"
+   ],
+   "texte": "But the real problem is the dust. It can become airborne. It gets into people’s lungs and settles on their skin. It falls onto the ground where animals graze or is carried down into the water table. The new tomb seems to be airtight, but a single structural collapse could launch radioactive particles back into the atmosphere. The surrounding area and any workers would instantly be at risk of poisoning. That’s why the tomb was built."
+  },
+  {
+   "id": 10,
+   "debut": 257.2,
+   "fin": 281.68,
+   "temps_estime": false,
+   "titre": "Design of the New Safe Confinement",
+   "resume": "The New Safe Confinement (NSC) was designed to resist the elements for 100 years, including major tornadoes, earthquakes and temperatures from about -43 to +45°C.",
+   "mots_cles": [
+    "New Safe Confinement",
+    "NSC",
+    "100-year lifespan",
+    "tornado resistance",
+    "earthquakes",
+    "extreme temperatures",
+    "design"
+   ],
+   "texte": "Named the New Safe Confinement, or NSC, it should, in theory, prevent any of these things from happening. And this time, the elements aren’t going to degrade it. It’s been built to survive extreme weather events. It can withstand major tornados and earth-moving seismic tremors and it has no problem with temperatures as low as -45 Fahrenheit (43°C) and as high as 113 Fahrenheit (+45°C). It will last for 100 years."
+  },
+  {
+   "id": 11,
+   "debut": 281.68,
+   "fin": 309.28,
+   "temps_estime": false,
+   "titre": "2021 report of rising neutrons",
+   "resume": "A few years after the NSC was finished, the 100-year promise was put in doubt. In 2021, scientists at Ukraine's Institute for Safety Problems of Nuclear Power Plants reported rising neutron counts in an inaccessible area of the ruins.",
+   "mots_cles": [
+    "2021",
+    "neutron detection",
+    "Institute for Safety Problems of Nuclear Power Plants",
+    "ISPNPP",
+    "NSC",
+    "Ukraine scientists",
+    "warning"
+   ],
+   "texte": "That was the narrative. The unbreakable promise. But with Chernobyl, it’s never wise to make predictions… A few years after the NSC was finished, strange things began happening. Suddenly, the 100 year guarantee started looking like it might have to be revised. In 2021, scientists at Ukraine's Institute for Safety Problems of Nuclear Power Plants reported a troubling development deep inside the ruins: in one inaccessible area, the number of neutrons being detected was rising."
+  },
+  {
+   "id": 12,
+   "debut": 309.28,
+   "fin": 328.32,
+   "temps_estime": false,
+   "titre": "How a chain reaction starts",
+   "resume": "Neutrons drive nuclear fission: when enough radioactive material is in the right conditions, one splitting uranium atom causes neighbors to split. This can become a self-sustaining chain reaction that humans cannot control.",
+   "mots_cles": [
+    "neutrons",
+    "nuclear fission",
+    "chain reaction",
+    "uranium atoms",
+    "criticality",
+    "self-sustaining reaction"
+   ],
+   "texte": "Neutrons are the particles that drive nuclear fission. When enough radioactive material reaches the right conditions, one splitting uranium atom creates a domino effect. Neighboring atoms begin to split. Under the right circumstances, a self-sustaining chain reaction can begin. It’s an unwanted phenomenon when humans can’t control it."
+  },
+  {
+   "id": 13,
+   "debut": 328.32,
+   "fin": 343.76,
+   "temps_estime": false,
+   "titre": "Monitoring a place no one can enter",
+   "resume": "The area inside the tomb was too dangerous to enter, so scientists could only study and monitor the damaged unit remotely. One nuclear scientist warned that there were many uncertainties.",
+   "mots_cles": [
+    "remote monitoring",
+    "uncertainty",
+    "damaged unit",
+    "inaccessible",
+    "nuclear scientists",
+    "neutron readings"
+   ],
+   "texte": "No one could just walk into the tomb to see what was happening. It was still too dangerous. Scientists did their best and said they were “carefully studying and monitoring the damaged unit.” Another nuclear scientist summed up the problem and was far from reassuring when he told the media: “There are many uncertainties.”"
+  },
+  {
+   "id": 14,
+   "debut": 343.76,
+   "fin": 377.39,
+   "temps_estime": true,
+   "titre": "How the fuel-containing materials formed",
+   "resume": "In 1986 the heat liquefied uranium fuel, zirconium cladding, steel, concrete and sand, and this radioactive lava flowed into rooms beneath the reactor. It solidified into fuel-containing materials (FCMs), including the Elephant's Foot.",
+   "mots_cles": [
+    "fuel-containing materials",
+    "FCM",
+    "corium formation",
+    "zirconium cladding",
+    "molten lava",
+    "Elephant's Foot",
+    "1986 meltdown"
+   ],
+   "texte": "When Reactor Number 4 melted in 1986, the heat was so extreme that it liquified everything: uranium fuel, zirconium cladding, steel, concrete and other materials including the sand dumped all over the burning reactor. This radioactive molten lava surged through openings, pipes and passages into rooms beneath the reactor. As it cooled and solidified, it formed strange and alluring deposits, known as fuel-containing materials, or FCMs, including The Elephant’s Foot. But other mounds are scattered across the site. And they all have unique characteristics."
+  },
+  {
+   "id": 15,
+   "debut": 377.39,
+   "fin": 407.52,
+   "temps_estime": true,
+   "titre": "Irradiated uranium is still active",
+   "resume": "About 180 tons of irradiated uranium in the ruins still produce neutrons decades later, usually only small bursts. Scientists must keep watching, because a slight change in conditions inside one of these masses could cause trouble.",
+   "mots_cles": [
+    "irradiated uranium",
+    "180 tons",
+    "neutron emission",
+    "FCM monitoring",
+    "fuel activity",
+    "nuclear risk"
+   ],
+   "texte": "They’re no longer burning but that doesn’t matter. What matters is that the 180 or so tons of irradiated uranium in the ruins. It might not look as dangerous as super-hot lava but it’s still very active. Even decades later, neutrons are still being produced inside those ruins. Usually, they amount to little more than a radioactive burp. But scientists still have to constantly watch them. If the conditions inside one of those masses changed even slightly, we could have a problem on our hands. That’s exactly what happened."
+  },
+  {
+   "id": 16,
+   "debut": 407.52,
+   "fin": 455.74,
+   "temps_estime": true,
+   "titre": "Rainwater, moderation and gadolinium",
+   "resume": "Rainwater leaking into the old sarcophagus slowed neutrons, making them better at splitting uranium and raising the chance of a chain reaction. In 1990 scientists sprayed gadolinium nitrate on fuel masses, and sprinklers were later installed to deliver this neutron poison.",
+   "mots_cles": [
+    "rainwater",
+    "neutron moderator",
+    "gadolinium nitrate",
+    "neutron poison",
+    "sprinklers",
+    "1990",
+    "chain reaction risk"
+   ],
+   "texte": "The neutron numbers started increasing at a rate of concern. But the strangest part is this has happened before. Scientists thought it had been fixed when the tomb was put in place. After the original sarcophagus was hastily erected, rainwater leaked in through gaps in the shell. And it did more than damage the structure. Water can slow down neutrons, which sounds good. Not in this case, it isn’t. Slower neutrons can be more effective at striking and splitting uranium nuclei. This can increase the possibility of a nuclear chain reaction. Because of that, in 1990, scientists ventured into the ruins and sprayed neutron-absorbing gadolinium nitrate solution onto areas of fuel-containing material. It was a dangerous mission. So, sprinklers were later installed that could deliver the same neutron poison if readings began climbing dangerously high again."
+  },
+  {
+   "id": 17,
+   "debut": 455.74,
+   "fin": 474.64,
+   "temps_estime": true,
+   "titre": "The NSC keeps rain out",
+   "resume": "With the NSC keeping rain out, scientists believed worrying reactions were over and neutron-killing sprinklers were no longer needed. As the ruins dried, neutron counts stayed stable or declined.",
+   "mots_cles": [
+    "NSC",
+    "drying ruins",
+    "no rain",
+    "neutron counts",
+    "stable readings",
+    "problem solved"
+   ],
+   "texte": "But then came the NSC and for a moment, everyone believed the problem was over. Rain couldn’t get in. There was no need for neutron killing sprinklers and scientists were quite sure that the days of worrying reactions were a thing of the past. No rain. No problem. As the ruins dried, sensors recorded neutron counts that were stable or even declining."
+  },
+  {
+   "id": 18,
+   "debut": 474.64,
+   "fin": 526.08,
+   "temps_estime": false,
+   "titre": "Neutrons double as Room 305/2 dries",
+   "resume": "Neutron counts began rising again at several points, and in Room 305/2 they roughly doubled over several years. Science reported in 2021 that drying of the fuel somehow makes neutrons more effective at splitting uranium, for reasons still unknown.",
+   "mots_cles": [
+    "Room 305/2",
+    "neutron counts doubled",
+    "drying fuel",
+    "Science 2021",
+    "fission",
+    "unexplained physics"
+   ],
+   "texte": "But the good days didn’t last long. At several points inside the Shelter, scientists then started detecting rising neutron levels again. Not having rain was now suddenly an issue. It didn’t seem to make any sense based on what scientists already understood about the nuclear physics inside the ruins. An area of particular concern was Room 305/2. Buried beneath tons of concrete and debris, this room contains large quantities of fuel-containing material. And there, over several years, neutron counts didn’t just rise, they more or less doubled. No one knew why. This obviously wasn’t the rain problem. If anything, it looked like dryness was the issue. As Science reported in 2021, “The drying of the fuel is somehow making neutrons ricocheting through it more, rather than less, effective at splitting uranium nuclei.” Somehow… they still don’t know why this is happening."
+  },
+  {
+   "id": 19,
+   "debut": 526.08,
+   "fin": 547.68,
+   "temps_estime": false,
+   "titre": "An unanticipated side effect of the dome",
+   "resume": "The new dome does exactly what it was designed to do by keeping the weather out, but the drier conditions affect the nuclear material in unexpected ways. A slight neutron rise is not a cause for panic, though a continued rise raises questions.",
+   "mots_cles": [
+    "new dome",
+    "dry conditions",
+    "unintended consequences",
+    "neutron rise",
+    "NSC performance",
+    "future risk"
+   ],
+   "texte": "And that matters… The giant new dome was fine. It was doing exactly what it had been designed to do: keeping the weather out. But now the new conditions seemed to be affecting the nuclear material in ways nobody had fully anticipated. A slightly rising neutron count wasn’t a major cause for panic and still isn’t. But what if it keeps rising? What will happen then?"
+  },
+  {
+   "id": 20,
+   "debut": 547.68,
+   "fin": 585.82,
+   "temps_estime": true,
+   "titre": "Worst-case runaway fission scenario",
+   "resume": "Reactor 4 would not explode as in 1986, but a runaway fission reaction could heat a fuel mass until it melts or breaks apart, releasing radioactive dust inside the Shelter and possibly into the atmosphere. It would not create a Chernobyl-sized disaster, yet the behavior is not fully understood.",
+   "mots_cles": [
+    "worst case",
+    "runaway fission",
+    "overheating",
+    "FCM breakup",
+    "radioactive dust release",
+    "containment breach",
+    "no explosion"
+   ],
+   "texte": "The mildly good news is the potential nightmare won’t be a repeat of 1986. Reactor 4 won’t suddenly explode again in anything like the way it did that night. But the bad news is that, in an extreme scenario, a runaway fission reaction inside one of these masses could generate colossal amounts of heat. The FCM could begin to melt or break apart, potentially releasing radioactive dust into the interior of the Shelter. If containment were compromised, some of that material could escape into the atmosphere. It wouldn't irradiate half of Europe or create another Chernobyl-sized exclusion zone. But no one wants some of the most radioactive wreckage on Earth behaving in ways we don't completely understand."
+  },
+  {
+   "id": 21,
+   "debut": 585.82,
+   "fin": 619.28,
+   "temps_estime": true,
+   "titre": "Inaccessible Room 305/2 and robot plan",
+   "resume": "Concrete and dangerous debris make Room 305/2 essentially inaccessible, so scientists cannot take samples. One proposal is to build radiation-resistant robots that drill into the fuel mass and insert neutron absorbers.",
+   "mots_cles": [
+    "Room 305/2",
+    "inaccessible",
+    "sampling",
+    "robots",
+    "drilling",
+    "neutron absorbers",
+    "engineering proposal"
+   ],
+   "texte": "Another problem is Room 305/2 is essentially inaccessible. So what happens in 305 stays in 305 and that’s not a good thing. Scientists can’t take samples and find out what is happening. Layers of concrete and highly dangerous debris stand between them and the material causing concern. One proposal so far has involved developing robots capable of surviving the radiation. They could drill into the FCM and insert neutron-absorbing materials directly into it. Essentially, engineers would have to reach inside Chernobyl's frozen nuclear lava and switch the reaction off."
+  },
+  {
+   "id": 22,
+   "debut": 619.28,
+   "fin": 655.92,
+   "temps_estime": false,
+   "titre": "Japan watches: the Fukushima parallel",
+   "resume": "Japan is watching because the 2011 earthquake and tsunami caused meltdowns in three reactors at Fukushima Daiichi. Some areas are too dangerous for humans, so robots and remote cameras are used to keep the reactors stable and contained.",
+   "mots_cles": [
+    "Japan",
+    "Fukushima Daiichi",
+    "2011 tsunami",
+    "meltdown",
+    "robots",
+    "remote cameras",
+    "containment"
+   ],
+   "texte": "One particular country has been watching developments like these with eyes wide open: Japan. Japan has its own nuclear meltdown problem. While it’s different from the scene at Chernobyl, there are some similarities. After the earthquake and tsunami of 2011, the world witnessed the worst nuclear disaster since Chernobyl. 3 reactors at the Fukushima Daiichi Nuclear Power Station suffered meltdowns. Like Chernobyl, some of the most radioactive spots at Fukushima are too dangerous for humans to enter. As a result, Japan has spent years keeping the damaged reactors stable and contained. Robots, remotely operated cameras and other machines venture into places people cannot."
+  },
+  {
+   "id": 23,
+   "debut": 655.92,
+   "fin": 721.31,
+   "temps_estime": true,
+   "titre": "Extreme radiation levels in Unit 2",
+   "resume": "In 2017, engineers inside Fukushima's Unit 2 estimated dose rates of 530 and then 650 sieverts per hour, with about 30% uncertainty according to TEPCO. About 1 sievert causes sickness and around 10 would almost certainly kill.",
+   "mots_cles": [
+    "sieverts per hour",
+    "530",
+    "650",
+    "TEPCO",
+    "Unit 2",
+    "lethal dose",
+    "radiation measurement",
+    "Fukushima"
+   ],
+   "texte": "But that has created another problem. It turns out that massive doses of radiation doesn't just melt human organs. It kills machines, too. In 2017, Japanese engineers were investigating deep inside the containment vessel at Unit 2 when they encountered what almost seemed like unbelievable radiation levels. An earlier reading elsewhere at Fukushima had reached 73 sieverts per hour. That was high, but nothing like what they’d just seen: an estimated dose rate of up to 530 sieverts per hour. A subsequent robot encountered an estimated level as high as 650 sieverts per hour. These were localized measurements and so came with some uncertainty. TEPCO, the Tokyo Electric Power Company, put the margin of error at around 30%. A whole-body dose of around 1 solitary sievert received quickly is enough to make a human sick. Several sieverts can be life-threatening. Somewhere around 10 delivered to the entire body in a short period of time would almost certainly kill you even if you received intensive medical treatment. 650 is a lot. It’s too much to ever consider sending a human anywhere near the most radioactive areas."
+  },
+  {
+   "id": 24,
+   "debut": 721.31,
+   "fin": 773.12,
+   "temps_estime": true,
+   "titre": "Radiation kills the robots in Unit 2",
+   "resume": "A robot designed for Unit 2 had its electronics fried within a couple of hours in February 2017, and was retrieved. The Scorpion robot was then sent deeper, with engineers planning for retreat so a dead machine would not block future missions.",
+   "mots_cles": [
+    "robot failure",
+    "Scorpion robot",
+    "Unit 2",
+    "February 2017",
+    "fried electronics",
+    "TEPCO",
+    "retrieval"
+   ],
+   "texte": "And it’s already proven to be deadly to machines, too. One of those machines sent into Unit 2 in February 2017 was specifically designed for an environment where humans could never survive. Its cameras and electronics were supposed to withstand the massive doses of radiation. When faced with these incredibly high levels, everything went black way before anyone expected. Within a couple of hours, the robot’s internal electronics were fried. TEPCO eventually retrieved the machine, and another robot – nicknamed Scorpion – was then given the unenviable task of pushing even deeper into the containment area. This machine was being sent into a place so radioactive that engineers had to calculate not just mission performance but the possibility of a retreat. You can record radiation remotely, but the machines cost a fortune to build. You don’t want dead robots blocking the path for other machines that head off into the darkness on future missions."
+  },
+  {
+   "id": 25,
+   "debut": 773.12,
+   "fin": 799.52,
+   "temps_estime": false,
+   "titre": "Why robots are not a magic solution",
+   "resume": "Radiation gradually damages semiconductor electronics, degrading cameras and processors until machines stop working. Until far tougher robots exist, conditions at Fukushima and Chernobyl cannot be fully understood.",
+   "mots_cles": [
+    "semiconductor damage",
+    "radiation-hardened robots",
+    "electronics degradation",
+    "limits of robotics",
+    "Fukushima",
+    "Chernobyl"
+   ],
+   "texte": "But it didn’t matter how well the robots were built. The radiation gradually damages semiconductor electronics, corrupting signals and degrading cameras, processors and other components until the machine can no longer function. So robots can help at Fukushima, just as they might help at Chernobyl with its neutron problem. But until we can figure out how to build almost-invincible machines, they’re not a magic solution. That means whatever is going on at both those containment sites cannot be fully understood."
+  },
+  {
+   "id": 26,
+   "debut": 799.52,
+   "fin": 839.2,
+   "temps_estime": false,
+   "titre": "Radiation limits and repair staffing",
+   "resume": "Workers can reportedly spend only 20 hours a year at the NSC before reaching their annual radiation limit. A major repair would require large rotating teams of skilled workers, so even small damage could become precarious.",
+   "mots_cles": [
+    "20 hours per year",
+    "exposure limit",
+    "NSC repairs",
+    "staffing shortage",
+    "workers rotation",
+    "maintenance"
+   ],
+   "texte": "This brings us back to another possible disaster situation at Chernobyl. Something we should be able to avoid but seem hellbent on ignoring or making worse. Reports have stated that workers can only legally spend 20 hours a year working at the NSC before they reach their yearly radiation exposure limit. Therefore, if a major repair needed to be done due to damage, it would take large teams of workers rotating, each working for no more than a few hours at a time, maybe even minutes. Considering the skills required to work there, there could be a severe staff problem if things take a turn for the worse. This could mean even a small amount of damage could result in a very precarious situation."
+  },
+  {
+   "id": 27,
+   "debut": 839.2,
+   "fin": 883.57,
+   "temps_estime": true,
+   "titre": "2025 Russian drone strike on the NSC",
+   "resume": "On 14 February 2025 a Geran-2 drone broke through the NSC's inner and outer walls, leaving a 15 square-meter hole and a membrane fire that took 3 weeks to put out. Russia denied responsibility; confinement and humidity control were reported compromised, raising collapse risk.",
+   "mots_cles": [
+    "drone strike",
+    "Russia",
+    "Ukraine war",
+    "Geran-2",
+    "February 2025",
+    "NSC damage",
+    "fire",
+    "humidity control",
+    "corrosion"
+   ],
+   "texte": "More severe damage could be disastrous. When a Russian drone strike hit the NSC on Valentine’s Day in 2025, it was a major cause for concern. The drone, a Geran-2, broke through the inner and outer wall, creating a 161 square foot (15 square-meter) hole. A rubber sealing membrane caught fire and took 3 weeks to extinguish. Even worse, the Ukraine government said it was intentional, although that can’t be confirmed. Russia didn’t just deny it. It called the event a “staged” “provocation.” The Ukrainian authorities reported the main confinement function keeping the radioactive waste inside was “compromised”. The humidity control system that keeps the massive steel structure from corroding was also compromised. This increased the risk of future collapse."
+  },
+  {
+   "id": 28,
+   "debut": 883.57,
+   "fin": 916.8,
+   "temps_estime": true,
+   "titre": "Fungi thriving inside the reactor",
+   "resume": "In the 1990s scientists exploring the ruined Chernobyl reactor found mostly dark fungi not just surviving but thriving in its highly radioactive interior.",
+   "mots_cles": [
+    "Chernobyl fungi",
+    "black fungus",
+    "1990s discovery",
+    "extremophiles",
+    "radioactive environment",
+    "reactor ruins"
+   ],
+   "texte": "Now, there’s something else causing concern at Chernobyl. And it’s something we might one day need to get a handle on. Fungi. OIt goes without saying that not much thrives in an environment capable of turning human organs to liquid and frying a robot's electronics in a matter of hours. But fungi are special. When scientists began exploring the ruined Chernobyl reactor in the 1990s, they discovered them growing across its highly radioactive interior. Not merely surviving, but thriving. Many were ugly, jet-black things but that ominous color turned out to be important."
+  },
+  {
+   "id": 29,
+   "debut": 916.8,
+   "fin": 964.14,
+   "temps_estime": true,
+   "titre": "Melanin and radiosynthesis theory",
+   "resume": "Experiments suggested ionizing radiation could enhance fungi such as the melanin-rich Cladosporium sphaerospermum. The controversial radiosynthesis theory holds that melanin helps them use radiation somewhat as plants use sunlight, though how much energy they gain is unknown.",
+   "mots_cles": [
+    "radiosynthesis",
+    "melanin",
+    "Cladosporium sphaerospermum",
+    "ionizing radiation",
+    "photosynthesis",
+    "radiotrophic fungi"
+   ],
+   "texte": "One of the 37 species that scientists studied was Cladosporium sphaerospermum, a fungus rich in the pigment melanin. And there might be magic in the melanin. Experiments suggested that ionizing radiation could actually enhance – not kill –the fungi. To scientists, the melanin looked capable of interacting with radiation and changing its chemical properties in a way that could potentially help the organism's metabolism. In loose laymen’s terms, the radiation was kind of acting like sunlight does with plants in the process of photosynthesis. It’s still a highly controversial theory. But if it’s true then these containment mushrooms were living off the very stuff that kills just about everything else, a process the scientists called “radiosynthesis”. Exactly how much energy the fungi obtain this way and how important it is to their survival is still a mystery."
+  },
+  {
+   "id": 30,
+   "debut": 964.14,
+   "fin": 979.28,
+   "temps_estime": true,
+   "titre": "Radiotropism: growing toward radiation",
+   "resume": "Some fungi on the Chernobyl walls showed radiotropism, growing toward the source of radiation. This behavior opened up new possibilities.",
+   "mots_cles": [
+    "radiotropism",
+    "fungi growth",
+    "radiation source",
+    "Chernobyl walls",
+    "mycology"
+   ],
+   "texte": "But scientists found something else fascinating hanging out on the Chernobyl walls: some fungi exhibited what’s called “radiotropism.” The fungi grew toward the radiation. They seemingly couldn’t get enough of it. That opened up a whole new world of possibilities."
+  },
+  {
+   "id": 31,
+   "debut": 979.28,
+   "fin": 1033.76,
+   "temps_estime": false,
+   "titre": "Fungal shields for astronauts",
+   "resume": "Cladosporium sphaerospermum was tested aboard the International Space Station as a living layer against cosmic radiation and gave a small but real protective effect. Self-replicating fungi could help shield astronauts and might lead to new space materials or energy resources.",
+   "mots_cles": [
+    "space radiation shielding",
+    "astronauts",
+    "ISS experiment",
+    "fungi",
+    "cosmic rays",
+    "self-replicating material",
+    "magnetosphere"
+   ],
+   "texte": "Especially for space. Astronauts are bombarded with radiation once they pass through Earth’s two natural protective shields: the atmosphere and the magnetosphere. Researchers have already experimented with Cladosporium sphaerospermum aboard the International Space Station. They are investigating if a living layer of fungus might provide some protection against that possibly deadly cosmic blasts. And it did. Not by much, but enough to show that fungi could indeed be the next path forward in protecting humans adrift in space. So, it’s very possible organisms originally studied in the ruins of Chernobyl could help keep astronauts alive. Chernobyl, a veritable radioactive heart of darkness, might have inadvertently helped us discover virtually limitless energy resources or space materials. And the best part is the fungi are self-replicating. Just give them their daily blast of radiation and it should keep them growing around us, layer upon protective layer."
+  },
+  {
+   "id": 32,
+   "debut": 1033.76,
+   "fin": 1062.64,
+   "temps_estime": false,
+   "titre": "Fungi and microbes can damage concrete",
+   "resume": "Some fungi and other microorganisms can penetrate pores and cracks in concrete and produce acids that alter and leach the cement matrix over long periods. A lot of concrete surrounds the radioactive remains under the steel arch.",
+   "mots_cles": [
+    "concrete biodeterioration",
+    "fungi",
+    "microorganisms",
+    "acids",
+    "cement matrix",
+    "leaching",
+    "cracks"
+   ],
+   "texte": "But there’s also bad news. Like everything else on planet Earth, the fungi want to survive and in doing so can be destructive. Some fungi and other microorganisms have been shown to attack concrete. Research shows they can penetrate microscopic pores and cracks and produce acids and other compounds capable of altering the cement matrix. The leech minerals from it and, over long periods, contribute to its deterioration. And there is a lot of concrete surrounding the radioactive remains beneath Chernobyl's giant steel arch."
+  },
+  {
+   "id": 33,
+   "debut": 1062.64,
+   "fin": 1096.79,
+   "temps_estime": true,
+   "titre": "A fungal risk engineers should check",
+   "resume": "There is no evidence that Chernobyl's radiotrophic fungi are damaging the NSC. Since fungi thrive there and microbes can degrade concrete, engineers should still examine the risk over the structure's 100-year life.",
+   "mots_cles": [
+    "NSC durability",
+    "radiotrophic fungi",
+    "no evidence",
+    "long-term risk",
+    "concrete degradation",
+    "100 years"
+   ],
+   "texte": "Currently, there’s no evidence that Chernobyl's radiotrophic fungi are eating their way through the NSC or threatening to bring the structure down. But these three things are facts: Fungi thrive inside parts of the Chernobyl environment. Some fungi can exploit radioactive environments and propagate. And microorganisms can degrade concrete. For a structure intended to contain one of the most dangerous piles of radioactive material on Earth for generations, that's something engineers should probably look into. It might not be a problem yet, but a lot can happen in the 100 years the NSC is supposed to keep us safe."
+  },
+  {
+   "id": 34,
+   "debut": 1096.79,
+   "fin": 1118.04,
+   "temps_estime": true,
+   "titre": "Chernobyl's unresolved legacy",
+   "resume": "Burying Chernobyl in 1986 did not make the problem go away, and what happened under the shield was not predicted. The narration closes by pointing to another video about the night of the explosion.",
+   "mots_cles": [
+    "Chernobyl legacy",
+    "1986",
+    "unpredictable",
+    "shield",
+    "outro",
+    "explosion video"
+   ],
+   "texte": "When we buried Chernobyl in 1986, we knew we were covering up a problem that wasn’t going to go away. But what happened under that shield took on a life of its own, doing things we didn’t predict, that we still can’t fathom. The legacy of Chernobyl still looms large today. To find out what really happened that night watch Chernobyl Nuclear Explosion Disaster Explained (Hour by Hour). Or click on this."
+  }
+ ]
+}
