@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "video_id": "WJdjTH8a_R4",
+  "titre_video": "Can a Nuclear Bomb in Water Create a Deadly Tsunami",
+  "duree_s": 45.36,
+  "avancement": {
+    "lignes_traitees": 10,
+    "fin_traitee_s": 45.36,
+    "nb_lignes_total": 10,
+    "complet": true
+  },
+  "nb_segments": 4,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.16,
+      "fin": 12.48,
+      "temps_estime": false,
+      "titre": "Why one nuke cannot create a deadly tsunami",
+      "resume": "Answers whether a nuclear bomb detonated in water can create a deadly tsunami: a single nuke cannot. Natural disasters such as tsunamis and hurricanes release far more power than one nuclear weapon.",
+      "mots_cles": [
+        "nuclear bomb in water",
+        "tsunami",
+        "single nuke",
+        "natural disasters",
+        "hurricanes",
+        "power comparison",
+        "underwater explosion"
+      ],
+      "texte": "Can a nuclear bomb in water create a deadly tsunami? Well...Not one nuke, anyway. People underestimate the truly astronomical power of natural disasters like Tsunamis and Hurricanes, dwarfing that of a single nuclear weapon."
+    },
+    {
+      "id": 2,
+      "debut": 12.48,
+      "fin": 21.36,
+      "temps_estime": false,
+      "titre": "Line of nuclear explosives needed offshore",
+      "resume": "Researchers concluded that a line of about 2,000,000 kg of nuclear explosives, detonated around five miles off the coast, may produce a destructive wave.",
+      "mots_cles": [
+        "2,000,000 kg",
+        "nuclear explosives",
+        "research",
+        "five miles offshore",
+        "coast",
+        "destructive wave",
+        "artificial tsunami"
+      ],
+      "texte": "However, researchers did conclude that a line of about 2,000,000 kg of nuclear explosives, detonated around five miles off the coast, may cause a destructive wave to brew."
+    },
+    {
+      "id": 3,
+      "debut": 21.36,
+      "fin": 38.0,
+      "temps_estime": false,
+      "titre": "Fat Man comparison: 322,581 bombs",
+      "resume": "Fat Man, the weapon that devastated Nagasaki in World War Two, had a nuclear payload of 6.2 kg of Plutonium-239. By that measure, about 322,581 such weapons would be needed to approach a destructive tsunami.",
+      "mots_cles": [
+        "Fat Man",
+        "Nagasaki",
+        "World War Two",
+        "Plutonium-239",
+        "322,581 bombs",
+        "nuclear payload",
+        "destructive tsunami"
+      ],
+      "texte": "For some real-world context, Fat Man, the nuclear weapon that devastated Nagasaki during World War Two, had a nuclear payload weight of 6.2 kg of Plutonium-239. It’d likely take 322,581 of these weapons to make something even close to an actual destructive tsunami."
+    },
+    {
+      "id": 4,
+      "debut": 38.0,
+      "fin": 45.36,
+      "temps_estime": false,
+      "titre": "Radioactive consequences for generations",
+      "resume": "Detonating such an enormous number of nuclear bombs underwater would have radioactive implications. The negative effects would likely last for generations.",
+      "mots_cles": [
+        "radioactive contamination",
+        "radiation",
+        "underwater detonation",
+        "long-term effects",
+        "future generations",
+        "environmental impact",
+        "nuclear fallout"
+      ],
+      "texte": "However, the radioactive implications of detonating this absurd number of bombs underwater would likely have negative effects for generations to come."
+    }
+  ]
+}
