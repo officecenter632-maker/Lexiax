@@ -1,0 +1,445 @@
+{
+ "version": 1,
+ "video_id": "DAkVb74vBEY",
+ "titre_video": "Bear Who Fought Alongside Soldiers in World War 2",
+ "duree_s": 384.38,
+ "avancement": {
+  "lignes_traitees": 391,
+  "fin_traitee_s": 384.38,
+  "nb_lignes_total": 391,
+  "complet": true
+ },
+ "nb_segments": 24,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.24,
+   "fin": 20.84,
+   "temps_estime": true,
+   "titre": "A jealous intro about office mascots",
+   "resume": "The Infographics Show writers joke that researching this story made them jealous, since their boss does not allow figurines, plants or a cool office mascot in their pods. They also complain that the bathroom is stocked with nearly transparent single-ply toilet paper.",
+   "mots_cles": [
+    "office mascot",
+    "video introduction",
+    "Infographics Show",
+    "jealousy",
+    "workplace humor",
+    "Big Boss"
+   ],
+   "texte": "While researching this video, we, the authors at the Infographic Institute, got a little jealous. The Big Boss doesn't allow us to keep figurines, potted plants, or anything else in our pods, let alone have a cool office mascot. Also, Big Boss fills the bathroom with almost transparent single-ply toilet paper. But that's another story."
+  },
+  {
+   "id": 2,
+   "debut": 20.84,
+   "fin": 33.56,
+   "temps_estime": true,
+   "titre": "Who was Wojtek the soldier bear",
+   "resume": "Corporal Wojtek was a 1.8-meter brown bear weighing about 227 kilograms who fought alongside Polish soldiers during World War II. He is presented as the coolest mascot imaginable.",
+   "mots_cles": [
+    "Wojtek",
+    "Corporal Wojtek",
+    "brown bear",
+    "Polish soldiers",
+    "World War II",
+    "soldier bear",
+    "military mascot"
+   ],
+   "texte": "Corporal Vojtech was probably the coolest mascot you could ever dream of. Wojtek was a 1.8-meter-tall brown bear weighing about 227 kilograms who fought alongside Polish soldiers during World War II."
+  },
+  {
+   "id": 3,
+   "debut": 33.56,
+   "fin": 61.33,
+   "temps_estime": true,
+   "titre": "Polish soldiers find a bear cub in Iran",
+   "resume": "In April 1942, Polish soldiers newly released from a Siberian gulag were traveling by train through Iran to join Britain's allies in the Middle East. In Hamadan they shared food with a young Kurdish boy whose sack held a skinny Syrian brown bear cub, apparently orphaned by hunters.",
+   "mots_cles": [
+    "April 1942",
+    "Hamadan",
+    "Iran",
+    "Siberian gulag",
+    "Kurdish boy",
+    "Syrian brown bear",
+    "bear cub",
+    "Polish army"
+   ],
+   "texte": "In April 1942, a group of Polish soldiers, newly released from a Siberian gulog, were traveling by train through the Iranian mountains. They were heading to the side of Britain's allies in the Middle East. During a stop in Hamadan, Iran, several soldiers shared food with a little Kurdish boy who had a large sack. The soldiers noticed the bag moving and the child flinching. He had a skinny little Syrian brown bear cub. He found him abandoned and thought his mother had been shot by hunters."
+  },
+  {
+   "id": 4,
+   "debut": 61.33,
+   "fin": 80.44,
+   "temps_estime": true,
+   "titre": "Trading food and a knife for the cub",
+   "resume": "The soldiers pooled their meager resources so Lieutenant Tarnowski could buy the cub from the boy, reportedly for a chocolate bar, a Swiss Army knife, corned beef and other canned goods. The lieutenant kept the bear for several months before handing it to the 22nd Artillery Supply Company.",
+   "mots_cles": [
+    "bear cub trade",
+    "Swiss Army knife",
+    "corned beef",
+    "chocolate bar",
+    "Lieutenant Tarnowski",
+    "Tanovitsky",
+    "22nd Artillery Supply Company",
+    "adoption"
+   ],
+   "texte": "The soldiers pooled their meager resources so that Lieutenant Anato Tanovitsky could exchange the boy for a bear cub. The bear was reportedly exchanged for a chocolate bar, a Swiss Army knife, a can of corned beef, and some other canned goods. Lieutenant Tanovitsky kept the bear for several months, and eventually handed it over to the soldiers of the 22nd Artillery Supply Company."
+  },
+  {
+   "id": 5,
+   "debut": 80.44,
+   "fin": 94.23,
+   "temps_estime": true,
+   "titre": "Naming and feeding the orphaned cub",
+   "resume": "The soldiers named the bear Wojtek, meaning happy warrior. They fed the cub condensed milk from vodka bottles turned into baby bottles, and later gave him fruit, marmalade, honey syrup and beer as treats.",
+   "mots_cles": [
+    "Wojtek name",
+    "happy warrior",
+    "condensed milk",
+    "vodka bottle",
+    "bear diet",
+    "beer",
+    "honey syrup",
+    "feeding a bear cub"
+   ],
+   "texte": "The soldiers named the bear Vojtech, or happy warrior. They fed the bear cub by turning vodka bottles into makeshift baby bear bottles and feeding it condensed milk. As he grew older, he was also fed fruit, marmalade, honey syrup, and beer as treats."
+  },
+  {
+   "id": 6,
+   "debut": 94.23,
+   "fin": 107.25,
+   "temps_estime": false,
+   "titre": "Wojtek adapts to army camp life",
+   "resume": "Wojtek quickly adapted to camp life, gathering with the soldiers around the campfire and sleeping in their tents. They taught him to salute, and he liked catching and eating the oranges thrown during grenade practice.",
+   "mots_cles": [
+    "camp life",
+    "campfire",
+    "tents",
+    "bear salute",
+    "oranges",
+    "grenade practice",
+    "training a bear"
+   ],
+   "texte": "Wojtek quickly adapted to camp life. He fought with the soldiers, gathered with them around the campfire at night, and slept in their tents. The soldiers taught him to salute. He liked to catch up with and eat the oranges that soldiers threw for grenade-shooting practice."
+  },
+  {
+   "id": 7,
+   "debut": 107.25,
+   "fin": 121.42,
+   "temps_estime": true,
+   "titre": "The unofficial mascot who raised morale",
+   "resume": "Because Wojtek was obedient and lifted morale, the officers did not object to his presence and he became the company's unofficial mascot. Talking to him was a welcome diversion for homesick soldiers, some barely older than boys.",
+   "mots_cles": [
+    "unofficial mascot",
+    "morale",
+    "homesick soldiers",
+    "officers",
+    "companionship",
+    "22nd Company"
+   ],
+   "texte": "Seeing how obedient Vojtech was and how he raised the morale of the soldiers, the officers did not object to his presence. He became the company's unofficial mascot. Talking to the bear was a pleasant diversion for the homesick soldiers, some of whom were barely older than boys."
+  },
+  {
+   "id": 8,
+   "debut": 121.42,
+   "fin": 128.5,
+   "temps_estime": true,
+   "titre": "Wrestling and tug of war with soldiers",
+   "resume": "As Wojtek grew older and stronger, soldiers wrestled him in pairs or even three at a time. They also sometimes played tug of war with him.",
+   "mots_cles": [
+    "bear wrestling",
+    "tug of war",
+    "play fighting",
+    "bear strength",
+    "soldiers' games"
+   ],
+   "texte": "When Wojtek grew older and stronger, soldiers fought him in pairs, or even three at a time. Sometimes they played tug of war ."
+  },
+  {
+   "id": 9,
+   "debut": 128.5,
+   "fin": 137.78,
+   "temps_estime": true,
+   "titre": "Friendship with a British officer's Dalmatian",
+   "resume": "Wojtek befriended other animals at the camp, including a Dalmatian belonging to a British liaison officer. The bear and the dog chased and play-fought with each other for hours.",
+   "mots_cles": [
+    "Dalmatian",
+    "dog and bear",
+    "animal friendship",
+    "British liaison officer",
+    "camp animals"
+   ],
+   "texte": "Wojtek also befriended other animals at the camp, including a Dalmatian belonging to a British liaison officer. The bear and the dog chased and play-fighted with each other for hours ."
+  },
+  {
+   "id": 10,
+   "debut": 137.78,
+   "fin": 147.14,
+   "temps_estime": true,
+   "titre": "The upside-down boot prank",
+   "resume": "The soldiers taught Wojtek to grab people by the boots and hang them upside down. The trick fooled unsuspecting newcomers into thinking a bear was about to eat them.",
+   "mots_cles": [
+    "prank",
+    "newcomers",
+    "boots",
+    "upside down",
+    "bear trick",
+    "hazing"
+   ],
+   "texte": "The soldiers taught Wojtek to grab people by the boots and hang them upside down. It was a great way to fool unsuspecting newcomers who thought they were going to be eaten by a bear."
+  },
+  {
+   "id": 11,
+   "debut": 147.14,
+   "fin": 156.2,
+   "temps_estime": false,
+   "titre": "Wojtek imitates human behavior",
+   "resume": "Wojtek copied much of what he saw the soldiers do. He learned to stand on his hind legs, walk alongside them and drink beer from a bottle.",
+   "mots_cles": [
+    "imitation",
+    "walking upright",
+    "hind legs",
+    "bear drinking beer",
+    "human behavior",
+    "mimicry"
+   ],
+   "texte": "Wojtek copied a lot of the behavior he saw around him. He learned to stand on his hind legs and walk with the soldiers. He learned to drink beer from a bottle."
+  },
+  {
+   "id": 12,
+   "debut": 156.2,
+   "fin": 174.84,
+   "temps_estime": false,
+   "titre": "Cigarettes and coffee",
+   "resume": "Wojtek liked eating lit cigarettes, taking a drag before swallowing them, and some claimed he refused unlit ones. The narrator notes this would now be considered animal cruelty, and adds that the bear was also fond of coffee.",
+   "mots_cles": [
+    "lit cigarettes",
+    "smoking bear",
+    "animal cruelty",
+    "coffee",
+    "bear habits",
+    "different times"
+   ],
+   "texte": "He also liked to eat lit cigarettes. He held his mouth open to insert cigarettes, took a drag, and then swallowed them. Some claimed that he only took cigarettes that were lit, and turned his nose up at unlit ones. Of course, today we would call this animal cruelty, but the soldiers loved the bear, and times were different. Apparently, Vojtech was also a fan of coffee."
+  },
+  {
+   "id": 13,
+   "debut": 174.84,
+   "fin": 191.14,
+   "temps_estime": true,
+   "titre": "Middle East service and troublemaking",
+   "resume": "Wojtek served with the 22nd Company in Iraq, Syria, Palestine and Egypt, where he had a reputation as a troublemaker. At an allied camp in Iraq he stole women's underwear from a clothesline, horrifying the women.",
+   "mots_cles": [
+    "Iraq",
+    "Syria",
+    "Palestine",
+    "Egypt",
+    "troublemaker",
+    "stolen underwear",
+    "clothesline",
+    "allied camp"
+   ],
+   "texte": "Together with the 22nd Company, Vojtech served in Iraq , Syria, then in Palestine, and later in Egypt. The bear had a reputation as a troublemaker who got into all sorts of trouble. At an allied camp in Iraq, to ​​the horror of some terrified women, Wojtek stole women's underwear from a clothesline."
+  },
+  {
+   "id": 14,
+   "debut": 191.14,
+   "fin": 204.56,
+   "temps_estime": true,
+   "titre": "Drunken Christmas Eve warehouse raid",
+   "resume": "After a Polish Christmas Eve feast where he and many soldiers enjoyed wine, a drunken Wojtek broke into the camp warehouse. He trashed the room and spilled oil and flour while searching for jam and other sweets.",
+   "mots_cles": [
+    "Christmas Eve",
+    "drunk bear",
+    "wine",
+    "warehouse break-in",
+    "jam",
+    "sweets",
+    "Polish feast"
+   ],
+   "texte": "On Christmas Eve, after a traditional Polish feast, where he and many other soldiers greatly enjoyed wine, a drunken Wojtyłek broke into the camp warehouse. He trashed the room, spilling oil and flour, looking for jam and other sweets."
+  },
+  {
+   "id": 15,
+   "debut": 204.56,
+   "fin": 222.48,
+   "temps_estime": true,
+   "titre": "Shower habit causes water shortages",
+   "resume": "Wojtek learned to get into the shared showers and turn on the taps, but wasted so much water, a precious commodity in the Middle East, that he sometimes caused shortages. The army began locking the bathhouse doors while the bear waited outside hoping to get in.",
+   "mots_cles": [
+    "showers",
+    "water shortage",
+    "bathhouse",
+    "locked doors",
+    "Middle East",
+    "taps",
+    "bear bathing"
+   ],
+   "texte": "Wojtek also figured out how to get to the shared showers and turn on the taps. Unfortunately, he was very poor at managing water, which was a valuable commodity in the Middle East. Sometimes a bear that loves showers caused a water shortage. The army began to keep the bathhouse doors locked. Vojtech wandered outside, hoping to get inside."
+  },
+  {
+   "id": 16,
+   "debut": 222.48,
+   "fin": 253.07,
+   "temps_estime": true,
+   "titre": "Wojtek catches a spy in the showers",
+   "resume": "In June 1943 Wojtek found the bathhouse unlocked and came face to face with an Arab spy hiding there on a reconnaissance mission. The man's screams alerted the guards, and he was so terrified that he revealed secrets, including an upcoming raid the army then prevented; Wojtek was rewarded with sweets, beer and a long shower.",
+   "mots_cles": [
+    "spy",
+    "June 1943",
+    "bathhouse",
+    "reconnaissance",
+    "raid prevented",
+    "captured spy",
+    "bear hero",
+    "reward"
+   ],
+   "texte": "One day in June 1943, Wojtek noticed that the bathhouse door was left unlocked and slowly went inside. An Arab spy on a reconnaissance mission hid in the showers and found himself face to face with a bear. The spies' screams of terror alarmed the camp guards, who quickly took the man into custody. The spy was so afraid of Vojtech that he revealed various secrets, including news of an upcoming raid, which the army quickly prevented. As a result, Wojtek was given sweets, beer, and allowed to take an extra-long shower."
+  },
+  {
+   "id": 17,
+   "debut": 253.07,
+   "fin": 275.52,
+   "temps_estime": true,
+   "titre": "Enlisted as a private to sail to Italy",
+   "resume": "In 1944 the Polish Corps left Alexandria for Naples to fight with the British Eighth Army, but the British ship banned mascots and pets. The 22nd Company got around the rule by enlisting Wojtek as a private with his own pay book and serial number.",
+   "mots_cles": [
+    "1944",
+    "Alexandria",
+    "Naples",
+    "Italy",
+    "British Eighth Army",
+    "private rank",
+    "serial number",
+    "pay book",
+    "no pets rule"
+   ],
+   "texte": "In 1944, the Polish Corps set out from Alexandria (Egypt) to Naples (Italy) to fight on the side of the British Eighth Army. Unfortunately, the British ship on which the soldiers were to travel had regulations prohibiting the transport of mascots and pets on board. The 22nd Company circumvented these rules by recruiting Wojtek into the army. He was given the rank of private and had his own pay book and serial number."
+  },
+  {
+   "id": 18,
+   "debut": 275.52,
+   "fin": 298.58,
+   "temps_estime": true,
+   "titre": "Carrying shells at Monte Cassino",
+   "resume": "During the Battle of Monte Cassino, Wojtek imitated soldiers and carried crates of 25-pound artillery shells that usually took several men to move, though he sometimes lazily carried empty boxes. The Allies won, and his actions earned him a promotion to corporal.",
+   "mots_cles": [
+    "Battle of Monte Cassino",
+    "artillery shells",
+    "ammunition crates",
+    "promotion to corporal",
+    "Italian campaign",
+    "Allies",
+    "bear in combat"
+   ],
+   "texte": "During the brutal Battle of Monte Cassino, Vojtech watched as soldiers carried 100- pound crates of 25- pound artillery shells from supply trucks to the front lines. The bear quickly began to imitate the soldiers , standing upright and carrying crates that usually required several men to move. However, sometimes Wojtek was lazy and carried empty boxes. The Allies won this difficult battle, and Vojtech's actions earned him a promotion to the rank of corporal."
+  },
+  {
+   "id": 19,
+   "debut": 298.58,
+   "fin": 309.69,
+   "temps_estime": true,
+   "titre": "The bear-and-shell company emblem",
+   "resume": "Thanks to its popularity, the image of a bear carrying an artillery shell became the official emblem of the 22nd Company. It appeared on vehicles, flags, badges and uniforms.",
+   "mots_cles": [
+    "emblem",
+    "22nd Company",
+    "bear carrying shell",
+    "insignia",
+    "badges",
+    "flags",
+    "uniforms"
+   ],
+   "texte": "Also due to its popularity, the image of a bear carrying an artillery shell was adopted as the official emblem of the 22nd Company. The emblem was placed on vehicles , flags, badges, and uniforms."
+  },
+  {
+   "id": 20,
+   "debut": 309.69,
+   "fin": 322.07,
+   "temps_estime": true,
+   "titre": "Post-war life in Scotland",
+   "resume": "After World War II ended in 1945, the 22nd Company and Wojtek were stationed at an airfield on Sunwick Farm in Scotland. The bear became popular with local residents, especially children, and with the press.",
+   "mots_cles": [
+    "Scotland",
+    "1945",
+    "Winfield Airfield",
+    "Sunwick Farm",
+    "post-war",
+    "local celebrity",
+    "press"
+   ],
+   "texte": "After the end of World War II in 1945, the 22nd Company, including Wojtek, was stationed at Winfred Airfield on Sunwick Farm in Scotland. Wojtek became popular among local residents, especially children and the press."
+  },
+  {
+   "id": 21,
+   "debut": 322.07,
+   "fin": 340.07,
+   "temps_estime": true,
+   "titre": "Farewell and move to Edinburgh Zoo",
+   "resume": "When the Polish army was demobilized in 1947, most soldiers went home and said a heartbroken goodbye to Wojtek, who was sent to Edinburgh Zoo. Introducing him to other bears failed because he thought he was human, so he was given his own exhibit.",
+   "mots_cles": [
+    "1947",
+    "demobilization",
+    "Edinburgh Zoo",
+    "farewell",
+    "own exhibit",
+    "thought he was human",
+    "Poland"
+   ],
+   "texte": "In 1947, the Polish army was demobilized, and most soldiers returned home to Poland. They said goodbye to Vojtech with a broken heart. The bear was sent to Edinburgh Zoo. At first, the zoo decided to introduce him to other bears, but that didn't work. Vojtech thought he was human. As a result, he was given his own exhibit."
+  },
+  {
+   "id": 22,
+   "debut": 340.07,
+   "fin": 352.58,
+   "temps_estime": true,
+   "titre": "Old comrades visit him at the zoo",
+   "resume": "Wojtek's former comrades sometimes jumped the fence into his enclosure to wrestle or hug him, and brought him beer and lit cigarettes. Zookeepers noticed that he cheered up when he heard Polish being spoken.",
+   "mots_cles": [
+    "veterans' visits",
+    "reunion",
+    "zoo enclosure",
+    "Polish language",
+    "zookeepers",
+    "loyalty",
+    "comrades"
+   ],
+   "texte": "Sometimes Vojtech's former comrades came to visit him. They jumped over the fence into his territory and wrestled or hugged him. They also brought him beer and threw lit cigarettes. Zookeepers noticed that Wojtek cheered up when he heard Polish conversation."
+  },
+  {
+   "id": 23,
+   "debut": 352.58,
+   "fin": 365.87,
+   "temps_estime": true,
+   "titre": "Wojtek's death and memorials",
+   "resume": "Wojtek lived out his days at the zoo and died in 1963 at the age of 22. He is commemorated by sculptures in Edinburgh and Krakow and by memorials at the Imperial War Museum and the Sikorski Museum in London.",
+   "mots_cles": [
+    "1963",
+    "death of Wojtek",
+    "statue",
+    "memorial",
+    "Edinburgh",
+    "Krakow",
+    "Imperial War Museum",
+    "Sikorski Museum"
+   ],
+   "texte": "Wojtek lived out the rest of his days at the zoo, dying in 1963 at the age of 22. Both Edinburgh and K'Kow Zoos have monuments with sculptures of Vojtech . There are also memorials at the Imperial War Museum and the Sorsky Museum in London ."
+  },
+  {
+   "id": 24,
+   "debut": 365.87,
+   "fin": 384.38,
+   "temps_estime": true,
+   "titre": "Outro and suggested videos",
+   "resume": "The narrator closes the video and invites viewers to watch other stories, such as the man who kept a tiger in his Bronx apartment or the most dangerous job in the military.",
+   "mots_cles": [
+    "end of video",
+    "outro",
+    "tiger in Bronx apartment",
+    "dangerous military job",
+    "related videos",
+    "wild animals"
+   ],
+   "texte": "Now that you've reached the end of our video, why not continue watching another story about wild animals? Who can forget the guy who kept a tiger in his Bronx apartment? And if you've ever wondered what the most dangerous job in the military is, wonder no more. Feel the indirect excitement, but no adversity."
+  }
+ ]
+}
