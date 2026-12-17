@@ -1,0 +1,1109 @@
+{
+ "version": 1,
+ "video_id": "AfOZ-MXe4uQ",
+ "titre_video": "50 Insane Declassified MI6 Secrets You Didn’t Know",
+ "duree_s": 1973.2,
+ "avancement": {
+  "lignes_traitees": 428,
+  "fin_traitee_s": 1973.2,
+  "nb_lignes_total": 428,
+  "complet": true
+ },
+ "nb_segments": 63,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.32,
+   "fin": 26.68,
+   "temps_estime": false,
+   "titre": "Introduction: the mystery of MI6",
+   "resume": "MI6, the British Secret Intelligence Service and James Bond's employer, holds some of the most mysterious secrets in the world. The countdown presents 50 declassified facts about an organization many people do not realize is real.",
+   "mots_cles": [
+    "MI6",
+    "Secret Intelligence Service",
+    "James Bond",
+    "declassified secrets",
+    "British secret service",
+    "top 50 facts"
+   ],
+   "texte": "Whether you know it as MI6, the secret intelligence service, or James Bond's employer, the British secret service certainly contains some of the most interesting, thrilling, and mysterious secrets on the planet. Yet, many people don't even realize that MI6 is a real organization. So, what's the deal with England's secret service? What secrets have been leaked? Let's take a look at the top 50 insane declassified secrets about MI6 that you probably don't know."
+  },
+  {
+   "id": 2,
+   "debut": 26.68,
+   "fin": 41.35,
+   "temps_estime": true,
+   "titre": "MI6 founded in 1909, acknowledged only in 1994",
+   "resume": "MI6 was founded in 1909 and grew into a global espionage network. The Secret Intelligence Service did not officially exist until 1994.",
+   "mots_cles": [
+    "MI6 founding",
+    "1909",
+    "1994",
+    "official existence",
+    "espionage network",
+    "Secret Intelligence Service"
+   ],
+   "texte": "Fact Number Fifty! MI6 was first founded a century ago in 1909 and has since evolved into a global espionage network. But what you might not have realized until now is that the Secret Intelligence Service did not officially exist until 1994."
+  },
+  {
+   "id": 3,
+   "debut": 41.35,
+   "fin": 73.24,
+   "temps_estime": true,
+   "titre": "Francis Walsingham's first secret service in 1569",
+   "resume": "Sir Francis Walsingham set up a British secret service in 1569, recruiting informers, cryptographers and seal breakers to protect Queen Elizabeth I from a Catholic uprising. His work led to the execution of Mary, Queen of Scots and gave England an advantage against the Spanish Armada in 1588.",
+   "mots_cles": [
+    "Francis Walsingham",
+    "Elizabeth I",
+    "Mary Queen of Scots",
+    "Spanish Armada",
+    "1569",
+    "cryptographers",
+    "spy ring"
+   ],
+   "texte": "Not only that, but the British Secret Service has existed in various forms since the first secret service was established in 1569 by Sir Francis Walsingham, later Secretary of State to Queen Elizabeth the First. Walsingham feared a Catholic uprising and so recruited informers, cryptographers, and seal breakers to form a protective spy ring around the queen of England. His efforts led to the execution of Queen Mary of Scots, and England's strategic advantage in 1588 when the Spanish Armada attacked England."
+  },
+  {
+   "id": 4,
+   "debut": 73.24,
+   "fin": 94.88,
+   "temps_estime": false,
+   "titre": "MI6's purpose and headquarters on the Thames",
+   "resume": "MI6 gathers intelligence on enemies abroad, promotes British interests and develops key contacts. Its headquarters sit in central London on the River Thames.",
+   "mots_cles": [
+    "MI6 purpose",
+    "foreign intelligence",
+    "British interests",
+    "headquarters",
+    "London",
+    "River Thames",
+    "contacts"
+   ],
+   "texte": "Fact Number Forty-Nine! Did you know what the purpose of MI6 is? MI6 is responsible for gaining information about enemies abroad, gathering information to promote British interests, and developing key contacts. Today the MI6 headquarters are located at the center of London, on the River Thames, and are now codenamed VX. The more you know!"
+  },
+  {
+   "id": 5,
+   "debut": 94.88,
+   "fin": 109.68,
+   "temps_estime": false,
+   "titre": "Fear of Germany led to MI6's creation",
+   "resume": "British fears that Germany was targeting Great Britain in 1909 led the country to found the top secret espionage service.",
+   "mots_cles": [
+    "Germany",
+    "1909",
+    "Great Britain",
+    "founding reason",
+    "espionage service",
+    "German threat"
+   ],
+   "texte": "Fact Number Forty-Eight! Few people know why MI6 was founded in the first place, but now you can be one of them. British fears that Germany was targeting Great Britain in 1909 led the country to found the top secret espionage service."
+  },
+  {
+   "id": 6,
+   "debut": 109.68,
+   "fin": 133.44,
+   "temps_estime": false,
+   "titre": "Cumming stabbed his wooden leg to test recruits",
+   "resume": "Mansfield Cumming, the first chief of the Secret Intelligence Service, would stab his wooden leg during recruitment interviews. A candidate who winced was allegedly rejected.",
+   "mots_cles": [
+    "Mansfield Cumming",
+    "first chief",
+    "wooden leg",
+    "recruitment test",
+    "interview",
+    "spymaster"
+   ],
+   "texte": "Fact Number Forty-Seven! You might be aware that the very first chief of the Secret Intelligence Service was named Mansfield Cumming. But did you know that the first chief spymaster used to startle potential recruits mid-interview by stabbing himself in the leg? Thankfully, it was wooden. But if the recruit winces, Cumming allegedly said 'Well, I'm afraid you won't do.' Would you pass Sir Mansfield-Cumming's test?"
+  },
+  {
+   "id": 7,
+   "debut": 133.44,
+   "fin": 154.56,
+   "temps_estime": true,
+   "titre": "Upper-class recruits turned into Russian spies",
+   "resume": "MI6 recruited heavily from Britain's upper classes for years, a trust that proved largely misplaced. The KGB managed to turn some of MI6's elite agents into spies for Russia.",
+   "mots_cles": [
+    "upper class recruitment",
+    "KGB",
+    "double agents",
+    "betrayal",
+    "MI6 recruiting",
+    "Russian spies"
+   ],
+   "texte": "Fact Number Forty-Six! You probably won't be shocked to learn that MI6 did much of its recruiting efforts from Great Britain's upper classes for years, but you might not have expected that this trust was largely misplaced, as the KGB - the Russian version of the state security committee - was able to convince some of MI6's elite agents to act as spies for the Russians."
+  },
+  {
+   "id": 8,
+   "debut": 154.56,
+   "fin": 181.36,
+   "temps_estime": true,
+   "titre": "Umbrella assassination and KGB informant Gordievsky",
+   "resume": "In 1978 a Bulgarian dissident was killed by a poison pellet dropped from an umbrella; the KGB was suspected but the killer was never caught. MI6 obtained its own KGB informant, Oleg Gordievsky, who passed Russian intelligence to agent John Scarlett from the Russian embassy in London.",
+   "mots_cles": [
+    "Bulgarian dissident",
+    "Georgi Markov",
+    "poison umbrella",
+    "Oleg Gordievsky",
+    "John Scarlett",
+    "KGB informant",
+    "Russian embassy"
+   ],
+   "texte": "In 1978 a Bulgarian dissident was assassinated by a poison pellet dropped from an umbrella. Though the KGB was suspected of the assassination, the killer was never caught. However, MI6 was able to obtain their own KGB informant, Oleg Goryevski, who divulged Russian intelligence to John Scarlet, an MI6 agent, while working at the Russian embassy in London. It's crazy to think how great a role espionage has played in our world today."
+  },
+  {
+   "id": 9,
+   "debut": 181.36,
+   "fin": 222.56,
+   "temps_estime": false,
+   "titre": "The Cambridge Five inside MI5 and MI6",
+   "resume": "Five former Cambridge students working for the KGB infiltrated MI5 and MI6 during World War Two and the early Cold War. Donald Maclean, Guy Burgess and later Kim Philby fled to the Soviet Union, while Anthony Blunt and John Cairncross confessed; none were prosecuted.",
+   "mots_cles": [
+    "Cambridge Five",
+    "Kim Philby",
+    "Guy Burgess",
+    "Donald Maclean",
+    "Anthony Blunt",
+    "John Cairncross",
+    "Soviet moles",
+    "Cold War"
+   ],
+   "texte": "Fact Number Forty-Five! Staying on the topic of the infamous KGB, did you know that during World War Two and the early Cold War, five KGB spies who were also former Cambridge university students nicknamed the Cambridge 5, infiltrated MI5 and MI6, passing classified information to the Soviet Union. The Cambridge 5's existence was confirmed when, in 1951, Donald McLean and Guy Burgess fled to the Soviet Union, followed by herald Kim Philby 12 years later. Eventually Anthony Blunt and John Cairncross confessed to their espionage, causing major international paranoia about soviet spies, but none were ever prosecuted."
+  },
+  {
+   "id": 10,
+   "debut": 222.56,
+   "fin": 237.32,
+   "temps_estime": false,
+   "titre": "MI6's mission objectives",
+   "resume": "MI6 focuses on counterterrorism, nuclear proliferation, disrupting hostile activity and cyber-related activity.",
+   "mots_cles": [
+    "mission objectives",
+    "counterterrorism",
+    "nuclear proliferation",
+    "hostile activity",
+    "cyber",
+    "MI6 focus"
+   ],
+   "texte": "Fact Number Forty-Four! What does MI6 actually focus on? That's a great question. The mission objectives of the organization relate to counterterrorism, nuclear proliferation, disrupting hostile activity, and cyber-related activity."
+  },
+  {
+   "id": 11,
+   "debut": 237.32,
+   "fin": 269.04,
+   "temps_estime": false,
+   "titre": "Norwegian resister Olaf Reed Olsen recruited by MI6",
+   "resume": "Olaf Reed Olsen, a Norwegian who resisted the Nazis and had to flee, was recruited by MI6 to report on German activities. He parachuted back into Norway with MI6 supplies and earned medals including the Distinguished Service Cross.",
+   "mots_cles": [
+    "Olaf Reed Olsen",
+    "Norway",
+    "World War Two",
+    "resistance",
+    "parachute mission",
+    "Distinguished Service Cross",
+    "Nazis"
+   ],
+   "texte": "Fact Number Forty-Three! During World War Two the secret intelligence service's role dramatically expanded, but did you know that a Norwegian named Olaf Reid Olson, who had resisted the Nazis beginning when his country was invaded and eventually had to flee, was recruited to MI6 to provide intelligence on German activities during the war. Not only that, but Olson was actually parachuted back into Norway on a mission with supplies provided by MI6. He earned medals, including the Distinguished Service Cross for his bravery."
+  },
+  {
+   "id": 12,
+   "debut": 269.04,
+   "fin": 316.3,
+   "temps_estime": true,
+   "titre": "Sexism against women in the early intelligence service",
+   "resume": "Women in the Secret Intelligence Service were long used as honey traps or confined to secretarial roles, and Vernon Kell said he preferred men and liked girls with good legs. Despite their bravery in World War Two, they were not regularly recruited as intelligence officers until the late 1970s.",
+   "mots_cles": [
+    "women spies",
+    "sexism",
+    "honey traps",
+    "Vernon Kell",
+    "secretaries",
+    "recruitment history",
+    "1970s"
+   ],
+   "texte": "Fact Number Forty-Two! You might not believe it based on the misogynistic overtones of James Bond and the like, but women have played a huge role in the Secret Intelligence Service over the years, though they also went through considerable sexism. In the early years, women were deployed as honey traps to ensnare or blackmail enemies or were relegated to secretarial roles. When in 1919 Vernon Kell founded the precursor to MI6, he said he would ideally want to recruit men who could make notes on their shirt cuff while riding horseback, and apparently once commented that he liked girls to have 'good legs'. Women were overlooked for many years, even despite showing their skill and bravery during world war two, and were not regularly recruited as intelligence officers until the late 1970s."
+  },
+  {
+   "id": 13,
+   "debut": 316.3,
+   "fin": 357.24,
+   "temps_estime": true,
+   "titre": "Why female spies have an edge today",
+   "resume": "Women now hold crucial roles at MI6. In adversary countries such as China, Russia, Iran and North Korea, where women hold little power, female spies are often overlooked and can exploit that weakness.",
+   "mots_cles": [
+    "female spies",
+    "advantage",
+    "China",
+    "Russia",
+    "Iran",
+    "North Korea",
+    "male-dominated countries",
+    "modern espionage"
+   ],
+   "texte": "However in recent years, women have made up three-quarters of the directors general at MI6, and women have come to hold a crucial role in modern espionage. In the cultures of many of the UK's greatest adversaries today, including China, Russia, Iran, and North Korea, women are repressed and very few hold positions of power. This means that female spies are often overlooked and can exploit weaknesses for MI6's gain. In fact, women tend to have the upper hand in their espionage in countries that are more conservative and male-dominated. Since MI6's founding, times have changed as women have far more power and respect within the Secret Intelligence Service and espionage today."
+  },
+  {
+   "id": 14,
+   "debut": 357.24,
+   "fin": 416.08,
+   "temps_estime": false,
+   "titre": "Cumming's obsession with hiding the office address",
+   "resume": "Mansfield Cumming concealed MI6's address, sending visitors first to another location six kilometres away. For decades MI6 rented offices under false names such as the Mini Max Fire Extinguisher Company, whose landlord once showed the premises before MI6 had left.",
+   "mots_cles": [
+    "secret address",
+    "Mansfield Cumming",
+    "false company name",
+    "Mini Max Fire Extinguisher",
+    "London townhouse",
+    "office security"
+   ],
+   "texte": "Fact Number Forty-One! How do you keep a building holding many of Great Britain's government secrets and espionage tactics secret and secure? Do you hide the building in a classified location, like somewhere in the mountains that's treacherous to access? Do you design a building that blends in, that no one would take a second look at? How do you keep the building safe and secret even from those who built the building? Sir Mansfield-Cumming, the founder of MI6, was obsessed with solving that issue. When he moved his office to a London townhouse, visitors were told to go to an address six kilometers away on the strand, and then he'd give them the address. He carefully concealed the address even from colleagues and advisors who didn't absolutely need to know where the building lay. For decades, MI6 would rent commercial office space under a false name. When MI6 was moving out of the office rented under the name Mini Max Fire Extinguisher Company, the landlord actually showed the building before they had fully left, a huge security risk. Naturally, something had to change."
+  },
+  {
+   "id": 15,
+   "debut": 416.08,
+   "fin": 455.44,
+   "temps_estime": false,
+   "titre": "From insecure Century House to the new headquarters",
+   "resume": "A 1985 report called MI6's Century House office irredeemably insecure. The modern headquarters on the Thames, approved in 1987, was meant to have secret occupants, but its location is now widely known, so MI6 relies on elaborate security.",
+   "mots_cles": [
+    "Century House",
+    "1985 report",
+    "new headquarters",
+    "1987",
+    "River Thames",
+    "building secrecy"
+   ],
+   "texte": "In the 1980s, the Century House, a later MI6 office, became completely compromised and labeled 'irredeemably insecure' by one 1985 report. In 1987 the modern-day headquarters was built with permission from the government. The intended occupants of the building were kept a secret, even from the other branches of the government. Yet today, it's widely known that the MI6 headquarters is located on the Thames, and no one can mistake the luxurious, insanely elaborate building for being a fire extinguisher company or something of the like. MI6 instead opted to enact insane security measures. What security measures, you might ask? Well, that's another fact."
+  },
+  {
+   "id": 16,
+   "debut": 455.44,
+   "fin": 478.54,
+   "temps_estime": true,
+   "titre": "Boring cover stories for friends and family",
+   "resume": "MI6 agents cannot tell friends or extended family what they really do. One spy describes a job so boring that nobody asks about it again.",
+   "mots_cles": [
+    "cover story",
+    "secret job",
+    "friends and family",
+    "classified information",
+    "spy private life"
+   ],
+   "texte": "Fact Number Forty! Since MI6 agents cannot tell friends and extended family about their true role, they have to sometimes come up with clever excuses to avoid spilling any classified information. For instance, one spy uses the tactic of describing a role so boring that their friends never ask them about work again. Imagine that! What job would you tell your friends you had if you were a spy?"
+  },
+  {
+   "id": 17,
+   "debut": 478.54,
+   "fin": 506.34,
+   "temps_estime": true,
+   "titre": "Legal protections for agents' identities",
+   "resume": "The Official Secrets Act makes disclosing classified information a criminal offence. MI6 has also pledged never to reveal the identities of its employees or agents.",
+   "mots_cles": [
+    "Official Secrets Act",
+    "identity protection",
+    "criminal offence",
+    "classified information",
+    "agents",
+    "legislation"
+   ],
+   "texte": "Fact Number Thirty-Nine! Spies naturally have to keep a very private life and identity. But what safeguards are there to protect them from outside danger or being targeted? Restrictions and legislation can protect spies' identity and information. For one, the Official Secrets Act makes it a criminal offense to disclose classified information. Also, MI6 has pledged never to reveal the identities of its employees or agents. Did you know there were such measures to protect the Secret Intelligence Service's agents?"
+  },
+  {
+   "id": 18,
+   "debut": 506.34,
+   "fin": 525.0,
+   "temps_estime": true,
+   "titre": "MI6 trained American OSS personnel",
+   "resume": "MI6 resources were used to train foreign personnel, including the US Office of Strategic Services when America entered World War Two. MI6 also cooperated with its successor, the CIA.",
+   "mots_cles": [
+    "OSS",
+    "CIA",
+    "training",
+    "United States",
+    "World War Two",
+    "intelligence cooperation"
+   ],
+   "texte": "Fact Number Thirty-Eight! We bet you didn't know that MI6's resources were used to train personnel for other countries, such as the US Office of Strategic Services personnel when the United States entered the Second World War. MI6 has also cooperated with the Office of Strategic Services' successor, the CIA."
+  },
+  {
+   "id": 19,
+   "debut": 525.0,
+   "fin": 556.57,
+   "temps_estime": true,
+   "titre": "MI5 and MI6 born from the Secret Service Bureau",
+   "resume": "Fearing German imperial ambitions, the Committee of Imperial Defence recommended the Secret Service Bureau, created in October 1909. Its military intelligence divisions five and six grew into MI5 and MI6.",
+   "mots_cles": [
+    "MI5",
+    "Secret Service Bureau",
+    "October 1909",
+    "Asquith",
+    "Committee of Imperial Defence",
+    "military intelligence"
+   ],
+   "texte": "Fact Number Thirty-Seven! If you're well versed in the world of British espionage, you probably know of MI6's sister agency, called MI5, which was also founded at the turn of the 20th century. When Herbert Asquith's government feared Germany's imperial ambitions, the committee of Imperial Defense recommended the creation of the Secret Service Bureau, which came to life in October 1909. The fifth and sixth divisions of the military intelligence grew into the MI5, also called the Secret Service, and MI6, the secret intelligence service."
+  },
+  {
+   "id": 20,
+   "debut": 556.57,
+   "fin": 583.97,
+   "temps_estime": true,
+   "titre": "MI6's heavy secrecy and D notices",
+   "resume": "Information about MI6 is far more guarded than that of MI5, which handles internal security and domestic counterintelligence. MI6 can censor news reports about its activities through D notices under the Official Secrets Act.",
+   "mots_cles": [
+    "D notices",
+    "censorship",
+    "press",
+    "Official Secrets Act",
+    "MI5 internal security",
+    "MI6 secrecy"
+   ],
+   "texte": "You might also realize that information about MI6 is far more heavily guarded than that of MI5 since MI5 is concerned with internal security and domestic counterintelligence activities. That might even be why you're watching this video, to learn about the little-known history and secrets of the elusive MI6. But did you know that MI6 can censor news accounts of its activities through what's called 'D notices' under the Official Secrets Act?"
+  },
+  {
+   "id": 21,
+   "debut": 583.97,
+   "fin": 613.36,
+   "temps_estime": true,
+   "titre": "Female spies hidden behind the word secretary",
+   "resume": "Historian Claire Hubbard-Hall blames pop culture for sexualizing female spies and says the title secretary often disguised much broader roles. Until 1973 women had to leave the service upon marrying, so many women spies stayed single and childless.",
+   "mots_cles": [
+    "Claire Hubbard-Hall",
+    "female spies",
+    "secretary",
+    "pop culture",
+    "marriage ban",
+    "1973"
+   ],
+   "texte": "Fact Number Thirty-Six! Claire Hubbard-Hall, an espionage historian, blames pop culture for the view of female spies as being sexualized. According to Hubbard-Hall, the word 'secretary' was often used to disguise women whose roles went far beyond clerical activities. Those who married had to immediately leave the Secret Intelligence Service until 1973. So, many woman spies were single and never had children. There's not much information about female spies historically due to their lower ranks."
+  },
+  {
+   "id": 22,
+   "debut": 613.36,
+   "fin": 662.61,
+   "temps_estime": true,
+   "titre": "The fortress-like security of MI6 headquarters",
+   "resume": "The headquarters has 25 types of glass, triple glazing, a bomb and bulletproof exterior and extra-thick doors. It is rumoured to contain a shooting range, eavesdropping-proof areas and a Faraday cage.",
+   "mots_cles": [
+    "headquarters security",
+    "bulletproof",
+    "triple-glazed",
+    "Faraday cage",
+    "shooting range",
+    "eavesdropping",
+    "fortress"
+   ],
+   "texte": "Fact Number Thirty-Five! Earlier we discussed the evolution of MI6 headquarters over the years, but we didn't answer how MI6 keeps its office secure. Lucky for you, fact 35 is here to answer just that. Calling the MI6 headquarters a building might actually be a bit of an understatement. In reality, it's more of a fortress with 25 distinct types of glass, triple-glazed windows, and a bomb and bulletproof exterior. The headquarters is quite secure. Its extra-thick doors were also installed to promote the security of the building's perimeter. But that's not all! Inside there are rumored to be several state-of-the-art technologies to increase the safety of the building, including a shooting range, ultra-secure areas where eavesdropping is impossible, and even a Faraday cage, a type of technology that blocks incoming radio waves."
+  },
+  {
+   "id": 23,
+   "debut": 662.61,
+   "fin": 697.32,
+   "temps_estime": true,
+   "titre": "The licence to kill is a myth",
+   "resume": "A professor with unrestricted access to MI6 records confirmed that agents had no James Bond style licence to kill. Their overseas work is largely illegal under local laws, although MI6 was responsible for some deaths, especially in wartime.",
+   "mots_cles": [
+    "licence to kill",
+    "myth",
+    "James Bond",
+    "MI6 records",
+    "illegal operations",
+    "wartime"
+   ],
+   "texte": "Fact Number Thirty-Four! This fact is sure to blow your mind. Though many people believe that MI6 had a license to kill, a phrase made famous by the action thriller James Bond movies, a professor who gained unrestricted access to MI6's records was able to confirm that was a myth. Agents didn't have a free pass to be trigger-happy. Others have said that real MI6 officers don't need a license to kill because almost everything they do overseas is illegal, so the agents are at the mercy of lawmakers in whatever country they're in. What's crazy is that MI6 was responsible for some fatalities, especially during wartime."
+  },
+  {
+   "id": 24,
+   "debut": 697.32,
+   "fin": 716.64,
+   "temps_estime": true,
+   "titre": "Myth of Cumming cutting off his own leg",
+   "resume": "Storytellers claim Mansfield Cumming cut off his leg with a penknife after being trapped in a car crash that killed his son. Records report that the leg was amputated.",
+   "mots_cles": [
+    "Mansfield Cumming",
+    "leg amputation",
+    "penknife",
+    "car crash",
+    "myth",
+    "son"
+   ],
+   "texte": "But that's not the only myth about the British Secret Intelligence Service, though. Some storytellers have perpetrated the tale that the chief of the MI6, Mansfield-Cumming, used a pen knife to hack off his leg when he was trapped in a car crash that killed his son. Records report, however, that the leg was amputated."
+  },
+  {
+   "id": 25,
+   "debut": 716.64,
+   "fin": 760.36,
+   "temps_estime": false,
+   "titre": "Spycatcher and the public revelation of MI6",
+   "resume": "Former officer Peter Wright's 1987 memoir Spycatcher sold over two million copies despite government attempts to block it, alleging that MI5 chief Roger Hollis was a Soviet mole and that there was a plot against Prime Minister Harold Wilson. Thatcher's government first publicly acknowledged the service in 1989.",
+   "mots_cles": [
+    "Spycatcher",
+    "Peter Wright",
+    "Roger Hollis",
+    "Harold Wilson",
+    "Margaret Thatcher",
+    "1989",
+    "memoir ban"
+   ],
+   "texte": "Fact Number Thirty-Three! You won't believe what caused the public to become aware of MI6. For a long time, MI6 was a secret, but when a former officer Peter Wright wrote a memoir called 'Spycatcher: The Candid Autobiography of a Senior Intelligence Officer in 1987, everything changed. The British government blocked Spycatcher's publication twice, but the memoir sold over two million copies. Allegedly the book claimed that former MI5 director general Sir Roger Hollis was a soviet mole, and that the MI6 with the help of MI5 planned to overthrow Prime Minister Harold Wilson. Margaret Thatcher's government first publicly acknowledged the Secret Intelligence Service in the 1989 Secret Services Act."
+  },
+  {
+   "id": 26,
+   "debut": 760.36,
+   "fin": 794.76,
+   "temps_estime": false,
+   "titre": "Operation Cupcake against Al Qaeda's magazine",
+   "resume": "In Operation Cupcake, MI6 replaced bomb-making instructions in Al Qaeda's English-language magazine Inspire with cupcake recipes. It also removed articles by Osama bin Laden and a piece on what to expect in jihad.",
+   "mots_cles": [
+    "Operation Cupcake",
+    "Inspire magazine",
+    "Al Qaeda",
+    "bomb manual",
+    "cupcake recipes",
+    "Osama bin Laden",
+    "cyber operation"
+   ],
+   "texte": "Fact Number Thirty-Two! This fact is hard to believe, and its name is even harder to believe. Operation Cupcake was an MI6 initiative to replace a 67-page instruction manual on how to make a bomb in the kitchen of your mom in Inspire magazine, Al Qaeda's first English language magazine, with cupcake recipes. MI6 replaced the bomb-making instructions with specific recipes from Ellen Degeneres' show Best Cupcakes in America. MI6 has also removed articles by Osama Bin Laden, the head of Al Qaeda, and a piece on what to expect in jihad."
+  },
+  {
+   "id": 27,
+   "debut": 794.76,
+   "fin": 808.84,
+   "temps_estime": false,
+   "titre": "Secret retirement age of senior staff",
+   "resume": "The retirement age of senior MI6 staff is kept secret. A committee that knows it has worried that the policy does not fully meet business requirements.",
+   "mots_cles": [
+    "retirement age",
+    "senior staff",
+    "committee",
+    "secret policy",
+    "MI6 employment"
+   ],
+   "texte": "Fact Number Thirty-One! This one is sure to be surprising. The retirement age for senior MI6 staff is kept secret, though one committee that knows the age has expressed concerns that the policy doesn't seem to fully meet its business requirements."
+  },
+  {
+   "id": 28,
+   "debut": 808.84,
+   "fin": 858.8,
+   "temps_estime": false,
+   "titre": "Crass punk band's fake Thatcher-Reagan tape",
+   "resume": "In 1982 the anarchist punk band Crass spliced recordings of Margaret Thatcher and Ronald Reagan into a fake argument about the Falklands War and nuclear weapons. The band sent the tape to Dutch newspapers, which dismissed it as fake.",
+   "mots_cles": [
+    "Crass",
+    "punk band",
+    "fake tape",
+    "Margaret Thatcher",
+    "Ronald Reagan",
+    "Falklands War",
+    "hoax"
+   ],
+   "texte": "Fact Number Thirty! This one's also hard to believe. Fact 30 is that a spoof recording made by the anarchist punk band known as Crass, which was made in the artist's bedroom, led MI6 to inform the English Prime Minister Margaret Thatcher that they might have uncovered a new soviet propaganda campaign. You might be wondering what exactly happened there. Well, Crass is known for its various anti-establishment protests during the 70's and 80's. The band released songs like Nagasaki Nightmare and Penis Envy, but none of its releases were ever as provocative as in 1982 when they spliced recordings of prime minister Margaret Thatcher and then-US president Ronald Regan to make it sound like they were arguing over the Falklands War and considering launching nuclear weapons at Germany. The band posted the tapes to Dutch newspapers, who dismissed it as being fake."
+  },
+  {
+   "id": 29,
+   "debut": 858.8,
+   "fin": 908.44,
+   "temps_estime": false,
+   "titre": "The Crass hoax mistaken for Soviet propaganda",
+   "resume": "The US State Department treated the Crass tape as Soviet propaganda, and documents declassified in 2014 show MI6, the CIA and the State Department discussed it for up to two years. Thatcher was concerned and asked whether to address it on BBC Panorama.",
+   "mots_cles": [
+    "Crass tape",
+    "Soviet propaganda",
+    "declassified 2014",
+    "State Department",
+    "CIA",
+    "Thatcher",
+    "Panorama"
+   ],
+   "texte": "However, the US State Department didn't dismiss Crass' spoof, proclaiming it as an example of soviet propaganda. Official UK government documents that were declassified in 2014 show that Prime Minister Thatcher was kept updated by the foreign office and that MI6, the CIA, and the US State Department communicated about the tape for as long as two years. One foreign office official even told Thatcher in 1983 that the recording could be an Argentinian or Soviet intelligence operation meant to discredit the prime minister. Thatcher herself was concerned by the recording. She even sought advice from foreign and domestic secretaries about whether she should discuss the Crass tape in an interview on BBC's Panorama. So, essentially a prank by a punk band fooled the prime minister and MI6 alike. We bet you didn't see that one coming."
+  },
+  {
+   "id": 30,
+   "debut": 908.44,
+   "fin": 933.63,
+   "temps_estime": true,
+   "titre": "MI6's first television recruitment ad",
+   "resume": "In 2018 MI6 aired its first TV advert to recruit more women and ethnic minorities, showing a shark and a mother with her son at an aquarium. Its closing line, secretly we're just like you, aimed to make spies seem less different.",
+   "mots_cles": [
+    "TV advert",
+    "2018",
+    "recruitment",
+    "women",
+    "ethnic minorities",
+    "shark",
+    "diversity"
+   ],
+   "texte": "Fact Number Twenty-Nine! Did you see the Secret Intelligence Service's first television ad, to recruit more women and ethnic minorities in 2018? The ad starts with footage of a shark weaving through the water before panning out to show a woman and her young son looking at the shark from the other side of aquarium glass. The last line of the ad is 'secretly, we're just like you'. The ad was meant to remove some of the otherness of spies."
+  },
+  {
+   "id": 31,
+   "debut": 933.63,
+   "fin": 972.37,
+   "temps_estime": true,
+   "titre": "Daily constraints of an MI6 spy",
+   "resume": "Spies can only tell close family who employs them, lock away their phones, have limited internet access and struggle to work from home. They may also use firearms, deploy to war zones and travel in disguise.",
+   "mots_cles": [
+    "daily life",
+    "phone ban",
+    "landlines",
+    "working from home",
+    "disguises",
+    "war zones",
+    "family secrecy"
+   ],
+   "texte": "But one woman's account suggests that it isn't necessarily true. Spies can't tell anyone besides close family who they work for, and even family members cannot know about your day-to-day activities. You have to turn off your phone long before approaching headquarters, and the phone is locked for the day. Spies have limited access to the internet, and can only contact the outside world through landlines. Working from home is difficult, because having a secured connection can only be ensured in the office. As one account of an MI6 spy put it, spies may be trained in firearm use, deployed in active war zones, and dressed in various disguises, as they move imperceptibly within and between countries."
+  },
+  {
+   "id": 32,
+   "debut": 972.37,
+   "fin": 1007.92,
+   "temps_estime": true,
+   "titre": "Mansfield Cumming's eccentric personality",
+   "resume": "Cumming loved disguises, racing his Rolls Royce, green ink, gadgets, practical jokes, his gold-rimmed monocle and giving children rides in his tank. He and master spy Sidney Reilly used theatre-shop items, and Cumming had joined the Royal Navy at 12.",
+   "mots_cles": [
+    "Mansfield Cumming",
+    "Sidney Reilly",
+    "disguise",
+    "Rolls Royce",
+    "green ink",
+    "monocle",
+    "tank",
+    "Royal Navy"
+   ],
+   "texte": "Fact Number Twenty-Eight! You now know of Sir Mansfield-Cumming, you remember, the guy who would stab himself in the wooden leg to scare new recruits. But did you know that Sir Cumming really loved disguise, racing his Rolls Royce through London, and writing correspondences in green ink? He and one of his first master spies, Sydney Riley, would disguise themselves with items from London theatre shops. Cumming is also known for his gadgets, practical jokes, and gold rimmed monocle. He also liked to take kids on rides in his personal tank. And get this- the man joined the royal navy at just 12 years old. Can you imagine? He even rose to the rank of flag leiutenant."
+  },
+  {
+   "id": 33,
+   "debut": 1007.92,
+   "fin": 1031.84,
+   "temps_estime": true,
+   "titre": "Cumming's ideal agent: an honest gentleman",
+   "resume": "Cumming said an MI6 agent should be a capable, absolutely honest gentleman with tact and strength of character. In his view, brilliance or cunning could never replace personal honesty.",
+   "mots_cles": [
+    "ideal agent",
+    "honesty",
+    "gentleman",
+    "character",
+    "Cumming quote",
+    "tact"
+   ],
+   "texte": "Cumming had a strict, particular view of how an agent of MI6 should act. He once said 'He should be a gentleman, a capable one, absolutely honest with considerable tact, and at the same time, force of character. Experience shows that any amount of brilliance or low cunning will not make up for a lack of scrupulous personal honesty. In the long run, it is only the honest man who can defeat the ruffian.' What a fascinating man!"
+  },
+  {
+   "id": 34,
+   "debut": 1031.84,
+   "fin": 1093.47,
+   "temps_estime": true,
+   "titre": "Invisible ink recipes used by spies",
+   "resume": "Invisible ink dates back to the Greeks and Romans, and field agents needed easy, unsuspicious ingredients. Vinegar with alum wrote on egg shells, lemon juice was revealed by iodine in World War One, and vinegar with red cabbage was betrayed by its smell.",
+   "mots_cles": [
+    "invisible ink",
+    "lemon juice",
+    "iodine",
+    "vinegar",
+    "alum",
+    "egg message",
+    "World War One"
+   ],
+   "texte": "Fact Number Twenty-Seven! You might've thought we were done with Sir Cumming, but that wasn't the last you'll hear of him. Historically, invisible ink was used since the time of the Romans and the Greeks, and was perfected in Europe by the 16th century. The challenge was to find an ink where ingredients could easily be obtained by a field agent, and that would be practical enough to not arouse suspicion if found on the agent's person. Different recipes emerged like one with 8 parts white vinegar and one part alum powder, which would be used to write a message on the shell of an egg. When the egg was hard-boiled, the writing would appear on the egg white upon removing the shell. During World War One, lemon juice was used as a straightforward and effective invisible ink by the allies, which was exposed only to iodine. However, the approach didn't last long because the messages could only be written on paper, and the recipient needed access to iodine in order to see the message. Enemies also learned quickly to watch for lemon scented letters. Vinegar was also paired with red cabbage solution, but like lemons, the smell of vinegar gave away the secret message."
+  },
+  {
+   "id": 35,
+   "debut": 1093.47,
+   "fin": 1133.36,
+   "temps_estime": true,
+   "titre": "MI6's semen invisible ink experiment",
+   "resume": "Seeking an ink the Germans could not reveal with iodine, Cumming considered semen. The idea was allegedly dropped because of the smell and possibly because female spies would struggle to obtain it.",
+   "mots_cles": [
+    "semen invisible ink",
+    "Cumming",
+    "Germans",
+    "iodine",
+    "every man his own stylo",
+    "bizarre idea"
+   ],
+   "texte": "To keep a step ahead of England's enemies, Sir Cumming realized that semen made a good invisible ink. Yeah, you heard that right! Even though it was obscure and bizarre, MI6 was searching for ways to pass secret messages without the Germans using iodine to reveal them, as they had learned how to detect allied secret messages. MI6 considered using semen for invisible ink, but abandoned the idea allegedly due to the foul odour, and possibly because female spies might be disadvantaged in sourcing a supply. The agents even used the motto 'every man his own stylo'. But who would have thought that Sir Mansfield-Cumming and the MI6 would have contemplated such a bizarre idea. We guess desperate times call for desperate measures."
+  },
+  {
+   "id": 36,
+   "debut": 1133.36,
+   "fin": 1186.64,
+   "temps_estime": false,
+   "titre": "Gadgets invented by the Secret Intelligence Service",
+   "resume": "MI6 devised knockout tablets, safe-opening devices, a durable gun suppressor, matchbox cameras, tear gas pens and drugged cigarettes. Other items included cataract-simulating lenses, an exploding safe and hiding places in shaving kits and thermos flasks.",
+   "mots_cles": [
+    "spy gadgets",
+    "inventions",
+    "knockout tablet",
+    "silencer",
+    "matchbox camera",
+    "tear gas pen",
+    "exploding safe"
+   ],
+   "texte": "Fact Number Twenty-Six! MI6’s innovation didn’t stop at invisible ink. The Secret Intelligence Service has been known for a number of inventions including a knockout tablet designed to work on people with different metabolisms in a reasonably predictable manner, an electronic device for opening combination safes, and a gun suppressor that did not become less silent with use like most gun suppressors. Other MI6 projects included cameras hidden in matchboxes, a pen that fired mini tear gas pellets at pursuers and drugged cigarettes meant to hypnotize or drug someone being interrogated. The Secret Intelligence Service also developed plastic lenses meant to simulate cataracts to avoid conscription for forced labor. Another invention was an exploding safe that could destroy secret documents very quickly. They worked on hiding messages in shaving kits and thermos flasks as well. Maybe that worked out better than the invisible ink."
+  },
+  {
+   "id": 37,
+   "debut": 1186.64,
+   "fin": 1210.84,
+   "temps_estime": false,
+   "titre": "Trying to distract tracking dogs",
+   "resume": "MI6 sought ways to stop dogs tracking its agents, testing aniseed and bear or cheetah fat. The dogs quickly ate the bait and kept following.",
+   "mots_cles": [
+    "tracking dogs",
+    "aniseed",
+    "bear fat",
+    "cheetah fat",
+    "evasion",
+    "agents"
+   ],
+   "texte": "Fact Number Twenty-Five! MI6 had trouble warding off tracking dogs that were following agents. They tried to find ways to distract the dogs, including aniseed, which was thought to be totally irresistible to dogs. Not only that, but they tried bear or cheetah fat, but that too had no luck. Dogs would hurriedly scarf down the meat and continue tracking. How would you avoid dogs if you were an infiltrating agent being tracked?"
+  },
+  {
+   "id": 38,
+   "debut": 1210.84,
+   "fin": 1235.36,
+   "temps_estime": false,
+   "titre": "The symbol of the Secret Intelligence Service",
+   "resume": "The emblem places the name Secret Intelligence Service and MI6 beside a British coat of arms with a lion for England and a unicorn for Scotland guarding the crown. It reflects the mission of protecting King and Country.",
+   "mots_cles": [
+    "symbol",
+    "logo",
+    "coat of arms",
+    "lion",
+    "unicorn",
+    "crown",
+    "King and Country"
+   ],
+   "texte": "Fact Number Twenty-Four! What’s the symbol of the Secret Intelligence Service? The agency’s name, Secret Intelligence Service, written with the abbreviation MI6, is to the right side of the symbol. On the left, a British coat of arms with a lion representing England, and a unicorn depicting Scotland and protecting the crown of the United Kingdom. This is fitting seeing as the purpose of the Secret Intelligence Service is to protect both King and Country."
+  },
+  {
+   "id": 39,
+   "debut": 1235.36,
+   "fin": 1248.4,
+   "temps_estime": false,
+   "titre": "Ian Fleming was not an MI6 spy",
+   "resume": "Ian Fleming, creator of James Bond, was a Naval Intelligence officer rather than an MI6 spy, although the point has been debated.",
+   "mots_cles": [
+    "Ian Fleming",
+    "James Bond creator",
+    "Naval Intelligence",
+    "MI6",
+    "author"
+   ],
+   "texte": "Fact Number Twenty-Three! Did you know that Ian Fleming, the creator of James Bond, was not actually an MI6 spy in real life? Though it has been debated, Fleming was actually a Naval Intelligence Officer. What a small world."
+  },
+  {
+   "id": 40,
+   "debut": 1248.4,
+   "fin": 1280.08,
+   "temps_estime": false,
+   "titre": "George Blake's escape from Wormwood Scrubs",
+   "resume": "Former MI6 officer George Blake was sentenced to 42 years in 1961 as a Soviet double agent. He escaped from Wormwood Scrubs after five years, reached East Berlin in a box attached under a car and lived in Moscow until age 98.",
+   "mots_cles": [
+    "George Blake",
+    "double agent",
+    "prison escape",
+    "Wormwood Scrubs",
+    "East Berlin",
+    "Moscow",
+    "1961"
+   ],
+   "texte": "Fact Number Twenty-Two! Have you ever heard of George Blake? Blake was a former MI6 spy sentenced to 42 years in prison in 1961, after he was found to be a Soviet double agent. Just five years into his sentence, Blake escaped from Wormwood Scrubs prison in West London with another two inmates and spent two months in hiding before getting a ride across Europe to East Berlin inside a wooden box that was attached under a car. Blake moved to Russia and lived there until he was 98 years old in a State-Owned flat in Central Moscow."
+  },
+  {
+   "id": 41,
+   "debut": 1280.08,
+   "fin": 1309.48,
+   "temps_estime": false,
+   "titre": "Norman Derbyshire and the 1953 Iran coup",
+   "resume": "MI6 officer Norman Derbyshire ran a covert violent operation to restore the Shah of Iran in 1953. A 1985 Observer story exposed it, but the interview with him was removed from the article, possibly by government pressure.",
+   "mots_cles": [
+    "Norman Derbyshire",
+    "Iran",
+    "1953 coup",
+    "Shah",
+    "Observer",
+    "cover-up",
+    "Middle East"
+   ],
+   "texte": "Fact Number Twenty-One! Did you know that an MI6 officer named Norman Derbyshire played a large role in a coup that permanently changed the Middle East? Derbyshire ran a covert, violent operation to reinstate the Shah of Iran as the ruler of the nation in 1953. An Observer news story exposed this crazy truth in 1985, but any record of the interview with Derbyshire was totally removed from the article. Some think the British Government sought to cover up the information about MI6’s role in Iran."
+  },
+  {
+   "id": 42,
+   "debut": 1309.48,
+   "fin": 1337.28,
+   "temps_estime": false,
+   "titre": "How the British orchestrated the Tehran uprising",
+   "resume": "Documents show Queen Elizabeth II's name was mistakenly used to persuade the Shah to stay before the coup. Coup 53 argues the British engineered the uprising through kidnapping, torture and paid protesters, with Derbyshire spending over 1.5 million pounds.",
+   "mots_cles": [
+    "Coup 53",
+    "Tehran",
+    "paid protesters",
+    "Queen Elizabeth II",
+    "Shah",
+    "Derbyshire",
+    "Operation Ajax"
+   ],
+   "texte": "Recent documents found in an archive in Washington show that Queen Elizabeth II’s name was mistakenly used to convince the Shah to stay in Iran before the coup. Something called “Coup 53” makes the case that the British orchestrated an uprising through kidnapping, torturing, and paying protestors to storm Tehran’s streets. Derbyshire explained that he spent a lot of money - well over 1.5 million pounds - and gave orders to direct the street uprising."
+  },
+  {
+   "id": 43,
+   "debut": 1337.28,
+   "fin": 1365.16,
+   "temps_estime": false,
+   "titre": "Front company Rasen, Falcon Limited",
+   "resume": "Cumming's first office posed as Messrs. Rasen, Falcon Limited, shippers and exporters, so MI6 could operate in plain sight. He even hid its location from his superior, the Director of Military Intelligence.",
+   "mots_cles": [
+    "Rasen Falcon",
+    "front company",
+    "shippers and exporters",
+    "Cumming",
+    "facade",
+    "covert office"
+   ],
+   "texte": "Fact Number Twenty! Sir Mansfield Cumming, MI6’s founder, prioritized secrecy. His initial office building bore the “Messrs. Rasen, Falcon Limited: shippers and exporters.” He thought the mundane facade of the building could allow the organization to operate in plain sight while engaging in covert operations. Cumming was so obsessed with secrecy that he even went as far as concealing the office’s location from his superior, the Director of Military Intelligence. Imagine that."
+  },
+  {
+   "id": 44,
+   "debut": 1365.16,
+   "fin": 1389.16,
+   "temps_estime": false,
+   "titre": "MI6 and the death of Rasputin",
+   "resume": "Many believe MI6 helped assassinate Rasputin in 1916, but one researcher found this unlikely. Sir Samuel Hoare of MI6, later a government minister, wrote a sensational account placing the death at an orgy.",
+   "mots_cles": [
+    "Rasputin",
+    "assassination",
+    "1916",
+    "Samuel Hoare",
+    "Russia",
+    "myth"
+   ],
+   "texte": "Fact Number Nineteen! Though many people believe that MI6 was involved in the assassination of Rasputin in 1916, one researcher found this was likely not the case. One Moscow man named Sir Samuel Hoare, who was part of MI6 and later became a government minister, wrote a sensationalized account of Rasputin’s death. Hoare wrote that true to his nickname, the Rake, it was at an orgy that Rasputin met his death."
+  },
+  {
+   "id": 45,
+   "debut": 1389.16,
+   "fin": 1407.76,
+   "temps_estime": false,
+   "titre": "Cost and hidden design of the headquarters",
+   "resume": "MI6 headquarters reportedly cost around 130 million pounds, and most of the building is underground to protect sensitive material. Its layout is protected by the Official Secrets Act.",
+   "mots_cles": [
+    "headquarters cost",
+    "130 million pounds",
+    "underground",
+    "building layout",
+    "Official Secrets Act"
+   ],
+   "texte": "Fact Eighteen! You’ll be shocked to hear the rumored cost of MI6’s headquarters. The headquarters were rumored to cost around £130 million. Most of the building is actually underground to protect sensitive materials. Not only that but the layout of the building is protected by the Official Secrets Act, as mentioned earlier."
+  },
+  {
+   "id": 46,
+   "debut": 1407.76,
+   "fin": 1459.76,
+   "temps_estime": false,
+   "titre": "The spy found dead in a padlocked bag",
+   "resume": "In 2010 MI6 codebreaker Gareth Williams was found dead, naked, in a padlocked bag in the bath of a security service safe house. A 2012 coroner ruled he was likely unlawfully killed, though forensics found no forced entry or third-party DNA.",
+   "mots_cles": [
+    "Gareth Williams",
+    "spy in the bag",
+    "codebreaker",
+    "2010",
+    "coroner",
+    "unlawful killing",
+    "safe house"
+   ],
+   "texte": "Fact Number Seventeen! This fact is much more depressing than the other facts we’ve explored. In 2010, an MI6 spy was found dead in a bag in a bath wearing no clothes. The bag was padlocked, and the agent - a codebreaker named Gareth Williams - is thought to have died alone in his flat. Though the possibility of a third party in the house who was responsible for his death could not be ruled out by the police beyond a doubt. Mr. Williams was found dead and barely decomposed, found eight days after he was last seen alive. In 2012, a coroner concluded that the agent was unlawfully killed and his death likely resulted from a criminal act. The coroner said Mr. Williams was likely suffocated or poisoned before a third party locked in place the bag, but a forensics investigation showed no evidence of forced entry or DNA pointing to a third party’s presence at the agent’s flat, which was a security service safe house."
+  },
+  {
+   "id": 47,
+   "debut": 1459.76,
+   "fin": 1506.16,
+   "temps_estime": false,
+   "titre": "Open questions in the Gareth Williams case",
+   "resume": "No fingerprints of Williams were on the padlock, bag or bath, and experts failed 400 times to lock themselves in the bag. Police called an escapology accident speculation, and a 2024 report still found no clear evidence of another person.",
+   "mots_cles": [
+    "Gareth Williams",
+    "escapology",
+    "padlock",
+    "fingerprints",
+    "2024 review",
+    "unsolved death",
+    "Houdini"
+   ],
+   "texte": "But there was no evidence of Williams’ fingerprints on the padlock, the bag, or the rim of the bath. The coroner also had two experts try 400 times to lock themselves in the bag without success, saying even Harry Houdini would struggle. Agent Williams was a math prodigy and a fitness enthusiast described as conscientious and decent by colleagues. Apparently he also had an interest in escapology, but police called it a speculation to call his death a failed attempt to escape from the locked bag. A 2024 report showed still no clear evidence pointing to a third party’s presence, and tests showed no trace of alcohol, drugs, or poison in his system. Today, Mr Williams’ mysterious death remains a mystery to us all - possibly connected to his work at MI6. May he rest in peace."
+  },
+  {
+   "id": 48,
+   "debut": 1506.16,
+   "fin": 1530.68,
+   "temps_estime": false,
+   "titre": "Wilfred Dunderdale, a real-life James Bond",
+   "resume": "Naval commander Wilfred Dunderdale, an acquaintance of Ian Fleming, found some Bond stories very familiar. He loved fast cars and beautiful women but reportedly lacked Bond's good looks.",
+   "mots_cles": [
+    "Wilfred Dunderdale",
+    "real James Bond",
+    "Ian Fleming",
+    "fast cars",
+    "inspiration"
+   ],
+   "texte": "Fact Number Sixteen! You might be shocked to learn that a real-life James Bond might have existed. Author Ian Fleming was acquaintances with a former Naval Chief Commander Wilfred Dunderdale, who, late in his life, said some of the stories in Fleming’s work were more than familiar to him. Like James Bond, Dunderdale loved fast cars and beautiful women, but reports say that Dunderdale lacked the dashing good looks, Bond’s trademark feature."
+  },
+  {
+   "id": 49,
+   "debut": 1530.68,
+   "fin": 1554.64,
+   "temps_estime": false,
+   "titre": "Famous authors who spied for MI6",
+   "resume": "Graham Greene, Arthur Ransome, Somerset Maugham, Compton Mackenzie and Malcolm Muggeridge were reportedly MI6 members, some reluctantly. They were recruited for their knowledge of exotic places.",
+   "mots_cles": [
+    "Graham Greene",
+    "Arthur Ransome",
+    "Somerset Maugham",
+    "Compton Mackenzie",
+    "Malcolm Muggeridge",
+    "writers as spies"
+   ],
+   "texte": "Fact Number Fifteen! While James Bond’s creator, Ian Fleming, reportedly did not work for the Secret Intelligence Service, many famous authors reportedly did. Graham Greene, Arthur Ransome, Somerset Maugham, Compton Mackenzie, and Malcolm Muggeridge were all MI6 members, though apparently some were reluctant to be spies. The authors were asked to work with MI6 due to their knowledge of exotic locations."
+  },
+  {
+   "id": 50,
+   "debut": 1554.64,
+   "fin": 1592.04,
+   "temps_estime": false,
+   "titre": "MI6 chief's details leaked on Facebook",
+   "resume": "In 2009 the wife of MI6 chief Sir John Sawers posted the couple's home address and their children's locations on Facebook. The data was removed, but the leak could have been serious.",
+   "mots_cles": [
+    "John Sawers",
+    "Facebook leak",
+    "2009",
+    "home address",
+    "security blunder",
+    "MI6 chief"
+   ],
+   "texte": "Fact Number Fourteen! We know the Secret Intelligence Service is good at keeping secrets, as it’s difficult to learn about the service, what it does, and who is involved in the agency. And for good reason. Spies need to be able to lie low without detection, however, secrecy perhaps isn’t always the strong suit of MI6. In fact, the wife of MI6 chief, Sir John Sawers, made a big mistake when she posted a bunch of the couple’s personal information - including their home address, and the location of all three of their children - on Facebook in 2009. The data was later removed, but man, that information being leaked could have been pretty serious."
+  },
+  {
+   "id": 51,
+   "debut": 1592.04,
+   "fin": 1617.68,
+   "temps_estime": false,
+   "titre": "Dudley Clarke arrested dressed as a woman",
+   "resume": "Agent Dudley Clarke was arrested in Madrid in 1941 while dressed as a woman and claimed he was trying on a friend's clothes as a joke, though they fitted him. He was released four days later and resumed his spying career.",
+   "mots_cles": [
+    "Dudley Clarke",
+    "Madrid",
+    "1941",
+    "disguise",
+    "arrest",
+    "dressed as a woman"
+   ],
+   "texte": "Fact Number Thirteen! You might be surprised to learn of this crazy case in which an MI6 agent got caught. Agent Dudley Clark got arrested in Madrid in 1941 while dressed as a woman. Clarke told authorities that the clothes belong to a friend and he was trying them on as a joke. But because the clothes fit him, Clarke was caught in the lie. He was released by the Spanish police just four days later, and was able to resume his successful career as a spy."
+  },
+  {
+   "id": 52,
+   "debut": 1617.68,
+   "fin": 1638.32,
+   "temps_estime": false,
+   "titre": "MI6 was poor in its early days",
+   "resume": "Despite today's luxurious headquarters, the early Secret Intelligence Service had a tiny budget and struggled to find and afford office space.",
+   "mots_cles": [
+    "budget",
+    "early days",
+    "poverty",
+    "office space",
+    "funding",
+    "MI6 history"
+   ],
+   "texte": "Fact Number Twelve! With so many crazy inventions and such a luxurious agency headquarters, it’s natural to assume that the Special Intelligence Service has always been a wealthy, well-off organization. But that is far from the truth. The agency was actually so poor in its early days, it had to make do in a tiny budget, and had trouble finding and affording office space."
+  },
+  {
+   "id": 53,
+   "debut": 1638.32,
+   "fin": 1658.88,
+   "temps_estime": false,
+   "titre": "Filming ban for The World Is Not Enough",
+   "resume": "MI6 did not want The World Is Not Enough filmed in front of its headquarters, where filming is technically forbidden. The river scene featuring the building was nevertheless made.",
+   "mots_cles": [
+    "The World Is Not Enough",
+    "filming ban",
+    "headquarters",
+    "James Bond film",
+    "river scene"
+   ],
+   "texte": "Fact Number Eleven! Did you know that MI6 did not want the James Bond film, The World is Not Enough, to be filmed in front of its headquarters? MI6 banned filming because you’re technically not allowed to film in front of the Secret Intelligence Service headquarters. Luckily, things worked out, or we wouldn’t have the epic river scene that takes place in front of the building today."
+  },
+  {
+   "id": 54,
+   "debut": 1658.88,
+   "fin": 1710.44,
+   "temps_estime": false,
+   "titre": "Howard Marks, drug smuggler and MI6 informer",
+   "resume": "Howard Marks, an Oxford-educated cannabis smuggler arrested in 1988, moved drugs by the ton, including a 30-ton shipment from Thailand to Canada. He used his cover as an MI6 informer to get out of jail, having been connected through an IRA gun runner and PLO affiliates.",
+   "mots_cles": [
+    "Howard Marks",
+    "drug smuggling",
+    "cannabis",
+    "MI6 informer",
+    "Oxford",
+    "IRA",
+    "PLO"
+   ],
+   "texte": "Fact Number Ten! Have you ever heard of Howard Marks, a drug smuggler who attended Oxford and was arrested in 1988? By that time, Marks was part of an elite group of traffickers moving drugs tons at a time. His largest single shipment was 30 tons of cannabis from Thailand to Canada, which was worth $100,000,000. Marks also shifted massive amounts of Colombian Gold Marijuana through Florida, Moroccan Black Hash through Spain, and Red Lebanese through England. Marks became something of a folk hero after his first arrest, having claimed never to use violence. Howard Marks used his cover as an MI6 informer to get out of jail. He got connected to the Secret Intelligence Service through an Irish Republican Army Gun Runner, and affiliates of the Palestinian Liberation Organization. He ended up informing MI6 as a part time gig, when he wasn’t smuggling massive amounts of drugs."
+  },
+  {
+   "id": 55,
+   "debut": 1710.44,
+   "fin": 1749.48,
+   "temps_estime": false,
+   "titre": "MI6 building in four James Bond films",
+   "resume": "The headquarters, nicknamed Legoland and Babylon on Thames, draws on industrial modernism and Aztec temples. It appears in GoldenEye, The World Is Not Enough, Skyfall and Spectre, where it is demolished.",
+   "mots_cles": [
+    "Legoland",
+    "Babylon on Thames",
+    "architecture",
+    "GoldenEye",
+    "Skyfall",
+    "Spectre",
+    "James Bond films"
+   ],
+   "texte": "Fact Number Nine! You probably know by now that MI6 is prominently featured in the world-famous James Bond movies, but did you know that the Secret Intelligence Service’s building is featured in four James Bond films? Not only that, but the building’s architecture draws on inspiration from Industrial Modernism and Aztec Temples alike, earning it nicknames like “Legoland” and “Babylon on Thames.” The structure was a location in the 1995 Bond film Goldeneye, was a bomb target in The World Is Not Enough in 1999, in the famous 2012 film Skyfall, it was also subjected to a controlled demolition in the 2015 movie, Spectre."
+  },
+  {
+   "id": 56,
+   "debut": 1749.48,
+   "fin": 1773.84,
+   "temps_estime": false,
+   "titre": "The building's unveiling as first official acknowledgement",
+   "resume": "The unveiling of the Thames-side headquarters, designed by a famous British architect, is presented as the first time the government officially acknowledged the Secret Intelligence Service.",
+   "mots_cles": [
+    "unveiling",
+    "headquarters",
+    "official acknowledgement",
+    "architect",
+    "River Thames",
+    "government"
+   ],
+   "texte": "Fact Number Eight! This one is pretty surprising. Earlier, we mentioned that the MI6 headquarters was supposed to be secret, and that the government first recognized the agency in the late 20th Century. But were you aware that the unveiling of the building constructed by one of Britain’s most famed architects, overlooking the River Thames, was actually the first time the government officially acknowledge the existence of the Secret Intelligence Service?"
+  },
+  {
+   "id": 57,
+   "debut": 1773.84,
+   "fin": 1787.52,
+   "temps_estime": false,
+   "titre": "MI6's motto, Semper Occultus",
+   "resume": "MI6 uses the Latin motto Semper Occultus, meaning always secret, which suits its passion for secrecy.",
+   "mots_cles": [
+    "motto",
+    "Semper Occultus",
+    "always secret",
+    "Latin",
+    "secrecy"
+   ],
+   "texte": "Fact Number Seven! Did you know MI6’s motto? Well now you will! The agency uses the motto, “Semper occultus”, which, in English, means “Always secret.” That seems fitting, given the agency’s ardor for secrecy."
+  },
+  {
+   "id": 58,
+   "debut": 1787.52,
+   "fin": 1826.88,
+   "temps_estime": false,
+   "titre": "Roald Dahl's career as a spy",
+   "resume": "Children's author Roald Dahl flew a Hawker Hurricane for the RAF, crashed in Libya in 1940 and spent six months in hospital. At 25 he became a spy for a division of MI6, and as assistant air attaché in the US met C.S. Forester, who encouraged him to write.",
+   "mots_cles": [
+    "Roald Dahl",
+    "RAF",
+    "Hawker Hurricane",
+    "Libya",
+    "C.S. Forester",
+    "author spy",
+    "air attaché"
+   ],
+   "texte": "Fact Number Six! You’ve likely heard of Roald Dahl, the famous children’s author known for James and the Giant Peach, Matilda, and Charlie and the Chocolate Factory. But did you know that the author joined the Royal Air Force in 1939 after the outbreak of World War II? He even piloted a Hawker Hurricane Fighter for some time. His plane crashed in 1940 in Libya’s Western Desert, and he spent six months in the hospital for head, nose, and back injuries. At age 25, Roald Dahl became a spy working in a division of MI6. While working in the US as an assistant air attache, he met British novelist C.S. Forrester, who encouraged Dahl to write about his time in Libya."
+  },
+  {
+   "id": 59,
+   "debut": 1826.88,
+   "fin": 1860.72,
+   "temps_estime": false,
+   "titre": "Why the MI6 chief is called C",
+   "resume": "Mansfield Cumming signed documents as C in green ink, and every later MI6 chief has been called C and signed in green ink. This is the real origin of the M in James Bond films.",
+   "mots_cles": [
+    "C",
+    "M James Bond",
+    "green ink",
+    "MI6 chief",
+    "Mansfield Cumming",
+    "tradition"
+   ],
+   "texte": "Fact Number Five! You might already know that the MI6 standard for Military Intelligence Section 6 is similar to that of the CIA in the United States, but did you know where the idea of having the head of MI6 in James Bond films always be referred to as M comes from? It originated, in reality, as the first MI6 head of service, Sir Mansfield Cumming, always signed everything as “C” in green ink. Ever since, all subsequent heads of MI6 have been referred to as “C”, regardless of their name, and they all sign documents with green ink."
+  },
+  {
+   "id": 60,
+   "debut": 1860.72,
+   "fin": 1886.12,
+   "temps_estime": false,
+   "titre": "Applying to MI6 and Developed Vetting",
+   "resume": "Candidates undergo Developed Vetting, which can take six months and checks history, friends, family and finances. British citizenship is required, and dual nationals may need an exception or to give up the other nationality.",
+   "mots_cles": [
+    "Developed Vetting",
+    "application",
+    "British citizenship",
+    "dual nationality",
+    "background checks",
+    "recruitment"
+   ],
+   "texte": "Fact Number Four! What does it take to apply to be an MI6 agent? To start, candidates must endure a long and time-consuming vetting process called “Developed Vetting”, which can take six months. There will be extensive checks on your history, friends, family, finances, and other parts of your life. Not only that, but you must hold British citizenship. If you have dual citizenship, you might be able to get an exception, but may also need to relinquish your prior nationality."
+  },
+  {
+   "id": 61,
+   "debut": 1886.12,
+   "fin": 1921.68,
+   "temps_estime": false,
+   "titre": "MI6 officer training at Fort Monckton",
+   "resume": "Recruits reportedly train at Fort Monckton in Hampshire on a six-month new entry course. It teaches dead drops, countersurveillance, codes, cover identities and how to recruit and handle agents abroad.",
+   "mots_cles": [
+    "Fort Monckton",
+    "Hampshire",
+    "training",
+    "tradecraft",
+    "dead drops",
+    "countersurveillance",
+    "agent handling"
+   ],
+   "texte": "Fact Number Three! You’re likely wondering what training looks like for MI6 agents. Well, agents supposedly go to a facility in Hampshire called “Fort Monkton” to train. There may be other facilities as well. Once a candidate has passed their vetting and met all requirements, they’ll train for six months in the intelligence officer’s new entry course. The course teaches valuable tradecraft skills like managing dead drops, countersurveillance techniques, codes, and cover identities. The course also teaches how to recruit and handle agents while on an overseas mission. It’s hard to learn much more given the program’s secrecy, but it’s an intense experience."
+  },
+  {
+   "id": 62,
+   "debut": 1921.68,
+   "fin": 1933.08,
+   "temps_estime": false,
+   "titre": "Failed plot against Ho Chi Minh",
+   "resume": "The Secret Intelligence Service was involved in an unsuccessful 1955 plot to assassinate Vietnam's leader Ho Chi Minh.",
+   "mots_cles": [
+    "Ho Chi Minh",
+    "assassination plot",
+    "Vietnam",
+    "1955",
+    "covert operation"
+   ],
+   "texte": "Fact Number Two! Did you know that the Secret Intelligence Service was involved in an unsuccessful plot to assassinate Vietnam’s Prime Minister Ho Chi Min in 1955? Pretty wild, huh?"
+  },
+  {
+   "id": 63,
+   "debut": 1933.08,
+   "fin": 1973.2,
+   "temps_estime": false,
+   "titre": "MI6's priorities today and closing",
+   "resume": "Recent priorities include monitoring major polluters' climate pledges (green spying), threats from China raised by a former chief in 2023, and conflicts in Africa, Ukraine and Palestine. The video ends by inviting viewers to watch another one.",
+   "mots_cles": [
+    "green spying",
+    "climate pledges",
+    "China threat",
+    "Ukraine",
+    "Palestine",
+    "Africa",
+    "current priorities"
+   ],
+   "texte": "Fact Number One! You might be wondering what some of MI6’s top priorities are today. Needless to say, there’s a lot going on in the world, and as of 2021, MI6 has been involved in Green Spying, or watching the world’s largest polluters, to monitor their compliance with public climate pledges. In 2023, the former head of MI6 also raised concerns about China’s threats to global security. It also monitors global conflicts, including those in African countries, the Global South, Ukraine, and Palestine. It remains to be seen what impact MI6’s involvement in these conflicts will have. If these secret service facts surprise you, why not check out this video? Or watch this one instead."
+  }
+ ]
+}
