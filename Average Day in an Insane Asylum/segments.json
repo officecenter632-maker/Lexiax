@@ -1,0 +1,448 @@
+{
+ "version": 1,
+ "video_id": "3FZ3wdpxsfc",
+ "titre_video": "Average Day in an Insane Asylum",
+ "duree_s": 633.25,
+ "avancement": {
+  "lignes_traitees": 183,
+  "fin_traitee_s": 633.25,
+  "nb_lignes_total": 183,
+  "complet": true
+ },
+ "nb_segments": 25,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.3,
+   "fin": 28.64,
+   "temps_estime": false,
+   "titre": "Waking up in a mental hospital",
+   "resume": "A resident wakes at dawn in a small, uncomfortable bed, hearing staff prepare for the day. Life in a mental hospital follows a strictly regimented daily routine.",
+   "mots_cles": [
+    "mental hospital",
+    "waking up",
+    "daily routine",
+    "hospital bed",
+    "strict schedule",
+    "resident"
+   ],
+   "texte": "You wake up at the crack of dawn, a few hours earlier than you really need to. Your bed isn’t helping - it’s small, if not completely uncomfortable, and there isn’t much room to toss and turn. You can hear noises around you - the staff getting ready for the day’s work - and the sun is peeking through the curtains. It’s looking like a lovely day outside, but you’re not likely to be spending much time outside. You’re in a mental hospital, and the usual day’s routine is about to begin. You should probably get some rest while you can - life here is strictly regimented."
+  },
+  {
+   "id": 2,
+   "debut": 28.64,
+   "fin": 47.17,
+   "temps_estime": false,
+   "titre": "7 AM wake-up and morning checks",
+   "resume": "Staff knock on each door, usually at 7 AM, to check that residents are all right after the night. They also announce that breakfast will be served in half an hour.",
+   "mots_cles": [
+    "morning checks",
+    "7 AM",
+    "wake-up call",
+    "hospital staff",
+    "breakfast announcement",
+    "psychiatric facility"
+   ],
+   "texte": "Your first taste of this structure comes as it’s time to get up. At the same time every day - usually 7 AM - you’ll hear a knock at your door. This is one of the staff doing morning checks. They want to make sure that all the residents are okay after the night, and this is usually accompanied by a warning that breakfast will be served in half an hour."
+  },
+  {
+   "id": 3,
+   "debut": 47.17,
+   "fin": 81.1,
+   "temps_estime": false,
+   "titre": "Cafeteria breakfast in a mental facility",
+   "resume": "Residents free to move around must reach the cafeteria on time for breakfast. The food is simple, such as cereal, pancakes or eggs, with daily specials and quality that varies by facility.",
+   "mots_cles": [
+    "breakfast",
+    "cafeteria",
+    "hospital food",
+    "mealtimes",
+    "daily specials",
+    "pancakes",
+    "mental facility menu"
+   ],
+   "texte": "Mealtimes are usually carefully structured, and everyone who has the freedom to wander the facility will have to be in the cafeteria at the right time to ensure they don’t miss the most important meal of the day. So what’s the menu like in a mental facility? In a word, simple. Think of your old school lunchroom or the cafeteria in an office building. You can have something as simple as a bowl of cereal with milk, or many facilities will offer diner-style breakfast options like pancakes or eggs. How good the food will be varies by facility, but there will usually be daily specials - so something to look forward to on your favorite day of the week."
+  },
+  {
+   "id": 4,
+   "debut": 81.1,
+   "fin": 94.56,
+   "temps_estime": false,
+   "titre": "Food restrictions because of medication",
+   "resume": "Staff keep foods and drinks that could interact badly with medication away from the affected patients. Some residents therefore have to go without morning coffee.",
+   "mots_cles": [
+    "medication interactions",
+    "food restrictions",
+    "coffee ban",
+    "diet",
+    "patients",
+    "psychiatric medication"
+   ],
+   "texte": "But this isn’t just any cafeteria - the staff knows the patients well, and any foods or drinks that might interact negatively with medication will be kept away from residents who could be impacted negatively. So some might have to go without that morning cup of coffee."
+  },
+  {
+   "id": 5,
+   "debut": 94.56,
+   "fin": 119.8,
+   "temps_estime": false,
+   "titre": "Supervision after meals",
+   "resume": "Many residents get one-on-one supervision after eating. It prevents purging in people with eating disorders, ensures pills are taken with food and stops patients pocketing utensils that could be dangerous.",
+   "mots_cles": [
+    "one-on-one supervision",
+    "after meals",
+    "eating disorders",
+    "purging",
+    "pills with food",
+    "utensils",
+    "safety"
+   ],
+   "texte": "That’s not the only area where residents’ food habits may be supervised. It’s common for residents to have one-on-one supervision after mealtimes. This is for a number of reasons. Some might have eating disorders that would lead them to try to purge their meal after eating it. Others, who are on medication, need to be supervised so they take their pills with food. Others might be supervised to make sure they don’t pocket any supplies - like utensils - that could be used for dangerous purposes back in the room."
+  },
+  {
+   "id": 6,
+   "debut": 119.8,
+   "fin": 156.81,
+   "temps_estime": false,
+   "titre": "Voluntary admission to a mental hospital",
+   "resume": "Some people check themselves in, often for eating disorders, substance abuse, depression or fear of harming themselves or others. After signing voluntary commitment papers, the doctors usually decide when the patient is released.",
+   "mots_cles": [
+    "voluntary commitment",
+    "check-in",
+    "substance abuse",
+    "eating disorder",
+    "depression",
+    "rehab",
+    "release"
+   ],
+   "texte": "There are many reasons someone could wind up in a mental health facility - and they might warrant different levels of security. Some check in voluntarily for treatment. This is common when someone is struggling with an eating disorder or substance abuse disorder - although private rehab facilities also exist and offer a more luxurious environment to go cold-turkey. But you’re not a reality TV star on their third rehab stint. People who are struggling with mental illness like depression and worry that they could be a danger to themselves or others could also turn themselves in for treatment - although once you sign the papers to commit yourself voluntarily, you’re usually agreeing that you put it in the doctors’ hands to determine when you’re released."
+  },
+  {
+   "id": 7,
+   "debut": 156.81,
+   "fin": 200.0,
+   "temps_estime": false,
+   "titre": "Involuntary commitment and the 48-72 hour psych hold",
+   "resume": "Most patients are committed involuntarily, commonly through a 48-72-hour psychiatric hold after someone reports them as a danger to themselves or others. Doctors assess them and may recommend a longer stay, which is harder for a wrongly committed person who is angry and terrified.",
+   "mots_cles": [
+    "involuntary commitment",
+    "psych hold",
+    "72-hour hold",
+    "psychiatric assessment",
+    "police",
+    "danger to self or others",
+    "wrongful commitment"
+   ],
+   "texte": "Of course, most residents are not in this facility voluntarily. Most people who find themselves in a mental health hospital are committed involuntarily. The most common method is when they’re placed on a psychiatric hold - which can happen surprisingly easily. If someone contacts the police or social services believing the person is a danger to themselves or to others, it’s pretty common to place the person on a 48-72-hour psych hold, which gives the doctors the chance to assess them. If the person passes all psychological tests and convinces the doctor’s they’re not a risk if released, this could be little more than a strange and scary few days. But often, the doctors recommend a longer stay when real issues are raised - and this can be trickier when someone is committed wrongly but is angry and terrified when questioned."
+  },
+  {
+   "id": 8,
+   "debut": 200.0,
+   "fin": 240.98,
+   "temps_estime": false,
+   "titre": "Court-ordered treatment and the insanity defense",
+   "resume": "Courts can send defendants to mental health facilities if they are incompetent to stand trial, not guilty by reason of insanity or plead on grounds of mental instability. Examples include One Flew Over the Cuckoo's Nest, the man who tried to assassinate Ronald Reagan and the Slenderman stabbing culprits.",
+   "mots_cles": [
+    "court order",
+    "insanity plea",
+    "incompetent to stand trial",
+    "not guilty by reason of insanity",
+    "Slenderman stabbing",
+    "Reagan assassination attempt",
+    "One Flew Over the Cuckoo's Nest"
+   ],
+   "texte": "But some residents are there for a more serious reason. Treatment in a mental health facility can be ordered by a court either at the conclusion of or as an alternative to a criminal trial. Famously, the lead of One Flew Over the Cuckoo’s Nest convinced a judge that he was too crazy to stand trial - and got more than he bargained for. But it’s common for a defendant who is found not competent to stand trial to be referred to a nearby mental health facility. And in more serious cases, defendants can be found not guilty by reason of insanity or arrange plea deals based on mental instability - as happened to the shooter in the attempted assassination of Ronald Reagan, and the teen culprits in the notorious Slenderman stabbing. Both were sentenced to extended stays in high-security mental health facilities."
+  },
+  {
+   "id": 9,
+   "debut": 240.98,
+   "fin": 274.8,
+   "temps_estime": false,
+   "titre": "Community group therapy",
+   "resume": "In community group, all residents meet with doctors to share, discuss and air grievances while staff mediate. Rules on rooms, phones and interactions are repeated, and new residents introduce themselves and set goals.",
+   "mots_cles": [
+    "community group",
+    "group therapy",
+    "facility rules",
+    "grievances",
+    "new residents",
+    "goal setting"
+   ],
+   "texte": "So the residents of a mental health facility can be a varied bunch - and you’re about to spend some time with most of them. As a resident, you’re likely to spend much of your time in various therapy sessions, starting with community group. This is where all the residents meet with the doctors and do some sharing and discussion with each other. You’ll be reminded of the rules of the facility, which govern what you can have in your room, when you can use the phone or other electronics, and how to interact with fellow residents. People air their grievances, and the staff does their best to mediate. New residents will be encouraged to share things about themselves and set goals for themselves."
+  },
+  {
+   "id": 10,
+   "debut": 274.8,
+   "fin": 302.33,
+   "temps_estime": false,
+   "titre": "One-on-one with doctors and medication changes",
+   "resume": "Doctors meet patients individually, in their room or an office, to see how their medication is affecting their mind. They may stop a drug or raise a dose to relieve symptoms and speed recovery or reach equilibrium.",
+   "mots_cles": [
+    "psychiatrist",
+    "one-on-one session",
+    "medication adjustment",
+    "dosage",
+    "brain chemistry",
+    "symptoms",
+    "recovery"
+   ],
+   "texte": "Now, it’s time for some one-on-one time. The doctors at the facility will usually meet with the patients independently to check on their case, either in the patient’s room or in the doctor’s office. This is so they can determine how the patient’s medicine regimen is interacting with their mind. The human mind is a tricky thing, and changes in biochemistry can have unpredictable results. The doctors won’t hesitate to take patients off one medication, or increase the dose of another, to alleviate symptoms and hopefully speed up recovery or at least equilibrium."
+  },
+  {
+   "id": 11,
+   "debut": 302.33,
+   "fin": 327.87,
+   "temps_estime": false,
+   "titre": "Unstable patients, sedation and restraints",
+   "resume": "Patients with disorders such as schizophrenia may hallucinate, believe they are in danger, scream, punch walls or break things. The facility respects autonomy but will sedate or restrain people to protect them and others.",
+   "mots_cles": [
+    "schizophrenia",
+    "hallucinations",
+    "sedation",
+    "restraints",
+    "violent outbursts",
+    "patient autonomy"
+   ],
+   "texte": "Of course, not all cases are stable. Hope you haven’t been counting on a relaxed time. Many patients have unpredictable disorders like schizophrenia that make them see things that aren’t there or become convinced that they’re in danger. It’s not uncommon to hear screams or sounds of people punching walls or trying to break things. While the facility tries to respect its patients’ autonomy as much as possible, they are ready to sedate and restrain people when needed to protect both themselves and others."
+  },
+  {
+   "id": 12,
+   "debut": 327.87,
+   "fin": 347.35,
+   "temps_estime": false,
+   "titre": "Free time and friendships between patients",
+   "resume": "Stable residents can read or play games in the common room during free time. Friendships form among patients, under rules such as no touching and usually no being alone in each other's rooms.",
+   "mots_cles": [
+    "free time",
+    "common room",
+    "games",
+    "patient friendships",
+    "no touching rule",
+    "relaxation"
+   ],
+   "texte": "But for those who are more stable, this is a time for a little relaxation on a busy day. Residents can usually spend their free time reading or playing games in the common room. It’s not uncommon for residents to form friendships among their fellow patients - although there are some rules to follow, including no touching and no being alone in each other’s rooms in most situations."
+  },
+  {
+   "id": 13,
+   "debut": 347.35,
+   "fin": 379.69,
+   "temps_estime": false,
+   "titre": "Process group with social workers",
+   "resume": "Process group is a small session where people with similar struggles, such as depression or addiction, compare experiences. Social workers teach coping mechanisms and refocus the group when emotional outbursts occur.",
+   "mots_cles": [
+    "process group",
+    "social workers",
+    "coping mechanisms",
+    "addiction",
+    "depression",
+    "negative thoughts"
+   ],
+   "texte": "But it won’t be long before you’re reminded of why you’re here. One of the most important parts of life in a mental hospital is process group. This is where you meet with your social workers and tackle direct ways to handle your specific mental health issues. This is usually a small group where people who have similar struggles - depression, addiction, etc - can compare notes. The social workers lead residents through exercises to teach them coping mechanisms to minimize the impact of negative thoughts and other challenges. These groups can get emotional, and it’s not uncommon to see an outburst, but the social workers know how to bring things back to the focus."
+  },
+  {
+   "id": 14,
+   "debut": 379.69,
+   "fin": 405.16,
+   "temps_estime": false,
+   "titre": "Lunch and eating disorder monitoring",
+   "resume": "Lunch is simple food like pizza, sandwiches or salads. Patients with eating disorders are watched closely, sometimes with a points system that can delay release, and those taking medication are also monitored.",
+   "mots_cles": [
+    "lunch",
+    "eating disorders",
+    "points system",
+    "diet tracking",
+    "medication monitoring",
+    "delayed release"
+   ],
+   "texte": "Next, it’s on to lunchtime - but nothing in this facility is irrelevant to treatment. Lunch is usually simple foods like pizza, sandwiches, or salads. While many patients can just eat with little supervision, any patient there with eating disorders will be monitored far more closely. They might even have a points system assigned, which will track their diet and may set back their release if the doctors feel they’re not making progress. And of course, any patient who has to take medication with lunch will be monitored."
+  },
+  {
+   "id": 15,
+   "debut": 405.16,
+   "fin": 422.33,
+   "temps_estime": false,
+   "titre": "Recreational therapy and education groups",
+   "resume": "Afternoons can include recreational therapy, such as watching a movie with a group while behavior is observed. Education groups teach patients to manage their condition after release.",
+   "mots_cles": [
+    "recreational therapy",
+    "education group",
+    "movie",
+    "behavior monitoring",
+    "condition management",
+    "afternoon schedule"
+   ],
+   "texte": "The rest of the day isn’t any less busy than the morning. After lunch, there might be different kinds of therapy including recreational therapy - which can be as simple as watching a movie with a group while your behavior in a semi-normal setting is monitored. There might be education groups where you’re taught how to manage your condition once you’re hopefully released in short order."
+  },
+  {
+   "id": 16,
+   "debut": 422.33,
+   "fin": 434.7,
+   "temps_estime": false,
+   "titre": "Visiting hour",
+   "resume": "Visitation hour lets patients see loved ones from outside in a safe, controlled setting. It is less strict than prison visiting but still usually closely monitored.",
+   "mots_cles": [
+    "visiting hour",
+    "visitation",
+    "family visits",
+    "loved ones",
+    "supervised visit",
+    "mental hospital rules"
+   ],
+   "texte": "And to whet your appetite for that day, there’s an added bonus - visitation hour, where you can see the people you love on the outside in a safe and controlled setting. It’s not as strict as prison visiting hours, but you’ll still likely be monitored closely."
+  },
+  {
+   "id": 17,
+   "debut": 434.7,
+   "fin": 466.69,
+   "temps_estime": false,
+   "titre": "Historical insane asylums",
+   "resume": "Centuries ago, insane or lunatic asylums mainly contained disturbed people, with basic treatment, heavy restraints and little psychiatric medication. Some early asylums, as in Cairo, had surprisingly modern practices such as music therapy.",
+   "mots_cles": [
+    "insane asylum",
+    "lunatic asylum",
+    "history of psychiatry",
+    "containment",
+    "restraints",
+    "Cairo",
+    "music therapy"
+   ],
+   "texte": "Life in a mental health hospital is usually pretty predictable and boring - but it wasn’t always that way. Go back a few hundred years, and mental health hospitals were a very different place. Often called the less politically-correct “insane asylum” or “lunatic asylum”, they were really more a place for containment of the disturbed than anything else. Treatment was basic and often involved heavy restraints, and psychiatric medication was only in its beginning stages. While some early reports of asylums in places like Cairo had surprisingly modern innovations like music therapy, institutions were a far cry from what they are today."
+  },
+  {
+   "id": 18,
+   "debut": 466.69,
+   "fin": 491.64,
+   "temps_estime": false,
+   "titre": "Why people were once committed to asylums",
+   "resume": "People could easily be sent to an asylum for erratic public behavior or other social offences. Families also committed relatives who embarrassed them, often independent women or LGBT people coming out.",
+   "mots_cles": [
+    "wrongful institutionalization",
+    "family commitment",
+    "independent women",
+    "LGBT",
+    "social deviance",
+    "asylum history"
+   ],
+   "texte": "And the reasons people wound up in them were different as well. With psychiatric science far from its current developed stage, it was easy to get “sent to the nuthouse” for behaving erratically in public or other social crimes. It was also not uncommon for family members to have their own kin committed because they were acting in ways they determined to embarrass the family - often women who were acting too independent, or members of the LGBT community who were stepping out of the closet."
+  },
+  {
+   "id": 19,
+   "debut": 491.64,
+   "fin": 504.66,
+   "temps_estime": false,
+   "titre": "Electroshock and lobotomies",
+   "resume": "Some 19th and 20th century advances in psychiatric treatment were also barbaric. They included electroshock therapy and lobotomies that surgically altered personality to make patients compliant.",
+   "mots_cles": [
+    "lobotomy",
+    "electroshock therapy",
+    "barbaric treatments",
+    "history of psychiatry",
+    "compliance",
+    "personality change"
+   ],
+   "texte": "And while treatment advanced in the 19th and twentieth century, sometimes those new advances were equally barbaric - including electroshock therapy and even lobotomies to surgically alter the patient’s personality to make them more compliant."
+  },
+  {
+   "id": 20,
+   "debut": 504.66,
+   "fin": 527.34,
+   "temps_estime": false,
+   "titre": "Modern regulation of electroconvulsive therapy",
+   "resume": "Electroconvulsive therapy still exists but is tightly regulated in most countries, used short term when evidence supports it and the patient consents. Even for the criminally insane, care focuses on medication and more autonomy.",
+   "mots_cles": [
+    "electroconvulsive therapy",
+    "ECT",
+    "patient consent",
+    "regulation",
+    "criminally insane",
+    "modern psychiatry",
+    "autonomy"
+   ],
+   "texte": "So do any of these barbaric institutions still exist? While some treatments like electroconvulsive therapy do still exist, they are carefully regulated in most countries and will only be undertaken as a short-term solution if evidence shows that the patient could benefit from it and they consent. Even with the most high-risk residents like the criminally insane, the focus will be on managing their conditions with medication and giving them a higher degree of autonomy."
+  },
+  {
+   "id": 21,
+   "debut": 527.34,
+   "fin": 548.69,
+   "temps_estime": false,
+   "titre": "John Hinckley Jr's release controversy",
+   "resume": "John Hinckley Jr, who nearly killed President Reagan, was allowed to leave his mental hospital in 2016 to live with his mother under strict conditions. Critics wanted him to stay incarcerated, but he had been held in a hospital and was judged no longer a threat.",
+   "mots_cles": [
+    "John Hinckley Jr",
+    "Ronald Reagan",
+    "assassination attempt",
+    "2016 release",
+    "conditional release",
+    "controversy"
+   ],
+   "texte": "There was controversy when attempted assassin John Hinckley Jr, who had nearly killed President Reagan, was allowed to be released from his mental hospital in 2016 to live at his mother’s home - with strict conditions. While many people felt an attempted assassin should remain incarcerated, he wasn’t in prison - he was in a mental health hospital, and they felt he was no longer a threat to himself or others."
+  },
+  {
+   "id": 22,
+   "debut": 548.69,
+   "fin": 563.85,
+   "temps_estime": false,
+   "titre": "Dinner at the facility",
+   "resume": "Dinner resembles the other meals but is heartier. It usually consists of a meat and starch stew with vegetable sides.",
+   "mots_cles": [
+    "dinner",
+    "stew",
+    "hospital meals",
+    "evening routine",
+    "food",
+    "mental hospital"
+   ],
+   "texte": "But for you, there’s still some work to be done - starting with nighttime. Dinner is similar to the other meals of the day, but with heartier options. You’ll usually get a stew with meat and starch, and some vegetable sides. Afterward, there will be some time to socialize and unwind, and then it’s time for closure"
+  },
+  {
+   "id": 23,
+   "debut": 563.85,
+   "fin": 576.19,
+   "temps_estime": false,
+   "titre": "Closure group at the end of the day",
+   "resume": "After some time to socialize, closure group reviews the day and the goals patients set. Social workers help those who missed their goals stay positive and look to the next day.",
+   "mots_cles": [
+    "closure group",
+    "daily review",
+    "goals",
+    "social workers",
+    "positive thinking",
+    "evening therapy"
+   ],
+   "texte": "group. This is where you’ll review the day and discuss any goals you set. This can be stressful for some if they didn’t reach their goals, but the social workers will be quick to redirect people to look on the positive side and look ahead to the next day."
+  },
+  {
+   "id": 24,
+   "debut": 576.19,
+   "fin": 600.4,
+   "temps_estime": false,
+   "titre": "Night medication and lights out",
+   "resume": "Before bed, residents line up for nightly medication, often to help them sleep. A strict lights-out time ensures a full night's rest before the routine starts again.",
+   "mots_cles": [
+    "night medication",
+    "medication line",
+    "sleep aid",
+    "lights out",
+    "bedtime",
+    "sleep schedule"
+   ],
+   "texte": "There’s just one more piece of business to take care of. Before bed, everyone has to line up for their nightly medication. While not everyone takes medication throughout the day, it’s likely that everyone will be taking at least one thing before bed - often to help with sleep. And speaking of sleep, it’s tightly regulated like everything else. The facility has a strict lights-out time to ensure everyone has enough time for a full night’s sleep - because tomorrow, the whole routine begins again."
+  },
+  {
+   "id": 25,
+   "debut": 600.4,
+   "fin": 633.25,
+   "temps_estime": false,
+   "titre": "Every day differs, but the goal is release",
+   "resume": "Routines vary as patients leave and arrive, and days can be calm or chaotic. A functioning mental health hospital aims to return residents to society healthier and better able to manage their condition; the video ends by recommending related videos.",
+   "mots_cles": [
+    "recovery",
+    "discharge",
+    "reintegration into society",
+    "unpredictable days",
+    "goal of treatment",
+    "outro"
+   ],
+   "texte": "And it’ll be just like the previous day - right? Not exactly. Every day has wild cards. Routines will vary, some patients will leave, and new patients will come in. Some days are relaxing, other days are chaotic, but a functioning mental health hospital has one goal - to prepare its residents for the day they walk out that door, better able to manage their condition, and be a healthy and productive member of society. For more on life in an asylum, check out “Journalist Goes Undercover At Insane Asylum and Becomes Prisoner”, or watch “The World’s Craziest ER Stories” for what goes on at a different kind of hospital."
+  }
+ ]
+}
