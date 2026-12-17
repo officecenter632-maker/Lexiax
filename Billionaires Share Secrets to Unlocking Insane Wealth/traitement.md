@@ -8,3 +8,6 @@ Départ : début de la vidéo. Méthode : lecture par tranches d'environ 30 min,
 
 Reprise à la ligne 2554 (travail précédent vérifié : 86 segments, lignes 1 à 2553, OK).
 - Lignes 2554 à 3477 (min 90.0 à 123.5) : 41 segments (id 87 à 127). Fin de la liste de milliardaires (un segment par personne), vidéo sur les pertes d'argent (joueurs, Hanergy, loterie), Enron (6 segments), vidéo sur les super yachts. Coupures toutes en fin de ligne (temps_estime false). Noms mal transcrits laissés tels quels (ex. « Azam » = Azzam, « Cooney and Nagle » = Kuehne + Nagel). Tranche terminée à la fin de la vidéo sur les yachts (un peu plus de 30 min). Prochaine étape : ligne 3478.
+
+Reprise à la ligne 3478 (travail précédent vérifié : 127 segments, lignes 1 à 3477, OK).
+- Lignes 3478 à 4366 (min 123.6 à 155.4) : 43 segments (id 128 à 170). Jeunes milliardaires, que peut-on acheter avec un milliard (dont sponsor Lemonade), liste des 15 startups (un segment par entreprise). Speech douteux : « Alexander Anderson » = Alexandra Andresen, « Nathan blark » = Blecharczyk, « 133% stake » (probablement 13,3 %), Musk à « $22.6 billion » (probablement 226), Facebook « $138 billion » pour Zuckerberg. Texte laissé tel quel. Prochaine étape : ligne 4367.
