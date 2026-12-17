@@ -1,0 +1,749 @@
+{
+ "version": 1,
+ "video_id": "o4YO_3-MIvA",
+ "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+ "duree_s": 3293.3,
+ "avancement": {
+  "lignes_traitees": 1770,
+  "fin_traitee_s": 1826.99,
+  "nb_lignes_total": 3211,
+  "complet": false
+ },
+ "nb_segments": 42,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.1,
+   "fin": 43.45,
+   "temps_estime": false,
+   "titre": "Ice ages, warming and the nuclear reversal",
+   "resume": "Earth goes through ice ages and currently enjoys a mild climate that greenhouse gas emissions are warming. Thousands of nuclear warheads could reverse this trend and trigger an artificial ice age, raising the question of surviving a nuclear winter.",
+   "mots_cles": [
+    "ice age",
+    "climate change",
+    "greenhouse gases",
+    "nuclear weapons",
+    "nuclear winter",
+    "global cooling"
+   ],
+   "texte": "The Earth periodically experiences periods of cooling, known as ice ages, the last of which ended several tens of thousands of years ago. Today, we are comfortably experiencing a period of mild climate, which means mild winters in most places around the world and year-round sunshine in California. But today we are also capable of artificially altering the environment and are already doing so through the uncontrolled release of greenhouse gases into the atmosphere, which are warming the planet. But with thousands of nuclear warheads around the world ready to detonate, this warming trend could reverse very quickly and send us straight into an artificial ice age. Welcome to another infographic episode. Today we ask, how can we survive a nuclear winter?"
+  },
+  {
+   "id": 2,
+   "debut": 43.45,
+   "fin": 90.71,
+   "temps_estime": true,
+   "titre": "Sagan and Pollack's nuclear winter study",
+   "resume": "Astrophysicist Carl Sagan and James B. Pollack co-authored 1980s research on the climate effects of nuclear war. Debris, soot and aerosols would block sunlight for years and could cool the planet by as much as 22°C.",
+   "mots_cles": [
+    "Carl Sagan",
+    "James Pollack",
+    "nuclear winter",
+    "soot",
+    "aerosols",
+    "dust clouds",
+    "blocked sunlight",
+    "22 degrees cooling"
+   ],
+   "texte": "Legendary astrophysicist Carl Siegen co-authored a 1980s paper called \"Climate and Smoke,\" an assessment of nuclear winter. In this groundbreaking essay, Siegen and his partner James B. Pollock explored the physical consequences of nuclear war on our planet and found that such a war would not only devastate countries but could also potentially disrupt the global climate. By evaporating debris and filling the atmosphere with ash, soot, and aerosols, a nuclear war would create global dust clouds that would block sunlight for years, preventing solar energy from reaching the planet's surface. This will trigger a cascading cooling effect that will lower global temperatures by as much as 22°C, turning sunny California into something more like windy Seattle. The world will enter an artificial ice age."
+  },
+  {
+   "id": 3,
+   "debut": 90.71,
+   "fin": 113.92,
+   "temps_estime": true,
+   "titre": "Even a 10-degree drop would be dramatic",
+   "resume": "Recent research suggests Sagan and Pollack's estimates were somewhat exaggerated. Even a 10° temperature drop would shorten crop growing seasons and disrupt weather patterns and ocean currents.",
+   "mots_cles": [
+    "temperature drop",
+    "fragile environment",
+    "growing season",
+    "crops",
+    "ocean currents",
+    "weather disruption"
+   ],
+   "texte": "However, recent research has shown that Sagen and Pollock's original estimates may have been somewhat exaggerated. Our environment is incredibly fragile, and even a 10° drop in temperature will have dramatic consequences. Not only will lower temperatures greatly shorten growing seasons for crops, but all that blocked sunlight will wreak havoc on weather patterns and ocean currents that help maintain the world's mild weather today."
+  },
+  {
+   "id": 4,
+   "debut": 113.92,
+   "fin": 162.95,
+   "temps_estime": true,
+   "titre": "Europe without the North Atlantic Drift",
+   "resume": "The North Atlantic Drift carries warm equatorial water to Northern Europe and gives it mild winters and warm summers. If it stopped, Europe would resemble Canada, the Mediterranean would be too cold to swim in and harvests would collapse.",
+   "mots_cles": [
+    "North Atlantic Drift",
+    "Europe climate",
+    "ocean current",
+    "Mediterranean",
+    "harvest collapse",
+    "Canada-like weather"
+   ],
+   "texte": "The North Atlantic Drift is an ocean current that brings warm water heated by the sun at the equator to Northern Europe, which in turn is the reason why Europe is so far north but has mild weather and warm summers. With the decrease in sunlight, this flow will stop completely . And without the circulation of warm water across Europe and the Mediterranean, Europe would begin to experience weather similar to that prevalent in Canada today, and the famous summer beaches of Spain and France would be a thing of the past. And in fact , almost all of the Mediterranean would be too cold for swimming. But it's not just sunny beaches that would fall victim to a nuclear winter. The North Atlantic Drift also contributes to favorable weather for growing crops in Europe. And without it, Europe would suffer a catastrophic drop in harvests during what little growing season might remain because of all the dust in the atmosphere."
+  },
+  {
+   "id": 5,
+   "debut": 162.95,
+   "fin": 183.25,
+   "temps_estime": true,
+   "titre": "Loss of the Gulf Stream on the US coast",
+   "resume": "The Gulf Stream moves warm water from the Gulf of Mexico along the US East Coast into southern Canada. Global cooling reaching the equator would stop it and remove this temperature moderation.",
+   "mots_cles": [
+    "Gulf Stream",
+    "US East Coast",
+    "Gulf of Mexico",
+    "ocean circulation",
+    "southern Canada",
+    "global cooling"
+   ],
+   "texte": "The East Coast of the United States also depends on ocean currents for its mild weather. And global cooling that reached the equator would stop the Gulf Stream along the coast of the United States. The Gulf Stream, which originates in the Gulf of Mexico , circulates warm water along the east coast of the United States and into southern Canada, helping to moderate temperatures in the area during the spring and summer."
+  },
+  {
+   "id": 6,
+   "debut": 183.25,
+   "fin": 241.16,
+   "temps_estime": true,
+   "titre": "Mass starvation and a decade of famine",
+   "resume": "Blocked sunlight would prevent growing enough food for everyone, causing mass starvation. Even a regional exchange of a few hundred low-yield weapons could cause a 10-year nuclear winter, outlasting non-perishable food stocks and leading to vitamin deficiencies and disease.",
+   "mots_cles": [
+    "famine",
+    "mass starvation",
+    "food stocks",
+    "regional nuclear war",
+    "low-yield weapons",
+    "vitamin deficiency",
+    "disease"
+   ],
+   "texte": "The cold temperatures would be hard enough to deal with, but all that blocking of sunlight would also shorten growing seasons for crops. Due to a significant reduction in sunlight, humanity will not be able to grow enough crops to feed everyone alive today, and mass starvation will ensue. If the current stock of non- perishable goods could be distributed evenly and fairly, which is a dubious circumstance in a post-apocalyptic world, perhaps the majority of the population could survive a short-lived nuclear winter. The duration and severity of a nuclear winter would ultimately depend on the number of weapons exchanged between the parties. But even a small regional exchange of just a few hundred low-yield weapons is estimated to plunge the Earth into a 10-year nuclear winter. Even with today's large stocks of non- perishable goods, most of the population simply cannot survive a decade of famine. However, those who survive will face devastating vitamin and mineral deficiencies, leading to disease and illness, further reducing the human population."
+  },
+  {
+   "id": 7,
+   "debut": 241.16,
+   "fin": 284.8,
+   "temps_estime": false,
+   "titre": "UV radiation after ozone destruction",
+   "resume": "A nuclear war would destroy the ozone layer, so sunlight breaking through would carry dangerous ultraviolet radiation. Survivors would need strong sunscreen and UV-filter glasses to avoid burns, skin cancer and blindness.",
+   "mots_cles": [
+    "ozone layer",
+    "ultraviolet rays",
+    "sunscreen",
+    "sunburn",
+    "skin cancer",
+    "sunglasses",
+    "blindness"
+   ],
+   "texte": "In the midst of nuclear winter, you'll probably be glad to see a few rays of sunlight through clouds full of choking dust. But be careful, this sunlight can be deadly. This is because a nuclear war would destroy the ozone layer, meaning that protection from the sun's harmful ultraviolet rays would be unlikely. Unless you apply the strongest sunscreen you can find, excessive sun exposure will lead to severe sunburn and cancer. Your eyes will be especially sensitive to this intense ultraviolet radiation. And it is extremely important to wear safety glasses or sunglasses with UV filters to prevent blindness. Because ultraviolet rays can damage your eyes even if you don't feel it. Your vision can become seriously impaired, and you won't realize what's happening until it's too late."
+  },
+  {
+   "id": 8,
+   "debut": 284.8,
+   "fin": 348.0,
+   "temps_estime": true,
+   "titre": "The Toba supereruption bottleneck",
+   "resume": "About 75,000 years ago the Lake Toba supervolcano in Sumatra cooled the planet by 3-5°C for several years. It is widely linked to a genetic bottleneck that reduced humans to roughly 3,000-10,000 individuals, so our ancestors already survived a comparable winter.",
+   "mots_cles": [
+    "Toba supervolcano",
+    "Sumatra",
+    "volcanic winter",
+    "genetic bottleneck",
+    "human evolution",
+    "Tambora",
+    "year without a summer"
+   ],
+   "texte": "Nuclear winter would certainly be a nightmare scenario, but it can be survived. After all, your ancestors have already survived. This is true. We are the descendants of a very small group of people who survived an ancient nuclear winter. 75,000 years ago, a supervolcano at what is now Lake Toba in Sumatra erupted with the equivalent of thousands of nuclear bombs, and was 100 times more powerful than the 1815 eruption of Mount Tambora, which caused the year 1816 to be a yearless year, spewing 6 billion tons of sulfur dioxide into the atmosphere. The eruption lowered global temperatures by 3-5°C for 3 years and led to further cooling that lasted for decades. Although scientists disagree on the extent of the cooling, the Toba supereruption is widely attributed to creating a genetic bottleneck in human evolution, during which the human population suddenly shrank to an estimated 3,000-10,000 individuals. So while nuclear winter sounds bad, know that you were already genetically predisposed to survive it."
+  },
+  {
+   "id": 9,
+   "debut": 348.0,
+   "fin": 377.49,
+   "temps_estime": true,
+   "titre": "Survival step one: insulation against cold",
+   "resume": "The first priority in a nuclear winter is staying warm by insulating your home, for example with spray foam. Fuel and even trees would quickly become scarce.",
+   "mots_cles": [
+    "survival",
+    "cold",
+    "home insulation",
+    "spray foam",
+    "fuel shortage",
+    "keeping warm"
+   ],
+   "texte": "But how exactly can you reduce your chances of survival? First, you will need to deal with the biggest threat – the cold . Insulating your home will be crucial to keeping it warm. And if you know nothing about insulation or construction, now is the time to at least learn how to use spray foam insulation materials. Fuel supplies will run out very quickly, and even trees may become rare if there is not enough sunlight for them to grow. You will need to protect yourself from the cold as much as possible, while at the same time maintaining as much warmth as possible at all times."
+  },
+  {
+   "id": 10,
+   "debut": 377.49,
+   "fin": 410.4,
+   "temps_estime": true,
+   "titre": "Survival step two: safe drinking water",
+   "resume": "A nuclear winter could turn the world into a frozen desert with little precipitation, and any snow would likely be contaminated with radioactive debris. Water filters, purification tablets and iodine tablets would be critical.",
+   "mots_cles": [
+    "drinking water",
+    "water filter",
+    "purification tablets",
+    "iodine tablets",
+    "contaminated snow",
+    "frozen desert",
+    "fallout"
+   ],
+   "texte": "Secondly, you will need to provide yourself with a source of fresh drinking water. A nuclear winter paradoxically would not necessarily result in snow, as weather disruptions and the lack of evaporation, and therefore precipitation, could turn the world into a frozen desert. Even if there is snow where you are, it is likely to be heavily contaminated with radioactive or other particles from the trillions of tons of debris thrown into the atmosphere by nuclear bombs. Emergency water filters will be critical to your health, as will water purification tablets and possibly iodine tablets for radiation poisoning."
+  },
+  {
+   "id": 11,
+   "debut": 410.4,
+   "fin": 464.68,
+   "temps_estime": true,
+   "titre": "Why airburst bombs limit fallout",
+   "resume": "Survivors are unlikely to be heavily exposed to radiation because nuclear weapons detonate hundreds or thousands of meters in the air to maximize blast damage. Ground bursts would irradiate soil carried by wind, so craters should be avoided.",
+   "mots_cles": [
+    "airburst",
+    "blast wave",
+    "ground detonation",
+    "fallout",
+    "radiation exposure",
+    "craters",
+    "nuclear explosion"
+   ],
+   "texte": "It goes without saying that intense radiation would also be dangerous. But it is actually unlikely that you will be exposed to radiation during a nuclear winter, so avoid the epicenter areas of the explosions. This is because nuclear weapons are designed to explode in the air or at altitudes of several hundred to several thousand meters above the intended target. This is because if the bomb were to explode on the ground, the blast wave would be softened by the terrain in the buildings, which significantly limits the explosive potential of a nuclear bomb. However, high in the air, the blast wave can spread for several miles without being absorbed by hilly terrain or dense clusters of buildings . Detonating in the air also ensures that most of the radiation from the explosion will actually be directed upwards into space, whereas a detonation on the ground will irradiate millions of tons of soil, which will be carried by the wind. So stay away from the big craters and you won't turn into a fallout- style ghoul anytime soon."
+  },
+  {
+   "id": 12,
+   "debut": 464.68,
+   "fin": 511.1,
+   "temps_estime": true,
+   "titre": "Survival step three: food and collapsing food webs",
+   "resume": "Perishable food would vanish and production centers would likely be nuclear targets. Hunting and fishing depend on food webs rooted in sunlight, from plankton and krill to seals and polar bears, so those chains would collapse.",
+   "mots_cles": [
+    "food supply",
+    "food web",
+    "food chain",
+    "hunting",
+    "fishing",
+    "plankton",
+    "sunlight",
+    "collapse"
+   ],
+   "texte": "Your third task will be to secure food supplies. This can be more difficult than finding water or keeping warm, as even perishable goods will quickly become scarce. And since most nuclear weapons are aimed at large production and distribution centers, you're unlikely to find much that can be safely collected without irradiating yourself. Hunting and fishing may seem like viable alternatives, but the world functions according to a complex food web, where organisms feed on each other. And at the very bottom of this food web is the sun. It doesn't matter if you are a polar bear or an Antarctic leopard seal. The food you eat inevitably eats food, which in turn eats something that grows thanks to the sun. Polar bears, for example, hunt seals, which in turn hunt small fish, which in turn feed on krill or sun-dependent plankton. Global food chains are inevitably collapsing."
+  },
+  {
+   "id": 13,
+   "debut": 511.1,
+   "fin": 545.16,
+   "temps_estime": true,
+   "titre": "Humanity can survive nuclear winter",
+   "resume": "With a much smaller population, survivors might manage by hunting, fishing or worse. Like the Toba eruption, nuclear winter would act as a genetic bottleneck that humanity has the means to overcome.",
+   "mots_cles": [
+    "survival",
+    "extinction risk",
+    "cannibalism",
+    "genetic barrier",
+    "Toba",
+    "resilience"
+   ],
+   "texte": "But with a much reduced population, you might be able to rely on hunting and fishing to survive . If not, there are always billions of freshly fried human bodies lying around. A nuclear winter would destroy civilization and possibly push humanity to the brink of extinction. But this is not a threat we have n't faced before. As the Toba supervolcano showed us, we as a species have everything we need to survive and thrive in the face of any disaster. And because these disasters act as genetic barriers, our children will be even more capable of surviving whatever the future throws at them."
+  },
+  {
+   "id": 14,
+   "debut": 545.16,
+   "fin": 600.11,
+   "temps_estime": true,
+   "titre": "Sasha Yuchenko's Chernobyl night shift",
+   "resume": "Sasha Yuchenko introduces his account of working at the Chernobyl nuclear power plant near Pripyat on April 25, 1986, when reactor four exploded. He was 24, with a wife, Natasha, and a two-year-old son, and arrived for the night shift in a good mood.",
+   "mots_cles": [
+    "Sasha Yuchenko",
+    "Chernobyl",
+    "April 1986",
+    "Pripyat",
+    "Ukraine",
+    "night shift",
+    "survivor story"
+   ],
+   "texte": "My name is Sasha Yuchenko, and I want to tell you the story of how I survived one of the worst man-made disasters the world has ever seen. On April 25, 1986, I was working in the heart of the Chernobyl nuclear power plant when the fourth nuclear reactor exploded. The explosion was huge in itself, and one of my colleagues was almost instantly vaporized. What happened next became one of the world's scariest horror stories . But let me start from the beginning. It was an evening at the station where I worked, which is located near the city of Priryat in northern Ukraine. The sky was a brilliant blue. It was warm. And when my colleagues and I arrived at the station for the night shift , we were in a good mood. I remember the conversation was only about what we would do for the May Day holidays. And we had no idea that the near future would be very different from what we imagined it to be. My wife Natasha was at home with my two-year-old son. I was 24 years old at the time, I had a new family , and I had everything I was looking forward to ."
+  },
+  {
+   "id": 15,
+   "debut": 600.11,
+   "fin": 661.9,
+   "temps_estime": true,
+   "titre": "The flawed reactor four safety test",
+   "resume": "Staff had to run a test on reactor four simulating a power outage, to see whether the steam turbine's rotational energy could power the cooling pumps until generators started. The reactor had a fatal design flaw and the test had failed twice before.",
+   "mots_cles": [
+    "safety test",
+    "reactor four",
+    "power outage",
+    "turbine",
+    "cooling pumps",
+    "generators",
+    "design flaw"
+   ],
+   "texte": "That evening we were told that we would have to conduct a test of reactor number four. A lot of guys didn't like it because we didn't know how to do it. However, we had no choice. A team is a team. We argued about the correct power level at which to begin testing, and did not suspect that there was a design flaw in the reactor. This turned out to be what could be called a fatal design flaw. What we were essentially testing was a simulation of a power outage. You probably guessed that if this happened, it would be very dangerous. But if there was a blackout, the generators would come on. The problem was that it would take about a minute to reach full power. And you simply don't have a minute, because the water that is pumped into the reactor to cool it is not being pumped, and too much heat is being generated. So, the theory was that electricity could be generated from the rotational energy of a steam turbine. Theoretically, this should power the cooling pumps for that minute. So to do the test, we had to simulate this power loss and see if this theory worked. We tried this twice before, but both times the tests failed. Third time lucky–this is not quite how everything turned out."
+  },
+  {
+   "id": 16,
+   "debut": 661.9,
+   "fin": 699.19,
+   "temps_estime": true,
+   "titre": "Ignored safety rules and the power surge",
+   "resume": "Lowering power left the reactor dangerously unstable while safety mechanisms were ignored on orders. Control rods were withdrawn against procedure, then power rose sharply and steam built up.",
+   "mots_cles": [
+    "power surge",
+    "control rods",
+    "safety violations",
+    "unstable reactor",
+    "steam buildup",
+    "Chernobyl"
+   ],
+   "texte": "So we lowered the power levels. This didn't go very well , and suddenly the reactor became dangerously unstable. We also ignored, and were told to ignore, some vital safety mechanisms. We knew something was wrong, but we were told to continue the test. We removed something called the control rods to restore power, but that didn't work very well either. This also violated safety procedures. These rods are something like a fuse. They prevent the reactor from producing too much power. Then the power began to increase, and then increased sharply. We weren't sure what was happening in the reactor. Steam was building up. You could say that back then we had a huge pressure cooker."
+  },
+  {
+   "id": 17,
+   "debut": 699.19,
+   "fin": 731.09,
+   "temps_estime": true,
+   "titre": "The reactor explosion",
+   "resume": "The emergency shutdown reinserted control rods whose graphite tips caused an even bigger power jump, and the rods jammed. At about 1:23:45 the reactor exploded, blowing off the 1,000-ton roof and spreading graphite and radiation.",
+   "mots_cles": [
+    "emergency shutdown",
+    "graphite tips",
+    "reactor explosion",
+    "radiation release",
+    "control rods",
+    "1:23:45"
+   ],
+   "texte": "Then we realized that we had an emergency . We pressed the emergency stop button , which performed an emergency shutdown. Then we reinstalled the control rods, but they jammed. We didn't know that the graphite tips on these rods caused an even bigger jump in power. At 123 and 45 seconds. Then the pressure cooker exploded . The roof of the 1,000-ton installation flew off, and a fireball shot into the sky . The air was filled with dust. Pieces of graphite flew everywhere. Radiation spilled into the atmosphere. It was hell on earth, literally."
+  },
+  {
+   "id": 18,
+   "debut": 731.09,
+   "fin": 773.53,
+   "temps_estime": true,
+   "titre": "Searching for a colleague amid the ruins",
+   "resume": "After the blast Yuchenko looked for the friend closest to the explosion and found he had died near the pumps. Through the destroyed roof he saw a shining beam of light that was in fact deadly radiation.",
+   "mots_cles": [
+    "aftermath",
+    "dead colleague",
+    "destroyed roof",
+    "beam of light",
+    "radiation",
+    "Chernobyl explosion"
+   ],
+   "texte": "We were all in the room shocked. The explosion was so strong that we thought a war had started. The walls closed. It all seemed so unstable. Trust me, I'm a huge person and I'm not afraid of much. But in that moment, I felt tiny, at the mercy of something terrible. Then I went to look for my friend, because he was probably the closest to the explosion. The corridors were dark. There was dust everywhere. I only heard a hiss. He was too close to the pumps. He was dead. I saw that the roof had blown away, and I could see stars in the night sky . And then I saw something amazing, ephemeral, as if God was shining down on us. It was a ray of light. This beam was something more sinister than I could have imagined. It was radiation, and this radiation would kill many people."
+  },
+  {
+   "id": 19,
+   "debut": 773.53,
+   "fin": 807.62,
+   "temps_estime": true,
+   "titre": "Holding the door to the reactor hall",
+   "resume": "Yuchenko held open a jammed heavy door so colleagues could inspect damage in the reactor hall; they all died of radiation poisoning within weeks. The dosimeter was off the scale, but staff did not yet grasp how catastrophic the explosion was.",
+   "mots_cles": [
+    "reactor hall",
+    "jammed door",
+    "dosimeter",
+    "radiation poisoning",
+    "colleagues' deaths",
+    "off the scale"
+   ],
+   "texte": "Then I went with several colleagues to the reactor hall, but the heavy door was jammed. As I said, I'm a big man. Some say it's a bear. I managed to open the door while my friends went inside the hall and tried to figure out how much damage had been done. These guys will all die in the coming days and weeks from radiation poisoning. At that time, we knew that the radiation level was high because the device that showed us the level, the dochemter, showed an arrow that was off the scale. However, at that time, we only thought: \"This is how our work in nuclear energy is lost.\" We had no idea how catastrophic that explosion was."
+  },
+  {
+   "id": 20,
+   "debut": 807.62,
+   "fin": 849.94,
+   "temps_estime": true,
+   "titre": "First symptoms and unaware responders",
+   "resume": "About an hour later Yuchenko felt nauseous and had a sore throat, and by 6 AM he could not walk. Firefighters and residents watching the glow did not know the danger, and many later died.",
+   "mots_cles": [
+    "radiation sickness",
+    "nausea",
+    "firefighters",
+    "residents",
+    "glow",
+    "first responders"
+   ],
+   "texte": "However, after about an hour, I realized something was wrong. And I mean, there's something wrong with me. I started to feel nauseous, and then my throat hurt. Firefighters were already outside at the scene. They also were unaware of the dangerous levels of radiation. And many of these brave boys died slow, horrible deaths. In a neighboring town, people stood in the street , mesmerized by this huge beam of light. Some of these people also died from radiation poisoning. But, as I said, no one really knew the danger they were in. As time went on, I had a good idea, because around 6:00 AM I couldn't even walk. I felt deathly ill. The grim reaper of radiation was inside me, slowly trying to take my life, my child, my loving wife."
+  },
+  {
+   "id": 21,
+   "debut": 849.94,
+   "fin": 896.97,
+   "temps_estime": true,
+   "titre": "A lethal dose of 4.1",
+   "resume": "In hospital a patient warned that early vomiting after irradiation usually means death. Yuchenko had received a dose of 4.1 (the speech says 'seconds'), about 650 times the annual level cited for nuclear workers.",
+   "mots_cles": [
+    "radiation dose",
+    "4.1 sieverts",
+    "vomiting",
+    "hospital",
+    "nuclear worker limit",
+    "prognosis"
+   ],
+   "texte": "I was taken to the hospital, and there several of us talked about what was happening to us, how much radiation we had received. One guy seemed to know what he was talking about and said, “If you’re throwing up that fast, well, that’s a lot, we might even die. In fact, I later learned that vomiting after radiation poisoning means death for most people.\" I found out I had received 4.1 seconds of radiation. You certainly don't know what that means, but let me tell you that it was about 650 times higher than the level that nuclear plant workers are supposed to get. Not in an hour, but in a year. This is 5,000 times more than the average person should receive in an entire year. I knew I had problems. Some of these guys I spoke to in the hospital died horribly. In a sense, you could say they melted from the inside."
+  },
+  {
+   "id": 22,
+   "debut": 896.97,
+   "fin": 935.08,
+   "temps_estime": true,
+   "titre": "KGB, Moscow and bone marrow transplants",
+   "resume": "The KGB arrived and Yuchenko was flown to Moscow with 128 patients without his wife being told. His head was shaved, his hair fell out and he received bone marrow transplants.",
+   "mots_cles": [
+    "KGB",
+    "Moscow hospital",
+    "evacuation",
+    "bone marrow transplant",
+    "hair loss",
+    "secrecy"
+   ],
+   "texte": "Then everything became even more surreal when the KGB arrived at the hospital and started talking to me. Then they told me I had to go to Moscow, and they took me there without even telling my wife. 128 of us made this trip, and it seems that five people from that group died. I mean, they died soon, of course. God knows who died from poisoning in the years that followed. I arrived in Moscow, and one of the first things they did to me was shave my head. This was no time to worry about my appearance, and in any case, within a week, all the hair on my body had simply fallen out. Most of us had trouble breathing. Our eyes hurt, our noses hurt, it seemed like everything hurt. Then we had a bone marrow transplant. Actually, I had a lot of them."
+  },
+  {
+   "id": 23,
+   "debut": 935.08,
+   "fin": 997.92,
+   "temps_estime": true,
+   "titre": "The false recovery and radiation burns",
+   "resume": "Acute radiation poisoning brought a deceptive calm phase before his skin ulcerated and turned black on the shoulder, hip and calf that had touched the door. Surgeries and skin grafts followed.",
+   "mots_cles": [
+    "latent phase",
+    "radiation burns",
+    "ulcers",
+    "skin grafts",
+    "acute radiation syndrome",
+    "surgery"
+   ],
+   "texte": "What's really strange and creepy is that I and a lot of the guys suddenly felt a lot better. We did not know that with such a high level of radiation poisoning, a kind of period of calm sets in, a break in the chaos happening inside. You think you're getting better, but then the worst begins . For me, the worst moment was when I threw back the sheets one day and saw my ulcerated skin dead. The worst parts of me were my shoulders, hips, calves. And that's because when I was holding that door, those body parts were exposed to very high levels of radiation. If I went inside, it would be the end of the game for me. It felt like parts of my body were just being eaten alive. Pieces of me just turned black. It was horrible to watch. I was turning into a monster, into a kind of radioactive mutant. But I was lucky. I had surgeries and had a lot of skin grass. I didn't die, but when they told me I might lose my arm, I was a little upset. She was saved, but she remained in bandages for the next 70 years of my life. Even now, I occasionally see ulcers on the areas of skin that were most exposed to radiation."
+  },
+  {
+   "id": 24,
+   "debut": 997.92,
+   "fin": 1028.1,
+   "temps_estime": true,
+   "titre": "Microsurgery and destroyed bone marrow",
+   "resume": "Microsurgery in Berlin moved blood vessels from Yuchenko's leg to his arm, saving it. A colleague with similar operations died within a month because radiation destroys bone marrow and white blood cells, leaving no defense against infection.",
+   "mots_cles": [
+    "microsurgery",
+    "Berlin",
+    "bone marrow",
+    "white blood cells",
+    "infection",
+    "amputation risk"
+   ],
+   "texte": "One of the saving moments was that I was sent to Berlin for microsurgery, during which blood vessels were transferred from my leg to my arm. As I said, I was lucky . I am a happy person. One of the guys who worked next to me had undergone similar surgeries. He went blind, and then died within a month of being exposed to radiation. What happened to him and to all of us was that the bone marrow cells were destroyed by radiation, which caused a decrease in the number of white blood cells . When this happens, you can't fight the infection, and that's when you start to slowly get eaten alive from the inside."
+  },
+  {
+   "id": 25,
+   "debut": 1028.1,
+   "fin": 1074.88,
+   "temps_estime": true,
+   "titre": "Life and stigma after Chernobyl",
+   "resume": "Yuchenko spent a year in hospitals and years in rehabilitation, and was advised not to have another child because of leukemia risk. People avoided him as a Chernobyl 'monster', but he says he survived and is happy.",
+   "mots_cles": [
+    "long-term effects",
+    "leukemia",
+    "stigma",
+    "rehabilitation",
+    "Chernobyl survivor",
+    "recovery"
+   ],
+   "texte": "I spent a total of 1 year in hospitals, and then had to return to rehabilitation regularly for years. I was told that I should not have another child because the chances of this child developing leukemia are very high. From time to time I feel sick, and I wonder when the worst will happen. But so far, my good old body has been recovering wonderfully. My wife supported me, and sometimes it wasn't easy. People knew about what happened to me and thought I was a walking time bomb. They crossed the street when they saw me because they thought I would give them poison. To them, I was one of the Chernobyl monsters who walked around with a radiation hazard sign on his back. But I'm here, and I'm happy. I think I can now safely say that I survived Chernobyl. My name is Sasha Vchenko, and this is my story."
+  },
+  {
+   "id": 26,
+   "debut": 1074.88,
+   "fin": 1109.25,
+   "temps_estime": false,
+   "titre": "How nuclear reactors work",
+   "resume": "Reactors produce thermal energy, usually converted to electricity, by sustaining a fission chain reaction of heavy nuclei such as uranium-235. They cannot simply be bought, yet one person was determined to have one.",
+   "mots_cles": [
+    "nuclear reactor",
+    "fission",
+    "chain reaction",
+    "neutrons",
+    "uranium-235",
+    "thermal energy",
+    "electricity"
+   ],
+   "texte": "Nuclear reactors are not equipment you see every day. They are designed to produce thermal energy, which can be used as such or converted into mechanical energy, and most often into electrical energy. They work by sustaining a chain reaction that creates a constant stream of neutrons produced by the fission of heavy nuclei. The most common of which is uranium-235, which produces heat. There are many different types of nuclear reactors, but you definitely won't be able to buy one online. However, there was one guy who was determined to buy himself a reactor."
+  },
+  {
+   "id": 27,
+   "debut": 1109.25,
+   "fin": 1160.01,
+   "temps_estime": false,
+   "titre": "The Nuclear Boy Scout of Golf Manor",
+   "resume": "In 1995 residents of Golf Manor, Michigan saw hazmat crews removing radioactive material because a teenager had built a breeder reactor in his mother's shed. David Charles Hahn became known as the Radioactive Boy Scout.",
+   "mots_cles": [
+    "David Hahn",
+    "Radioactive Boy Scout",
+    "Golf Manor",
+    "Michigan",
+    "breeder reactor",
+    "shed",
+    "hazmat"
+   ],
+   "texte": "Welcome to this episode of Infographics, the Boy Scout who tried to build a nuclear reactor. Imagine one day you open the curtains in your bedroom and look out the window to see a strange green glow resonating from your neighbor's shed, and then you notice government trucks loading barrels marked \" radioactive\" by men dressed in hazmat suits outside your house. You might think you've landed on the set of the latest Hollywood science fiction blockbuster. But in 1995, for the residents of Golf Manor, Michigan, it wasn't made for television drama. A young teenager built a nuclear breeder reactor in his mother's shed. The crazy idea came to him while he was working on his atomic energy merit badge, trying to earn Eagle Scout status. The boy's name was David Charles Horn, who, not surprisingly, is sometimes called the Radioactive Boy Scout or the Nuclear Boy Scout."
+  },
+  {
+   "id": 28,
+   "debut": 1160.01,
+   "fin": 1242.59,
+   "temps_estime": true,
+   "titre": "David Hahn's personality and interviews",
+   "resume": "Journalist Ken Silverstein interviewed Hahn in the late 1990s about experiments done with coffee filters and pickle jars using radium and nitric acid. Hahn was a shy, emotional teenager whose science took time from friends and girlfriend Heather.",
+   "mots_cles": [
+    "Ken Silverstein",
+    "Harper's",
+    "David Hahn",
+    "backyard lab",
+    "radium",
+    "nitric acid",
+    "girlfriend Heather"
+   ],
+   "texte": "So how did teenager David Horne go from being a normal, clueless schoolboy to a nuclear reactor designer? Ken Silverstein is an American journalist who was once the Washington editor and blogger at Harper's magazine. He met with David in the late 90s to try to find out exactly what happened, hearing the story firsthand . He described David as strangely indifferent, though polite, until they began discussing his nuclear adventures. Then, for 5 hours, David enthusiastically talked about the work in his backyard lab. He explained to Silverstein that he had used coffee filters and pickle jars to work with deadly substances such as radium and nitric acid while developing his reactor. David was a shy teenager, so he only confided in a few friends about his crazy and ambitious project, but he never let anyone watch his experiments. He told Silverstein: “I was a very emotional child, and these experiments gave me a way to distract myself from that. They instilled a certain respect in me.\" The more David did science, the less time he had for friends. Although he had a girlfriend, Heather Bate, during his school years. Heather was three years younger than David, and she says he was sweet and caring, but not always ideal for dating. Heather's mom described David this way. He was a good kid and always presentable, but we had to tell him not to talk to anyone. He could eat and drink, but for God's sake, don't talk to guests about the chemical composition of the food."
+  },
+  {
+   "id": 29,
+   "debut": 1242.59,
+   "fin": 1295.87,
+   "temps_estime": true,
+   "titre": "The atomic energy merit badge",
+   "resume": "Working toward Eagle Scout, Hahn chose the Atomic Energy merit badge, awarded May 10, 1991. He visited a hospital radiology department and built a reactor model from a juice can, hangers, straws, matches and rubber bands.",
+   "mots_cles": [
+    "Boy Scouts",
+    "Eagle Scout",
+    "merit badge",
+    "atomic energy",
+    "radioisotopes",
+    "reactor model"
+   ],
+   "texte": "But how did David go from this somewhat eccentric student experimenter to the guy with the reactor? David was a Boy Scout, and Eagle Scouts must earn 21 merit badges. 11 are mandatory, such as first aid and civics . The last 10 are optional, and scouts can choose from dozens of options, ranging from American business to carpentry. Of course, David decided to specialize and receive a badge for merit in nuclear energy. He was awarded the Badge for Merit in Atomic Energy on May 10, 1991, 5 months before his 15th birthday. To earn the badge, David visited the hospital's radiology department to learn about the medical uses of radioisotopes. He drew a picture showing how nuclear fission occurs, but most importantly, David built a model of a reactor using simple household items including a juice can, clothes hangers, soda straws, matches, and rubber bands. The scouts were impressed, but David had much greater ambitions."
+  },
+  {
+   "id": 30,
+   "debut": 1295.87,
+   "fin": 1348.2,
+   "temps_estime": true,
+   "titre": "Letters to nuclear agencies",
+   "resume": "Posing as a physics teacher, Hahn wrote up to 20 letters a day to the Department of Energy, the NRC and industry groups. NRC isotope official Donald Erb told him how to isolate radioactive elements and listed isotopes able to sustain a chain reaction.",
+   "mots_cles": [
+    "NRC",
+    "Donald Erb",
+    "fake physics teacher",
+    "letters",
+    "isotopes",
+    "Department of Energy",
+    "beryllium"
+   ],
+   "texte": "He worked , writing up to 20 letters a day, pretending to be a physics teacher at Chippoa Valley High School. This budding young entrepreneur reached out to groups such as the U.S. Department of Energy, the Nuclear Regulatory Commission, or NRC, the American Nuclear Society, the Edison Electric Institute , the Atomic Industry Forum, and the Nuclear Energy Industry Trade Group in his merit badge brochure. He received a variety of information. The NRC was by far the most helpful, and David managed to enlist AY's director of isotope production and distribution, Donald Herb. The coat of arms gave advice on isolating certain radioactive elements. He provided a list of isotopes that could support a chain reaction and shared information that soon proved vital to David's plans. Nothing produces neutrons as well as burilium. The NRC provided David with all the information he needed to build the reactor, and all he had to do was find the raw materials."
+  },
+  {
+   "id": 31,
+   "debut": 1348.2,
+   "fin": 1404.17,
+   "temps_estime": true,
+   "titre": "Sourcing isotopes and hunting uranium",
+   "resume": "Hahn listed household sources: americium in smoke detectors, radium in luminous clocks, uranium in pitchblende and thorium in gas lanterns. After building a neutron gun he searched Michigan for uranium and ordered samples as a fake professor, but got too little.",
+   "mots_cles": [
+    "smoke detectors",
+    "americium",
+    "pitchblende",
+    "uranium",
+    "neutron gun",
+    "Geiger counter",
+    "Lake Huron"
+   ],
+   "texte": "He printed out a shopping list of items that contained very small amounts of the 14 radioactive isotopes needed for the first step. The radium-241 he discovered could be found in smoke detectors. Radium-226 is found in antique clocks with luminous dials, uranium-238 and small amounts of uranium-235 are found in a black ore called pitchblende, and thorium-232 is found in Coleman- type gas lanterns . David had created a neutron gun and was ready for irradiation. He thought that uranium-235, which is used in atomic weapons, would provide the greatest reaction. But getting uranium is not an easy task. He drove hundreds of miles across upper Michigan searching for hot rocks with his Geiger counter. But all he could find was a quarter of a trunk of pitchblende, a radioactive mineral rich in uranium, on the shores of Lake Huron. He also posed as a professor again, purchasing materials for a nuclear research laboratory. He received a few samples, but they weren't enough."
+  },
+  {
+   "id": 32,
+   "debut": 1404.17,
+   "fin": 1455.05,
+   "temps_estime": true,
+   "titre": "Extracting thorium and radium",
+   "resume": "Hahn turned to thorium-232, which neutron bombardment converts to uranium-233, burning thousands of lantern mantles with a blowtorch. He scavenged radium paint from old dials and concentrated it with barium sulfate from a hospital.",
+   "mots_cles": [
+    "thorium-232",
+    "uranium-233",
+    "lantern mantles",
+    "radium paint",
+    "barium sulfate",
+    "junkyards",
+    "isotope extraction"
+   ],
+   "texte": "In the end, he decided to abandon uranium and instead find some thorium-232, which, when bombarded with neutrons, forms uranium-233. David knew from his Boy Scout merit badge pamphlet that the shell used in commercial gas lanterns is coated with a compound containing thorium-232. He bought thousands of lantern shells from surplus stores and, using a blowtorch, turned them into a pile of ash to extract the thorium-232. Next, David needed radium. He knew that radium was used in paint on watch dials, automobiles, and airplane dashboards until the late 1960s. So he began visiting junkyards and antique shops in search of dashboard panels or clocks coated with radium. When he had enough, David took a sample of barium sulfate from the local hospital's X-ray department and used it to concentrate the radium ."
+  },
+  {
+   "id": 33,
+   "debut": 1455.05,
+   "fin": 1497.1,
+   "temps_estime": true,
+   "titre": "Building the mini breeder reactor",
+   "resume": "At 17 Hahn tried to build a model breeder reactor without the enriched uranium a chain reaction would need. A radiation counter showed levels far higher weeks after assembly, although no critical mass was reached.",
+   "mots_cles": [
+    "breeder reactor",
+    "critical mass",
+    "enriched uranium",
+    "radiation counter",
+    "Golf Manor laboratory"
+   ],
+   "texte": "Now that he was 17 years old, he had made significant progress, and David planned to build a model of a breeder reactor, but he needed at least 30 pounds of enriched uranium to sustain a chain reaction. He was determined to go as far as possible, trying to make his different radioisotopes interact with each other. David said that no matter what happens, something will turn into something, there will be some action taking place there. He monitored his mini-reactor in the Golf Manor laboratory with a radiation counter. The radiation level a few weeks later was much higher than during assembly. I know I have transformed some radioactive materials. Although there was no critical mass, I know that some of the reactions that occur in the breeder reactor lasted very short periods of time."
+  },
+  {
+   "id": 34,
+   "debut": 1497.1,
+   "fin": 1538.75,
+   "temps_estime": true,
+   "titre": "The police stop that exposed the lab",
+   "resume": "On August 31, 1994, Clinton Township police stopped Hahn over alleged tire theft and found gray powder cubes, switches, clock faces, ores and chemicals in his trunk. The bomb squad and state health department were called.",
+   "mots_cles": [
+    "police",
+    "Clinton Township",
+    "car trunk",
+    "bomb squad",
+    "Department of Public Health",
+    "1994"
+   ],
+   "texte": "He said that on August 31, 1994, at 2:40 a.m., Clinton Township police responded to a call about a young man who had been observed in a residential area allegedly stealing tires from a vehicle. When they caught up with David, they found over 50 cubes of a mysterious gray powder wrapped in foil in the trunk of his car. Small discs and cylindrical metal objects, lampshades, mercury switches, clock faces, ores, fireworks, electronic tubes, and various chemicals and acids. The police were probably confused. They called in the Michigan State Police bomb squad to inspect David's car and the state Department of Public Health, or DPH, to provide radiological assistance."
+  },
+  {
+   "id": 35,
+   "debut": 1538.75,
+   "fin": 1574.51,
+   "temps_estime": true,
+   "titre": "Contamination and federal cleanup",
+   "resume": "Experts found heavily contaminated material in the barn, including americium and thorium-232, with one vegetable can reading about 1,000 times background. The barn was sealed and federal help requested.",
+   "mots_cles": [
+    "contamination",
+    "americium",
+    "thorium",
+    "cleanup",
+    "sealed barn",
+    "background radiation",
+    "federal government"
+   ],
+   "texte": "State radiological experts found aluminum pie pans, acid cans, Pyrex glasses, milk crates and other materials scattered throughout David's makeshift laboratory in the barn. Much of this material was contaminated with excessive levels of radioactive materials, especially ammonium-241 and thorium- 232. I wonder how high? For example, a can of vegetables registered 50,000 pulses per minute, which is about 1,000 times higher than normal background radiation levels. After determining that no radioactive materials had leaked outside the barn, state authorities sealed it and asked the federal government for help."
+  },
+  {
+   "id": 36,
+   "debut": 1574.51,
+   "fin": 1629.45,
+   "temps_estime": true,
+   "titre": "Aftermath and death of David Hahn",
+   "resume": "Hahn became depressed after his lab was destroyed, was mocked at school and joined the Navy. EPA scientists thought exposure may have shortened his life; he died on September 27, 2016, aged 39, from alcohol poisoning rather than radiation.",
+   "mots_cles": [
+    "David Hahn death",
+    "depression",
+    "Navy",
+    "EPA",
+    "alcohol poisoning",
+    "2016"
+   ],
+   "texte": "Unfortunately, after the closure of his laboratory, David fell into a serious depression. Years of painstaking work were thrown into the trash or buried deep underground. The students of Chibua Valley began to call him the radioactive boy. And when his girlfriend Heather sent David Valentine balloons to his high school, they were confiscated by the principal, who apparently feared they had been inflated with chemical gases David needed to continue his experiments. David hoped to pursue a career as a nuclear power engineer, but ultimately joined the Navy. Scientists at the US Environmental Protection Agency believe that his lifespan may have been significantly shortened by exposure to radioactivity, especially because he spent a lot of time in a small, enclosed barn with a large amount of radioactive material. David passed away on Tuesday, September 27, 2016, at the age of 39. His father confirmed that the cause of death was not radiation exposure, but alcohol poisoning."
+  },
+  {
+   "id": 37,
+   "debut": 1629.45,
+   "fin": 1652.41,
+   "temps_estime": true,
+   "titre": "Intro to the most radioactive places",
+   "resume": "People receive radiation daily, mostly from the sun, but large doses, especially from nuclear waste, can be fatal. This introduces a countdown of the most radioactive places on Earth to avoid.",
+   "mots_cles": [
+    "radiation",
+    "nuclear waste",
+    "radioactive places",
+    "red zone",
+    "countdown",
+    "dangerous doses"
+   ],
+   "texte": "We are exposed to radiation every day , most often through the energy of the sun. But large doses can be dangerous or even fatal, especially radiation released from the decay of nuclear and atomic waste. Today we will explore places on our planet in the radioactive red zone. In this infographic episode, we look for the worst of the worst places to avoid. The most radioactive places on Earth."
+  },
+  {
+   "id": 38,
+   "debut": 1652.41,
+   "fin": 1686.69,
+   "temps_estime": true,
+   "titre": "No. 10: Mediterranean Sea dumping",
+   "resume": "The Mediterranean was used as a disposal site for radioactive and toxic waste for almost 30 years, with the Italian mafia accused of dumping. Forty ships carrying radioactive materials have disappeared since 1994.",
+   "mots_cles": [
+    "Mediterranean Sea",
+    "Italy",
+    "mafia",
+    "toxic waste dumping",
+    "missing ships",
+    "radioactive waste"
+   ],
+   "texte": "In 10th place is the Mediterranean Sea, which surrounds the Italian peninsula and its islands. Its waves crash against the coasts of 22 countries in Africa, Europe, the Middle East, and Asia. This idyllic area was used as a disposal site for radioactive and other toxic waste for almost 30 years. The Italian mafia has also been accused of dumping hazardous waste into the Mediterranean Sea, and 40 ships carrying radioactive materials have disappeared since 1994. So it's worth bringing a full suit if you plan on playing snooker in the area. And the Italian mafia doesn't just dump waste in its own backyard."
+  },
+  {
+   "id": 39,
+   "debut": 1686.69,
+   "fin": 1714.57,
+   "temps_estime": true,
+   "titre": "No. 9: Coast of Somalia",
+   "resume": "Swiss and Italian companies dumped hazardous waste off Somalia in the 1980s, and a mafia syndicate sank at least 30 waste ships. The 2004 tsunami washed up rusty barrels, and birth defects and cancer remain common.",
+   "mots_cles": [
+    "Somalia",
+    "illegal dumping",
+    "2004 tsunami",
+    "rusty barrels",
+    "birth defects",
+    "cancer",
+    "Italian mafia"
+   ],
+   "texte": "In ninth place is the coast of Somalia. During the 1980s, numerous Swiss and Italian companies secretly dumped hazardous waste along the coast. An Italian crime syndicate has sunk at least 30 ships loaded with waste off the coast of Somalia. The UN Environment Programme believes that rusty barrels of waste washed ashore in Somalia during the 2004 tsunami were dumped as far back as the 1990s. Birth defects and cancer are still common in the area."
+  },
+  {
+   "id": 40,
+   "debut": 1714.57,
+   "fin": 1741.6,
+   "temps_estime": true,
+   "titre": "No. 8: Hanford, Washington",
+   "resume": "The Hanford facility produced plutonium for the American atomic bomb project, including the Nagasaki bomb, and for most of the US Cold War arsenal of 60,000 weapons. Now decommissioned, it still holds huge amounts of nuclear waste.",
+   "mots_cles": [
+    "Hanford",
+    "Washington",
+    "plutonium",
+    "Manhattan Project",
+    "Nagasaki",
+    "Cold War",
+    "nuclear waste"
+   ],
+   "texte": "In eighth place is the Hanford facility in Washington, USA. This site was an integral part of the American atomic bomb project and produced plutonium, which was used to produce the first nuclear bomb used in Nagasaki. During the Cold War, production increased, and Hanford supplied plutonium for most of America's 60,000 nuclear weapons. It has since been decommissioned, but the area still holds a huge amount of nuclear waste and will remain a risk area for many years to come."
+  },
+  {
+   "id": 41,
+   "debut": 1741.6,
+   "fin": 1782.41,
+   "temps_estime": true,
+   "titre": "No. 7: Mayak and Lake Karachay",
+   "resume": "At Russia's Mayak industrial complex a poorly maintained waste tank exploded in 1957, releasing 50 to 100 tons of radioactive waste. Nearby Lake Karachay was so polluted that in 1990 an hour on its shore could deliver a lethal dose.",
+   "mots_cles": [
+    "Mayak",
+    "Russia",
+    "Lake Karachay",
+    "1957 explosion",
+    "waste tank",
+    "most radioactive place"
+   ],
+   "texte": "In seventh place is Mak in northeastern Russia. The Mack Industrial Complex housed a nuclear power plant for decades, and in 1957, it was the site of one of the world's worst nuclear accidents . A poorly maintained storage tank exploded at Karach Mayak, releasing 50 to 100 tons of highly radioactive waste. Experts believe that Karachi may be the most radioactive place in the world, and more than 400,000 people have been exposed to radiation at the plant. Lake Karachay is so polluted by nearby nuclear facilities that in 1990, even an hour of just standing on the shore would have given you more than enough radiation to kill you. On the plus side, lakefront real estate there is probably very inexpensive."
+  },
+  {
+   "id": 42,
+   "debut": 1782.41,
+   "fin": 1826.99,
+   "temps_estime": true,
+   "titre": "No. 6: Sellafield, England",
+   "resume": "Sellafield produced plutonium for Britain's first nuclear bomb and suffered the country's worst nuclear accident, a 1957 fire linked to 240 cancers. It discharges contaminated water into the Irish Sea and stores a huge civilian plutonium stockpile.",
+   "mots_cles": [
+    "Sellafield",
+    "Windscale fire",
+    "1957",
+    "Irish Sea",
+    "plutonium stockpile",
+    "England",
+    "nuclear accident"
+   ],
+   "texte": "In sixth place is Seafield, located on the west coast of England. It was at Siffield that the plutonium- 239 needed for the UK's first nuclear bomb was produced at the facility in the early 1950s . In 1957, the worst nuclear accident in British history occurred at this plant. The wind-driven fire burned for three days, emitting radioactive gases. It has been linked to 240 cases of cancer. The plant dumps about 8 million liters of contaminated waste into the sea every day, making the Irish Sea the most radioactive sea in the world. And here is one of the largest reserves of unprocessed waste, including 140 tons of civilian plutonium, the largest stockpile in the world, enough to make hundreds of nuclear weapons. Number five is"
+  }
+ ]
+}
