@@ -4,12 +4,12 @@
  "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
  "duree_s": 12766.4,
  "avancement": {
-  "lignes_traitees": 4366,
-  "fin_traitee_s": 9322.2,
+  "lignes_traitees": 5337,
+  "fin_traitee_s": 11265.96,
   "nb_lignes_total": 6019,
   "complet": false
  },
- "nb_segments": 170,
+ "nb_segments": 211,
  "segments": [
   {
    "id": 1,
@@ -2986,6 +2986,711 @@
     "niche"
    ],
    "texte": "come to number one named after the biggest river in the world Jeff Bezos had hopes to make Amazon the biggest bookstore in the world World former vice president of De sha and Company Bezos moved to Seattle Washington to start what would become the third most valuable company in the United States behind apple and Microsoft Bezos worked out of his garage writing his entire business plan on a cross-continental flight from New York to Seattle founding the company in 1994 with a generous $300,000 investment from his parents Bezos knew the risk warning many early investors that there was a 70% chance of failure or bankruptcy which nearly happened in 20 2002 when rapid spending caused financial distress he closed many distribution centers and laid off 14% of employees a year later they had fully recovered turning a $400 million profit Amazon quickly went from a singular online bookstore with the first sale being Douglas Hoff stadler's mouthful of a title fluid Concepts and creative analogies computer modules of the fundamental mechanisms of thought to the online retailer that sells everything from A to Z in 2018 the company announced that they had reached 100 million Amazon Prime subscribers from Small Beginnings of a book retailer to being a company that earned 177.1 billion in revenue for 2017 makes Amazon the ultimate simple site to create an empire it doesn't take much for a simple idea to be turned into a multi-billion dollar idea it appears most companies truly Thrive from filling a unique Niche that was otherwise not as available from coupons to picture boards to a social media Juggernaut it's unpredictable what companies will be the next billion doll"
+  },
+  {
+   "id": 171,
+   "debut": 9322.2,
+   "fin": 9356.89,
+   "temps_estime": true,
+   "titre": "Intro: how Bill Gates made 100 billion",
+   "resume": "A new Infographics Show episode introduces Microsoft, founded in 1975, and Bill Gates, one of the consistently richest men in the world since 1987. The question is how he earned 100 billion dollars.",
+   "mots_cles": [
+    "Bill Gates",
+    "Microsoft",
+    "100 billion dollars",
+    "richest man",
+    "tech billionaire",
+    "wealth origin"
+   ],
+   "texte": "Microsoft is a multinational tech company that's been around since 1975 remaining in business for 4 and a half decades and becoming a household name in the process since its Inception the company has become one of the most successful consumer technology and software providers the world has ever known today we're going to be taking a look at Bill Gates the face of and brains behind the tech Juggernaut as one of the consistently richest men in the world since 1987 Gates's name is probably one you've heard pretty close to a 100 billion times our question today is how he managed to earn $100 billion in the process"
+  },
+  {
+   "id": 172,
+   "debut": 9356.89,
+   "fin": 9411.53,
+   "temps_estime": true,
+   "titre": "Bill Gates's childhood in Seattle",
+   "resume": "Born in 1955 in Seattle as William Henry Gates III, Bill was expected to study law like his father. He was small, bullied, read so much that his parents banned books at dinner, and was very persistent.",
+   "mots_cles": [
+    "Bill Gates childhood",
+    "Seattle",
+    "born 1955",
+    "lawyer father",
+    "bullying",
+    "avid reader",
+    "persistence"
+   ],
+   "texte": "philanthropist developer investor these are just some of the roles Bill Gates has played over the years born October 28th 1955 in Seattle Washington as William Henry Gates III Little Bill would later go on to shape the future of the consumer Computing industry as we know it today the entire landscape of technology that Microsoft is played a part in influencing would look completely different if Bill had followed the career path his parents Bill senior and Mary had wanted for him at a young age namely law it was clear to bill in his early life that his family expected he would follow in the footsteps of his father who was a prolific lawyer young bill was apparently very small for his age and suffered bullying at school as a result of this little did his bullies know that bill would grow up to be one of the richest people in the entire world he also spent a lot of time reading so much so that his parents had to ban him from doing so at the dinner table lucky for them and everyone who owns a PC or an Xbox right now bill was always persistent"
+  },
+  {
+   "id": 173,
+   "debut": 9411.53,
+   "fin": 9499.44,
+   "temps_estime": true,
+   "titre": "Young Gates hacks the PDP-10",
+   "resume": "Gates wrote a tic-tac-toe program at 13, then with Paul Allen and friends used a DEC PDP-10 paid for by Lakeside school. They found a bug giving unlimited use, were banned, then were hired in 1968 to find bugs.",
+   "mots_cles": [
+    "first program",
+    "tic-tac-toe",
+    "DEC PDP-10",
+    "Lakeside school",
+    "Paul Allen",
+    "computer bug",
+    "white hat hackers"
+   ],
+   "texte": "Bill's first steps to becoming the world-renowned tech developer and multi-billionaire he is today began when he created his very first software program at 13 years old was it a world changing revolutionary piece of software that's still used to this day not quite it was a program that allowed someone to play Tic-Tac toe against a computer but big things from Little acorns grow and before long bill was on his way to the world of computer programming Bill and a group of fellow students including his lifelong friend and Microsoft co-founder Paul Allen spent as much time as they could around computers bear in mind this was the late ' 60s and at the time computers weren't as widely available as they are today the first computer that Gates ever used was a DEC PDP 10 that his High School Lakeside prep had to pay to allow students to use an element of the computer's code made sure that children could only make use of it for a limited time which was a feature that a young computer nerd like Bill didn't take kindly to One Summer Bill Gates Paul Allen and some of their fellow computer enthusiasts uncovered a bug in the computer's operating system that offered them a way to use it for as long as they liked as they managed to stop the computer recording how much time they'd spent on it when the local company that owned the machine discovered this they banned bill and his friends from accessing the dec pdp10 for the rest of the summer Ironically in 1968 the same company would go on to hire Gates and his little group to look for similar bugs in the software of their computers granting them all unlimited computer time in a sense they were among the world's first white hat"
+  },
+  {
+   "id": 174,
+   "debut": 9499.44,
+   "fin": 9551.36,
+   "temps_estime": true,
+   "titre": "Lakeside programmers, Traf-O-Data and Harvard",
+   "resume": "Gates and friends formed the Lakeside programmers group and later worked on University of Washington computers. Gates and Paul Allen founded Traf-O-Data to measure traffic for local governments, then at Harvard dreamed of their own software firm.",
+   "mots_cles": [
+    "Lakeside programmers",
+    "Traf-O-Data",
+    "first company",
+    "Paul Allen",
+    "Harvard",
+    "software development",
+    "University of Washington"
+   ],
+   "texte": "hackers along with Paul Allen and his other friends Bill Gates formed the Lakeside programmers group as a way of finding practical real world applications for their impressive computer skills when their previous employers the computer center Corporation shut down in 1970 bill and his team started working on the University of Washington's computers in their free time it was later that same year that Gates and Allen in a sign of things to come went on to start their very first company together the pair developed traa data a company that sold a computer program designed to count and measure the flow of traffic to local governments a few years later in 1973 Bill began studying pre-law at Harvard University joined Again by Paul Allen the pair would spend countless hours in the University's computer center talking about the possibility of starting their own firm together specializing in software development their shared dream was about to become a reality that"
+  },
+  {
+   "id": 175,
+   "debut": 9551.36,
+   "fin": 9587.6,
+   "temps_estime": true,
+   "titre": "The Altair bluff that launched Microsoft",
+   "resume": "Gates told MITS, maker of the Altair 8800, that he and Allen had a version of BASIC for it when they had none. They wrote it in about 8 weeks, and the money let them leave Harvard and start Microsoft.",
+   "mots_cles": [
+    "Altair 8800",
+    "MITS",
+    "BASIC",
+    "bluff",
+    "drop out of Harvard",
+    "founding Microsoft"
+   ],
+   "texte": "following year an electronics company called micro instrumentation in Telemetry systems or mits was developing the AL 880 computer designed with the intention of making computers more accessible to the general public learning this Gates contacted MIT to tell them that he and Paul Allen had developed a version of the basic programming language that would run on the AL 880 had they absolutely not but when mits expressed an interest Bill and Paul wrote the necessary software in around 8 weeks impressed with their work MIT offered Bill and Paul enough money to drop out of Harvard and fund the startup of the newest business venture you guessed it Microsoft"
+  },
+  {
+   "id": 176,
+   "debut": 9587.6,
+   "fin": 9645.62,
+   "temps_estime": true,
+   "titre": "Windows 1983 and the mouse controversy",
+   "resume": "Microsoft aimed for a computer on every desk, hired selective graduates and made deals to ship its software with other companies' computers. The first Windows with mouse support in 1983 led to claims Gates copied Steve Jobs, who had copied Xerox.",
+   "mots_cles": [
+    "Windows 1983",
+    "graphical interface",
+    "computer mouse",
+    "Steve Jobs",
+    "Xerox",
+    "hiring strategy",
+    "software deals"
+   ],
+   "texte": "driven by the ethos that computers would one day be on every desk and in every household Bill worked on developing software that anyone could use and used strategic hiring practices to ensure they only allowed college graduates with impeccable records to become part of Microsoft after making details with various companies purchasing and modifying software from one and getting others to ship their computers with that software by 1983 bill and the rest of his growing team at Microsoft had developed the first version of Windows their new operating system that supported wait for it use of a mouse okay that seems pretty normal by today's standards but in the early 80s this was revolutionary so much so that there was a fair bit of contention at the time with some claiming that Bill had stolen the idea for a graphical operating system with mouse compatibility from Steve Jobs founder of Apple and that Steve in turn had stolen the idea from Xerox the competition was hot because everyone involved was aware that the front runner of the consumer Computing Market would practically be printing money"
+  },
+  {
+   "id": 177,
+   "debut": 9645.62,
+   "fin": 9725.53,
+   "temps_estime": true,
+   "titre": "Microsoft's IPO and Gates as richest man",
+   "resume": "Microsoft went public in 1986 at 21 dollars a share, and Windows 3.0 rode the home computer boom of the 1990s. Gates topped the Forbes list from 1995 to 2017 almost continuously, until Jeff Bezos passed him.",
+   "mots_cles": [
+    "Microsoft IPO",
+    "1986",
+    "Windows 3.0",
+    "Forbes list",
+    "richest person",
+    "Jeff Bezos",
+    "home computers"
+   ],
+   "texte": "as the computer Market grew so did Microsoft it became a publicy in 1986 this meant that investors could now purchase shares of the company's stock at only 21 bucks per share the day Microsoft offered it shares to the public Bill Gates became a millionaire only $99 b999 million to go the money kept rolling in as during the '90s access to the internet caused a boom in the home computer market and Bill's Windows 3.0 operating system became the most popular for use in household personal computers it's worth remembering that at this time Microsoft and other companies like it some as Apple hadn't started producing their own computers yet and mainly dealt in software not Hardware at least not yet by now Bill had already amassed a wealth of billions of dollars Forbes had included him in their annual list of the world's wealthiest people since the earlier days of Microsoft in 1987 but it wasn't until 1995 that bill skyrocketed to the coveted number one spot he almost consistently held the title of the wealthiest person in the world between 95 all the way to as recently as 2017 when he was surpassed by Amazon CEO and known Lex Luther lookalike Jeff Bezos Who currently holds Bill's former title however with an estimated net worth of $17.1 billion we'd imagine Bill isn't too caught up about being only the second wealthiest person in the world these days"
+  },
+  {
+   "id": 178,
+   "debut": 9725.53,
+   "fin": 9775.56,
+   "temps_estime": true,
+   "titre": "Gates's philanthropy and foundation",
+   "resume": "Despite criticism of cutthroat business practices, Gates is known for charity and says money beyond a point only matters for helping the poorest. With Melinda he set up the foundation funding health programs and donated to North American libraries.",
+   "mots_cles": [
+    "philanthropy",
+    "Bill and Melinda Gates Foundation",
+    "charity",
+    "health programs",
+    "libraries",
+    "Melinda Gates",
+    "cutthroat practices"
+   ],
+   "texte": "even though Bill achieved enormous success from his humble beginnings he has at times been criticized for having Cutthroat practices when it comes to business despite this bill has become known away from his work creating Microsoft as a very charitable figure Forbes quoted him as saying money has no utility to me Beyond a certain point its utility is entirely in building an organization and getting the resources out to the poorest in the world in the mid 9s bill and his wife Melinda Gates founded the William H Gates Foundation later renamed to the Bill and Melinda Gates Foundation to fund various health programs all over the world it's now at the time of this writing the largest private charitable organization in the world in addition Bill alongside Melinda ever the book lover provided generous donations to libraries in North America through their Gates Library Foundation which later became the gates Learning Foundation"
+  },
+  {
+   "id": 179,
+   "debut": 9775.56,
+   "fin": 9826.54,
+   "temps_estime": true,
+   "titre": "Gates steps back from Microsoft",
+   "resume": "Gates was CEO and chairman, stepped down as CEO in 2000 to be chief software architect, served as architect until 2006 before going part-time for the foundation, and became technology adviser to CEO Satya Nadella in 2014. Ray Ozzie and Craig Mundie took over some duties.",
+   "mots_cles": [
+    "Microsoft CEO",
+    "stepping down",
+    "chief software architect",
+    "Satya Nadella",
+    "Ray Ozzie",
+    "Craig Mundie",
+    "succession"
+   ],
+   "texte": "Microsoft continued to grow eventually becoming the largest personal computer software company in the world with Bill Gates as the helm as both chief executive officer and chairman of Microsoft's board of directors while he remained chairman Bill eventually stepped down as CEO in 2000 taking up a new position as Chief software architect until 2006 when his job at Microsoft transitioned to a part-time one allowing him more time to work with his wife at the Bill and Melinda Gates Foundation say what you will about Mr Gates but the fact that he was gradually reducing his role within the massive Corporation he' built from nothing in order to focus more on charity work alongside Melinda is highly commendable Bill's duties as chairman were later shared between two senior members of Microsoft Ray Azie and Craig Mundy when Bill stepped down from that high ranking position and took up a role as technology adviser in 2014 offering support to the new Microsoft CEO SAA nandel"
+  },
+  {
+   "id": 180,
+   "debut": 9826.54,
+   "fin": 9910.54,
+   "temps_estime": true,
+   "titre": "Microsoft Office, a cash cow",
+   "resume": "Among Microsoft's many money makers, Office, introduced in the early 1990s with Word, Excel and PowerPoint, is available in 102 languages. It contributes directly to the company's 36.9 billion dollars in revenue cited for 2020.",
+   "mots_cles": [
+    "Microsoft Office",
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "cash cow",
+    "revenue",
+    "Windows"
+   ],
+   "texte": "of course Microsoft didn't make Bill Gates over 100 billion US Dollars on its own there are a huge number of small companies owned and run by Microsoft Corporation all providing various different technological products and services that help generate massive amounts of income for Microsoft and Bill himself as a result while it would take a much longer video to list every single one of the products and services Microsoft has released or been involved in creating here are just a few examples of some that bring Bill the big bucks for starters as well as their numerous modernized versions of the Microsoft Windows operating system that they've produced since that first version back in 1983 one of the most famous in the Microsoft family of products is their now synonymous software the Microsoft Office Suite first introduced in the early 9s office packages together a series of applications with a wide range of uses both for home and workplace Computing there's word their famous and aptly named word processing software Excel which is designed to produce spreadsheets PowerPoint for presentations and a number of others their simple user-friendly interfaces have earned them immense po popularity worldwide in addition to this being available in 102 languages compatible with most computers and being subject to frequent improvements have all helped make the package's success perennial even today office retains its status as a cash cow for the company contributing directly to Microsoft's $ 36.9 billion in Revenue in 2020 alone"
+  },
+  {
+   "id": 181,
+   "debut": 9910.54,
+   "fin": 10001.16,
+   "temps_estime": true,
+   "titre": "Xbox sales and revenue",
+   "resume": "Xbox, launched in 2001 against Nintendo and PlayStation, has over 59 million Xbox Live users. The original sold 24 million units, the 360 over 85 million and the Xbox One 39.5 million, for about 52.6 billion dollars in console revenue.",
+   "mots_cles": [
+    "Xbox",
+    "Xbox 360",
+    "Xbox One",
+    "console sales",
+    "Xbox Live",
+    "video games",
+    "Nintendo",
+    "PlayStation"
+   ],
+   "texte": "if you're a prolific gamer there's also a high chance you own or have owned some variation of the Xbox at present around 28% of all games currently in development are around the world are created to be playable on the Xbox One the current version of the console the first iteration was released 19 years ago in 2001 to meteoric success today there are over 59 million users active on Microsoft's Xbox Live online gaming Network that's enough to fill the biggest football stadium in the US Michigan Stadium over 548 times over first introduced in a market that was at the time dominated by Nintendo and Sony's Playstation sales of every version of the Xbox released by Microsoft have hit the multi-millions the original Xbox sold 24 million consoles its successor the Xbox 360 sold over triple that figure between its release in 2005 to the end of its lifespan in 2017 Microsoft sold over 85 million units of the 360 on top of that they've sold 39.5 million Xbox one since introduced in 2013 if we put all those figures together at its original retail price the Xbox made almost 7.2 billion US the 360 brought home a whopping 25.4 billion and at present the Xbox one has raked in around 20 billion USD that means all three Xboxes have brought Microsoft and Bill Gates a grand total of $52.6 billion in the past 19 years on the physical console Revenue alone because Bill Gates is anything but a one- trick pony"
+  },
+  {
+   "id": 182,
+   "debut": 10001.16,
+   "fin": 10030.65,
+   "temps_estime": true,
+   "titre": "How Gates made it: love the work",
+   "resume": "The Gates portrait concludes that he grew Microsoft from 1975 into a huge multinational, never stopped giving to charity, and made his money by doing what he loved and doing it brilliantly.",
+   "mots_cles": [
+    "Bill Gates conclusion",
+    "do what you love",
+    "excellence",
+    "Microsoft growth",
+    "generosity",
+    "success lesson"
+   ],
+   "texte": "in conclusion Gates has managed to take Microsoft from its humble beginnings back in 1975 to the massive multinational corporation we know today and through a number of vastly profitable Endeavors it's brought him obscene wealth at the same time Bill's money has never caused him to sacrifice his generosity still to this day spending vast sums of money on charitable causes so you might ask how did Bill Gates make aund billion in the simplest sense he did what he loved and he did it brilliantly"
+  },
+  {
+   "id": 183,
+   "debut": 10030.65,
+   "fin": 10085.78,
+   "temps_estime": true,
+   "titre": "Andres Pira: troubled childhood",
+   "resume": "The story of Andres Pira, born to a Colombian mother and Swedish father, begins with him homeless on a beach. Moved to Stockholm, hurt by his parents' divorce at 7, he dropped out of school at 14.",
+   "mots_cles": [
+    "Andres Pira",
+    "homeless to billionaire",
+    "Colombia",
+    "Sweden",
+    "parents divorce",
+    "school dropout",
+    "troubled youth"
+   ],
+   "texte": "sunburned and starving sand in every orifice stranded on a beach in a far-flung country where he can't even speak the language he two steps away from utter defeat then receives it the gift this homeless High School Dropout is going to become a billionaire born to a Colombian mother and a Swedish father the young Andre PIRA understood what it felt like to live in Two Worlds the family moved from Columbia to Stockholm when he was just a young boy then when he was seven his parents got divorced he said after that the world felt cruel to him he had no footing he was a long long way from finding what he would later call his secret youth like me didn't have a future he said he stopped caring in his teens dropping out of school when he was 14 with pretty much nothing to show from his time there his parents he thought in those dark days would never be proud of their son one of the last things the school ever said to them was your child has stunk out the classrooms after hiding rotten fish in the air vents he was that kind of kid"
+  },
+  {
+   "id": 184,
+   "debut": 10085.78,
+   "fin": 10154.9,
+   "temps_estime": true,
+   "titre": "Pira's drinking and rock bottom",
+   "resume": "At 18 Pira woke cut and bruised after a binge and was hurt by his mother's disappointment. In the early 2000s he lost a telemarketing job selling SIM cards, piled up bills and drinking, and foresaw poverty, prison or early death.",
+   "mots_cles": [
+    "rock bottom",
+    "binge drinking",
+    "unemployment",
+    "telemarketing",
+    "hopelessness",
+    "shame",
+    "debts"
+   ],
+   "texte": "and one that took to drinking as the saying goes like a fish Andreas was like many other kids lost in the world perhaps similar to some of you younger folks watching the show right now with no sense of direction he decided being destructive was the best way to go one day when he was 18 this culminated with him waking up after a booze binge at the side of an abandoned building his body was cut and bruised broken glass lay all around him he had no idea what had happened later saying he felt as though he was dead inside he was a tough kid a fighter but when his mother saw the state he was in he said her look of disappointment hurt much more than any smack to the face ever did little did he know he was about to throw gasoline on the already Raging Fire in the early 2000s he managed to find work selling SIM cards at a tell marketing company but then he got fired for not showing up one day the shame just piled up as did the Bills as did the amount of drinking he was doing without money without a job without an education he felt absolutely hopeless in his mind and his parents Minds for that matter he was destined for the trash heap of life in dreams he saw himself swimming closer and closer toward a giant plug hole he saw poverty addiction violence prison and an early death"
+  },
+  {
+   "id": 185,
+   "debut": 10154.9,
+   "fin": 10212.75,
+   "temps_estime": true,
+   "titre": "A small inheritance and a ticket to Thailand",
+   "resume": "When his grandfather died, Pira took a 2,000 dollar inheritance and bought a one-way ticket to Phuket to escape his life. At 20 he told his mother he would not come back.",
+   "mots_cles": [
+    "inheritance",
+    "grandfather",
+    "one-way ticket",
+    "Thailand",
+    "Phuket",
+    "fresh start",
+    "escape"
+   ],
+   "texte": "then something happened that changed everything his grandfather passed away Andreas was stricken with grief many a time this guy had taken Andre to the side and tried to give him some words of wisdom he never really listened but now with a $2,000 inheritance he thought he had to do something with his life out of respect for the old man the first thing was to escape he knew he had to get to a different track so he did what many young folks have done and bought a plane ticket to a distant country perhaps he thought if he could just get away from all the things that kept bringing him down he might discover he isn't such a failure after all he bought a one-way ticket to Thailand destination pette that sweet little spot in the world which people visit and never want to return from the number of foreigners who felt this way must be in the millions but Thailand has been the wreck of many a young man Paradise can soon turn into Hell In A Country without any kind of safety net but Andre then 20 told his mom he wasn't coming back she just looked at him and said follow your heart kid do whatever you think is right he was determined to make something of himself in Thailand"
+  },
+  {
+   "id": 186,
+   "debut": 10212.75,
+   "fin": 10286.66,
+   "temps_estime": true,
+   "titre": "Homeless on the beach in Phuket",
+   "resume": "With about a hundred dollars, Pira handed out hotel flyers illegally for about 100 dollars a month, drank rum with tourists and was thrown out for unpaid rent. He slept on the beach, hiding from police and immigration jails.",
+   "mots_cles": [
+    "homeless",
+    "Phuket beach",
+    "flyer job",
+    "no work permit",
+    "Sangsom rum",
+    "immigration jail",
+    "broke abroad"
+   ],
+   "texte": "but with barely over a hundred bucks in his pocket he didn't have much time to find a way to make money just buying the bus ticket from Bank to the beaches was almost enough to bankrupt him and puket after traing on the streets and asking anyone he met where he could find work he got a job handing out flyers for a hotel Not only was working without a permit illegal but the job only paid about a 100 bucks a month that was far less than the lowest paid locals or migrant laborers got who was barely enough to pay for a rotten room and buy himself a noodle soup every day just had the energy to walk around but when he could he took advantage of well-off vacationers who were only too happy to share in their bottle of the dreaded sangsom Ty rum this this stuff has been the downfall of many a man and it was partly the reason why Andres ended up not being able to pay his rent he was thrown out of his Hub and had no place to go the vacationers now not wanting any part of a man who couldn't even afford to have a decent wash he was lost in Paradise down and out but how could he tell his parents what had happened he couldn't do that to them he slept on the beach at night and woke up Before Sunrise so no one would know he was homeless had the Tha cops ever found him he would have likely been sent to one of Thailand's notorious immigration jails hell on Earth for most people that have been unlucky enough to stay in one there wasn't much time he had to somehow find a way out"
+  },
+  {
+   "id": 187,
+   "debut": 10286.66,
+   "fin": 10362.19,
+   "temps_estime": true,
+   "titre": "A friend sends The Secret instead of money",
+   "resume": "A friend in Sweden refused to send cash and mailed The Secret by Rhonda Byrne. Pira read about the law of attraction and changing your life, doubted it as self-help exploiting fears, but had nothing to lose.",
+   "mots_cles": [
+    "The Secret",
+    "Rhonda Byrne",
+    "law of attraction",
+    "self-help book",
+    "positive thinking",
+    "turning point"
+   ],
+   "texte": "this future Mega millionaire wrote to a friend in Sweden asking for cash that friend knowing the destruction Andreas had already caused sent the letter back with a total of zero sense in it but it came with some words of advice those were I won't give you any money but I'll give you a book that might help that book was called the secret written by Ronda burn Andres just looked at it with a sense of disdain for his friend thinking how is this going to help me eat still with absolutely nothing to do he read it he later called it the best gift I've ever received in my entire life he read things like there's no such thing as a hopeless situation every single circumstance of your life can change he read about the law of attraction it told him to not think for a minute you're just a product of the past you can change you can become what you want to be with the power of positive thinking gradually people will feel this positivity emanating from you and they'll want to be close to you perhaps even reward you he sat on the sand his stomach churning with hunger pangs and read when you want to attract something in your life make sure your actions don't contradict your desires think about what you've asked for and make sure that your actions are mirroring what you expect to receive part of him thought he wasn't going to fall for some self-help garbage written by someone exploiting people's fears and making a ton of cash from it but then again he was homeless in a country where he couldn't even speak the language"
+  },
+  {
+   "id": 188,
+   "debut": 10362.19,
+   "fin": 10410.33,
+   "temps_estime": true,
+   "titre": "Mindset shift and first visualizations",
+   "resume": "Pira decided the difference between rich and poor is mindset and stopped hating the world, though the narrator notes Malcolm Gladwell would add luck and drive. He visualized a job and a coffee, and a stranger on the beach brought him coffee.",
+   "mots_cles": [
+    "mindset",
+    "rich versus poor",
+    "visualization",
+    "Malcolm Gladwell",
+    "luck",
+    "coffee story",
+    "law of attraction"
+   ],
+   "texte": "the law of attraction is not scientific although its proponents will tell you that it works Andreas will tell you that it works it's because something happened on the beach that day something that changed inside of him he said to himself the only difference between rich and poor is the mindset after that he admitted to himself that he had for a long time hated the world that had to stop the American writer Malcolm Gladwell might not totally agree with wealth being gained only from mindset he'd say you also need a bit of luck too as well as a lot of Drive Andre had some luck when he went to a real estate developer in puket and asked for a job he got it because he later said he visualized getting it strange as it sounds just a few days before that he sat on the beach visual izing a cup of coffee he thought it was a stupid thing to do but what the hell he later said in an interview some guy came up to him on the beach and handed him a cup of coffee saying thought you could use a coffee because you look tired"
+  },
+  {
+   "id": 189,
+   "debut": 10410.33,
+   "fin": 10459.51,
+   "temps_estime": true,
+   "titre": "Visualizing lunch, job and success",
+   "resume": "Pira pictured a schnitzel in detail and an old friend invited him to lunch, then got a job. He meditated on becoming rich, rented a decent place and posted pictures of the things he wanted.",
+   "mots_cles": [
+    "visualization",
+    "schnitzel",
+    "manifestation",
+    "meditation",
+    "vision board",
+    "affirmations"
+   ],
+   "texte": "his second visualization was him having a nice lunch rather than his usual dose of noodle soup now he started thinking about a tasty schnitzel he said he could imagine how succulent it was he saw the color of it he smelled it he later said it's very important when you visualize stuff that you have a clear picture of it the more senses you put into the picture the quicker it manifests a couple days later he was walking on the beach in the morning when an old friend bumped into him and invited him for lunch Andreas got his snitel he then started thinking this cannot just be a coincidence so now he thought about coffee and food and coffee and food had come he thought about getting a job and the job came hm he thought I wouldn't mind being rich he then meditated on becoming successful handing out brochures didn't exactly make him rich but it paid enough to rent a decent looking place in this new house he posted pictures of all the things he wanted to happen to him in life he saw a nice car a bigger house but not quite yet"
+  },
+  {
+   "id": 190,
+   "debut": 10459.51,
+   "fin": 10505.03,
+   "temps_estime": true,
+   "titre": "First property sale and own real estate firm",
+   "resume": "A man Pira gave a brochure to was leaving that day, so Pira drove him on his scooter and sold him a Phuket property himself. He became a salesman, then sales director, then started his own real estate business.",
+   "mots_cles": [
+    "first sale",
+    "real estate",
+    "Phuket property",
+    "sales director",
+    "starting a business",
+    "initiative"
+   ],
+   "texte": "what was about to come into his life including the emotional meeting with boxing Legend Mike Tyson a man who'd once visualized becoming the heavyweight champion of the world we come back to that meeting one day Andreas gave a businessman one of his brochures for a property the guy told him that he'd like to see the property that day since he had a flight out of Thailand later in the afternoon Andre told him to get on the back of his scooter and he'd take him there no sales reps were around and anyway he believed he was able to do what they did once they were at the property the guy said okay I'll take it Andre couldn't believe what he was hearing he just landed the sale of an expensive pette property his boss was made up after that Andreas landed a job as a sales and that led him to becoming a sales director which led him to leaving the company and starting his own real estate business all the time he was visualizing what he'd become"
+  },
+  {
+   "id": 191,
+   "debut": 10505.03,
+   "fin": 10563.61,
+   "temps_estime": true,
+   "titre": "Bankruptcy, comeback and property empire",
+   "resume": "Pira says focusing on scarcity led to bad decisions and bankruptcy before he recovered, learned Thai and built about 19 companies with over 250 employees. His net worth is around 2 billion baht and his foundation helps young people find work.",
+   "mots_cles": [
+    "bankruptcy",
+    "scarcity mindset",
+    "comeback",
+    "property empire",
+    "Thai baht",
+    "foundation",
+    "gratitude"
+   ],
+   "texte": "then when things were going well and he was living the high life in puket he lost something important he later said I stopped meditating learning and doing affirmations I started worrying about losing everything I built focusing on scarcity instead of abundance this led to a bunch of bad decisions that ultimately forced him to sign for bankruptcy but Andreas picked himself back up again and started focusing on the positive he grew a property Empire in puket he learned to speak Thai fluently he never took anything for granted and each day felt grateful for what he had with around 19 companies and over 250 employees the homeless and angry Beach bomb turned into a man with a net worth of somewhere in the region of 2 billion Thai bot that's not the same as a billionaire in US dollars but it's still many tens of millions in US currency not bad for a guy that couldn't afford a roof over his head he now tries to give a bit back starting with the foundation in puket to help Young Folks on the island try and find work never has that been more important than of late when pette turned into a ghost town due to the global pandemic"
+  },
+  {
+   "id": 192,
+   "debut": 10563.61,
+   "fin": 10604.28,
+   "temps_estime": true,
+   "titre": "Pira's talk with Mike Tyson",
+   "resume": "Now a motivational speaker, Pira says if he could change his fortune anyone can. On a podcast, Mike Tyson and Pira agree success starts in the mind and criticize people who envy others online instead of acting.",
+   "mots_cles": [
+    "Mike Tyson",
+    "podcast",
+    "motivational speaker",
+    "champion mindset",
+    "millennials",
+    "envy",
+    "social media"
+   ],
+   "texte": "Andreas also became a motivational speaker often saying things like it doesn't matter how far down you go there's always a way back he once said I came to a country broke without speaking the language if I can change my fortune anyone can that was around the time he met Mike Tyson on a podcast Tyson joked with them saying that homelessness on a beach in puket with the hot chicks in relative safety compared to the US couldn't have been all that bad on a serious note Andre said Mike became the champion so early because he could see already that he was the champion before it happened everything starts in the mind Tyson then Ed some Choice language when talking about Millennials they give up too easy he said with both of them saying people these days spend more time being envious of what they see online than trying to achieve things"
+  },
+  {
+   "id": 193,
+   "debut": 10604.28,
+   "fin": 10652.77,
+   "temps_estime": true,
+   "titre": "Lessons: goals, gratitude, hard work and luck",
+   "resume": "Pira advises knowing what you want, fighting for it and writing down each morning what you want and are grateful for. The narrator stresses the law of attraction is not science and that planning, hard work, skills and luck are needed.",
+   "mots_cles": [
+    "goals",
+    "gratitude journal",
+    "never give up",
+    "hard work",
+    "luck",
+    "skepticism",
+    "morning routine"
+   ],
+   "texte": "maybe that's the case maybe it isn't if a homeless man can become a billionaire and a foreign country without even knowing the language or culture that itself shows you that you should never give up in the words of andr first know what you want and then after that fight for it even if it means picking yourself back up after a failure the first step is right now he likes to say write down what you want and the things you're grateful for he does that every single morning he says every person out there has something to be grateful for never mind how bad things are to that Tyson said I'm grateful I'm not dead that's a place we can all start from hey it's hardly scientific but some folks obviously believe in it we repeat this is not a science lest do you think thinking alone will make you rich we think you might need to make a plan and focus on what you want but you always need to work hard have some skills and as we said already a bit of luck always helps"
+  },
+  {
+   "id": 194,
+   "debut": 10652.77,
+   "fin": 10695.26,
+   "temps_estime": true,
+   "titre": "Private jets as hotels in the sky",
+   "resume": "A video on the craziest features of private jumbo jets starts with comfort: lounges with couches for resting and napping, and smaller jets divided into rooms that give complete privacy.",
+   "mots_cles": [
+    "private jets",
+    "lounges",
+    "luxury travel",
+    "privacy",
+    "jumbo jet",
+    "flying comfort"
+   ],
+   "texte": "no more cramming into the middle seat between a crying baby and a guy with the world's largest snore get ready to cross the ocean in style on a luxurious private jet here are some of the craziest secret features of private jumbo Jets including an inside look at the greatest private jet that never was private jets are a common luxury of Mega Millionaires and billionaires and they offer a lot more than just leg R the biggest are often more like private hotels in the sky right down to the perfect place to relax the residents of private jets can often Retreat to Luxurious lounges filled with comfortable couches where they can sit recline and even catch a nap even on smaller private jets the spaces are divided into different rooms that offer that rarest of luxury on an airplane complete privacy"
+  },
+  {
+   "id": 195,
+   "debut": 10695.26,
+   "fin": 10731.11,
+   "temps_estime": true,
+   "titre": "Full bathrooms on private jets",
+   "resume": "Unlike cramped airline toilets, private jets offer full-sized bathrooms with a sit-down toilet and sink, often with showers and no line.",
+   "mots_cles": [
+    "private jet bathroom",
+    "shower on plane",
+    "airline toilet",
+    "comfort",
+    "no queue"
+   ],
+   "texte": "and what about when you need a little more privacy see it's the worst nightmare of any flyer on a coach flight your stomach starts rumbling and you've got to make a run to that cramped Airline toilet where everyone knows what you're doing and then you have to flush the bulky vacuum toilet well on a private jet you'll be greeted with a very different sight a full-sized bathroom complete with a comfortable sit-down toilet and a sink with all the amenities many even have showers so you can get clean and privacy and comfort and the best part of all no line in sight and after using the bathroom it may be time for a meal"
+  },
+  {
+   "id": 196,
+   "debut": 10731.11,
+   "fin": 10787.58,
+   "temps_estime": true,
+   "titre": "Gourmet dining on private jets",
+   "resume": "Private jets often carry full kitchens, favorite snacks and even a private chef, with dining rooms like a Michelin star restaurant, far from the pretzels of coach.",
+   "mots_cles": [
+    "private chef",
+    "gourmet meals",
+    "jet kitchen",
+    "dining room",
+    "in-flight food",
+    "Michelin"
+   ],
+   "texte": "what's up with airplane food right in most cases you'll be lucky to get half a can of soda and a pack of dry pretzels on a longer flight maybe you can order a sandwich if you're lucky it's not extra but on a private jet it's a world of difference many of the biggest private jets come with a fully equipped kitchen turning out gourmet meals whenever their Elite passenger wants something to eat they're also likely to have a fridge containing all the passengers personal favorite snacks and some frequent Travelers can even employ a full-time private Chef for their plane and eating all that food is a different world too if you're lucky enough to get something to eat on a coach flight you're just about to tuck into it and then a guy in front of you reclines and it goes flying not on a private jet where eating on a plane looks a lot like eating at home if you have a luxury dining room in your home it doesn't matter if you're thousands of feet in the air there's nothing stopping you and your fellow flyers from dining out in what looks more like a Michelin star restaurant except that you're the only guests that night"
+  },
+  {
+   "id": 197,
+   "debut": 10787.58,
+   "fin": 10821.82,
+   "temps_estime": true,
+   "titre": "Bedrooms aboard private jets",
+   "resume": "Private jets can have bedrooms with king-size beds as comfortable as in a high-end hotel, unlike the limited recline and flat beds of commercial flights.",
+   "mots_cles": [
+    "jet bedroom",
+    "king-size bed",
+    "sleeping on planes",
+    "first class",
+    "luxury hotel"
+   ],
+   "texte": "and after a long day and a filling meal there's only one place you want to go sleeping on an airplane good luck with that in most circumstances at most you'll be able to recline and get some fitful sleep if there's no turbulence but private jets have all the Comforts of home and that includes bedrooms while flat beds are possible in first or business class on planes they're usually not that roomy or comfortable in a private jet you'll be able to curl up in a king-sized bed that's just as fluffy and comfortable as the one you'll sleep in at a high-end Hotel you might even find that mint on your pillow if you've arranged it and you'll need that rest"
+  },
+  {
+   "id": 198,
+   "debut": 10821.82,
+   "fin": 10849.81,
+   "temps_estime": true,
+   "titre": "Business and conference rooms in the air",
+   "resume": "Executives, diplomats and politicians keep working on private jets with Wi-Fi, video systems for teleconferencing and fully equipped conference rooms.",
+   "mots_cles": [
+    "teleconference",
+    "conference room",
+    "Wi-Fi",
+    "executives",
+    "diplomats",
+    "business travel"
+   ],
+   "texte": "because it's not all pleasure on a private jet it's business the people who fly on private jets are often high-powered Executives diplomats and politicians and the world doesn't just go on hold because you're flying turning off the cell phone for the duration of the flight like in commercial isn't an option so private jets are fully equipped with Wi-Fi and video systems so teleconferencing is possible and if you got several of your business partners on board why not Retreat to a fully equipped conference room to hash out things in person during the flight"
+  },
+  {
+   "id": 199,
+   "debut": 10849.81,
+   "fin": 10881.48,
+   "temps_estime": true,
+   "titre": "In-flight home theaters and games",
+   "resume": "Many private jets have home theaters with surround sound, internet and Blu-ray, and owners can set up video games such as Smash Bros.",
+   "mots_cles": [
+    "home theater",
+    "surround sound",
+    "streaming",
+    "video games",
+    "Smash Bros",
+    "in-flight entertainment"
+   ],
+   "texte": "and that's not the only use for technology on a private jet no need to pick up that new James Patterson mystery or watch whatever movies playing on the screen you can have whatever entertainment you want on your private jet that's because many of them come equipped with home theaters complete with suround sound and state-of-the-art visuals they'll be equipped with internet access and DVD or Blu-ray capability so you can stream whatever you want or bring entertainment from home and if you're more into active entertainment set up that video game system and school some noobs and Smash Brothers from 31,000 ft"
+  },
+  {
+   "id": 200,
+   "debut": 10881.48,
+   "fin": 10916.28,
+   "temps_estime": true,
+   "titre": "Custom-designing a private jet",
+   "resume": "Owners pick a basic model and design the interior like a custom mansion, usually in neutral colors, but anything goes, from a gold-plated bathroom to walls of cat pictures.",
+   "mots_cles": [
+    "jet customization",
+    "interior design",
+    "gold-plated bathroom",
+    "bespoke",
+    "owner amenities"
+   ],
+   "texte": "of course one of the best parts of a private jet is that you can truly make it yours the design of a private jet isn't an off-the-shelf kind of thing the wealthy choose a basic model but most of the work comes after that designing a private jet is similar to designing a custom mansion and the lucky owner will usually build their vision from the ground up picking their own interior and amenities while neutral colors are the most common to create a professional atmosphere there are no rules anyone can have their Vision come to life if they have the money whether that vision is a goldplated bathroom or a room entirely plastered with pictures of their cat"
+  },
+  {
+   "id": 201,
+   "debut": 10916.28,
+   "fin": 10952.28,
+   "temps_estime": true,
+   "titre": "Pet areas on private jets",
+   "resume": "Instead of the cargo hold, private jets can keep pets in a climate controlled area in the body of the plane, or let them run loose if the owner wishes.",
+   "mots_cles": [
+    "pets on planes",
+    "climate controlled kennel",
+    "cargo hold",
+    "dogs and cats",
+    "private jet pets"
+   ],
+   "texte": "and speaking of man and woman's best friend it's the most nerve-wracking part of flying for every pet owner while you're flying in relative Comfort Pho or fluffy is sweating it Out Below in the cargo hold many people have advocated for planes to provide a safer place for pets and private jet owners make that a reality pet areas are usually in the body of the plane and keep the dog cat or hamster contained in a climate controlled area so it's just a flying kennel for them of course only one person determines what happens on a private jet so there's nothing stopping a pet loving billionaire from just letting their pet run Loose as long as it doesn't distract the pilot by being so cute"
+  },
+  {
+   "id": 202,
+   "debut": 10952.28,
+   "fin": 10982.96,
+   "temps_estime": true,
+   "titre": "Private gyms in the sky",
+   "resume": "Some health-conscious flyers set up a gym on their jet, with light stationary bikes for long ocean flights and even a personal trainer on board.",
+   "mots_cles": [
+    "jet gym",
+    "stationary bike",
+    "personal trainer",
+    "fitness",
+    "long flights"
+   ],
+   "texte": "and if you want to stay fit while flying that's possible too this isn't a regular feature in private jets but the most healthc conscious Flyers have sometimes even set up their own private gym inside their Jets especially if you're talking long cross ocean flights it can be helpful to have plenty of space to stay active while doing acrobatics in the middle of turbulence might not be ideal items like lightweight stationary bicycles can make it easy to burn some calories while waiting to land in your destination and there's nothing stopping you from giving your personal trainer a spot on the flight if you need someone motivating you"
+  },
+  {
+   "id": 203,
+   "debut": 10982.96,
+   "fin": 11013.08,
+   "temps_estime": true,
+   "titre": "Personal staff on board",
+   "resume": "On a private jet the owner decides who comes aboard and gets far more attention than on a crowded flight, for instance a teppanyaki chef or a personal masseuse.",
+   "mots_cles": [
+    "flight attendants",
+    "hibachi chef",
+    "masseuse",
+    "personal staff",
+    "onboard service"
+   ],
+   "texte": "and another big perk of flying in style the staff it's not hard to feel bad for the flight attendants on a crowded flight they're serving a lot of people some of whom are less than polite but you could still do with some more attention and on a private jet you'll get it you'll decide exactly who com comes on board and what they do and that means you can add whatever perk you want would you like Habachi at 31,000 ft in the air nothing stopping you from bringing a teen Chef on board and if you want to follow that up with a relaxing rub down give that personal masseus a ticket to ride"
+  },
+  {
+   "id": 204,
+   "debut": 11013.08,
+   "fin": 11044.4,
+   "temps_estime": true,
+   "titre": "The Cirrus Vision jet's parachute",
+   "resume": "The small Cirrus Vision jet has a whole-plane parachute that shoots from the nose if the engine fails and glides it down. Newer models add autoland for pilot medical emergencies.",
+   "mots_cles": [
+    "Cirrus Vision Jet",
+    "plane parachute",
+    "emergency autoland",
+    "aviation safety",
+    "engine failure"
+   ],
+   "texte": "nothing is foolproof but if it goes wrong in the air private jets are prepared the Cirrus Vision jet one of the smallest private jets has one unique feature a personal parachute built into the plane if the engine's failing and it's not possible to return to the airport the parachute shoots out from the nose of the plane this destroys much of the plane but it stabilizes the vehicle and Glides it down to safety and newer models also add in an autopilot that can land the plane automatically in case of a medical emergency like if the pilot faints after eating too much of that catered dinner"
+  },
+  {
+   "id": 205,
+   "debut": 11044.4,
+   "fin": 11082.99,
+   "temps_estime": true,
+   "titre": "Prince Alwaleed's unbought A380",
+   "resume": "In the 2000s Saudi Prince Alwaleed bin Talal, who already owned planes and a yacht, planned a customized Airbus A380 as one of the most impressive private planes. The financial crisis hit his wealth and it went unbought.",
+   "mots_cles": [
+    "Prince Alwaleed bin Talal",
+    "Airbus A380",
+    "financial crisis",
+    "flying palace",
+    "custom plane",
+    "Saudi Arabia"
+   ],
+   "texte": "but some billionaires have taken luxury in the air to the next level it was the 2000s and Prince AED bin tal Assad had big plans the Saudi Prince loved luxury planes and already had two and a high-end yacht but his next plane would be as big as yet a massive Airbus A380 customized to be one of the biggest and most impressive private planes in the world and packing amenities that would put most private jets to shame but alas history had other plans in the form of a devastating financial crisis that socked the prince in his bank account the customized plane went unbought but that doesn't mean we can't take a look inside at some of the most insane luxuries ever found in a private plane"
+  },
+  {
+   "id": 206,
+   "debut": 11082.99,
+   "fin": 11109.17,
+   "temps_estime": true,
+   "titre": "Staircase and elevator in the flying mansion",
+   "resume": "The planned A380 had three floors linked by a spiral staircase with golden handrails around a chandelier, plus an elevator.",
+   "mots_cles": [
+    "A380 interior",
+    "three floors",
+    "spiral staircase",
+    "elevator",
+    "chandelier",
+    "gold handrails"
+   ],
+   "texte": "for one thing this towering plane isn't just a house in the air it's a mansion the customized plane has three floors with two distinct ways to get around first you can climb from floor to floor in style with a stunning spiral staircase with golden handrails built around a shimmering chandelier but if the prince isn't in the mood for walking he can just press a button and an elevator lift will bring him to his destination it's not every plane where you need to plan Transportation inside the vehicle"
+  },
+  {
+   "id": 207,
+   "debut": 11109.17,
+   "fin": 11135.31,
+   "temps_estime": true,
+   "titre": "The touchscreen boardroom",
+   "resume": "The plane's boardroom seats 12 at a glass table that doubles as a giant touchscreen for sending memos, keeping sensitive information on board.",
+   "mots_cles": [
+    "boardroom",
+    "touchscreen table",
+    "data security",
+    "memos",
+    "A380"
+   ],
+   "texte": "and for a hard driving man like the prince not any boardroom is acceptable at first glance the air bus's boardroom looks pretty standard an elongated table with room for 12 people but this isn't just any glass table it comes to life serving as a giant touchscreen so the prince can send business memos to his partners and employees without anyone needing their own device and another bonus is security what sent on the table touchcreen stays on the plane and the prince doesn't have to worry about losing track of sensitive information"
+  },
+  {
+   "id": 208,
+   "debut": 11135.31,
+   "fin": 11168.48,
+   "temps_estime": true,
+   "titre": "Prayer rooms with rotating mats",
+   "resume": "For the devout Muslim prince, the plane had white and gold prayer rooms with electronic mats that shift during flight to keep facing Mecca.",
+   "mots_cles": [
+    "prayer room",
+    "Mecca",
+    "electronic prayer mats",
+    "Muslim",
+    "qibla",
+    "A380"
+   ],
+   "texte": "and after working hard get ready to pray hard the prince is a devout Muslim and his plan was designed with that in mind it's equipped with stunning prayer rooms decked out in white and gold it provides an environment of peace and Solitude perfect for reflection but this sacred atmosphere holds a high-tech twist Muslims are supposed to pray facing Mecca and that can be tricky in the air but not on this flight the prayer mats are electronic and shift over the course of the flight ensuring that wherever the plane is the mats will be pointed in the direction of the Holy Islamic City and"
+  },
+  {
+   "id": 209,
+   "debut": 11168.48,
+   "fin": 11194.36,
+   "temps_estime": false,
+   "titre": "A concert hall in the plane",
+   "resume": "The A380 was to have a concert hall for private live shows by top stars. The narrator notes the prince was called the Warren Buffett of the Middle East.",
+   "mots_cles": [
+    "concert hall",
+    "private concert",
+    "live music",
+    "Warren Buffett of the Middle East",
+    "party plane"
+   ],
+   "texte": "after some quiet prayer it's time to party the Airbus was equipped with a concert hall perfect for enjoying live music tens of thousands of feet in the air it's hard to think of a more Elite atmosphere than a private concert from a top music star and that's the kind of experience that's available when money is truly No Object it's not a surprise that the prince was known as the Warren Buffett of the Middle East and who knows who would be headlining the concert hall if the stock market didn't crash but"
+  },
+  {
+   "id": 210,
+   "debut": 11194.36,
+   "fin": 11216.01,
+   "temps_estime": true,
+   "titre": "A Turkish spa at altitude",
+   "resume": "The design included a Turkish spa bath house with sauna, something rarely seen on a plane, to be enjoyed even over the Atlantic.",
+   "mots_cles": [
+    "Turkish spa",
+    "hammam",
+    "sauna",
+    "onboard spa",
+    "wellness"
+   ],
+   "texte": "sometimes you just want to relax so what's more relaxing than a comfortable bedroom or a home theater on a private jet how about a Turkish Spa these bath houses full of fortifying treatments are popular in major cities in both turkey and around the world but it's rare to see one on a plane well if the prince's purchase had gone through he would have been able to enjoy the cleansing sweat of a sauna even while he was over the Atlantic"
+  },
+  {
+   "id": 211,
+   "debut": 11216.01,
+   "fin": 11265.96,
+   "temps_estime": true,
+   "titre": "Rolls-Royce garage and passenger capacity",
+   "resume": "A compartment under the plane was for the prince's Rolls-Royce. Unlike most private jets it could carry several hundred passengers and staff, making it a party in the skies that never happened.",
+   "mots_cles": [
+    "Rolls-Royce",
+    "cargo compartment",
+    "car garage on plane",
+    "passenger capacity",
+    "mega plane",
+    "party"
+   ],
+   "texte": "and he wouldn't have been the only passenger traveling in style there's a large area under the Airbus not meant for any passenger well any human one the prince ordered a large compartment under the plane for some very expensive cargo his rollsroyce these incredibly expensive cars need to be treated carefully and the prince's accommodation for his precious vehicle was likely very different from a standard cargo hold it seems like like a lot for a private jet but that may be a bit of a misnomer most private jets are designed to carry only a specific individual and their chosen passengers but the prince's Mega plane had a much bigger capacity it could hold several hundred passengers including staff which makes it far bigger than any standard passenger plane so in a world without the financial crisis the prince wasn't just traveling in style he was hosting the biggest party the high Skies had ever seen you may not be surprised"
   }
  ]
 }
