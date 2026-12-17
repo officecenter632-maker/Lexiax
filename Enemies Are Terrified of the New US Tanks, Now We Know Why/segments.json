@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "video_id": "QrYDAlfkn7Q",
+  "titre_video": "Enemies Are Terrified of the New US Tanks, Now We Know Why",
+  "duree_s": 831.36,
+  "avancement": {
+    "lignes_traitees": 165,
+    "fin_traitee_s": 831.36,
+    "nb_lignes_total": 165,
+    "complet": true
+  },
+  "nb_segments": 21,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.24,
+      "fin": 36.24,
+      "temps_estime": false,
+      "titre": "Intro: AI tanks and the automated battlefield",
+      "resume": "Opening scene of tanks and swarming drones working together as a hive mind, with no humans aboard. The Infographics Show introduces the episode on why US enemies fear AI-controlled US tanks, and begins the Conflict of Nations sponsor mention.",
+      "mots_cles": [
+        "AI tanks",
+        "drone swarm",
+        "hive mind",
+        "automated battlefield",
+        "Infographics Show",
+        "autonomous machinery",
+        "US military AI"
+      ],
+      "texte": "Tanks roll over the battle-scarred ground, feeding each other messages as they demonstrate near-perfect precision shooting and tactics. Above them the air is filled with a swarm of whirring drones, each communicating as part of a hive mind- a murmuration of deadly autonomous machinery working in tandem with the tanks below. All that’s missing from each machine is a label: “Humans not included.” This isn’t a dystopian future dreamed up by Hollywood. We’re going to look at what the fully automated battlefield of the future will look like on today’s episode of The Infographics Show - Why US Enemies Are Scared of the US Military AI-Controlled Tanks. This video is sponsored by Conflict of Nations,"
+    },
+    {
+      "id": 2,
+      "debut": 36.24,
+      "fin": 95.32,
+      "temps_estime": false,
+      "titre": "Sponsor: Conflict of Nations strategy game",
+      "resume": "Sponsor segment for Conflict of Nations, a free online modern global warfare strategy game with up to 128 players, real-time unit movement and rounds lasting weeks. Viewers get 13,000 gold and one month of premium for 30 days via the link.",
+      "mots_cles": [
+        "Conflict of Nations",
+        "sponsor",
+        "strategy game",
+        "online game",
+        "modern warfare",
+        "128 players",
+        "13,000 gold",
+        "premium subscription"
+      ],
+      "texte": "the free online strategy game happening in a Modern Global Warfare! Set in the early 21st century, Conflict of Nations puts you in control of a real country and its army in the quest for world domination. You’re in charge of everything, the economic and technological development of your nation, the alliances and coalitions with other players, and most importantly - your military tactics. One of my favorite parts of Conflict of Nations is just how deep that strategy can get when you’re taking on up to 128 players at once, moving units around the map in real time with objectives that can take hours to finish, and game rounds that can take weeks to complete, giving you tons of time to strategize and plan. And you can play with the same account on both PC and mobile so you never lose sight of your war. Infographics Show viewers get a special gift of 13,000 gold and one month of premium subscription for free when they use the link, but it’s only available for 30 days so click the link, choose a country, and start fighting your way to victory right now!"
+    },
+    {
+      "id": 3,
+      "debut": 95.32,
+      "fin": 113.72,
+      "temps_estime": false,
+      "titre": "DARPA's AI tank with glowing green eyes",
+      "resume": "In early 2024 DARPA revealed an AI tank with glowing green eyes that needs no human driver on unpredictable off-road terrain, something previously nearly impossible. The passage then leads into the high-tech engineering of existing US tanks.",
+      "mots_cles": [
+        "DARPA",
+        "AI tank",
+        "green eyes",
+        "driverless",
+        "off-road",
+        "autonomous vehicle",
+        "2024"
+      ],
+      "texte": "In early 2024, the Defense Advanced Research Projects Agency, or DARPA, revealed an AI tank complete with glowing green eyes. This vehicle requires no human driver when traveling on highly unpredictable off-road surfaces. Not too long ago this had been all but impossible. Even without AI,"
+    },
+    {
+      "id": 4,
+      "debut": 113.72,
+      "fin": 161.84,
+      "temps_estime": false,
+      "titre": "Abrams computer systems and effective range",
+      "resume": "The Abrams driver's integrated display (DID), the IVIS inter-vehicle information system with encrypted radio, and gyroscopic gun stabilization raise hit probability on the move. Gulf War Abrams killed tanks at 8,200 feet (2,500 m), while the M1A2 SEPv3 reaches about 13,000 feet (4,000 m).",
+      "mots_cles": [
+        "Abrams",
+        "M1A2 SEPv3",
+        "IVIS",
+        "integrated display",
+        "gyroscopic stabilization",
+        "effective range",
+        "Gulf War",
+        "hit probability"
+      ],
+      "texte": "the US’s modern tanks are a feat of high-tech computer engineering. In the Abrams, the driver has an integrated display, or DID, for navigation, fluid checks, speed, and engine performance. There’s also an inter-vehicle information system, IVIS, so tanks can communicate with other tanks through encrypted radio signals, and gyroscopic sensors help stabilize the main gun before firing. All this technology increases hit probability and affords the operators a high degree of lethality even when traveling on uneven ground at top speed. And the resulting accuracy is outstanding. In the older Abrams during the Gulf War, enemy tanks were destroyed at ranges of 8,200 feet (2,500 meters). The latest iteration, the M1A2 SEPv3, has a maximum effective range of around 13,000 feet (4,000 meters). The whole process can be fast,"
+    },
+    {
+      "id": 5,
+      "debut": 161.84,
+      "fin": 200.56,
+      "temps_estime": false,
+      "titre": "Sensor-to-shooter timeline and machine learning",
+      "resume": "Traditional detection and engagement is considered outdated in a world of self-driving cars and machine learning. Identifying and engaging targets still involves manual adjustments such as ammunition selection, so the sensor-to-shooter timeline decides life or death and billions have been spent to shorten it.",
+      "mots_cles": [
+        "sensor-to-shooter",
+        "machine learning",
+        "target engagement",
+        "manual adjustments",
+        "ammunition selection",
+        "automation",
+        "kill chain"
+      ],
+      "texte": "but what if we could make it much faster? In the 21st century, it’s considered outdated to rely on these traditional detection and engagement methods given we now live in a world where cars drive themselves and computers learn from data without being given specific instructions- known as machine learning. For decades the process of detecting, identifying, and engaging with an enemy target, while partly automated, has still consisted of a slew of manual adjustments, including selecting what ammunition is to be used for each varied target. The time it takes to shoot the gun, known as the “sensor-to-shooter” timeline, can mean the difference between life and death. Billions of dollars have been invested to shorten it."
+    },
+    {
+      "id": 6,
+      "debut": 200.56,
+      "fin": 249.32,
+      "temps_estime": false,
+      "titre": "ATLAS: AI target recognition system",
+      "resume": "The Advanced Targeting and Lethality Aided System (ATLAS) uses AI and machine learning to feed crews real-time data overlays and threat indicators on a touch screen. An optical sensor and trained algorithm distinguish friendly, neutral and enemy targets, and the system keeps improving with use.",
+      "mots_cles": [
+        "ATLAS",
+        "Advanced Targeting and Lethality Aided System",
+        "target recognition",
+        "touch screen",
+        "threat indicators",
+        "situational awareness",
+        "optical sensor",
+        "machine learning"
+      ],
+      "texte": "Enter the Advanced Targeting and Lethality Aided System, or ATLAS. This revolutionary target recognition technology leverages artificial intelligence and machine learning, feeding information to tank crews which they receive on a touch screen. This Enhanced User Interface provides operators with real-time data overlays and threat indicators, giving them the ability to quickly understand threats and take action. An optical sensor mounted on top of the tank continually scans the battlefield, and an algorithm has been trained to differentiate between friendly, neutral, and enemy targets. In a battlefield scenario, conditions can be constantly changing. The AI can interpret these changes better than the human brain, affording the operators enhanced situational awareness, and since the machine is always learning, it becomes more and more adept at reading a wider range of scenarios the more it's used."
+    },
+    {
+      "id": 7,
+      "debut": 249.32,
+      "fin": 291.92,
+      "temps_estime": false,
+      "titre": "How an ATLAS engagement works",
+      "resume": "The operator touches a target on screen, the gun swivels to lock on, and the AI recommends ammunition and firing method; the operator can engage or disengage and ATLAS then selects the next target by mission objectives and imminent threats. In demos the system was three times faster than a human crew.",
+      "mots_cles": [
+        "ATLAS",
+        "operator",
+        "target lock",
+        "ammunition recommendation",
+        "next target",
+        "three times faster",
+        "threat prioritization"
+      ],
+      "texte": "The operator reads the interface. He touches the screen where the target is displayed, the tank’s gun swivels to lock on that target, and then the AI system recommends the type of ammunition and how it should be fired. The decision is immediate. The operator has the option to engage or disengage. If he engages, as soon as the target has been hit, ATLAS already has the next target selected. This selection is based on the mission’s objectives, but the most imminent threats will be engaged before focusing on the wider objective. If there are multiple threats, the AI system helps the human operator avoid engaging with the wrong threat first. It’s a staggering accomplishment and will help future wars. In demos, the system was three times faster than a human crew going through the regular process. This doesn’t mean tanks will be making"
+    },
+    {
+      "id": 8,
+      "debut": 291.92,
+      "fin": 318.48,
+      "temps_estime": false,
+      "titre": "Human override and the Terminator question",
+      "resume": "An ATLAS project leader says human operators keep the ability to always override the system and make the final threat decision, to allay fears of killer robots. The narrator argues these are not Terminator tanks yet but that a Skynet reality is within reach, with reducing risk to human life as a major driver.",
+      "mots_cles": [
+        "human override",
+        "final decision",
+        "killer robots",
+        "Terminator",
+        "Skynet",
+        "human in the loop",
+        "ATLAS"
+      ],
+      "texte": "decisions on the battlefield all by themselves. To allay the public’s fears of killer robots, one of the leaders of the ATLAS project explained human operators will have the “ability to always override the system, to always make the final decision of whether or not the target is a threat.” These are not Terminator tanks, not yet, but make no mistake, a Skynet reality is within our grasp. Reducing the risk to human life is a major factor in this revolution in AI-led military applications."
+    },
+    {
+      "id": 9,
+      "debut": 318.48,
+      "fin": 354.84,
+      "temps_estime": false,
+      "titre": "Gulf War losses and preventing friendly fire",
+      "resume": "Of 1,900 Abrams in the Gulf War the US lost nine while Iraq lost 3,300 tanks, but one friendly fire incident killed six US soldiers, blamed on darkness, dust and fatigue. AI could prevent such incidents, and the side with the most intelligent AI will lose the fewest and win wars.",
+      "mots_cles": [
+        "Gulf War",
+        "Abrams losses",
+        "friendly fire",
+        "Iraqi tanks",
+        "thermal imaging",
+        "night vision",
+        "AI reduces casualties"
+      ],
+      "texte": "Of the 1,900 Abrams tanks in the Gulf War, the US lost only nine, while Iraqi forces lost 3,300 tanks. It was a resounding success for the Abrams, but in one friendly fire incident led to six US soldiers' deaths, and AI technology could prevent such tragedies in the future. The darkness, the dusty air, and battle fatigue were to blame for the losses, and while thermal imaging and night vision technology have since improved, AI technology could make such incidents a thing of the past. Simply put, whoever has the most intelligent AI, will have the fewest losses on the battlefield and win wars."
+    },
+    {
+      "id": 10,
+      "debut": 354.84,
+      "fin": 411.4,
+      "temps_estime": false,
+      "titre": "AI Cold War: US ban on lethal autonomy, China and Russia",
+      "resume": "The US military currently bans full lethal autonomy and keeps humans in the loop, though experts expect that to change. China aims for intelligentized warfare by 2027, has deployed machine-gun-wielding robots at the India border, and Russia used its Uran-9 robot tank in Syria, as the AI hyperwar approaches.",
+      "mots_cles": [
+        "AI Cold War",
+        "AI arms race",
+        "lethal autonomy ban",
+        "China",
+        "intelligentized warfare",
+        "Uran-9",
+        "Line of Actual Control",
+        "hyperwar"
+      ],
+      "texte": "This is the reason we are currently in an AI Cold War. As things stand right now, humans have to be kept in the loop. The US military currently has a ban on full lethal autonomy, but experts say it is only a matter of time before the robots are let loose. After all, that’s essentially the goal of all this development, and not just in the USA. We are in an AI Arms Race. As the China Military Power Report states, by 2027, China aspires to be capable of “intelligentized” warfare, which the report says is a “concept of future warfare based on emerging and disruptive technologies, particularly AI and autonomous and unmanned systems.” China has already deployed “machine-gun-wielding robots” at the Line of Actual Control with India and Russia used its Uran-9 robot tank in Syria. The AI “Hyperwar” is coming. It will transform the 21st century, but before the great militaries of the world lies a bumpy road crowded with obstacles, both ethical and technological."
+    },
+    {
+      "id": 11,
+      "debut": 411.4,
+      "fin": 457.92,
+      "temps_estime": false,
+      "titre": "Replicator and the AI valley of death",
+      "resume": "Militaries struggle with the AI valley of death, the gap between concepts and deployable applications. The US Department of Defense's 2023 Replicator initiative integrates emergent technologies, aiming to outsmart enemies where it cannot outnumber them and giving the US an edge over China.",
+      "mots_cles": [
+        "Replicator",
+        "valley of death",
+        "Department of Defense",
+        "AI and autonomy",
+        "force elements",
+        "US advantage over China",
+        "2023"
+      ],
+      "texte": "All the most powerful militaries are presently working to overcome what’s known as “AI and the valley of death”: the transition from concepts to the production of deployable applications. That’s why in 2023, the US Department of Defense unveiled “Replicator,” an effort to integrate all these emergent technologies into practical military applications, harnessing the transformative power of AI to meet the demands of a complex geopolitical landscape. If the US can’t outmatch its enemies in the sheer number of conventional military equipment, it will almost certainly outsmart them. The US has reached a point where AI, robotics, and autonomy experiments are mature enough to become real force elements. Replicator is speeding up that process. By leading the AI Cold War, the US will have an advantage over China in the balance of power"
+    },
+    {
+      "id": 12,
+      "debut": 457.92,
+      "fin": 481.16,
+      "temps_estime": false,
+      "titre": "Putin on AI leadership and collaborative autonomy",
+      "resume": "Russia is heavily invested in AI, with Vladimir Putin saying whoever leads in artificial intelligence will rule the world. Fully autonomous vehicles making battlefield decisions are only one step; the next is having them collaborate autonomously across a complex combat landscape.",
+      "mots_cles": [
+        "Putin",
+        "Russia",
+        "artificial intelligence leader",
+        "rule the world",
+        "autonomous vehicles",
+        "autonomous collaboration",
+        "battlefield decisions"
+      ],
+      "texte": "stakes. Russia is heavily invested, too, with its leader President Vladimir Putin once stating, \"Artificial intelligence is the future... Whoever becomes the leader in this sphere will become the ruler of the world.” Developing fully autonomous vehicles capable of making crucial decisions on the battlefield is only one step. The next step is having these vehicles autonomously collaborate across a complex combat landscape."
+    },
+    {
+      "id": 13,
+      "debut": 481.16,
+      "fin": 553.76,
+      "temps_estime": false,
+      "titre": "Networked ATLAS and swarming tactics",
+      "resume": "ATLAS lets each tank share targeting data across platforms, and a new Department of Defense system will share data across all branches. Tanks working with drone swarms enable self-healing networks that resist electronic warfare and recalculate mission feasibility, as predicted in 2014 by a Center for a New American Security expert.",
+      "mots_cles": [
+        "swarming",
+        "killer drones",
+        "self-healing network",
+        "electronic warfare",
+        "distributed swarm",
+        "multi-platform data sharing",
+        "New American Security",
+        "cooperative autonomous systems"
+      ],
+      "texte": "One of the benefits of ATLAS is that each tank can detect, identify, and engage targets while sharing information with not just other tanks, but across multiple platforms, and a new Department of Defense system will share data across all military branches for smarter battlefield decisions. With this comes the possibility of swarming tactics. The US military is already working on what the media dubbed killer drones, self-guided autonomous weapons systems that have a pack mentality. On the ground, connected tanks will work with swarms of drones feeding information back to a command center. It will be possible for self-healing networks, where the swarm can reconfigure after losing one of its parts. The swarm’s distributed nature is especially effective against electronic warfare when individual units can still complete a mission despite losses. Machine-learning AI will be able to quickly do the calculations and decide whether the mission is still able to be completed. If that sounds far-fetched to you, as far back as 2014, one of the leading AI experts in the US working for New American Security wrote, “Networked, cooperative autonomous systems will be capable of true swarming — cooperative behavior among distributed elements that give rise to a coherent, intelligent whole.”"
+    },
+    {
+      "id": 14,
+      "debut": 553.76,
+      "fin": 595.16,
+      "temps_estime": false,
+      "titre": "DARPA Mosaic program and drone-tank collaboration",
+      "resume": "After billions invested in AI and robotics by 2024, swarming unmanned vehicles across platforms is near. DARPA's Mosaic program builds systems that connect in real time, for example a drone scouting ahead and passing information to a tank that fires and destroys the target with little human intervention.",
+      "mots_cles": [
+        "DARPA Mosaic",
+        "swarming",
+        "unmanned vehicles",
+        "drone scouting",
+        "real-time communication",
+        "Black Mirror",
+        "collaborative targeting"
+      ],
+      "texte": "This Black Mirror-esque vision wasn’t possible back then. The US Department of Defense has since invested billions into research and development of AI and robotics, and now in 2024, swarming unmanned vehicles working together across different platforms is t on the horizon. DARPA has led research in swarming capabilities under its “Mosaic” program. The agency explained, “These are systems that can be brought together in real-time, communicate with each other, and get a mission accomplished.” It described a scenario in which an unmanned drone goes ahead of the main ground battle force and delivers information to a tank that launches its munitions and destroys the target: a collaborative effort without much human intervention."
+    },
+    {
+      "id": 15,
+      "debut": 595.16,
+      "fin": 657.68,
+      "temps_estime": false,
+      "titre": "DARPA RACER robot tank",
+      "resume": "DARPA's RACER program tested the RACER Heavy Platform (RHP), 12-ton, 20-foot vehicles that can navigate difficult off-road terrain at high speed, after unmanned ground vehicles lagged air vehicles. Larger vehicles up to main battle tanks are planned, and the green eyes only indicate full autonomy mode.",
+      "mots_cles": [
+        "RACER",
+        "RACER Heavy Platform",
+        "RHP",
+        "unmanned ground vehicle",
+        "off-road autonomy",
+        "robot tank",
+        "DARPA",
+        "12-ton"
+      ],
+      "texte": "This brings us back to DARPA’s green-eyed monster, its latest development in unmanned tanks. Unmanned ground vehicle development has somewhat lagged behind air vehicles. The main challenge has been the unpredictability of off-road environments and the many obstacles present in them, but it’s a problem no more. The new robot tank can now easily navigate difficult terrain at high speeds. The Robotic Autonomy in Complex Environments with Resiliency, or RACER, program had its first successful tests of robot vehicles in 2023, then in 2024, DARPA tested its RACER Heavy Platform, or RHP, in vehicles slightly smaller than a light tank. These 12-ton, 20-foot-long machines are just the start. DARPA is continuing to experiment with larger vehicles until main battle tanks are ripping up the ground under the complete control of a robot. The green eyes in DARPA's RHP certainly have a futuristic appeal, but rather than zap lasers from them, they’re just to show the vehicle is on and in full autonomy mode. But if you want a psychological edge over your enemy, send in a green-eyed robot tank."
+    },
+    {
+      "id": 16,
+      "debut": 657.68,
+      "fin": 691.92,
+      "temps_estime": false,
+      "titre": "AbramsX: quieter hybrid-electric tank",
+      "resume": "The AbramsX, called China or Russia's worst nightmare by National Interest, is a lighter, faster, quieter Abrams with a hybrid electric drive that cuts acoustic and thermal signatures. It could offer silent watch and some silent mobility, and could carry DARPA-style autonomy software.",
+      "mots_cles": [
+        "AbramsX",
+        "hybrid electric drive",
+        "silent watch",
+        "acoustic signature",
+        "thermal signature",
+        "National Interest",
+        "next-generation tank",
+        "fuel efficiency"
+      ],
+      "texte": "This same autonomy software could find itself in the tank of the future, the AbramsX, dubbed “China or Russia’s worst nightmare” by National Interest, a lighter, faster, and quieter iteration of the Abrams. Its hybrid electric drive will enhance fuel efficiency while reducing acoustic and thermal signatures, vastly improving survivability and lethality. Consider that the Abrams of the Gulf War were said to be so quiet that if the enemy heard them, they were already dead, what the AbramsX is a veritable ghost. The new tank will be an eco-friendly machine capable of silent watch and possibly a degree of silent mobility."
+    },
+    {
+      "id": 17,
+      "debut": 691.92,
+      "fin": 721.16,
+      "temps_estime": false,
+      "titre": "3GEN FLIR integrated with ATLAS",
+      "resume": "Integrating Third-Generation Forward-Looking Infrared (3GEN FLIR) with ATLAS would feed high-fidelity thermal imaging to the AI, which classifies friendly, neutral and enemy objects. The result is a fully automated, fast and precise process from loading through identification to destruction.",
+      "mots_cles": [
+        "3GEN FLIR",
+        "forward-looking infrared",
+        "thermal imaging",
+        "ATLAS",
+        "automated loading",
+        "target identification",
+        "silent tank"
+      ],
+      "texte": "The possibility of the integration of Third-Generation Forward-Looking Infrared, 3GEN FLIR, with ATLAS would mean one of these silent tanks has mind-boggling capabilities. FLIR could constantly deliver high-fidelity thermal imaging data to ATLAS, which quickly and accurately determines what are friendly forces, neutral objects, or enemy threats. The targeting process would be fast and precise thanks to the process being completely automated, from the loading system to identification, to destruction."
+    },
+    {
+      "id": 18,
+      "debut": 721.16,
+      "fin": 767.88,
+      "temps_estime": false,
+      "titre": "Distributed aperture system and counter-drone defense",
+      "resume": "A distributed aperture system (DAS) from aircraft could give tank crews spherical situational awareness through augmented reality goggles. Future AI tanks might add counter-drone electronic warfare, directed energy lasers, autonomous drone defense units and ATLAS-integrated sensors that respond to aerial threats without human input.",
+      "mots_cles": [
+        "distributed aperture system",
+        "DAS",
+        "augmented reality goggles",
+        "counter-drone",
+        "directed energy weapons",
+        "lasers",
+        "electronic warfare",
+        "active defense"
+      ],
+      "texte": "This might be combined with a distributed aperture system, or DAS, so far used on aircraft, but it could also be used on tanks and integrated with the AI systems. DAS affords spherical situational awareness systems capable of detecting threats, with data fed back to augmented reality goggles worn by the tank crew. These future AI tanks could be equipped with counter-drone electronic warfare systems and could have directed energy weapons in the form of high-powered lasers. ATLAS would be integrated into all the autonomous defense systems, where sensors detect, track, and respond to aerial threats without any need for human input. Each tank could feature deployable autonomous drone defense units that could be unleashed on incoming enemy drones. Electronic warfare systems jam enemy signals and repulse electronic attacks."
+    },
+    {
+      "id": 19,
+      "debut": 767.88,
+      "fin": 796.24,
+      "temps_estime": false,
+      "titre": "Mobile Force Protection and the future of the tank",
+      "resume": "DARPA's Mobile Force Protection system sprays attacking drones with liquid to force them to crash, and AI could also fire projectiles or nets at drones. AI-enhanced tanks will remain vital for ground operations; the tank is not dead, and the future of warfare is clearly robotic.",
+      "mots_cles": [
+        "Mobile Force Protection",
+        "anti-drone",
+        "nets",
+        "AI-enhanced tanks",
+        "tank not dead",
+        "future of warfare",
+        "robotic warfare",
+        "conclusion"
+      ],
+      "texte": "For built-up areas, DARPA created the Mobile Force Protection system, which simply sprays an attacking drone with a liquid, forcing it to crash. The AI system could release rapid-fire projectiles or nets to capture or destroy drones. This is just a glimpse at what the future tank will look like. These next-generation AI-enhanced tanks will be vital for ground operations. The tank is not dead, as some commentators have claimed. When humans will be fully taken out of the loop remains to be seen,"
+    },
+    {
+      "id": 20,
+      "debut": 796.24,
+      "fin": 817.84,
+      "temps_estime": false,
+      "titre": "Sponsor outro: Conflict of Nations",
+      "resume": "Closing thanks to sponsor Conflict of Nations, the free online PvP modern warfare strategy game, repeating the offer of 13,000 gold and one month of premium subscription, valid for 30 days via the link.",
+      "mots_cles": [
+        "Conflict of Nations",
+        "sponsor",
+        "PvP strategy game",
+        "13,000 gold",
+        "premium subscription",
+        "30 days",
+        "free game"
+      ],
+      "texte": "but the future of warfare is clearly robotic. Thanks again to our sponsor Conflict of Nations, the free online pvp strategy game happening in a modern global warfare! Get a special gift of 13,000 gold and one month of premium subscription for free by using the link. It’s only available for 30 days so don’t wait, choose your country and start fighting your way to victory right now!"
+    },
+    {
+      "id": 21,
+      "debut": 817.84,
+      "fin": 831.36,
+      "temps_estime": false,
+      "titre": "End screen: related videos",
+      "resume": "Recommendation of two related Infographics Show videos: Why US Enemies Are Scared of AbramsX (Next Generation Tank) and Hitler's 1,000-Ton German War Machine (Most Insane Mega Tank Ever Invented).",
+      "mots_cles": [
+        "related videos",
+        "AbramsX",
+        "Hitler's German War Machine",
+        "Landkreuzer P. 1000 Ratte",
+        "mega tank",
+        "Infographics Show"
+      ],
+      "texte": "Also Check Out “Why US Enemies Are Scared of AbramsX (Next Generation Tank).” Or, have a look at “Hitler's 1,000-Ton German War Machine (Most Insane Mega Tank Ever Invented).”"
+    }
+  ]
+}
