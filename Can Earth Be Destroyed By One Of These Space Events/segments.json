@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "video_id": "3KLC7RNtBYI",
+  "titre_video": "Can Earth Be Destroyed By One Of These Space Events?",
+  "duree_s": 409.88,
+  "avancement": {
+    "lignes_traitees": 391,
+    "fin_traitee_s": 409.88,
+    "nb_lignes_total": 391,
+    "complet": true
+  },
+  "nb_segments": 20,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.1,
+      "fin": 9.25,
+      "temps_estime": true,
+      "titre": "Wix sponsor message (intro)",
+      "resume": "Opening sponsorship: the video was created with the support of Wix. Viewers ready to create a website are invited to try a Wix premium plan at wix.com/go/infographics.",
+      "mots_cles": [
+        "Wix",
+        "sponsor",
+        "website builder",
+        "premium plans",
+        "The Infographics Show"
+      ],
+      "texte": "This video was created with the support of Wix. If you're ready to create a website, head over to wix.com/go/infographics to try one of their premium plans right now."
+    },
+    {
+      "id": 2,
+      "debut": 9.25,
+      "fin": 30.29,
+      "temps_estime": true,
+      "titre": "Humanity's long interest in space",
+      "resume": "Space is the final frontier and much of it remains unknown. Scientists, physicists and astronomers have hypothesized and observed since the first records, from primitive cave drawings to NASA's high-tech programs.",
+      "mots_cles": [
+        "space exploration",
+        "final frontier",
+        "astronomers",
+        "cave drawings",
+        "NASA",
+        "history of astronomy"
+      ],
+      "texte": "Space is the final frontier. Of course, there is a lot, a lot going on there that we don't know about. Scientists, physicists, and astronomers have been racking their brains, hypothesizing, and making observations since the first records appeared. From primitive cave drawings to NASA's cutting-edge high-tech programs—we've always been interested in space."
+    },
+    {
+      "id": 3,
+      "debut": 30.29,
+      "fin": 55.7,
+      "temps_estime": true,
+      "titre": "Which space events could threaten Earth?",
+      "resume": "Wandering black holes, orphan planets and exploding stars are destructive phenomena that make life on Earth seem insignificant. The Infographics Show asks which astronomical events are the most destructive and which could threaten our planet.",
+      "mots_cles": [
+        "destructive space events",
+        "threats to Earth",
+        "black holes",
+        "orphan planets",
+        "exploding stars",
+        "cosmic catastrophe"
+      ],
+      "texte": "And there are many reasons for both curiosity and concern. From wandering black holes to orphan planets and exploding stars, there are phenomena of such a destructive nature that our lives on a little blue planet seem almost insignificant. Which astronomical events are the most destructive and which ones could threaten us here on Earth? That's what we'll find out today in this edition of the Infographic Show: the most devastating space events."
+    },
+    {
+      "id": 4,
+      "debut": 55.7,
+      "fin": 80.03,
+      "temps_estime": true,
+      "titre": "Hypernovae and gamma-ray bursts",
+      "resume": "Stars up to 150 times the size of the Sun explode as hypernovae, releasing more energy than the Sun does in its 10-billion-year lifetime. These explosions create gamma-ray bursts, considered the most powerful and destructive phenomenon in the universe.",
+      "mots_cles": [
+        "hypernova",
+        "gamma-ray burst",
+        "massive stars",
+        "stellar explosion",
+        "radiation beams",
+        "most powerful phenomenon"
+      ],
+      "texte": "There are stars out there in space that are 150 times the size of our Sun. And when they explode, they become the brightest source of light in the universe, producing more energy in a hypernova explosion than our Sun has in its entire 10- billion-year lifetime. These explosions create beams of radiation known as gamma-ray bursts, which astronomers consider to be the most powerful and destructive phenomenon in the universe."
+    },
+    {
+      "id": 5,
+      "debut": 80.03,
+      "fin": 91.42,
+      "temps_estime": true,
+      "titre": "Gamma-ray bursts and life on other planets",
+      "resume": "Gamma-ray bursts may reduce the chances of finding life on other planets. One theory holds that they sterilize alien life forms or scatter them across the universe.",
+      "mots_cles": [
+        "gamma-ray burst",
+        "extraterrestrial life",
+        "sterilization",
+        "habitability",
+        "alien life",
+        "radiation"
+      ],
+      "texte": "These rays may also reduce our chances of finding life on other planets. One theory is that these gamma-ray bursts simply sterilize other life forms in space , scattering them across the vast expanses of the universe."
+    },
+    {
+      "id": 6,
+      "debut": 91.42,
+      "fin": 109.33,
+      "temps_estime": false,
+      "titre": "Burst duration and how to escape one",
+      "resume": "Gamma-ray bursts usually last from a few seconds to a few minutes, sometimes an hour or longer. The only way for inhabitants of a planet in the impact zone to survive would be to build spaceships and stations and evacuate to remote parts of the galaxy.",
+      "mots_cles": [
+        "gamma-ray burst duration",
+        "deadly radiation",
+        "planetary evacuation",
+        "spaceships",
+        "survival",
+        "impact zone"
+      ],
+      "texte": "Gamma-ray bursts typically last from a few seconds to a few minutes of deadly radiation, but can sometimes last an hour or longer. If you lived on a planet in the impact zone, the only way to avoid this catastrophe would be to build spaceships and stations in remote parts of the galaxy and evacuate the planet."
+    },
+    {
+      "id": 7,
+      "debut": 109.33,
+      "fin": 127.24,
+      "temps_estime": false,
+      "titre": "Cold War discovery of gamma-ray bursts",
+      "resume": "Gamma-ray bursts were discovered by accident during the Cold War, when US military satellites built to track radiation from nuclear tests recorded them instead. They are bright enough to be observed from afar, with about one flash recorded per day.",
+      "mots_cles": [
+        "gamma-ray burst discovery",
+        "Cold War",
+        "military satellites",
+        "nuclear tests",
+        "radiation detection",
+        "one burst per day"
+      ],
+      "texte": "These bursts were first discovered accidentally during the Cold War, when the US sent a series of military satellites to track radiation from nuclear tests and instead recorded radiation from gamma-ray bursts. These rays are so bright that scientists can observe them from afar, and on average, one such flash is recorded per day."
+    },
+    {
+      "id": 8,
+      "debut": 127.24,
+      "fin": 151.12,
+      "temps_estime": false,
+      "titre": "Eta Carinae's coming supernova",
+      "resume": "The Milky Way has never, as far as known, experienced a gamma-ray burst, but the star Eta Carinae is on the verge of a supernova. Over 7,500 light-years away, it poses no danger to Earth, though its flare could be bright enough to read by at night.",
+      "mots_cles": [
+        "Eta Carinae",
+        "supernova",
+        "Milky Way",
+        "7,500 light-years",
+        "night sky",
+        "gamma-ray burst risk"
+      ],
+      "texte": "The Milky Way, our own galaxy, has never, as far as we know, experienced a gamma-ray burst. However, the star Eta Carinae is on the verge of a supernova explosion. Fortunately, it is located over 7,500 light-years from Earth. We will be safe from the rays when it explodes, but the light from the flare will be bright enough to light up the night sky here on our planet. So, when it becomes new, we can stay up all night and read a book without turning on the light."
+    },
+    {
+      "id": 9,
+      "debut": 151.12,
+      "fin": 169.21,
+      "temps_estime": false,
+      "titre": "Black holes and the event horizon",
+      "resume": "A black hole, also called a black star, is a region with gravity so strong that neither particles nor electromagnetic radiation can escape. Anything dragged in is doomed, and the boundary of this region is called the event horizon.",
+      "mots_cles": [
+        "black hole",
+        "event horizon",
+        "gravity",
+        "black star",
+        "electromagnetic radiation"
+      ],
+      "texte": "Black stars are also known as black holes. A black hole is a region with such powerful gravity that nothing, not even particles or electromagnetic radiation, can escape from it. If you get dragged there, you are doomed. The boundary of the region where an object is pulled into a black hole is called the event horizon."
+    },
+    {
+      "id": 10,
+      "debut": 169.21,
+      "fin": 191.91,
+      "temps_estime": false,
+      "titre": "Extreme density of black holes",
+      "resume": "Gravity in a black hole is so strong that not even light escapes, and its conditions have never been recreated in a laboratory. It is so dense that an object the size of a ping-pong ball would have the mass of planet Earth.",
+      "mots_cles": [
+        "black hole density",
+        "ping-pong ball",
+        "mass of Earth",
+        "extreme gravity",
+        "light cannot escape"
+      ],
+      "texte": "Most people have heard of black holes, but many do not understand what this phenomenon is. Imagine a region in space where gravity is so strong that nothing, not even light, can escape. The conditions here are so extreme that they have not been able to be recreated in any laboratory setting. This region is so dense that an object the size of a ping-pong ball would have the same mass as our entire planet Earth."
+    },
+    {
+      "id": 11,
+      "debut": 191.91,
+      "fin": 214.31,
+      "temps_estime": true,
+      "titre": "How black holes form and grow",
+      "resume": "Black holes are thought to form when massive stars flare and collapse at the end of their life cycle, hence the name black star. They can keep growing by consuming matter, swallowing planets and stars and merging with other black holes.",
+      "mots_cles": [
+        "black hole formation",
+        "stellar collapse",
+        "massive stars",
+        "black hole growth",
+        "black hole merger",
+        "astronomical threat"
+      ],
+      "texte": "Black holes are thought to form after massive stars become new, flare brightly, and then collapse at the end of their life cycle. Hence their other name—black star. Once formed, a black hole can continue to grow, consuming surrounding matter, swallowing other planets and stars, merging with other black holes, and generally becoming a real astronomical threat."
+    },
+    {
+      "id": 12,
+      "debut": 214.31,
+      "fin": 221.81,
+      "temps_estime": true,
+      "titre": "Black hole at the Milky Way's center",
+      "resume": "A huge black hole of about 4.3 million solar masses sits right in the center of the Milky Way galaxy.",
+      "mots_cles": [
+        "supermassive black hole",
+        "galactic center",
+        "Milky Way",
+        "4.3 million solar masses",
+        "Sagittarius A*"
+      ],
+      "texte": "A huge black hole with a mass of about 4.3 million solar masses hangs dangerously right in the center of our Milky Way galaxy."
+    },
+    {
+      "id": 13,
+      "debut": 221.81,
+      "fin": 245.88,
+      "temps_estime": true,
+      "titre": "Black holes, wormholes and time travel",
+      "resume": "Black holes were first described by Einstein's equations and became popular in science fiction. General relativity suggests they can be connected to wormholes through space-time, but whether wormholes exist and allow time travel is still debated.",
+      "mots_cles": [
+        "wormholes",
+        "time travel",
+        "general relativity",
+        "Einstein",
+        "space-time",
+        "science fiction",
+        "black holes"
+      ],
+      "texte": "The phenomenon of black holes, first described by Einstein's equations, has become popular in science fiction stories. The theory of general relativity suggests that black holes can be connected to wormholes— passages through space-time. But whether these wormholes actually exist and whether they are gateways for time travel is still a matter of debate among scientists. However, for science fiction novels, it is a great mechanism for time travel."
+    },
+    {
+      "id": 14,
+      "debut": 245.88,
+      "fin": 274.44,
+      "temps_estime": true,
+      "titre": "Orphan planets drifting through the galaxy",
+      "resume": "Orphan planets orbit nothing and drift through the galaxy until they collide with something. Averaging the size of Jupiter and numbering perhaps 200 billion, they would cause extremely destructive collisions.",
+      "mots_cles": [
+        "orphan planets",
+        "rogue planets",
+        "planetary collision",
+        "Jupiter-sized planets",
+        "200 billion",
+        "solar system"
+      ],
+      "texte": "There are eight to nine planets in our solar system, but that's only if you count those that stick to their own path. Orphan planets no longer orbit anything, but simply drift through the galaxy until they crash into something or something crashes into them. As you can imagine, this could cause a pretty devastating cosmic event. With an average size of Jupiter, there are perhaps as many as 200 billion such orphan planets bouncing around in space like balls in a pinball machine , and collisions with them are extremely destructive."
+    },
+    {
+      "id": 15,
+      "debut": 274.44,
+      "fin": 306.22,
+      "temps_estime": true,
+      "titre": "Vacuum metastability event",
+      "resume": "A vacuum metastability event may be the most devastating theoretical threat, linked to the Nobel Prize-winning work of British physicist Peter Higgs. If the universe sits in a metastable false vacuum, it could drop into a true vacuum at any moment and all life would vanish in a flash.",
+      "mots_cles": [
+        "vacuum metastability",
+        "false vacuum",
+        "true vacuum",
+        "Peter Higgs",
+        "vacuum decay",
+        "theoretical physics",
+        "end of the universe"
+      ],
+      "texte": "Now, regarding theories of destructive cosmic events: perhaps none are as potentially devastating as a vacuum metastability event. British theoretical physicist and professor at the University of Edinburgh, Peter Giggs, noted in his Nobel Prize-winning work that the universe can be in a state of true stable vacuum or false unpredictable vacuum. It's either one or the other. If we live in a metastable vacuum, then at any moment we could be pulled into a true vacuum, and all life as we know it in our universe would disappear in a flash of light and destruction."
+    },
+    {
+      "id": 16,
+      "debut": 306.22,
+      "fin": 325.38,
+      "temps_estime": true,
+      "titre": "The Big Rip",
+      "resume": "Because the universe is constantly expanding, some scientists hypothesize a Big Rip. In this cosmological model, expansion gradually tears apart all matter, from galaxies and stars down to atoms.",
+      "mots_cles": [
+        "Big Rip",
+        "expanding universe",
+        "cosmology",
+        "end of the universe",
+        "atoms torn apart"
+      ],
+      "texte": "The universe as we know it is constantly expanding, leading some scientists to hypothesize the Big Rip. This cosmological model predicts that all matter in the universe, from stars and galaxies to smaller particles such as atoms, will be gradually torn apart by the expansion of the universe , until the Big Rip occurs."
+    },
+    {
+      "id": 17,
+      "debut": 325.38,
+      "fin": 331.49,
+      "temps_estime": true,
+      "titre": "The Big Crunch theory",
+      "resume": "The Big Crunch theory is presented as essentially the opposite of the cosmic expansion model.",
+      "mots_cles": [
+        "Big Crunch",
+        "cosmic expansion",
+        "cosmology",
+        "universe collapse",
+        "end of the universe"
+      ],
+      "texte": "There is also the Big Crunch theory, which is essentially the opposite of the cosmic expansion model."
+    },
+    {
+      "id": 18,
+      "debut": 331.49,
+      "fin": 362.04,
+      "temps_estime": true,
+      "titre": "Intelligent life as a cosmic danger",
+      "resume": "Some scientists argue that the creation of intelligence is potentially the most dangerous event in cosmic history, since intelligent beings destroy their environment and an alien species might destroy the universe. The idea is called cynical and far-fetched, alongside Albert Einstein's remark that man built the atomic bomb but no mouse built a mousetrap.",
+      "mots_cles": [
+        "intelligent life",
+        "self-destruction",
+        "alien civilization",
+        "Albert Einstein",
+        "atomic bomb",
+        "mousetrap quote",
+        "environmental destruction"
+      ],
+      "texte": "Some scientists have stated that the most potentially dangerous event in the history of the cosmos is the creation of intelligence. Intelligent life forms like ours have a habit of destroying the environment, both on the planet and in space. And if some alien life form acquired this kind of destructive intelligence , it could find a way to destroy the universe. But that's probably a bit cynical and far-fetched. Albert Einstein noted that man created the atomic bomb, but no mouse created the mousetrap. Such an ending is disappointing, isn't it?"
+    },
+    {
+      "id": 19,
+      "debut": 362.04,
+      "fin": 391.8,
+      "temps_estime": true,
+      "titre": "Wix sponsor segment (website platform)",
+      "resume": "Sponsored pitch for Wix, a website platform for beginners, business owners, designers and developers that handles site security. It suits online stores, restaurants, bands and blogs, via wix.com/go/infographics.",
+      "mots_cles": [
+        "Wix",
+        "sponsor",
+        "create a website",
+        "website platform",
+        "online store",
+        "blog",
+        "site security"
+      ],
+      "texte": "Let's change the subject to something more positive. Do you know what we want to say? Create a great website with Wix. Wix is ​​an incredible platform for anyone, whether you're a complete beginner, a business owner, a professional designer, or even a website developer. Plus, you never have to worry about the security of your site because they take care of it for you. Whether it's a website for your online store, restaurant, band, or just a blog, Wix does all the hard work. Go to wix.com/go/infographics or click the link in the description and create the website you want and need today."
+    },
+    {
+      "id": 20,
+      "debut": 391.8,
+      "fin": 409.88,
+      "temps_estime": true,
+      "titre": "Outro and viewer question",
+      "resume": "Viewers are asked how scared they are of destructive cosmic events and to reply in the comments. The closing promotes the video \"US Space Force, What Will They Do?\" and asks viewers to like, share and subscribe.",
+      "mots_cles": [
+        "outro",
+        "comments",
+        "US Space Force",
+        "subscribe",
+        "cosmic events",
+        "The Infographics Show"
+      ],
+      "texte": "So, how scared are you of destructive cosmic events? If your answer is \" not scary at all,\" then what scares you? Let us know in the comments. Also be sure to watch our other video called \" US Space Force, What Will They Do?\". Thanks for watching and , as always, don't forget to like, share, and subscribe. See you next time."
+    }
+  ]
+}
