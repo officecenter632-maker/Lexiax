@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "video_id": "bUMlW4M_x3o",
+  "titre_video": "Could NATO Actually Defend Europe if the War in Ukraine Expands",
+  "duree_s": 59.96,
+  "avancement": {
+    "lignes_traitees": 62,
+    "fin_traitee_s": 59.96,
+    "nb_lignes_total": 62,
+    "complet": true
+  },
+  "nb_segments": 6,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.1,
+      "fin": 10.02,
+      "temps_estime": true,
+      "titre": "Putin's threats to countries near Russia",
+      "resume": "Asks whether NATO could protect Europe if the war in Ukraine escalates. Vladimir Putin has threatened countries on or near Russia's borders, including Moldova and the NATO members Poland and Finland.",
+      "mots_cles": [
+        "Putin threats",
+        "Moldova",
+        "Poland",
+        "Finland",
+        "war in Ukraine escalation",
+        "European security",
+        "Russian border",
+        "NATO"
+      ],
+      "texte": "Will NATO really be able to protect Europe if the war in Ukraine escalates ? Putin has threatened other countries on or near his borders , including Moldova and NATO members Poland and Finland."
+    },
+    {
+      "id": 2,
+      "debut": 10.02,
+      "fin": 20.55,
+      "temps_estime": true,
+      "titre": "NATO collective defense and its nuclear powers",
+      "resume": "An attack on one NATO member obligates the entire alliance to defend it, including the United States, Canada and the United Kingdom. NATO includes three nuclear powers: the United States, Great Britain and France.",
+      "mots_cles": [
+        "Article 5",
+        "collective defense",
+        "NATO obligations",
+        "nuclear powers",
+        "United States",
+        "United Kingdom",
+        "France",
+        "Canada"
+      ],
+      "texte": "If one NATO member is attacked, the entire alliance, including the US, Canada, and the UK, is obligated to defend it. This alliance includes three nuclear powers: the United States, Great Britain, and France."
+    },
+    {
+      "id": 3,
+      "debut": 20.55,
+      "fin": 32.52,
+      "temps_estime": true,
+      "titre": "Small NATO armies and Germany's lagging commitments",
+      "resume": "Many NATO countries do not maintain large standing armies, and Germany in particular is behind on its commitments to the alliance. These shortfalls raise doubts about whether NATO would be up to the task, except for one factor.",
+      "mots_cles": [
+        "NATO military weakness",
+        "standing armies",
+        "Germany",
+        "defense commitments",
+        "defense spending",
+        "military readiness",
+        "NATO doubts"
+      ],
+      "texte": "However, many NATO countries do not have large standing armies. Germany, in particular, is lagging behind in meeting its commitments to the defense alliance. This raises some doubts about whether NATO would be up to the task, except for one factor."
+    },
+    {
+      "id": 4,
+      "debut": 32.52,
+      "fin": 40.54,
+      "temps_estime": true,
+      "titre": "Russia already struggling in Ukraine",
+      "resume": "The deciding factor is that NATO would face Russia, which the speaker describes as currently being defeated in Ukraine. Ukraine is achieving this with the help of only a small fraction of NATO's troops and weapons.",
+      "mots_cles": [
+        "Russian military weakness",
+        "Russia losing in Ukraine",
+        "NATO weapons aid",
+        "NATO troops",
+        "Western support for Ukraine",
+        "balance of forces"
+      ],
+      "texte": "NATO will still have to confront Russia. This is the same Russia that is now being defeated in Ukraine with the help of only a small fraction of NATO troops and weapons ."
+    },
+    {
+      "id": 5,
+      "debut": 40.54,
+      "fin": 46.79,
+      "temps_estime": true,
+      "titre": "Russia would likely fight alone",
+      "resume": "In a war with NATO, Russia would most likely have no major allies at its side. In Europe, only Belarus would be likely to side with Russia.",
+      "mots_cles": [
+        "Russia isolation",
+        "Belarus",
+        "Russian allies",
+        "NATO-Russia war",
+        "Europe",
+        "military alliances"
+      ],
+      "texte": "Russia would most likely have to fight alone, as in Europe only Belarus would likely be on its side ."
+    },
+    {
+      "id": 6,
+      "debut": 46.79,
+      "fin": 59.96,
+      "temps_estime": false,
+      "titre": "A NATO-Russia war would favor NATO despite nuclear risk",
+      "resume": "Entering a direct conflict with NATO would be an unwise decision for Putin. Although the risk of nuclear conflict would rise, the confrontation between NATO and Russia would remain very unequal and would most likely end in NATO's favor.",
+      "mots_cles": [
+        "NATO vs Russia",
+        "direct conflict",
+        "nuclear risk",
+        "Putin strategy",
+        "power imbalance",
+        "war outcome",
+        "NATO victory",
+        "escalation"
+      ],
+      "texte": "Putin's decision to enter into direct conflict with NATO would be unwise. So, although the risk of nuclear conflict increases in such a scenario, the overall confrontation between NATO and Russia would still be quite unequal and would most likely end in NATO's favor."
+    }
+  ]
+}
