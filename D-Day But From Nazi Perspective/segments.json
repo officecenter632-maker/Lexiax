@@ -1,0 +1,884 @@
+{
+ "version": 1,
+ "video_id": "rV1uwPShgWQ",
+ "titre_video": "D-Day But From Nazi Perspective",
+ "duree_s": 1493.68,
+ "avancement": {
+  "lignes_traitees": 320,
+  "fin_traitee_s": 1493.68,
+  "nb_lignes_total": 320,
+  "complet": true
+ },
+ "nb_segments": 50,
+ "segments": [
+  {
+   "id": 1,
+   "debut": 0.4,
+   "fin": 20.24,
+   "temps_estime": false,
+   "titre": "D-Day from the German side",
+   "resume": "D-Day is remembered as a key step in the Allied defeat of Nazi Germany, mostly told from the Allied viewpoint. This opening asks what the German armed forces did on D-Day that led to their defeat.",
+   "mots_cles": [
+    "D-Day",
+    "German perspective",
+    "Nazi Germany",
+    "Allied victory",
+    "Wehrmacht",
+    "World War II"
+   ],
+   "texte": "D-Day. It’s celebrated around the world as a key moment in the Allies defeat of the Nazi regime. So much so that there have been books and movies about that fateful day, but primarily from the Allied perspective. But what about the German perspective? What actions did they take that led to their defeat? Let’s revisit exactly what happened on D-Day but through the eyes of Germany’s armed forces."
+  },
+  {
+   "id": 2,
+   "debut": 20.24,
+   "fin": 58.72,
+   "temps_estime": false,
+   "titre": "Corporal Falk under fire on Omaha Beach",
+   "resume": "At 10 a.m. on June 6, 1944, young German corporal Heinrich Falk crouches behind a bunker on Omaha Beach as waves of Allied soldiers land. Trembling and overwhelmed, he wonders how the Germans failed to see the invasion coming.",
+   "mots_cles": [
+    "Omaha Beach",
+    "Heinrich Falk",
+    "June 6 1944",
+    "German soldier",
+    "invasion surprise",
+    "bunker",
+    "Normandy"
+   ],
+   "texte": "June 6, 1944 10 a.m. The air is thick with smoke and the acrid stench of gunpowder. The relentless roar of artillery and the screams of men echo across the blood-soaked sand. The location is Omaha Beach, Normandy, France. The Allied invasion of France known as D-Day is well underway. Corporal Heinrich Falk, a young Nazi soldier, crouches behind a crumbling concrete bunker. He can barely control the trembling of his hands as he attempts to reload his rifle. The sea behind him is filled with Allied landing boats, dropping wave after wave of soldiers onto the shore. As they storm the beach, his mind struggles to make sense of it all: How did it come to this? How did we not see it coming?"
+  },
+  {
+   "id": 3,
+   "debut": 58.72,
+   "fin": 101.52,
+   "temps_estime": false,
+   "titre": "German command expects Pas-de-Calais",
+   "resume": "On June 3, 1944, in a German command bunker in Pas-de-Calais, officers debate where the Allies will land. Oberleutnant Klaus Reinhardt insists on Pas-de-Calais because it is the shortest crossing from England.",
+   "mots_cles": [
+    "Klaus Reinhardt",
+    "Pas-de-Calais",
+    "command bunker",
+    "invasion site",
+    "shortest crossing",
+    "German officers",
+    "June 3 1944"
+   ],
+   "texte": "A few days earlier, on June 3, 1944, he had been present in the German Command Bunker in nearby Pas-de-Calais, where the site of the impending Allied invasion was being debated. The room was dimly lit, the air heavy with tension from battle-hardened soldiers. Maps of the French coastline were spread across a large table, marked with red and blue pins indicating potential Allied landing sites. Oberleutnant Klaus Reinhardt, a seasoned officer with a cold, calculating mind and an even colder heart, paced up and down the room. His boots clicked against the concrete floor, his steps echoing like a metronome counting down to an inevitable disaster. “They will land here,” Reinhardt declared, stabbing a finger at the map. “Pas-de-Calais. This is the shortest crossing from England. It’s the logical place to land.”"
+  },
+  {
+   "id": 4,
+   "debut": 101.52,
+   "fin": 146.44,
+   "temps_estime": true,
+   "titre": "Falk suggests Normandy and is dismissed",
+   "resume": "Twenty-year-old Heinrich Falk cautiously asks what would happen if the Allies chose Normandy. Reinhardt rejects the idea because the beaches are exposed and the terrain difficult, but Falk remains unconvinced after rumours of false Allied information.",
+   "mots_cles": [
+    "Normandy",
+    "Pas-de-Calais debate",
+    "Reinhardt",
+    "Falk",
+    "German overconfidence",
+    "rumours",
+    "false information"
+   ],
+   "texte": "Heinrich shifted uncomfortably from his position standing at attention near the door. He was barely 20 years old and looked it, but his eyes told the story of what he’d experienced during the war. He’d seen enough to know that logic is often irrelevant during the chaos of battle. “But what if they don’t, sir?” he ventured cautiously. “What if they choose Normandy?” Reinhardt stopped pacing abruptly and fixed on Heinrich with his steely gaze. “Normandy? That’s impossible. The beaches are too exposed, and the terrain too difficult. The Allies are not fools, Falk. They will come where we least expect them—but where we are most prepared.” Heinrich nodded, though he was far from convinced. He’d heard the rumors: the Allies had been feeding false information, suggesting an attack on Calais instead of the actual location. And as it turns out, his doubts were extremely well founded."
+  },
+  {
+   "id": 5,
+   "debut": 146.44,
+   "fin": 166.59,
+   "temps_estime": true,
+   "titre": "Operation Fortitude North: fake Norway invasion",
+   "resume": "In March 1944 the Allies launched the disinformation campaign Operation Fortitude North to make the Germans believe an invasion of Norway was imminent. It succeeded in diverting German troops and resources away from France.",
+   "mots_cles": [
+    "Operation Fortitude North",
+    "Norway",
+    "disinformation",
+    "deception",
+    "troop diversion",
+    "March 1944"
+   ],
+   "texte": "In March 1944, the Allies had launched a disinformation campaign called Operation Fortitude North, with the intention of convincing the Germans that an Allied invasion of Norway was imminent. The Operation was a success – valuable German troops and resources had been diverted away from France, setting the first dominoes in motion for the invasion of Normandy that would follow."
+  },
+  {
+   "id": 6,
+   "debut": 166.59,
+   "fin": 184.63,
+   "temps_estime": true,
+   "titre": "Operation Fortitude South and agent Garbo",
+   "resume": "Operation Fortitude South used double agents such as Juan Pujol García, codenamed Garbo, to feed false information to German intelligence. Garbo's network of fictitious spies reported a build-up of FUSAG, reinforcing the threat to Pas-de-Calais.",
+   "mots_cles": [
+    "Operation Fortitude South",
+    "Juan Pujol Garcia",
+    "Garbo",
+    "double agent",
+    "fictitious spy network",
+    "German intelligence",
+    "FUSAG"
+   ],
+   "texte": "Encouraged by the success of the operation, the Allies launched Operation Fortitude South The operation used double agents like Juan Pujol García, codenamed Garbo, to feed false information to German intelligence. Garbo’s network of fictional spies reported the buildup of FUSAG, reinforcing the illusion of an impending attack on Pas-de-Calais."
+  },
+  {
+   "id": 7,
+   "debut": 184.63,
+   "fin": 213.35,
+   "temps_estime": true,
+   "titre": "Patton's phantom army group FUSAG",
+   "resume": "The First United States Army Group was an entirely fictional force, supposedly commanded by General George S. Patton in South East England. Inflatable tanks, dummy landing craft and fake radio traffic convinced the Germans it was real.",
+   "mots_cles": [
+    "FUSAG",
+    "George Patton",
+    "ghost army",
+    "inflatable tanks",
+    "dummy landing craft",
+    "fake radio traffic",
+    "deception"
+   ],
+   "texte": "FUSAG, short for the First United States Army Group, was an entirely fictional force, invented out of thin air by the Allied command in order to deceive the Germans as to where the Allies would land in France. This fictional force was supposedly commanded by General George S. Patton, a military commander respected and feared by the Germans. It was “stationed” in South East England, complete with inflatable tanks, dummy landing craft, and fake radio traffic. As a result of intercepting these transmissions, the Germans swallowed the bait."
+  },
+  {
+   "id": 8,
+   "debut": 213.35,
+   "fin": 256.75,
+   "temps_estime": true,
+   "titre": "Allied High Command and Operation Bodyguard",
+   "resume": "In May 1944 in London, General Dwight D. Eisenhower, Lieutenant General Frederick E. Morgan and Colonel David Strangeways work on the invasion plans. Strangeways is presented as the mastermind of Operation Bodyguard, the deception plan covering Fortitude North and South.",
+   "mots_cles": [
+    "Eisenhower",
+    "Frederick Morgan",
+    "David Strangeways",
+    "Operation Bodyguard",
+    "Allied High Command",
+    "London",
+    "military deception"
+   ],
+   "texte": "Just weeks before D-Day, in May 1944, the control room at Allied High Command in London buzzed with frantic energy. Maps and charts sprawled across every available surface, marked with arrows, battle lines, and the weight of history. At the center stood General Dwight D. Eisenhower, Supreme Commander of the Allied Expeditionary Force, his piercing gaze sweeping the room. Beside him, Lieutenant General Frederick E. Morgan, his trusted Deputy Chief of Staff, leaned in, murmuring updates. But the man who held the real secret to their strategy was just a step away- Colonel David Strangeways, the mastermind behind Operation Bodyguard, the most audacious deception in military history. Under its shadow, Fortitude North and Fortitude South were in motion- calculated illusions that, if successful, would shatter the German defenses"
+  },
+  {
+   "id": 9,
+   "debut": 256.75,
+   "fin": 286.24,
+   "temps_estime": true,
+   "titre": "Overlord depends on fooling the Germans",
+   "resume": "Eisenhower warns that Operation Overlord will fail if the Germans suspect Normandy, and Strangeways answers that they are convinced the target is Pas-de-Calais. The German command expected Patton to lead the main assault across the narrowest part of the Channel.",
+   "mots_cles": [
+    "Operation Overlord",
+    "Eisenhower",
+    "Strangeways",
+    "Normandy secrecy",
+    "Pas-de-Calais",
+    "Patton",
+    "English Channel"
+   ],
+   "texte": "“Gentlemen,” Eisenhower began in a calm, firm voice, “the success of Overlord hinges on our ability to mislead the enemy. If they suspect Normandy, we’re finished.” Colonel Strangeways stepped forward, a sly smile playing on his lips. “We’ve already set the stage, sir. The Germans are convinced that Pas-de-Calais is our target. They’ve swallowed the bait—hook, line, and sinker.” He was right. As expressed by Reinhardt to Falk in the German Command Bunker, the Nazis were convinced that Patton would lead the main assault on Pas-de-Calais, because it was the narrowest point of the English Channel."
+  },
+  {
+   "id": 10,
+   "debut": 286.24,
+   "fin": 333.31,
+   "temps_estime": true,
+   "titre": "Garbo's Iron Cross and the Double Cross System",
+   "resume": "Garbo sent hundreds of messages before and after D-Day insisting on Pas-de-Calais, and the trusting Germans even awarded him the Iron Cross. He was a British double agent run under MI5's Double Cross System, and two days before D-Day most German commanders still did not expect Normandy.",
+   "mots_cles": [
+    "Garbo",
+    "Iron Cross",
+    "Double Cross System",
+    "MI5",
+    "double agent",
+    "counterintelligence",
+    "German deception"
+   ],
+   "texte": "In the days and months before D-Day, Garbo would send hundreds of messages to his German handlers, distracting them from the upcoming assault. Even in the days following the Normandy landings, Garbo continued to tell the Germans that “the attack… will target Pas-de-Calais.” For the Nazis, Garbo was a trusted source of information and would even be awarded the Iron Cross for his efforts. But little did the Germans know that Garbo was actually a double agent, one of the most effective to be developed under the Double Cross System. This operation, under the control of British intelligence service MI5, was an ingenious and highly effective counterintelligence operation that targeted German spies and turned them into double agents for the British. Thanks to Garbo’s deception, two days before D-Day, most of the German command still had no idea that the actual D-Day landing site was to be in Normandy, not Pas-de-Calais."
+  },
+  {
+   "id": 11,
+   "debut": 333.31,
+   "fin": 356.72,
+   "temps_estime": true,
+   "titre": "352nd Infantry Division fortifies Normandy",
+   "resume": "On June 4 the experienced 352nd Infantry Division fortifies the Normandy coast with barbed wire, mines and concrete barriers. Its positions create overlapping fields of fire against any advancing troops.",
+   "mots_cles": [
+    "352nd Infantry Division",
+    "Normandy coastline",
+    "barbed wire",
+    "mines",
+    "fields of fire",
+    "Atlantic Wall",
+    "coastal fortification"
+   ],
+   "texte": "On June 4, the men of the 352nd Infantry Division go about their duties, fortifying the Normandy coastline with barbed wire, mines, and concrete barriers. The 352nd Infantry Division was one of the most experienced and well-equipped units on the Atlantic Wall. Their positions are carefully arranged to create overlapping fields of fire, ensuring that any advancing troops will be exposed to withering fire from multiple directions."
+  },
+  {
+   "id": 12,
+   "debut": 356.72,
+   "fin": 391.44,
+   "temps_estime": false,
+   "titre": "Sergeant Bauer and Falk's foreboding",
+   "resume": "Veteran Sergeant Erich Bauer, who knows preparation cannot guarantee victory, orders Heinrich Falk to clean the machine guns. Falk fears the German defences will not withstand the coming Allied attack.",
+   "mots_cles": [
+    "Erich Bauer",
+    "Heinrich Falk",
+    "machine guns",
+    "veteran soldier",
+    "foreboding",
+    "German morale"
+   ],
+   "texte": "Sergeant Erich Bauer, a grizzled veteran with a face like a Himalayan cliff, pauses from his labors to wipe the sweat off his brow with his sleeve. Bauer has seen enough war to know that no amount of preparation can guarantee victory. “Falk!” Bauer barks, spotting Heinrich as he emerges from the bunker. “Quit daydreaming and get to work. Those machine guns aren’t going to clean themselves.” Heinrich salutes and hurries to join the others. But as he works, he can’t shake the feeling that something far worse than any of them could imagine is coming, and soon. He worries that the extensive German preparations for the impending invasion would prove no match for the eventual Allied onslaught."
+  },
+  {
+   "id": 13,
+   "debut": 391.44,
+   "fin": 414.4,
+   "temps_estime": true,
+   "titre": "Origins of the Atlantic Wall",
+   "resume": "Work on the Atlantic Wall began in December 1941, and in March 1942 Hitler's Directive Number 40 ordered coastal defences along the Atlantic and North Sea. The Organization Todt built bunkers, gun emplacements and obstacles on a large scale.",
+   "mots_cles": [
+    "Atlantic Wall",
+    "Directive Number 40",
+    "Adolf Hitler",
+    "Organization Todt",
+    "bunkers",
+    "coastal defences",
+    "1942"
+   ],
+   "texte": "These preparations, dubbed “The Atlantic Wall” began in December 1941. And in March 1942, Chancellor Adolf Hitler issued Directive Number 40, which ordered the construction of coastal defenses along the Atlantic and North Sea coastlines. The Organization Todt, a civil and military engineering group, began large-scale construction of bunkers, gun emplacements, and obstacles to fulfill Hitler’s directive."
+  },
+  {
+   "id": 14,
+   "debut": 414.4,
+   "fin": 448.0,
+   "temps_estime": true,
+   "titre": "Rundstedt and Rommel take charge of the Wall",
+   "resume": "Field Marshal Gerd von Rundstedt, Commander-in-Chief West, was responsible for the defence of Western Europe. Erwin Rommel, appointed Inspector of the Atlantic Wall in November 1943, brought urgency after seeing Allied air power in North Africa.",
+   "mots_cles": [
+    "Gerd von Rundstedt",
+    "Erwin Rommel",
+    "Desert Fox",
+    "Inspector of the Atlantic Wall",
+    "Commander-in-Chief West",
+    "Allied air superiority"
+   ],
+   "texte": "The construction and constitution of the Atlantic Wall were overseen by some of Germany’s most senior military leaders. Field Marshal Gerd von Rundstedt, Commander-in-Chief West, was responsible for the overall defense of Western Europe. However, it was Field Marshal Erwin Rommel, appointed by Hitler in November 1943 as Inspector of the Atlantic Wall, who had brought a new sense of urgency to the project. Rommel, the famed “Desert Fox,” had seen firsthand the devastating power of Allied air superiority in North Africa and was determined to prevent a repeat on the European mainland."
+  },
+  {
+   "id": 15,
+   "debut": 448.0,
+   "fin": 470.08,
+   "temps_estime": false,
+   "titre": "Rommel: win the war on the beaches",
+   "resume": "Rommel toured defences stretching from Norway to Spain and demanded improvements and reinforcements. He argued that the enemy had to be stopped at the water's edge before gaining a foothold.",
+   "mots_cles": [
+    "Rommel",
+    "water's edge",
+    "beach defence",
+    "inspection tour",
+    "reinforcements",
+    "defensive doctrine"
+   ],
+   "texte": "Following his appointment as Inspector, Rommel immediately began touring the defenses, which stretched all the way from the windswept cliffs of Norway to the sandy beaches of Normandy and beyond – all the way to Spain. He had demanded improvements and reinforcements. “The war will be won or lost on the beaches,” he had declared presciently. “We must stop the enemy at the water’s edge before they can establish a foothold.”"
+  },
+  {
+   "id": 16,
+   "debut": 470.08,
+   "fin": 501.76,
+   "temps_estime": false,
+   "titre": "Forced labour and the cost of construction",
+   "resume": "The Todt Organization employed about 500,000 workers, including forced labourers from occupied countries, with materials requisitioned across Europe. Thousands died from exhaustion, malnutrition and bombing, and the soldiers manning the defences lacked supplies.",
+   "mots_cles": [
+    "Todt Organization",
+    "forced labour",
+    "occupied Europe",
+    "concrete and steel",
+    "worker deaths",
+    "supply shortages"
+   ],
+   "texte": "The defenses were substantial and required a vast amount of labor and materials. The Todt Organization employed around 500,000 workers, including forced laborers from occupied countries. Concrete, steel, and timber were requisitioned from across Europe, often at the expense of civilian infrastructure. The work was difficult – and very dangerous. Thousands of laborers died from exhaustion, malnutrition, and Allied bombing raids. And the German soldiers tasked with manning the defenses often faced harsh conditions, with inadequate supplies and the constant threat of Allied air attacks."
+  },
+  {
+   "id": 17,
+   "debut": 501.76,
+   "fin": 548.82,
+   "temps_estime": true,
+   "titre": "Bunkers, obstacles, mines and coastal guns",
+   "resume": "More than 15,000 bunkers were built, backed by millions of obstacles such as stakes, steel hedgehogs and tetrahedrons, millions of mines and 155mm and 210mm batteries. The port of Cherbourg was ringed with coastal and anti-aircraft guns.",
+   "mots_cles": [
+    "bunkers",
+    "Czech hedgehogs",
+    "tetrahedrons",
+    "landmines",
+    "coastal artillery",
+    "Cherbourg",
+    "Atlantic Wall defences"
+   ],
+   "texte": "But despite the hardships, over 15,000 bunkers were constructed, housing machine guns, artillery, and observation posts. These bunkers were often built into cliffs or dunes to provide maximum cover. Rommel also ordered the installation of millions of defensive obstacles, including wooden stakes, steel “hedgehogs,” and concrete tetrahedrons, designed to impede landing craft and tanks. Millions of landmines were laid along the coastline and inland, creating deadly barriers for advancing troops. And to top all of that off, heavy coastal guns, such as the massive 155mm and 210mm batteries, were positioned strategically along the coast to target Allied ships and landing craft. In particular, the critical port city of Cherbourg was surrounded by a ring of fortifications, including coastal batteries and anti-aircraft guns."
+  },
+  {
+   "id": 18,
+   "debut": 548.82,
+   "fin": 577.2,
+   "temps_estime": true,
+   "titre": "An unfinished Wall focused on Calais",
+   "resume": "Much of the German effort went to Calais, with over 2,000 bunkers, while many sections of the Atlantic Wall remained unfinished or poorly built. Normandy still had significant defences, especially at Omaha Beach held by the 352nd Infantry Division.",
+   "mots_cles": [
+    "Calais",
+    "Atlantic Wall weaknesses",
+    "unfinished defences",
+    "Omaha Beach",
+    "352nd Infantry Division",
+    "Normandy"
+   ],
+   "texte": "The narrowest point of the English Channel, Calais, was the focus of much of the German defensive effort, with over 2,000 bunkers and extensive artillery positions installed. Yet, despite these efforts, the Wall was never fully completed, with many sections left unfinished or poorly constructed. Normandy still featured significant defenses, particularly around Omaha Beach, where the experienced 352nd Infantry Division was stationed. And it was here that Reinhardt, Falk, and Bauer found themselves as the invasion unfolded."
+  },
+  {
+   "id": 19,
+   "debut": 577.2,
+   "fin": 631.68,
+   "temps_estime": false,
+   "titre": "June 4: storm and conflicting intelligence",
+   "resume": "In foul weather on June 4, Falk watches from a pillbox while Reinhardt grows agitated over contradictory reports. An intercepted coded message shows an Allied attack is planned but not where.",
+   "mots_cles": [
+    "June 4 1944",
+    "intercepted message",
+    "conflicting intelligence",
+    "Reinhardt",
+    "bad weather",
+    "uncertainty",
+    "pillbox"
+   ],
+   "texte": "On June 4, 1944, the weather is foul on the Normandy coastline - the sky a brooding gray that seemed to mirror the mood of the men. Heinrich stands watch in a concrete pillbox overlooking the beach, his binoculars trained on the horizon. Back at the command bunker, Reinhardt is growing increasingly agitated. The latest intelligence reports are conflicting, and the uncertainty is giving him knots in his stomach. “What if they’ve outsmarted us?” he mutters to himself, staring at the map. “What if they’re coming somewhere else entirely?” The phone suddenly rings, startling him. He picks it up, his voice sharp. “Reinhardt,” he answers. The voice on the other end is calm, maybe too calm. “Oberleutnant, we’ve intercepted a coded message. The Allies are planning an attack. But we don’t know where.” Reinhardt slams the phone down, his frustration boiling over. “Damn them! Damn them all!” The question on everyone’s mind was: Where will the Allies strike? The answer to that question will determine the fate of the Third Reich, yet no one can agree on what it was."
+  },
+  {
+   "id": 20,
+   "debut": 631.68,
+   "fin": 664.96,
+   "temps_estime": false,
+   "titre": "Von Rundstedt bets on Pas-de-Calais",
+   "resume": "Commander-in-Chief West Gerd von Rundstedt, at Saint-Germain-en-Laye, is convinced the Allies will target Pas-de-Calais. He argues they must come where the Germans are strongest.",
+   "mots_cles": [
+    "von Rundstedt",
+    "Pas-de-Calais",
+    "Saint-Germain-en-Laye",
+    "German high command",
+    "disagreement",
+    "Commander-in-Chief West"
+   ],
+   "texte": "At the heart of the confusion is a fundamental disagreement between the two most senior German commanders in the West, who we encountered earlier in our story: Field Marshal Gerd von Rundstedt, the pragmatic and experienced Commander-in-Chief West, and Field Marshal Erwin Rommel, the energetic and hands-on commander of Army Group B. Von Rundstedt, stationed in his headquarters at Saint-Germain-en-Laye near Paris, is, like Reinhardt, convinced that the Allies would target Pas-de-Calais, the narrowest point of the English Channel. “It’s the logical choice,” he argues. “They will come where we are strongest because they must.”"
+  },
+  {
+   "id": 21,
+   "debut": 664.96,
+   "fin": 684.32,
+   "temps_estime": true,
+   "titre": "Rommel suspects Normandy",
+   "resume": "From his headquarters at La Roche-Guyon, Army Group B commander Rommel believes the Allies might choose Normandy precisely because it is unexpected. He warns they will attack where the Germans are weakest, and soon.",
+   "mots_cles": [
+    "Rommel",
+    "La Roche-Guyon",
+    "Army Group B",
+    "Normandy prediction",
+    "weak point",
+    "German disagreement"
+   ],
+   "texte": "Rommel, however, has a different view. From his headquarters at La Roche-Guyon, a château overlooking the Seine River, he has spent months touring the Normandy coastline, strengthening its defenses. He believes the Allies might choose Normandy, despite its challenges, precisely because the Germans will not expect it. “They will come where we are weakest,” Rommel warns. “And they will come soon.”"
+  },
+  {
+   "id": 22,
+   "debut": 684.32,
+   "fin": 724.96,
+   "temps_estime": true,
+   "titre": "Hitler wavers: Normandy is a feint",
+   "resume": "At the Berghof on June 5, Hitler receives conflicting reports, including one of a diversion in Normandy before a main assault at Pas-de-Calais. Trusting his intuition he calls Normandy a feint, yet remains uneasy.",
+   "mots_cles": [
+    "Hitler",
+    "Berghof",
+    "Berchtesgaden",
+    "intuition",
+    "feint",
+    "diversionary attack",
+    "Pas-de-Calais"
+   ],
+   "texte": "Adding to the confusion is Hitler himself. At the Berghof, his mountain retreat in Berchtesgaden, the Führer vacillates between certainty and doubt. On June 5, he receives conflicting intelligence reports. One report suggests that the Allies are planning a diversionary attack in Normandy, with the main assault to follow at Pas-de-Calais. Another, the same report based on intercepted Allied communications that so frustrated Reinhardt, hints at an imminent invasion, but the location remained unclear. Hitler, relying on his infamous “intuition,” declares, “They will come at Calais. Normandy is a feint.” Yet even he cannot shake a lingering sense of unease. That evening, during a late-night meeting with his inner circle, he muses, “What if I am wrong? What if they are more cunning than we think?”"
+  },
+  {
+   "id": 23,
+   "debut": 724.96,
+   "fin": 744.34,
+   "temps_estime": false,
+   "titre": "Rommel leaves for his wife's birthday",
+   "resume": "At 10 p.m. on June 5, convinced the weather rules out an invasion, Rommel leaves for Germany for his wife's birthday. He orders troops to stay on high alert and wants Panzer reserves moved near the coast, but meets resistance.",
+   "mots_cles": [
+    "Rommel absence",
+    "wife's birthday",
+    "June 5 1944",
+    "Panzer reserves",
+    "high alert",
+    "weather misjudgement"
+   ],
+   "texte": "As the night wears on, conflicting orders begin to ripple through the German chain of command. At 10 p.m. on June 5, Rommel leaves La Roche-Guyon to visit his wife in Germany for her birthday. He is convinced that the weather is too poor for an invasion. Before departing, he orders his troops to remain on high alert and authorizes the deployment of his formidable Panzer tank reserves near to the coast, however he is met with resistance to this idea."
+  },
+  {
+   "id": 24,
+   "debut": 744.34,
+   "fin": 754.24,
+   "temps_estime": true,
+   "titre": "The storm clears over Normandy",
+   "resume": "The storm on the Normandy coast worsens, then dies down, and by midnight the rain has stopped and moonlight appears. Falk senses that something is about to happen.",
+   "mots_cles": [
+    "storm",
+    "weather window",
+    "midnight",
+    "moonlight",
+    "Falk",
+    "Normandy coast"
+   ],
+   "texte": "Back on the beach, as Rommel headed for Germany, the storm has worsened, with the wind howling like a banshee as thick rain lashes the coastline. Then the storm begins to abate. By midnight the rain has stopped, and the clouds part to reveal a sliver of moonlight. Heinrich feels a chill run down his spine. Something is about to happen."
+  },
+  {
+   "id": 25,
+   "debut": 754.24,
+   "fin": 779.69,
+   "temps_estime": true,
+   "titre": "Night deception with Window and dummy paratroopers",
+   "resume": "On the night of June 5, small boats and aircraft drop aluminium strips called Window to simulate a fleet heading for Pas-de-Calais. Dummy parachutists and recorded battle sounds add to the confusion.",
+   "mots_cles": [
+    "Window",
+    "chaff",
+    "radar deception",
+    "dummy parachutists",
+    "recorded battle sounds",
+    "Pas-de-Calais",
+    "June 5 night"
+   ],
+   "texte": "But before it does, the Allies begin one final, masterful piece of deception to confuse the Germans about the site of the invasion. During the night of June 5, 1944, a fleet of small boats and aircraft drops thousands of aluminum strips known as “Windows” to simulate an invasion fleet heading toward Pas-de-Calais. Simultaneously, a small group of paratroopers drop dummy parachutists and play recorded sounds of battle to further confuse the Germans."
+  },
+  {
+   "id": 26,
+   "debut": 779.69,
+   "fin": 803.14,
+   "temps_estime": true,
+   "titre": "Allied airborne landings behind the lines",
+   "resume": "Around midnight, paratroopers of the US 101st and 82nd Airborne and the British 6th Airborne Divisions land to secure roads, bridges and towns against German reinforcements. The Germans expected such attacks and casualties are high.",
+   "mots_cles": [
+    "paratroopers",
+    "101st Airborne",
+    "82nd Airborne",
+    "6th Airborne",
+    "bridges",
+    "airborne assault",
+    "casualties"
+   ],
+   "texte": "Around midnight, the first Allied paratroopers from the 101st Airborne Division, 82nd Airborne Division and the British 6th Airborne Division begin landing behind enemy lines to secure key positions. The battle has begun. Their mission is to secure key roads, bridges, and towns to prevent German reinforcements from reaching the beaches. But the Germans have been expecting this kind of attack, and casualties among the landing paratroopers are high."
+  },
+  {
+   "id": 27,
+   "debut": 803.14,
+   "fin": 831.23,
+   "temps_estime": true,
+   "titre": "General Marcks raises the alarm",
+   "resume": "At 1 a.m. German radar reports of Channel activity are dismissed as deception or minor raids. At 2 a.m. General Erich Marcks of the 84th Corps grasps the danger of the airborne landings, mobilises and asks Rommel and von Rundstedt for reinforcements.",
+   "mots_cles": [
+    "Erich Marcks",
+    "84th Corps",
+    "coastal radar",
+    "airborne reports",
+    "reinforcement request",
+    "early warning"
+   ],
+   "texte": "By 1 a.m., German coastal radar stations are lit up with unusual activity in the English Channel, but the reports are dismissed as Allied deception or minor raids. Then, at 2 a.m., reports begin to filter in of Allied paratroopers landing behind enemy lines in Normandy. General Erich Marcks, commander of the 84th Corps stationed in Normandy, immediately recognizes the gravity of the situation. He orders his troops to mobilize and sends urgent messages to both Rommel and von Rundstedt, pleading for reinforcements."
+  },
+  {
+   "id": 28,
+   "debut": 831.23,
+   "fin": 849.88,
+   "temps_estime": true,
+   "titre": "First landings meet German indecision",
+   "resume": "At 4 a.m., according to the narration, the first wave of Allied landing craft hits Normandy while the German High Command stays paralysed. Von Rundstedt still believes the main attack will hit Pas-de-Calais and holds back his reserves.",
+   "mots_cles": [
+    "first wave",
+    "landing craft",
+    "indecision",
+    "von Rundstedt",
+    "reserves",
+    "feint",
+    "German High Command"
+   ],
+   "texte": "While the Nazis vacillated, at 4 a.m. the first wave of Allied landing craft hit the beaches of Normandy. The scale of the invasion is now undeniable, yet the German High Command remains paralyzed by indecision. Von Rundstedt, convinced that Normandy was a feint and the main attack will come at Pas-de-Calais, hesitates to commit his reserves."
+  },
+  {
+   "id": 29,
+   "debut": 849.88,
+   "fin": 876.72,
+   "temps_estime": true,
+   "titre": "Alarm in the pillbox: the Allies are landing",
+   "resume": "Explosions wake Falk on Omaha Beach and Bauer bursts in shouting that the Allies are landing. From the machine-gun slit Falk sees a sea full of ships in the predawn light.",
+   "mots_cles": [
+    "Omaha Beach",
+    "pillbox",
+    "Bauer",
+    "invasion alarm",
+    "Allied fleet",
+    "predawn",
+    "machine gun post"
+   ],
+   "texte": "Back on Omaha Beach, Heinrich is jolted awake by the sound of distant explosions. He scrambles to his feet, grabbing his rifle as Bauer bursts into the pillbox. “They’re here!” Bauer screams, his voice filled with a mixture of fear and determination. “The Allies are landing!” Heinrich’s heart is pounding as he takes his position at the machine gun. Through the narrow slit of the pillbox, he can see the horizon lit up with flashes of light. The sea is alive with ships, their silhouettes dark against the predawn sky."
+  },
+  {
+   "id": 30,
+   "debut": 876.72,
+   "fin": 908.88,
+   "temps_estime": false,
+   "titre": "German machine guns cut down the first wave",
+   "resume": "As landing craft empty onto the sand, Falk's machine gun mows down soldiers struggling through surf and obstacles. Casualties are staggering and whole units are pinned down, though help is coming.",
+   "mots_cles": [
+    "machine gun fire",
+    "first wave",
+    "Omaha casualties",
+    "pinned down",
+    "beach obstacles",
+    "artillery"
+   ],
+   "texte": "The first wave of landing craft hit the beach, emptying hundreds of Allied soldiers onto the sand. Heinrich presses the trigger and his machine gun roars to life, cutting down men as they struggle through the surf. The air is filled with the screams of the wounded and dying, and the deafening roar of artillery. They struggle to advance across the open beach, their progress slowed by the heavy fire and the need to clear obstacles. Casualties are staggering, with entire units pinned down on the sand or in the shallow water, cut down by fire from Heinrich and his comrades. But decisive help is on its way."
+  },
+  {
+   "id": 31,
+   "debut": 908.88,
+   "fin": 932.46,
+   "temps_estime": true,
+   "titre": "5 a.m. naval and air bombardment",
+   "resume": "The Allied naval bombardment starts at 5 a.m. and bombers strike bunkers, artillery and beach obstacles ahead of the main wave. Over 1,000 bombers drop about 13,000 bombs, but many miss because of poor visibility.",
+   "mots_cles": [
+    "naval bombardment",
+    "air bombardment",
+    "bombers",
+    "13,000 bombs",
+    "poor visibility",
+    "German bunkers"
+   ],
+   "texte": "At 5 a.m., the Allied naval bombardment begins. Allied bombers began pounding German defenses along the Normandy coastline, targeting German bunkers, artillery positions, and beach obstacles. The main wave of landing craft is approaching the beaches. During this initial bombardment, over 1,000 bombers drop around 13,000 bombs over a sustained period on the Germans, however, many miss their targets due to poor visibility."
+  },
+  {
+   "id": 32,
+   "debut": 932.46,
+   "fin": 965.95,
+   "temps_estime": true,
+   "titre": "Jodl refuses to wake Hitler",
+   "resume": "At 6 a.m. von Rundstedt finally accepts the reality and contacts General Alfred Jodl at Hitler's headquarters, while Rommel is still trying to get back from Germany. Jodl refuses to disturb Hitler, saying he expects the main attack at Calais.",
+   "mots_cles": [
+    "Alfred Jodl",
+    "Hitler asleep",
+    "von Rundstedt",
+    "command paralysis",
+    "Calais",
+    "chain of command",
+    "6 a.m."
+   ],
+   "texte": "A major offensive is indisputably underway. Yet the German High Command remains paralyzed by indecision. Von Rundstedt, still convinced that Normandy is a diversion, remains non-committal. Rommel, hundreds of miles away in Germany, is frantically trying to return to the front. At 6 a.m., von Rundstedt finally resigns himself to the reality on the ground, and contacts General Alfred Jodl, Chief of Operations at Hitler’s headquarters. Jodl is hesitant to wake Hitler and denies the request, stating, “The Führer believes the main attack will come at Calais. We must not be hasty.” “The Fuhrer must not be disturbed,” he adds."
+  },
+  {
+   "id": 33,
+   "debut": 965.95,
+   "fin": 994.56,
+   "temps_estime": true,
+   "titre": "6:30 a.m. main wave and sunken DD tanks",
+   "resume": "The US 1st and 29th Infantry Divisions land at Omaha against heavy resistance from the German 352nd Division. Many Sherman DD tanks sink or are damaged by obstacles, leaving the infantry without armour.",
+   "mots_cles": [
+    "1st Infantry Division",
+    "29th Infantry Division",
+    "Sherman DD tanks",
+    "Omaha landing",
+    "352nd Division",
+    "no armour support"
+   ],
+   "texte": "On the battlefield, the intensity is rising. At 6:30 a.m., the first main wave of Allied troops lands at Omaha Beach. The 1st Infantry Division and 29th Infantry Division face heavy resistance from the 352nd Infantry Division as they try to disembark, with hundreds cut down by machine gun fire and artillery before they even reach the sand. Many Sherman DD tanks sink in the rough seas or are damaged by the many obstacles erected on the beach by the Germans, leaving the infantry without armored support."
+  },
+  {
+   "id": 34,
+   "debut": 994.56,
+   "fin": 1047.44,
+   "temps_estime": true,
+   "titre": "Second wave and relentless Allied numbers",
+   "resume": "The 7 a.m. wave fares little better as engineers clear obstacles under fire, yet Allied troops keep coming. In the pillbox Falk is numb with horror while the sheer numbers begin to tell on the defenders.",
+   "mots_cles": [
+    "second wave",
+    "combat engineers",
+    "relentless assault",
+    "combat trauma",
+    "numerical superiority",
+    "Falk",
+    "pillbox"
+   ],
+   "texte": "At 7 a.m., the second wave of troops disembarks, but they fare only slightly better than the earlier wave. Without the support of the foundered tanks, the infantry is forced to rely on their own weapons and the occasional covering fire from naval guns. Engineers work desperately to clear paths through the obstacles, while the Germans annihilate them with machine guns and artillery. But despite the carnage, huge losses, and slow progress, the Allies just kept coming, relentlessly. For Heinrich and his fellow soldiers defending the beach, it seems like a never-ending stream of troops emptying onto the beach. And the sheer number of troops and their determination are starting to take their toll. Heinrich’s hands are slick with sweat as he reloads his machine gun. The pillbox is full of empty bullet casings. His mind is numb with the horror of what he is experiencing. Bauer is shouting orders beside him, but Heinrich can’t hear what he is barking. His voice is drowned out by the chaos."
+  },
+  {
+   "id": 35,
+   "debut": 1047.44,
+   "fin": 1070.16,
+   "temps_estime": true,
+   "titre": "8 a.m. breakthrough up the bluffs",
+   "resume": "Despite more than 2,000 American casualties, small groups break through by 8 a.m. using grenades and Bangalore torpedoes. They clear key bunkers and climb the bluffs as German resolve weakens.",
+   "mots_cles": [
+    "breakthrough",
+    "bluffs",
+    "Bangalore torpedoes",
+    "grenades",
+    "American casualties",
+    "bunker clearing"
+   ],
+   "texte": "Although the Americans have already suffered over 2,000 casualties, and the beach is littered with the dead and wounded, by 8 a.m. small groups of Allied soldiers begin to break through. Using grenades, Bangalore torpedoes, and sheer determination, they clear key bunkers and begin to advance up the bluffs overlooking the beach. The Germans resist staunchly, but their resolve is starting to wither under the relentless onslaught."
+  },
+  {
+   "id": 36,
+   "debut": 1070.16,
+   "fin": 1087.31,
+   "temps_estime": true,
+   "titre": "Rangers at Pointe du Hoc and naval gunfire",
+   "resume": "At 9 a.m. the 2nd Ranger Battalion scales the cliffs of Pointe du Hoc to neutralise German artillery firing on the beaches. Naval gunfire guided by observers silences key bunkers so the infantry can advance.",
+   "mots_cles": [
+    "Pointe du Hoc",
+    "2nd Ranger Battalion",
+    "cliffs",
+    "German artillery",
+    "naval gunfire",
+    "forward observers"
+   ],
+   "texte": "At 9 a.m., The 2nd Ranger Battalion are scaling the cliffs at Pointe du Hoc, neutralizing German artillery that has been wreaking destruction on the Allied forces on the beaches below. Naval gunfire, directed by forward observers on the beach, pounds German positions, silencing key bunkers and allowing the infantry to advance."
+  },
+  {
+   "id": 37,
+   "debut": 1087.31,
+   "fin": 1118.32,
+   "temps_estime": true,
+   "titre": "Sergeant Bauer is killed",
+   "resume": "At 9:30 a.m. a shell hits the pillbox and mortally wounds Sergeant Bauer. He tells Falk to flee because it is over, then dies in his arms.",
+   "mots_cles": [
+    "Bauer death",
+    "shell hit",
+    "pillbox",
+    "Falk",
+    "comrade loss",
+    "front-line grief"
+   ],
+   "texte": "At 9:30 a.m., Heinrich and Bauer’s pillbox is hit by a shell, the explosion throwing Heinrich to the ground. Dazed, his ears ringing, Heinrich struggles to his feet. Bauer is lying nearby, blood pooling beneath him. “Bauer!” Heinrich shouts, crawling to his side. Bauer’s eyes are glassy, his breathing shallow. “Get out of here, Falk,” he gasps. “It’s over.” Heinrich shakes his head, tears streaming down his face. “I can’t leave you!” However, Bauer has already left him, his body limp in Heinrich’s arms. But this is no time for grief."
+  },
+  {
+   "id": 38,
+   "debut": 1118.32,
+   "fin": 1139.69,
+   "temps_estime": true,
+   "titre": "Allied beachhead takes hold at 10 a.m.",
+   "resume": "Reinforcements land and destroyers close in to give direct fire support, turning the battle. The German defenders run low on ammunition and men, some surrender, and the Allies push inland.",
+   "mots_cles": [
+    "beachhead",
+    "reinforcements",
+    "destroyers",
+    "ammunition shortage",
+    "surrender",
+    "turning point"
+   ],
+   "texte": "Around 10 a.m., Allied reinforcements begin to land. Naval destroyers move closer to shore, providing direct fire support. The tide of the battle turns decisively as the Allies secure a tenuous foothold on the beach. The German defenders, though still fighting fiercely, are beginning to run low on ammunition and manpower. Some begin surrendering. The Allies begin to push inland and establish a beachhead."
+  },
+  {
+   "id": 39,
+   "debut": 1139.69,
+   "fin": 1187.6,
+   "temps_estime": true,
+   "titre": "Hitler delays releasing the Panzers",
+   "resume": "Hitler is briefed only at 10 a.m., calls the landing a trick and at first withholds the 12th SS Panzer and Panzer Lehr Divisions. By the time they are released and struggle through Allied air attacks, the chance to repel the invasion has passed.",
+   "mots_cles": [
+    "Hitler briefing",
+    "Panzer reserves",
+    "12th SS Panzer Division",
+    "Panzer Lehr",
+    "Allied air superiority",
+    "delayed decision"
+   ],
+   "texte": "Incredibly, it is only now - at 10 a.m., 10 hours after the invasion began, Hitler is finally briefed on the situation. His initial reaction is one of disbelief. “This cannot be the main attack,” he insists. “It is a trick.” Initially, he refuses to authorize the release of the 12th SS Panzer Division and the Panzer Lehr Division, two of the most powerful armored units in the German arsenal. He wants confirmation. But before long he buckles to the pressure from his advisors and gives the order for their release. However, their advance is hampered by overwhelming Allied air superiority, which targets their columns with relentless bombing and strafing runs. As a result, by the time the surviving units reach the front lines, the Allies have established a strong foothold, with the 29th Infantry Division pushing toward Vierville-sur-Mer. The opportunity to repel the invasion has passed."
+  },
+  {
+   "id": 40,
+   "debut": 1187.6,
+   "fin": 1220.08,
+   "temps_estime": false,
+   "titre": "Falk vows to fight to the end",
+   "resume": "By 10:30 a.m. Falk is alone as Allied tanks advance and destroyers such as USS McCook and HMS Talybont shell German positions. He decides neither to run nor to surrender.",
+   "mots_cles": [
+    "last stand",
+    "Falk",
+    "USS McCook",
+    "HMS Talybont",
+    "refusal to surrender",
+    "naval fire"
+   ],
+   "texte": "For Heinrich, it is too little, too late. By 10:30 a.m., he is alone on the beach, the rest of his unit either dead or fleeing. The Allies are advancing, their tanks rolling onto the beach as their soldiers push forward. Naval gunfire from destroyers like the USS McCook and HMS Talybont pound German positions, silencing key bunkers and allowing the Allies to push inland. Heinrich knows it is only a matter of time before they overrun his position. He takes a deep breath, steeling himself for what comes next. “I won’t run,” he decides, “I won’t surrender. I will fight here until the end.”"
+  },
+  {
+   "id": 41,
+   "debut": 1220.08,
+   "fin": 1272.08,
+   "temps_estime": false,
+   "titre": "12th SS Panzer counterattack",
+   "resume": "The US 1st Division advances on Colleville-sur-Mer, and from 2.30 p.m. the 12th SS Panzer Division Hitlerjugend joins elements of the 352nd in a counterattack on Colleville and Vierville. Allied naval and air support blunts it.",
+   "mots_cles": [
+    "12th SS Panzer Division",
+    "Hitlerjugend",
+    "German counterattack",
+    "Panther",
+    "Panzer IV",
+    "Colleville-sur-Mer",
+    "Vierville-sur-Mer"
+   ],
+   "texte": "Further inland, at 11 a.m., the 1st Infantry Division begins advancing toward Colleville-sur-Mer. By 12 p.m. the fighting is as intense as it gets, with German snipers and machine gun nests taking a heavy toll on the advancing troops. By 2.30 p.m., the German resistance gets a major boost – the 12th SS Panzer Division “Hitlerjugend,” including some 20,000 troops equipped with Panther and Panzer IV tanks, is on its way to the battlefield. Bolstered by the arrival of the Panzers, the Germans begin to mount a coordinated counterattack. Elements of the 352nd Infantry Division, supported by the 12th SS Panzer Division, launch a fierce assault on the Allied positions at Colleville-sur-Mer and Vierville-sur-Mer. The fighting is brutal, with both sides suffering heavy casualties. The Allies, however, have the advantage of naval gunfire and air support, which helps to blunt the German counterattack and slowly swing the battle in the Allies’ favor."
+  },
+  {
+   "id": 42,
+   "debut": 1272.08,
+   "fin": 1308.64,
+   "temps_estime": true,
+   "titre": "Allies secure Omaha by evening",
+   "resume": "By 4 p.m. the counterattack is repelled, Colleville and Vierville are held and the Rangers have neutralised Pointe du Hoc at heavy cost. In the evening the Allies secure the beachhead and link up with airborne units.",
+   "mots_cles": [
+    "Omaha secured",
+    "beachhead",
+    "Colleville-sur-Mer",
+    "Vierville-sur-Mer",
+    "Rangers",
+    "airborne link-up"
+   ],
+   "texte": "By 4 p.m. the Allies have managed to consolidate their positions and repel the German counterattack. The 1st Infantry Division has secured Colleville-sur-Mer, while the 29th Infantry Division holds Vierville-sur-Mer. The 2nd and 5th Ranger Battalions have entirely neutralized the German artillery positions at Pointe du Hoc, though at a heavy cost. As evening approaches, the momentum of the battle is indisputable with the Allies. The Allies secure a firm beachhead at Omaha Beach and continue pushing inland, linking up with airborne units and establishing defensive positions. The Germans, though still fighting fiercely, are running very, very low on ammunition and manpower."
+  },
+  {
+   "id": 43,
+   "debut": 1308.64,
+   "fin": 1332.8,
+   "temps_estime": true,
+   "titre": "Death of Reinhardt in the control bunker",
+   "resume": "Reinhardt, cut off by a dead telephone, knows the 12th SS Panzer Division is coming too late but is the last hope. An explosion blows in the bunker door and kills him before Allied soldiers reach him.",
+   "mots_cles": [
+    "Reinhardt",
+    "command bunker",
+    "explosion",
+    "cut phone lines",
+    "last hope",
+    "German defeat"
+   ],
+   "texte": "In the control bunker, Reinhardt curses the dead telephone in his hand. Before the lines had been cut he had been informed that the 12th SS Panzer Division was on its way. He knows that it is too little, too late, but also that its arrival is the last hope of holding the beach. Suddenly, the door of the bunker is blown off its hinges by a powerful explosion. The force of the blast flings Reinhardt across the room, smashing him into the wall and leaving him in a crumpled, broken heap. By the time the Allied soldiers cross the room and reach his body, he has taken his last breath."
+  },
+  {
+   "id": 44,
+   "debut": 1332.8,
+   "fin": 1352.16,
+   "temps_estime": false,
+   "titre": "Falk's death and the beginning of the end",
+   "resume": "By midnight Heinrich Falk lies dead on the beach among German and Allied bodies. The Allied foothold in Normandy marks a turning point and the beginning of the end for Germany.",
+   "mots_cles": [
+    "Falk death",
+    "turning point",
+    "Normandy foothold",
+    "beginning of the end",
+    "German defeat",
+    "casualties"
+   ],
+   "texte": "By midnight, the is littered with the bodies of the dead, both German and Allied. Heinrich lay among them, his rifle still clutched in his hands. His eyes are open, fixed on the sky. The Allies have secured a foothold in Normandy, their victory a turning point in the war. For the Germans, it is the beginning of the end. The tide has turned, and there is no going back."
+  },
+  {
+   "id": 45,
+   "debut": 1352.16,
+   "fin": 1392.32,
+   "temps_estime": false,
+   "titre": "Scale of the invasion force and special tanks",
+   "resume": "Over 156,000 Allied troops and more than 7,000 vessels, including 4,000 landing craft, faced about 50,000 Germans. Specialised armour included Sherman DD tanks, the Churchill AVRE and Sherman Crab flail tanks.",
+   "mots_cles": [
+    "156,000 troops",
+    "7,000 vessels",
+    "landing craft",
+    "Churchill AVRE",
+    "Crab flail tank",
+    "Sherman DD",
+    "force comparison"
+   ],
+   "texte": "Altogether, over 156,000 troops from the United States, United Kingdom, Canada, and other Allied nations landed on the beaches of Normandy on D-Day. Approximately 50,000 German troops were stationed along the Normandy coastline to confront them. Over 7,000 vessels, including 4,000 landing craft, were used in the invasion. The Allies also deployed specialized armor to support the infantry, including the aforementioned Sherman DD Tanks; the Churchill AVRE, or Armoured Vehicle Royal Engineers, which was equipped with mortars and designed to destroy bunkers and clear obstacles; and Crab Flail Tanks, modified Shermans with rotating flails to detonate mines and clear paths through the beach defenses."
+  },
+  {
+   "id": 46,
+   "debut": 1392.32,
+   "fin": 1421.28,
+   "temps_estime": false,
+   "titre": "Allied air supremacy over the Luftwaffe",
+   "resume": "The invasion was supported by over 11,000 Allied aircraft, while the weakened Luftwaffe could send only a handful to the battlefield. The Allies flew over 14,000 sorties on June 6 against about 300 German ones.",
+   "mots_cles": [
+    "air supremacy",
+    "Luftwaffe",
+    "sorties",
+    "Allied aircraft",
+    "bombing",
+    "air war"
+   ],
+   "texte": "They were supported by more than 11,000 Allied aircraft, which dropped over 13,000 bombs on German positions. By contrast, the Luftwaffe or German air force, once the pride of the German military, was a shadow of its former self by the time of the invasion. On D-Day, only a handful of German aircraft were able to reach the battlefield, and they were quickly overwhelmed by the thousands of Allied planes dominating the skies. The Allies flew over 14,000 sorties on June 6, while the Luftwaffe managed around 300."
+  },
+  {
+   "id": 47,
+   "debut": 1421.28,
+   "fin": 1431.52,
+   "temps_estime": false,
+   "titre": "D-Day casualty figures",
+   "resume": "The Allies suffered around 10,000 casualties on D-Day, including more than 4,000 confirmed dead. German casualties are estimated at between 4,000 and 9,000.",
+   "mots_cles": [
+    "D-Day casualties",
+    "Allied losses",
+    "German losses",
+    "death toll",
+    "statistics"
+   ],
+   "texte": "When the dust settled, the Allies had suffered around 10,000 casualties on D-Day, with over 4,000 confirmed dead. German casualties are estimated to be between 4,000 and 9,000."
+  },
+  {
+   "id": 48,
+   "debut": 1431.52,
+   "fin": 1451.92,
+   "temps_estime": true,
+   "titre": "Aftermath and the road to liberation",
+   "resume": "After D-Day the Allies consolidated their beachheads and pushed inland despite fierce resistance, while the German command scrambled for reinforcements. The liberation of France and the march toward the fall of the Third Reich had begun.",
+   "mots_cles": [
+    "aftermath",
+    "liberation of France",
+    "advance inland",
+    "reinforcements",
+    "fall of the Third Reich"
+   ],
+   "texte": "The immediate aftermath of D-Day saw the Allies consolidating their beachheads and pushing inland, despite fierce German resistance. The German high command, realizing the gravity of the situation, scrambled to reinforce their positions, but the momentum was firmly with the Allies. The liberation of France had begun, and with it, the inexorable march toward the fall of the Third Reich."
+  },
+  {
+   "id": 49,
+   "debut": 1451.92,
+   "fin": 1476.06,
+   "temps_estime": true,
+   "titre": "The human price of war",
+   "resume": "The battle shows that ordinary soldiers, not generals or politicians, pay the price of war, often for causes they barely understand. The sacrifice, fear and courage of men like Falk on both sides have faded into memory.",
+   "mots_cles": [
+    "soldiers' sacrifice",
+    "brutality of war",
+    "memory",
+    "courage and fear",
+    "generals and politicians",
+    "Falk"
+   ],
+   "texte": "For the soldiers on both sides, the battle was a harrowing testament to the brutality of war. It was a reminder that in the end, it is not the generals or the politicians who pay the price, but the men on the ground, fighting and dying for causes they may not fully understand. And for Heinrich Falk and the countless others on both sides who fell on that bloody beach, their sacrifice, their fear, their courage is now just a memory, swallowed by the river of time."
+  },
+  {
+   "id": 50,
+   "debut": 1476.06,
+   "fin": 1493.68,
+   "temps_estime": true,
+   "titre": "What if Germany had reacted faster?",
+   "resume": "Quicker and better coordinated German command might have changed the outcome of the battle and the fate of the world. Viewers are invited to comment and to watch another video about surviving D-Day.",
+   "mots_cles": [
+    "counterfactual",
+    "German command",
+    "coordination",
+    "alternate history",
+    "outcome of D-Day",
+    "How I Survived D-Day"
+   ],
+   "texte": "But if the German command had reacted quicker and with superior coordination, perhaps the outcome of the battle, and indeed the fate of the world, would have been very, very different. What do you think? Let us know in the comments. Now go check out How I Survived D-Day - The Battle Of Normandy or click on this video instead.\""
+  }
+ ]
+}
