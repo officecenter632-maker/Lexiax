@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "video_id": "cyHtAVqV78s",
+  "titre_video": "What Happens If a Woman Takes Viagra",
+  "duree_s": 44.02,
+  "avancement": {
+    "lignes_traitees": 45,
+    "fin_traitee_s": 44.02,
+    "nb_lignes_total": 45,
+    "complet": true
+  },
+  "nb_segments": 5,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.1,
+      "fin": 9.4,
+      "temps_estime": true,
+      "titre": "Viagra for women: FDA status",
+      "resume": "Viagra is known as a male erectile dysfunction drug, which raises the question of what happens when a woman takes it. It is not FDA-approved for women, but there is evidence that it may be helpful.",
+      "mots_cles": [
+        "Viagra in women",
+        "female Viagra use",
+        "erectile dysfunction drug",
+        "FDA approval",
+        "off-label use",
+        "male drug"
+      ],
+      "texte": "Viagra is known as a male drug, but what happens if a woman takes it? The erectile dysfunction drug is not FDA-approved for women, but there is evidence that it may be helpful."
+    },
+    {
+      "id": 2,
+      "debut": 9.4,
+      "fin": 16.54,
+      "temps_estime": true,
+      "titre": "How Viagra works in men and women",
+      "resume": "Viagra works by dilating blood vessels, which increases blood flow to the penis. It acts the same way in women, but the effects are different.",
+      "mots_cles": [
+        "how Viagra works",
+        "vasodilation",
+        "blood vessels",
+        "blood flow",
+        "mechanism of action",
+        "men vs women"
+      ],
+      "texte": "Viagra works by dilating blood vessels, which increases blood flow to the penis. It works the same way on women , but the effects are different ."
+    },
+    {
+      "id": 3,
+      "debut": 16.54,
+      "fin": 26.43,
+      "temps_estime": true,
+      "titre": "Reported sexual effects in women",
+      "resume": "Scientific reports are few, but some women taking Viagra have reported increased sensitivity, arousal and stronger orgasms. Increased blood flow to the genitals can have a positive effect regardless of gender.",
+      "mots_cles": [
+        "female arousal",
+        "genital sensitivity",
+        "stronger orgasms",
+        "genital blood flow",
+        "sexual effects in women",
+        "scientific reports"
+      ],
+      "texte": "There are few scientific reports , but some women have reported increased sensitivity, arousal, and stronger orgasms. Increased blood flow to the genitals can have a positive effect regardless of gender."
+    },
+    {
+      "id": 4,
+      "debut": 26.43,
+      "fin": 34.57,
+      "temps_estime": true,
+      "titre": "Side effects of Viagra",
+      "resume": "Viagra has side effects: it can cause a drop in blood pressure. Headaches, flushing, indigestion and nasal congestion have also been reported.",
+      "mots_cles": [
+        "Viagra side effects",
+        "low blood pressure",
+        "headaches",
+        "flushing",
+        "indigestion",
+        "nasal congestion"
+      ],
+      "texte": "But there are also certain side effects. Viagra can cause a drop in blood pressure, and headaches, flushing, indigestion, and nasal congestion have also been reported."
+    },
+    {
+      "id": 5,
+      "debut": 34.57,
+      "fin": 44.02,
+      "temps_estime": true,
+      "titre": "Is Viagra safe for women?",
+      "resume": "The FDA has not yet said whether Viagra is safe for women. It definitely does not recommend finding out through self-experimentation, so women should not try it that way.",
+      "mots_cles": [
+        "Viagra safety for women",
+        "FDA guidance",
+        "self-experimentation",
+        "is Viagra safe",
+        "women's health warning"
+      ],
+      "texte": "Is Viagra safe for women? The FDA isn't saying \"yes\" or \"no\" yet , but they definitely don't recommend finding out through experimentation . So no, don't do it."
+    }
+  ]
+}
