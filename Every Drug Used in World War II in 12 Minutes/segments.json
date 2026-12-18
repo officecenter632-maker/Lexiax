@@ -1,0 +1,324 @@
+{
+  "version": 1,
+  "video_id": "mDYmd55L-bE",
+  "titre_video": "Every Drug Used in World War II in 12 Minutes",
+  "duree_s": 728.76,
+  "avancement": {
+    "lignes_traitees": 383,
+    "fin_traitee_s": 728.76,
+    "nb_lignes_total": 383,
+    "complet": true
+  },
+  "nb_segments": 16,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.0,
+      "fin": 21.68,
+      "temps_estime": true,
+      "titre": "Intro: chemical warfare behind the front lines",
+      "resume": "Soldiers in World War II kept fighting through exhaustion because they were chemically wired, not out of patriotism or fear. The video introduces a tier list ranking the drugs used in the war, presented by The Infographic Show.",
+      "mots_cles": [
+        "World War II",
+        "drugs",
+        "soldiers",
+        "chemical warfare",
+        "tier list",
+        "Infographic Show",
+        "exhaustion"
+      ],
+      "texte": "Bullets fly, bombs roar, and the soldiers, they keep going, pushing past exhaustion, not through patriotism or fear, [music] but because they are wired. In the chaos of World War II, a different kind of chemical warfare [music] was raging behind the front lines. So, what were drugs really like in World War II? Find [music] out in today's episode of The Infographic Show."
+    },
+    {
+      "id": 2,
+      "debut": 21.68,
+      "fin": 46.64,
+      "temps_estime": true,
+      "titre": "F-tier heroin: miracle painkiller in care packages",
+      "resume": "Heroin is ranked F-tier. By mid-war US troops treated it as a miracle pain reliever, sold back home as a safe wonder drug and slipped into care packages, and it erased the agony of shrapnel wounds in seconds.",
+      "mots_cles": [
+        "heroin",
+        "F-tier",
+        "pain relief",
+        "US troops",
+        "care packages",
+        "shrapnel wounds",
+        "opioid"
+      ],
+      "texte": "F-tier, heroin. By the middle of the war, US troops had stumbled upon a miracle drug for pain relief, [music] except this one came stuffed inside of care packages disguised as cookies and socks. It was heroin, sold back home as some kind of safer all-purpose wonder drug. [music] On the front lines, it worked like a cheat code, deleting a shrapnel wound's agony in seconds and replacing it with instant peace. But like [music] any cheat code, the game over screen popped up way faster than anyone expected."
+    },
+    {
+      "id": 3,
+      "debut": 46.64,
+      "fin": 86.94,
+      "temps_estime": true,
+      "titre": "Heroin dangers: overdose, withdrawal and the white ghost",
+      "resume": "Heroin's unstable potency meant a single dose could stop a soldier's heart, and medical logs from sieges show units losing men to the needle. Withdrawal turned veterans into shaking liabilities, and soldiers nicknamed it the white ghost, which earned it F-tier.",
+      "mots_cles": [
+        "heroin",
+        "overdose",
+        "withdrawal",
+        "white ghost",
+        "addiction",
+        "unstable potency",
+        "veterans",
+        "F-tier"
+      ],
+      "texte": "Beyond the immediate relief lay a logistical nightmare, as the drug's unstable potency meant that a single dose could easily stop a soldier's heart cold. Medical logs from prolonged [music] sieges reveal a grim reality, where units lost a man not to enemy bullets, but to the needle itself. >> [music] >> It transformed hardened veterans into shaking liabilities who were desperate for a fix rather than a fight. [music] The withdrawal symptoms were often more debilitating than the battle itself, leading soldiers to dub it the white ghost, because once it sank its hooks in, the soldier you were with was gone forever. It offered a quick escape, but the [music] permanent crash earned it a solid F-tier. But if the white ghost was a trap, the next drug [music] was a clumsy attempt to fix a different problem, fear."
+    },
+    {
+      "id": 4,
+      "debut": 86.94,
+      "fin": 127.01,
+      "temps_estime": true,
+      "titre": "D-tier alcohol: rum rations and beer as liquid courage",
+      "resume": "Alcohol is ranked D-tier as liquid courage. The British Navy issued about 4 oz of rum daily at noon, Americans in the islands drank roughly 500,000 cases of beer a month, and rum cut stress symptoms by about 40% but only briefly, a quick morale patch.",
+      "mots_cles": [
+        "alcohol",
+        "D-tier",
+        "rum",
+        "British Navy",
+        "beer",
+        "liquid courage",
+        "stress symptoms",
+        "morale"
+      ],
+      "texte": "D-tier, alcohol. Alcohol was the original liquid courage that helped charges happen from beaches to islands. Plenty of commanders played the enabler card, pouring drinks before dawn to hide the battle jitters, but the reality was completely different. The British Navy would hand out a small cup, about 4 oz of rum, every day at exactly 12:00 p.m. Meanwhile, Americans in the islands were cracking open roughly 500,000 cases of beer every month. Rum actually held its own against the beginner traumas of war, mostly shock and boredom. [music] Reports showed that it dulled the nerves with a 40% drop in stress symptoms, but only for a short time. >> [music] >> It was basically a quick morale patch when everything is tanked or when you were about to face [music] impending death."
+    },
+    {
+      "id": 5,
+      "debut": 127.01,
+      "fin": 154.95,
+      "temps_estime": true,
+      "titre": "Alcohol in the jungle: dehydration, heatstroke and drunken patrols",
+      "resume": "In Burma's heat alcohol worsened dehydration and heatstroke, and drunken patrols were easy to ambush. Enemy forces exploited rum-filled naps and eliminated whiskey watches, and the brief courage destroyed accuracy.",
+      "mots_cles": [
+        "alcohol",
+        "Burma",
+        "jungle",
+        "dehydration",
+        "heatstroke",
+        "drunken patrols",
+        "ambush",
+        "accuracy"
+      ],
+      "texte": "But, alcohol made the jungle conditions even more dangerous. In Burma's extreme heat, it worsened [music] dehydration and contributed to additional cases of heatstroke, a rookie mistake for anyone operating in that climate. And [music] drunken patrols crashing through the jungle were never going to take anyone by surprise. >> [music] >> Enemy forces learned to exploit the pattern, launching charges during rum-filled naps, and enemy spotters eliminated whiskey watches easily. Alcohol could offer a brief surge of courage, but it absolutely destroyed accuracy."
+    },
+    {
+      "id": 6,
+      "debut": 154.95,
+      "fin": 181.5,
+      "temps_estime": true,
+      "titre": "Russian vodka rations and why alcohol lost to newer drugs",
+      "resume": "By 1943 over 2 million Soviet soldiers were issued 3.5 oz vodka shots before attack waves, which left troops clumsy in the cold. Alcohol made soldiers brave but sloppy and could not compete with newer consumables, setting up the next stimulant.",
+      "mots_cles": [
+        "vodka",
+        "Russian soldiers",
+        "Soviet army",
+        "attack waves",
+        "alcohol",
+        "cold weather",
+        "brave but sloppy",
+        "1943"
+      ],
+      "texte": "It's worth mentioning the Russian vodka given for attack waves. Issued to over 2 million soldiers by 1943, these 3 and 1/2 oz shots turned troops [music] into clumsy messes in the cold. Alcohol is a classic item, but in the high-stakes world of World War II, it just couldn't compete with the newer consumables. [music] Alcohol made you brave but sloppy, sure, but the next item promised a clean wake-up call, no hangover, [music] just the jittery hands of a full-time nervous wreck."
+    },
+    {
+      "id": 7,
+      "debut": 181.5,
+      "fin": 251.83,
+      "temps_estime": true,
+      "titre": "C-tier caffeine: coffee rations and the tolerance problem",
+      "resume": "Caffeine is ranked C-tier. US soldiers drank 32.5 lb of coffee per year, over 5 billion mugs, while civilians were rationed to a cup a day. It blocked adenosine and sped tired pilots' reflexes by 10 to 15%, but tolerance built within weeks, causing shakes, dropped gear and revealed positions.",
+      "mots_cles": [
+        "caffeine",
+        "coffee",
+        "C-tier",
+        "adenosine",
+        "reflexes",
+        "pilots",
+        "tolerance",
+        "rationing",
+        "meal kits"
+      ],
+      "texte": "C-tier, caffeine. >> [music] >> Caffeine was readily available to troops via meal kits, with US soldiers sinking 32 [music] and 1/2 lb of Joe every single year. In total, they brewed over 5 billion mugs, fuel that basically kept the entire army moving. Rationing it at home kept civilians to one cup a day, freeing the beans for the soldiers, and they needed it. It helped clear the adenosine fog, which is basically like fixing lag in your brain connection. But, at the top, 30 to 60 minutes after drinking it, it triggered a small lift. Tests showed that reflexes get 10 to [music] 15% faster in tired pilots. It was a default consumable item for every branch of the military. Soldiers built up a tolerance within weeks and doubled the amount for a better buzz. This led to inevitable crashes. This wasn't just [music] theory. Reports showed that over-caffeinated soldiers struggled with their equipment, dropping gear and mishandling weapons. In some cases, the shakes gave away their positions to nearby enemy patrols. Yet, as a starter [music] stimulant, it avoided the freak outs of the big leagues. Solid, reliable, but basic. C tier. Coffee could keep your eyes open, but it couldn't turn off the screaming in your head. For that, you needed [music] to hit the mute button."
+    },
+    {
+      "id": 8,
+      "debut": 251.83,
+      "fin": 305.3,
+      "temps_estime": true,
+      "titre": "B-tier barbiturates: goofballs for sleep in the Pacific",
+      "resume": "Barbiturates, nicknamed goofballs, are ranked B-tier. Medics gave these sedatives to troops at their breaking point in 100 degree swamps, halving insomnia rates, but the thin gap between sleep and death caused overdoses, squad comas, brain damage and friendly fire risk.",
+      "mots_cles": [
+        "barbiturates",
+        "goofballs",
+        "sedatives",
+        "B-tier",
+        "insomnia",
+        "Pacific",
+        "overdose",
+        "shell shock",
+        "medics"
+      ],
+      "texte": "B tier. Barbiturates. If the shelling didn't drive you insane, the punishing Pacific heat [music] definitely would. Enter barbiturates, better known to the troops as goofballs. These heavy-duty [music] sedatives became the battlefield sleep mode, handed out by medics to troops who had hit their breaking point. In 100° swamps, where no one could sleep, goofballs were the only thing that could take the edge off enough and let the soldiers [music] actually pass out. While the drug successfully slashed insomnia rates by half, its therapeutic hit box was dangerously broken. The difference between a good night's sleep and a body bag was terrifyingly small. Overdoses became rampant, knocking entire squads into comas [music] right when they needed to be on guard duty. And long-term use resulted in brain damage rather than just addiction. Although it served as a decent shield against shell shock, the high risk of friendly fire casualties keeps this drug stuck in the B tier. Barbiturates knocked you out, but sometimes you needed to stay awake and fight through the pain."
+    },
+    {
+      "id": 9,
+      "debut": 305.3,
+      "fin": 352.04,
+      "temps_estime": true,
+      "titre": "B-tier codeine: the medic's mid-tier painkiller",
+      "resume": "Codeine is ranked B-tier as a reliable buffer in a medic's bag, weaker than heavy opioids. Logs showed it saved 10% more walking wounded, but cramps and nausea could take a man out of the fight and it lacked power for real carnage.",
+      "mots_cles": [
+        "codeine",
+        "B-tier",
+        "painkiller",
+        "medic",
+        "walking wounded",
+        "nausea",
+        "side effects",
+        "opioid"
+      ],
+      "texte": "B tier. Codeine. Sometimes you don't need a nuke when a sniper rifle will do. And that's exactly where codeine came in. It was the mid-tier loot in a medic's bag. Not powerful enough to cause a full system shutdown like the heavy opioids, but it was still strong enough to act as a reliable buffer. As the MVP of trench warfare, codeine kept men moving when they should have been down for the count. Logs showed it saved 10% more walking wounded compared to units lacking the supply. However, this utility came with nasty side effects, wrecking soldiers' guts with cramps [music] and nausea that could take a man out of the fight just as fast as a bullet. It was reliable, common, [music] and it did the job, but it ultimately lacked the pure power required to handle the real carnage of the battlefield. Codeine kept you moving, but across the Pacific, the enemy had found a way to turn off their humanity entirely. [music]"
+    },
+    {
+      "id": 10,
+      "debut": 352.04,
+      "fin": 415.38,
+      "temps_estime": true,
+      "titre": "B-tier Pervitin in Japan: methamphetamine and the speed epidemic",
+      "resume": "Pervitin is presented here as Japan's lab-made methamphetamine, ranked B-tier. About 20 tons were made by 1945, it was issued to troops and kamikaze pilots, and low solubility caused injection problems, while after the surrender about 550,000 people were hooked by 1954.",
+      "mots_cles": [
+        "Pervitin",
+        "Japan",
+        "methamphetamine",
+        "B-tier",
+        "kamikaze pilots",
+        "20 tons",
+        "addiction",
+        "postwar speed epidemic",
+        "love of work"
+      ],
+      "texte": "B-tier, Pervitin. Pervitin was Japan's made-in-the-lab methamphetamine. It flooded the brain, suppressing tiredness and locking users into a state of intense focus that ignored every warning flag. It basically disabled the retreat button entirely. There were 20 tons made by 1945, arming 1 million-plus hits. It was issued to troops to push them towards super soldier levels, and kamikaze pilots even credited it for steady, shake-free dives, though feedback was understandably limited. But its low solubility caused problems during injections, >> [music] >> sending users from energized to erratic in minutes. Kept at small doses, around 5 mg pills, it was much easier to manage. Pervitin, whose name literally means love of work, had long-term effects, and its boom-and-bust cycle stopped it from reaching elite status. After the Japanese surrender, a nationwide speed storm followed, with about 550,000 people hooked by 1954. [music] It was a high-risk, high-reward item, but ultimately too unstable for the top tier. >> [music] >> The Japanese speed was scary, but the Germans had a refined painkiller that changed the game."
+    },
+    {
+      "id": 11,
+      "debut": 415.38,
+      "fin": 469.93,
+      "temps_estime": true,
+      "titre": "A-tier oxycodone: German painkiller and supply collapse",
+      "resume": "Oxycodone is ranked A-tier as a German-developed painkiller that wiped out pain while keeping soldiers clear-headed. It resisted heat, took effect within 15 minutes and let surgeons operate on awake soldiers, but bombing dried up shipments and withdrawal hit the troops.",
+      "mots_cles": [
+        "oxycodone",
+        "A-tier",
+        "Germany",
+        "Nazis",
+        "painkiller",
+        "surgeons",
+        "supply chain",
+        "withdrawal",
+        "bombing raids"
+      ],
+      "texte": "A-tier, oxycodone. [music] The Nazis didn't just build better tanks, they built better drugs, and oxycodone [music] was German engineering applied directly to the human nervous system. It was cleaner, faster, and stronger than anything the Allies had. A single injection [music] that didn't just numb the pain, but wiped it entirely, leaving the soldier clear-headed enough to keep firing [music] like nothing had happened. It was a logistical dream, resistant to heat, impossible to spoil, and kicking in at full power within 15 minutes. German surgeons could perform operations on wide-awake soldiers near the front lines. It was essentially a chemical force [music] multiplier, but like most German wonder weapons, it collapsed under its own supply chain. When the bombing raids intensified, the shipments dried up, and withdrawal slammed into the troops with brutal [music] force. In the end, it was a powerful tool that simply couldn't outlast the war around [music] it. Oxycodone conquered pain, but this next drug ignited unbridled confidence, propelling assaults with fleeting fire."
+    },
+    {
+      "id": 12,
+      "debut": 469.93,
+      "fin": 540.89,
+      "temps_estime": true,
+      "titre": "A-tier cocaine: short confidence surge and heart strain",
+      "resume": "Cocaine is ranked A-tier as a quick confidence booster that shut down panic and spiked certainty within 5 to 10 minutes. The crash came after 20 to 30 minutes, with heart strain and scattered thoughts, and late in the war German soldiers began mixing it with meth and oxycodone.",
+      "mots_cles": [
+        "cocaine",
+        "A-tier",
+        "confidence",
+        "adrenaline",
+        "crash",
+        "heart strain",
+        "German soldiers",
+        "stimulant",
+        "panic"
+      ],
+      "texte": "A tier, cocaine. Cocaine kept the armies marching. A single sniff fired off a chemical surge. Though it offered no real endurance, no calories, no lasting power, >> [music] >> and too weak to stand alone. But that surge latched onto brain circuits, spiking certainty and freezing flinch reflexes. Once the booger sugar hit, around 5 to 10 minutes after a tooth, the energy was like a rocket boost. An adrenaline style jolt that shut down [music] panic. Even commanders known for steady nerves felt the sudden lift. It was a powerful confidence booster, but the effect was too short-lived to support long missions. Of course, it was potent. Sure, it had its limitations. [music] It only took around 20 to 30 minutes to feel the crash, and the risks were high, with the effects sometimes dropping off abruptly. >> [music] >> It put a massive strain on the heart, especially after repeated use. And with no natural recovery built in, even a wired soldier who took a bunker still had to deal with scattered, unfocused thoughts once the surge went away. Toward the end of the war, German soldiers started mixing cocaine with meth and oxycodone, something we'll get to later. But cocaine was too wild and ran out too fast. The allies needed something steady, reliable, and strong enough to keep a pilot awake for a whole day without crashing the plane."
+    },
+    {
+      "id": 13,
+      "debut": 540.89,
+      "fin": 602.86,
+      "temps_estime": true,
+      "titre": "A-tier Benzedrine: the Allied endurance stimulant",
+      "resume": "Benzedrine, ranked A-tier, won the endurance race for the Allies, with the sulfate tablet taking full effect in about 30 minutes and lasting 12 to 24 hours. The British issued about 72 million tablets and the Americans nearly 500 million, cutting canceled air missions by roughly 20%.",
+      "mots_cles": [
+        "Benzedrine",
+        "A-tier",
+        "amphetamine",
+        "Allies",
+        "pilots",
+        "bombing missions",
+        "tablets",
+        "72 million",
+        "endurance"
+      ],
+      "texte": "A tier, Benzedrine. Benzedrine ended up winning the endurance race, with the sulfate version becoming the standout. >> [music] >> Its absorption was slightly faster than competing stimulants, just enough to matter, reaching the full effect in about 30 minutes and holding steady [music] across 12 to 24-hour patrols. The boost it delivered was powerful, [music] the same kind of surge later seen in allergy injectors and stay awake formulas. It proved useful across the board, driving some crews through long bombing missions and helping forces stay alert during extended prisoner marches. The shift [music] from inhaler to tablet was a major upgrade. It traded the limits of quick sniffs for something far more practical, a pill soldiers could take anywhere, anytime. and that made it far easier to use and far more reliable. Its expanded rollout looked a lot like Pervitin's, [music] flooding the brain with wake-up signals strong enough that the pilots claimed they could practically smell the smoke trails ahead of them. By the end of the war, the British had issued around 72 million tablets, and the Americans nearly 500 million. The impact showed up fast. [music] Canceled air missions dropped by roughly 20% among dosed crews."
+    },
+    {
+      "id": 14,
+      "debut": 602.86,
+      "fin": 655.54,
+      "temps_estime": true,
+      "titre": "S-tier Pervitin in Germany: Blitzkrieg stimulant",
+      "resume": "Pervitin, ranked S-tier, was the German army's methamphetamine stimulant. A 3 mg dose worked in about 15 minutes, over 35 million tablets were issued in 1940, tank crews drove over 155 miles non-stop and soldiers stayed awake for 3 days, though about 15% reported mood swings.",
+      "mots_cles": [
+        "Pervitin",
+        "Germany",
+        "S-tier",
+        "Blitzkrieg",
+        "methamphetamine",
+        "tank crews",
+        "Wehrmacht",
+        "35 million tablets",
+        "sleeplessness",
+        "mood swings"
+      ],
+      "texte": "S-Tier, Pervitin. The German army relied on Pervitin, a stimulant [music] mixed with a faster kick-in time than Benzedrine, delivering a major boost in about 15 minutes. The 3 mg dose has traded subtlety for impact, increasing sensory awareness by about 30% and endurance by nearly 200%. Over 35 million tablets were issued during the 1940 fast attack campaigns, >> [music] >> helping tank crews go more than 155 miles without stopping. It became one of the key components behind the Blitzkrieg strategy. As its use spread, pilots were logging up to 70 flight hours and more than 1,000 missions under its influence. >> [music] >> Soldiers rallied from 3 days of no sleep, only stopping because of thirst or bullets. Tiredness was practically gone, but there was a catch. About 15% of the veterans reported intense mood swings and erratic thoughts, and crashes became more common as the war went on. Pervitin was strong, [music] but the German scientists weren't done."
+    },
+    {
+      "id": 15,
+      "debut": 655.54,
+      "fin": 717.28,
+      "temps_estime": true,
+      "titre": "S-tier D-IX: Pervitin, cocaine and oxy cocktail",
+      "resume": "D-IX, ranked S-tier, combined Pervitin, cocaine and oxycodone into one stimulant dose, tested on prisoners at Sachsenhausen concentration camp who marched 90 miles with 44-lb packs. It gave alertness, stamina and pain relief, but Germany's plan for 100 million doses by 1945 failed when British bombing destroyed the labs.",
+      "mots_cles": [
+        "D-IX",
+        "S-tier",
+        "Sachsenhausen",
+        "concentration camp",
+        "Pervitin",
+        "cocaine",
+        "oxycodone",
+        "Nazi experiments",
+        "super soldier",
+        "Eastern Front"
+      ],
+      "texte": "S-Tier, D-IX. This cocktail of Pervitin, cocaine, and oxy created would-be supermen. D-IX became the German military's big experiment on [music] the Eastern Front, an all-in stimulant mix that stacked every major boost into a single dose. The testing [music] ground for D-IX was the Sachsenhausen concentration camp, and the results were impressive. The prisoners could hold 44-lb packs more than 90 miles without resting. Unlike single stimulants, it gave an immediate rush, a sustained speed effect, [music] and a deep reduction in pain. Working together, these components pushed users beyond their normal limits. It delivered the alertness of cocaine, the stamina of Pervitin, and the numbing power of morphine all at once. It took a while to kick in, but when it did, users became the 1940s version of the Terminator. Germany planned to manufacture more than 100 million [music] doses by 1945, but British bombing campaigns destroyed the production labs before the project could expand. [music] And it wasn't a simple formula. Its combined effects were so overwhelming that it forced [music] military planners to rethink the limits of human performance. Nothing else came close."
+    },
+    {
+      "id": 16,
+      "debut": 717.28,
+      "fin": 728.76,
+      "temps_estime": false,
+      "titre": "Outro: Mad Jack recommendation",
+      "resume": "The video closes by recommending the channel's video on Mad Jack, a real-life World War II madman who needed no drugs to go insane.",
+      "mots_cles": [
+        "Mad Jack",
+        "outro",
+        "World War II",
+        "video recommendation",
+        "Infographic Show"
+      ],
+      "texte": "Now go watch Mad Jack, a real-life World War II madman, to meet the soldier who didn't need any drugs to go full-on insane. Or click on this [music] video instead."
+    }
+  ]
+}
