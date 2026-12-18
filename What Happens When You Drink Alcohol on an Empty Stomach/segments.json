@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "video_id": "JLMV_A-1aaE",
+  "titre_video": "What Happens When You Drink Alcohol on an Empty Stomach?",
+  "duree_s": 339.77,
+  "avancement": {
+    "lignes_traitees": 103,
+    "fin_traitee_s": 339.77,
+    "nb_lignes_total": 103,
+    "complet": true
+  },
+  "nb_segments": 15,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.1,
+      "fin": 32.45,
+      "temps_estime": false,
+      "titre": "Global alcohol consumption and WHO death toll",
+      "resume": "Opens by asking whether the viewer has ever been drunk, then cites World Health Organization figures: a little under half of people aged 15 and over drink, and about 16 percent of drinkers drink frequently and heavily. The WHO attributes 3.3 million deaths, or 5.9% of global deaths, to alcohol, a figure that covers all kinds of alcohol-related fatalities.",
+      "mots_cles": [
+        "World Health Organization",
+        "WHO",
+        "alcohol statistics",
+        "heavy drinking",
+        "3.3 million deaths",
+        "5.9% of global deaths",
+        "drinkers worldwide",
+        "alcohol-attributable deaths"
+      ],
+      "texte": "Have you ever been drunk? Looking at World Health Organization reports, it seems as though a little less than half of the world’s population 15 or over like a tipple now and again. Some people, you might say, drink quite a lot more than a tipple, with about 16 percent of drinkers doing it frequently and heavily. The WHO puts the death toll from heavy drinking at 3.3 million the last time the statistics were compiled, and that was 5.9% of all global deaths that year. This was, however, deaths attributable to drinking, which could include all manner of fatalities blamed on alcohol consumption."
+    },
+    {
+      "id": 2,
+      "debut": 32.45,
+      "fin": 45.93,
+      "temps_estime": false,
+      "titre": "Episode question and channel intro",
+      "resume": "States the thesis that if we drink we should at least do it with food in our stomach, and poses the question of why. Introduces the episode of The Infographics Show, 'What Happens When You Drink Alcohol on an Empty Stomach?', and asks viewers to subscribe and join the Notification Squad.",
+      "mots_cles": [
+        "drink with food",
+        "empty stomach",
+        "Infographics Show",
+        "episode introduction",
+        "subscribe",
+        "bell button",
+        "Notification Squad",
+        "why eat before drinking"
+      ],
+      "texte": "If we are going to drink, we should at least do it with food inside of us. Why? That’s what we’ll find out today, in this episode of the Infographics Show, What Happens When You Drink Alcohol on an Empty Stomach? Don’t forget to subscribe and click the bell button so that you can be part of our Notification Squad."
+    },
+    {
+      "id": 3,
+      "debut": 45.93,
+      "fin": 81.14,
+      "temps_estime": false,
+      "titre": "Underage drinking and the drinking age debate",
+      "resume": "Notes that the least responsible drinkers are often underage, and that the CDC calls alcohol the most abused substance among US youth. Compares legal drinking ages around the world (mostly 18 or 19) and discusses the US debate over whether the age of 21 helped or pushed young people into binge drinking in closed rooms.",
+      "mots_cles": [
+        "underage drinking",
+        "legal drinking age",
+        "CDC",
+        "most abused substance",
+        "age 21",
+        "binge drinking",
+        "drinking age debate",
+        "youth alcohol abuse"
+      ],
+      "texte": "First of all, we should point out that, often, the least responsible of drinkers are the ones that do it underage. In the USA, where the legal drinking age is 21, the CDC reports that booze is the most abused substance among youth. Most countries in the world have an age limit of 18 or 19, after that it is 16 to 17, and after that no age limit whatsoever. Strikingly, there doesn’t seem to be much correlation between the drinking age limit and alcohol abuse. This has been an ongoing debate in the USA, with reports coming to different conclusions. Some say raising the age to 21 was a success, other says it pushed younger people into closed rooms where they did more binge drinking."
+    },
+    {
+      "id": 4,
+      "debut": 81.14,
+      "fin": 111.14,
+      "temps_estime": false,
+      "titre": "CDC figures on underage drinking deaths",
+      "resume": "Quotes CDC data that people aged 12 to 20 drink 11% of all alcohol consumed in the United States, with 90 percent of it being binge drinking. In the same year 4,300 underage drinkers died and 189,000 went to the emergency room, and the US is the only developed nation among 12 countries with a 21-and-over rule.",
+      "mots_cles": [
+        "CDC statistics",
+        "ages 12 to 20",
+        "11% of alcohol",
+        "90 percent binge drinking",
+        "4,300 deaths",
+        "189,000 emergency room visits",
+        "developed nations",
+        "drinking age 21"
+      ],
+      "texte": "The CDC even states that, “Although drinking by persons under the age of 21 is illegal, people aged 12 to 20 years drink 11% of all alcohol consumed in the United States.” It also stated that 90 percent of that drinking was binge drinking. The same year this research was undertaken, 4,300 of those underage drinkers died, and a further 189,000 visited the emergency room. This is food for thought when we consider America is the only developed nation (out of 12 countries) that have this 21 and over age requirement for drinking."
+    },
+    {
+      "id": 5,
+      "debut": 111.14,
+      "fin": 128.57,
+      "temps_estime": false,
+      "titre": "Transition to drinking safely with HAMS",
+      "resume": "Turns to viewers who want to drink more safely and to the question of whether one should drink only with food in the stomach. Cites HAMS (Harm Reduction for Alcohol), which lists eating as one of several things to do before drinking, and promises an abridged explanation.",
+      "mots_cles": [
+        "drink safely",
+        "HAMS",
+        "Harm Reduction for Alcohol",
+        "eat before drinking",
+        "harm reduction",
+        "food in stomach",
+        "before you drink"
+      ],
+      "texte": "So, if you are watching this and wondering how you might better drink safely, then we will come to our question of whether you should only drink with food in your stomach. According to HAMS (Harm Reduction for Alcohol), you should do a few things before you drink, and indeed eating is one of them. We will give you the abridged version of why they say that is."
+    },
+    {
+      "id": 6,
+      "debut": 128.57,
+      "fin": 164.42,
+      "temps_estime": false,
+      "titre": "Stomach, small intestine, pyloric valve and absorption",
+      "resume": "Explains that the stomach has a small surface area and the small intestine a very large one, so the small intestine absorbs alcohol far better. After a big meal the pyloric valve closes to hold food in the stomach, and high-fat food can keep it shut for up to six hours, so alcohol is absorbed slowly and blood alcohol content (BAC) stays low longer.",
+      "mots_cles": [
+        "stomach",
+        "small intestine",
+        "pyloric valve",
+        "alcohol absorption",
+        "surface area",
+        "high fat food",
+        "six hours",
+        "BAC",
+        "blood alcohol content",
+        "big fatty meal"
+      ],
+      "texte": "The stomach has a small surface area, and the small intestine a very large surface area. So, the small intestine is very good at absorbing alcohol and your stomach is not. The stomach is linked to the small intestine with a valve called the pyloric valve. If you stuff your face, the valve closes to keep all the food down so it can be digested. High fat food will keep this valve shut for up to six hours. Proteins and carbs apparently work well, too. We are told that eating a big, fatty meal before boozing will mean that all those beers and shots will be absorbed slowly, and your BAC (blood alcohol content) will stay low for a while and you won’t feel so wasted."
+    },
+    {
+      "id": 7,
+      "debut": 164.42,
+      "fin": 180.32,
+      "temps_estime": false,
+      "titre": "Consequences of drinking on an empty stomach and eating afterwards",
+      "resume": "On an empty stomach alcohol goes straight to the head, raising the chance of embarrassing or dangerous behavior such as driving drunk and waking up in hospital with no memory. HAMS also points out that eating after heavy drinking does not make you less drunk.",
+      "mots_cles": [
+        "empty stomach",
+        "drunk faster",
+        "memory loss",
+        "drunk driving",
+        "hospital",
+        "eating after drinking",
+        "intoxication",
+        "BAC",
+        "risky behavior"
+      ],
+      "texte": "Drink on an empty stomach and all that booze will go straight to your head and there’s more chance you’ll make a fool out of yourself, or worse, end up facing a doctor from a hospital bed with no memory of driving your car into your neighbor’s house. They also point out that eating after you have consumed a lot of alcohol will not mean you’ll become less drunk."
+    },
+    {
+      "id": 8,
+      "debut": 180.32,
+      "fin": 192.02,
+      "temps_estime": false,
+      "titre": "Effect of empty stomach drinking on the body's organs",
+      "resume": "Says the downside of empty stomach drinking is not just behavioral but physical. With food present, alcohol trickles into the liver, digestive system and kidneys instead of hitting them like a tidal wave.",
+      "mots_cles": [
+        "liver",
+        "kidneys",
+        "digestive system",
+        "organ damage",
+        "empty stomach",
+        "food slows alcohol",
+        "tidal wave",
+        "body effects"
+      ],
+      "texte": "The downside to empty stomach drinking is not only the effects it may have on your actions, but also your body. With food inside of you, the booze will drip into your liver, digestive system, and kidneys, rather than hit them like a tidal wave."
+    },
+    {
+      "id": 9,
+      "debut": 192.02,
+      "fin": 231.34,
+      "temps_estime": false,
+      "titre": "What to eat before drinking",
+      "resume": "Recommends eating a big meal before drinking. HAMS says pizza works, while other research favors healthier fats such as salmon, avocado, or nuts and hummus. Fatty food does not soak up alcohol the morning after, only when eaten the hour before; liver-protecting foods mentioned are turmeric, kale, cinnamon, broccoli, beetroot, and fresh lemon juice.",
+      "mots_cles": [
+        "what to eat before drinking",
+        "healthy fats",
+        "salmon",
+        "avocado",
+        "nuts and hummus",
+        "pizza",
+        "liver protection",
+        "turmeric",
+        "kale",
+        "fresh lemon juice"
+      ],
+      "texte": "So, what should you eat? Well, while HAMS says a pizza will work, other research says healthier fats will be better. So before you go out on the town, try having some salmon or avocado or even nuts and hummus. One thing we are told is that contrary to popular belief, fatty food doesn’t soak up the alcohol the morning after, but as we are telling you, the hour before. To protect your liver before you endeavor to go out on a big session, you might also eat some turmeric, kale, cinnamon, broccoli or beetroot. If that is too hard to find, drink some lemon juice, the fresh kind, not the stuff that comes in a can and pretends to be lemon. But whatever the case, for your body, and in regards to what might happen to you, eat a big meal before you go crazy with the drink."
+    },
+    {
+      "id": 10,
+      "debut": 231.34,
+      "fin": 262.43,
+      "temps_estime": false,
+      "titre": "Drunkorexia: skipping food to get drunk faster",
+      "resume": "Describes young, broke drinkers who eat less to get drunk faster, a behavior called drunkorexia, which is also about saving calories to feel less guilty about drinking. A University of Missouri study found 67 percent linked it to weight gain and 21 percent to facilitating drunkenness.",
+      "mots_cles": [
+        "drunkorexia",
+        "skipping meals",
+        "University of Missouri",
+        "weight gain",
+        "calories",
+        "get drunk faster",
+        "young drinkers",
+        "study 67 percent",
+        "21 percent"
+      ],
+      "texte": "Ok, we understand, you are young and broke and haven’t yet had the chance to experience the utter downsides of drinking to oblivion. You want to eat less so you can get drunk faster. There’s even a term for this: Drunkorexia. It’s not only about getting drunk faster, but also about consuming less calories from food so you feel less guilty about drinking nine cocktails and a shot of something noxious. According to one study by the University of Missouri, this is common with young people; 67 percent of those questioned said it was related to weight gain and only 21 percent said it was to facilitate drunkenness. It didn’t say what the others said."
+    },
+    {
+      "id": 11,
+      "debut": 262.43,
+      "fin": 284.68,
+      "temps_estime": false,
+      "titre": "Drunkorexia in the UK, youth-shaming claims and feeling immortal",
+      "resume": "Vice magazine reports that drunkorexia is also common in the UK, partly as a way to save money. Some call the concern youth-shaming, but the narrator says it is a reality and very bad for you, adding that very young people often feel immortal, even after 27 stitches from opening a door with their head.",
+      "mots_cles": [
+        "Vice magazine",
+        "UK",
+        "save money",
+        "youth-shaming",
+        "drunkorexia is bad for you",
+        "young people feel immortal",
+        "27 stitches",
+        "partying"
+      ],
+      "texte": "Vice magazine reports that it’s also common in the UK, with some respondents saying that it was a good way to save money. There have been other reports saying that this is “youth-shaming”, but anyone that has been young and prone to partying will tell you it’s very much a reality. The problem is, it is very bad for you. Another problem is in many cases the very young feel like they are almost immortal, even after they’ve received 27 stitches from opening a door with their head."
+    },
+    {
+      "id": 12,
+      "debut": 284.68,
+      "fin": 309.68,
+      "temps_estime": false,
+      "titre": "New York Times research on food and intoxication",
+      "resume": "Argues that there is more than anecdotal evidence for the difference food makes. The New York Times cites research where subjects given alcohol on an empty stomach were more intoxicated than those who ate, which matters near the drink-driving limit. The report says proteins, fats and dense carbohydrates in the stomach slow absorption.",
+      "mots_cles": [
+        "New York Times",
+        "research",
+        "empty stomach more intoxicated",
+        "drink-driving limit",
+        "proteins",
+        "fats",
+        "dense carbohydrates",
+        "slows absorption",
+        "evidence"
+      ],
+      "texte": "While those of you that have drunk alcohol on an empty stomach will know it makes a difference, there is a lot more than anecdotal evidence out there. The New York Times cites research that explains that subjects given booze on an empty stomach were more intoxicated than those that ate something. This could be very important if you are drinking around the safe drink-driving limit, says the report. The report states, “Having food in the stomach – particularly proteins, fats and dense carbohydrates – slows that absorption process.”"
+    },
+    {
+      "id": 13,
+      "debut": 309.68,
+      "fin": 318.0,
+      "temps_estime": false,
+      "titre": "Coffee, cold showers and eating afterwards do not sober you up",
+      "resume": "States that nothing done after drinking, whether eating, drinking coffee or taking an intense cold shower, changes how much alcohol is in your system.",
+      "mots_cles": [
+        "sober up myth",
+        "coffee",
+        "cold shower",
+        "eating after drinking",
+        "alcohol in system",
+        "hangover myths",
+        "blood alcohol"
+      ],
+      "texte": "And no matter what you do after that, eat, drink coffee, put yourself under an intense cold shower, you won’t change how much alcohol is in your system."
+    },
+    {
+      "id": 14,
+      "debut": 318.0,
+      "fin": 325.68,
+      "temps_estime": false,
+      "titre": "Conclusion: always eat before drinking",
+      "resume": "Concludes that anyone who is going to drink should always eat first. It is better for the body and could keep you from going haywire.",
+      "mots_cles": [
+        "conclusion",
+        "always eat before drinking",
+        "better for your body",
+        "avoid going haywire",
+        "summary",
+        "drinking advice"
+      ],
+      "texte": "In conclusion, if you are going to drink, always eat before you do so. It’s not only better for your body, but could prevent you from going haywire."
+    },
+    {
+      "id": 15,
+      "debut": 325.68,
+      "fin": 339.77,
+      "temps_estime": false,
+      "titre": "Outro: audience questions and sign-off",
+      "resume": "Asks viewers whether they have drunk on an empty stomach and whether they noticed a significant difference compared with a full stomach, inviting comments. Recommends another video, 'What If You Only Drank Coke and Nothing Else?!', and closes with a request to like, share and subscribe.",
+      "mots_cles": [
+        "outro",
+        "comments",
+        "audience question",
+        "What If You Only Drank Coke and Nothing Else",
+        "like share subscribe",
+        "see you next time",
+        "call to action"
+      ],
+      "texte": "Have you ever drunk on an empty stomach? Did you feel there was a significant difference from drinking on a full stomach? Let us know in the comments! Also, be sure to check out our other video called What If You Only Drank Coke and Nothing Else?! Thanks for watching, and, as always, don’t forget to like, share, and subscribe. See you next time!"
+    }
+  ]
+}
