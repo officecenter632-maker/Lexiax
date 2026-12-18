@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "video_id": "iU3YRKQnb6s",
+  "titre_video": "How Dangerous Is A Black Hat Hacker?",
+  "duree_s": 595.64,
+  "avancement": {
+    "lignes_traitees": 163,
+    "fin_traitee_s": 595.64,
+    "nb_lignes_total": 163,
+    "complet": true
+  },
+  "nb_segments": 16,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 13.53,
+      "fin": 30.93,
+      "temps_estime": false,
+      "titre": "The Hollywood image of the hacker",
+      "resume": "The common image of a hacker is a lone figure in a dark room stealing secrets and credit card data. The 1995 movie \"Hackers\" popularised the idea of savvy teenagers wielding power from their bedrooms.",
+      "mots_cles": [
+        "hacker stereotype",
+        "Hackers 1995 movie",
+        "credit card theft",
+        "popular culture",
+        "teenage hackers"
+      ],
+      "texte": "When we hear the word hacker we so often think of someone in a dark room stealing secrets, causing mayhem, or just getting hold of people’s credit card information. The 1995 movie “Hackers” helped to create this depiction, showing us that savvy teenagers could wield a lot of power from their bedrooms."
+    },
+    {
+      "id": 2,
+      "debut": 30.93,
+      "fin": 50.13,
+      "temps_estime": false,
+      "titre": "Early hackers, phreaking and the turn to the good side",
+      "resume": "Early hackers mostly broke into telephone networks to get free calls, a practice known as phreaking. Some hackers of the 80s and 90s later became security advisers for companies and governments, switching to the good side.",
+      "mots_cles": [
+        "phreaking",
+        "telephone networks",
+        "free calls",
+        "80s and 90s hackers",
+        "security advisers",
+        "reformed hackers"
+      ],
+      "texte": "But much of the time all these early hackers did was hack into telephone networks and get themselves free calls. If you don’t already know, this criminal activity was part of something known as “phreaking.” As you may have seen in some of our other shows, some of those early hackers from the 80s and 90s went on to become security advisers for companies and governments, so you could say they went over to the good side."
+    },
+    {
+      "id": 3,
+      "debut": 50.13,
+      "fin": 78.4,
+      "temps_estime": false,
+      "titre": "Hacking is not a western: good and bad are blurry",
+      "resume": "Unlike old movies with clear goodies and baddies, hacking ethics are not neatly divided by hat colour. The ethics of hacking, or lack of them, are often open to interpretation.",
+      "mots_cles": [
+        "hacking ethics",
+        "hat colours",
+        "good vs bad",
+        "moral ambiguity",
+        "western movie metaphor"
+      ],
+      "texte": "And that’s what we’ll talk about today, the various sides of hacking. Unlike in the movies, when we used to have what kids might call “goodies” and “baddies”, life is generally not so clear cut; goodness and badness are not generally demarcated with bold lines. The world of hacking is not a wild west movie in which we understand who is the villain and who is spotlessly ethical by the color of the brimmed hat they wear. So, when we talk about the ethics of hacking, or lack thereof, the conclusion is sometimes open to interpretation."
+    },
+    {
+      "id": 4,
+      "debut": 78.4,
+      "fin": 121.44,
+      "temps_estime": false,
+      "titre": "Julian Assange: hero or threat, former black hat",
+      "resume": "Julian Assange is seen by some as a modern hero and by the U.S. government as a threat to national security. A 2010 Wired article says he was a black hat hacker in his youth (aliases Proff and Mendax), breaking into NASA and Department of Defense computers just because he could.",
+      "mots_cles": [
+        "Julian Assange",
+        "Proff",
+        "Mendax",
+        "Wired 2010",
+        "NASA",
+        "Department of Defense",
+        "threat to national security",
+        "ethical hacker"
+      ],
+      "texte": "We might take for instance one of the most famous hackers in the world, Julian Assange. While many people shower him with plaudits and call him a modern hero, we could ask what the U.S. government thinks about him. He might well be labelled a “Threat to national security.” Actually, if you read a 2010 article in Wired it states Assange was a black hat hacker in his early days, sometimes going by the names of “Proff” and “Mendax”. In those days he and his friends just broke into government computers, including NASA and the Department of Defense, just because they could. It didn’t seem back then Assange and Co. were on a mission to show the world that sometimes governments do bad things and don’t tell anyone about it. In years to come some would call this man the most ethical hacker on the planet, but as we said, some people would certainly tell you different."
+    },
+    {
+      "id": 5,
+      "debut": 121.44,
+      "fin": 167.49,
+      "temps_estime": false,
+      "titre": "What is a grey hat hacker",
+      "resume": "A grey hat hacker is a blend of good and bad: they may get into a company's computer system and then tell the owner about it. They may ask for a job or a payment to fix the vulnerability, which makes their hat darker grey and is often still illegal.",
+      "mots_cles": [
+        "grey hat hacker",
+        "vulnerability disclosure",
+        "unauthorized access",
+        "payment for fixing",
+        "illegal hacking",
+        "security flaw"
+      ],
+      "texte": "With this in mind, let’s start this story in the middle and explain to you what a grey hat hacker is. We might not need to tell you that it’s a blend of hats; these people are neither overtly good or obviously bad. So, what would one of these people do? Well, they might just get into your company’s computer system and then tell you about it. Imagine someone coming up to you and telling you, “Hey man, I know you think it’s a secret where you hid all that cash, but I know for sure it isn’t and someone is gonna get it soon. I think I can help you.” This help might not always come for free, however. In the case of company or government hacking, these grey hats might just ask for a job and tell the department they can fix the vulnerability. They might also ask for a payment, though, which we could say makes their hat a darker hue of grey. What they are doing is not technically black hat, but often it is still illegal."
+    },
+    {
+      "id": 6,
+      "debut": 167.49,
+      "fin": 204.59,
+      "temps_estime": false,
+      "titre": "Why grey hats want to be paid, and FBI recruitment",
+      "resume": "Business owners might prefer to learn about a weakness and prevent a big loss rather than keep lax security. Grey hats want payment for their expertise and often prefer working from home to a corporate commute; a Rolling Stone article describes hackers scouted by the FBI but unemployable in some government branches because of tattoos and past lawbreaking.",
+      "mots_cles": [
+        "paid expertise",
+        "lax security",
+        "working from home",
+        "Rolling Stone",
+        "FBI recruitment",
+        "unemployable hackers",
+        "business owners"
+      ],
+      "texte": "But think about it, as a business owner, or as that guy that hid his cash, would you rather know what might happen and prevent a big loss, or just wait knowing you have lax security? They want to be paid for their expertise of course, because just like anyone else in the world they have to put food on the table. They might not feel like donning a shirt and tie and doing a daily commute on a packed train to work as a security guy for a company, and so they do their work at home and take it easy. If you read the excellent Rolling Stone article about hackers being scouted by the FBI, many of them were unemployable by some branches of the government because of their colorful tattoos and the fact in the past they had not always followed the letter of the law."
+    },
+    {
+      "id": 7,
+      "debut": 204.59,
+      "fin": 244.69,
+      "temps_estime": false,
+      "titre": "Khalil Shreateh hacks Zuckerberg's Facebook wall",
+      "resume": "In 2013 Khalil Shreateh found a bug letting him post on any Facebook wall and reported it, but Facebook did not take him seriously. He then posted on Mark Zuckerberg's wall, apologising for breaking his privacy; Zuckerberg took him seriously but refused to pay under Facebook policy.",
+      "mots_cles": [
+        "Khalil Shreateh",
+        "Facebook bug",
+        "Mark Zuckerberg",
+        "2013",
+        "bug bounty",
+        "vulnerability report",
+        "grey hat example"
+      ],
+      "texte": "Now you’ll need a good example of a grey hat hacker. One famous case was of Khalil Shreateh, a man who in 2013 hacked the Facebook page of Mark Zuckerberg. Did he start posting pictures of nudity or posting rude words. No, he contacted Facebook and told them there was a vulnerability. He actually told Facebook’s security team that there was a bug and he could post on any wall that existed on Facebook. This was a big thing, as spammers could have caused mayhem had they discovered the bug. But Facebook didn’t take him seriously, well, not until Shreateh posted on Zuckerberg’s wall. He partly wrote, “Sorry for breaking your privacy.” Zuckerberg then took him seriously, but still refused to pay him as it was against Facebook policy."
+    },
+    {
+      "id": 8,
+      "debut": 244.69,
+      "fin": 285.49,
+      "temps_estime": false,
+      "titre": "Shreateh aftermath: a whiter grey, donations, policy change",
+      "resume": "Shreateh was a whiter shade of grey since he could have sold the flaw to nefarious buyers, though he was not hired to test Facebook. Reports described him as poor and working in Palestine on a broken laptop; other hackers donated money, and Facebook updated its bug-reporting policy without paying him.",
+      "mots_cles": [
+        "Shreateh",
+        "Palestine",
+        "donations",
+        "Facebook policy update",
+        "selling vulnerabilities",
+        "ethics of bug hunting"
+      ],
+      "texte": "This was a true grey hat, with a whiter shade, as he could have sold that vulnerability to more nefarious folks. Then again, he broke into Facebook and spotted a flaw and that is something Facebook hadn’t hired him to do. Some of the media later talked to Shreateh, with one report stating he was not exactly rich and needed the money, “He is sitting there in Palestine doing this research on a five-year-old laptop that looks like it is half broken. It's something that might help him out in a big way,” it was reported. In the end a bunch of hackers got together and donated him some money. By the way, Facebook later updated its policy on what to do if someone finds a bug in the system. It seems, as far as we can see, that Facebook didn’t change its stance and update Shreatah’s bank account…"
+    },
+    {
+      "id": 9,
+      "debut": 285.49,
+      "fin": 323.86,
+      "temps_estime": false,
+      "titre": "White hat hackers: paid defenders",
+      "resume": "White hat hackers do not secretly break into systems and then ask for payment. They are paid employees, advisors and specialists hired under contract by businesses and governments to hack their systems and exploit vulnerabilities so real attackers cannot, protecting passwords, bank accounts and critical systems.",
+      "mots_cles": [
+        "white hat hacker",
+        "penetration testing",
+        "contract",
+        "security advisors",
+        "vulnerabilities",
+        "protecting systems",
+        "ethical hacking"
+      ],
+      "texte": "What about white hat hackers? Well, these goodies don’t secretly break into systems to explore vulnerabilities and then ask for a payment. They are more often than not paid employees, advisors, specialists that work with businesses and organizations to prevent hackers from getting into systems. You can thank these people that your passwords are (usually) safe; that money just doesn’t disappear from your bank account and that nuclear warheads don’t just start turning towards a town near you without the say so from a government leader and those behind him. These hackers might be told by a government or a company, do your best, hack our system, but that’s all in the contract. They are hired to exploit any possible vulnerabilities."
+    },
+    {
+      "id": 10,
+      "debut": 323.86,
+      "fin": 362.13,
+      "temps_estime": false,
+      "titre": "Jeff Moss (Dark Tangent): white hat example",
+      "resume": "Jeff Moss, formerly known as Dark Tangent, says he was never fully part of the dark side of hacking. He created the Black Hat and DEF CON security conferences, advised Homeland Security, and helped hacker friends find jobs in business and government.",
+      "mots_cles": [
+        "Jeff Moss",
+        "Dark Tangent",
+        "DEF CON",
+        "Black Hat conference",
+        "Homeland Security",
+        "white hat example",
+        "security officer"
+      ],
+      "texte": "Who is a good example of a white hat hacker? We’ve talked about him before so we won’t say much. His name is Jeff Moss. In the bad old days he was known as Dark Tangent and while he may have snooped around in systems he said in one interview that he was never exactly a part of the dark side of hacking. But he is very talented, and he uses those talents for the common good. He created the Black Hat and DEF CON computer security conferences, has advised Homeland Security, and generally talks all around the world on how to keep cyberspace a safe place. He is a security officer in many ways, a guardian of the online galaxy, and has even spent some time trying to get his hacker friends jobs with businesses and the government."
+    },
+    {
+      "id": 11,
+      "debut": 362.13,
+      "fin": 386.17,
+      "temps_estime": false,
+      "titre": "Black hat hackers: villains and anti-heroes who harm the public",
+      "resume": "Black hats are the villains of the story, though some people cheer them on when they target governments or corporations. More often someone suffers, including ordinary citizens, and hacking the government can cost taxpayers a lot of money and put citizens at risk.",
+      "mots_cles": [
+        "black hat hacker",
+        "anti-hero",
+        "villain",
+        "harm to public",
+        "taxpayer cost",
+        "government hacking"
+      ],
+      "texte": "Now for black hat hackers, the villains of our story, or at least sometimes anti-heroes. We say that because some people can’t help but cheer these hackers on when they get one over on the government or steal money from a corporation. But more often than not, when they do their hacking someone suffers and it’s not always just the CEO, it’s also Joe Public. Hacking the government can also cost the taxpayer a ton of money and sometimes put citizens at risk."
+    },
+    {
+      "id": 12,
+      "debut": 386.17,
+      "fin": 429.83,
+      "temps_estime": false,
+      "titre": "Ransomware and the WannaCry attack on the NHS",
+      "resume": "Black hats often aim to steal or damage, crippling systems and demanding money, which is ransomware. The WannaCry ransomware attack, perhaps the biggest black hat hack ever, hit the UK's NHS and led to 19,000 cancelled appointments.",
+      "mots_cles": [
+        "ransomware",
+        "malware",
+        "WannaCry",
+        "NHS",
+        "19,000 appointments",
+        "UK National Health Service",
+        "extortion"
+      ],
+      "texte": "These black hat hackers’ intent is often to steal or to damage. They might shut down or cripple systems, causing absolute mayhem, and then demand money. This is called Ransomware, a kind of malware that gets into computers and causes big problems. This can be pretty bad for the public when you consider that the UK’s National Health Service was affected by the WannaCry ransomware hack, perhaps the biggest Black Hat hack the world has ever seen. This attack went just about all over the world, but just in the UK, 19,000 NHS appointments were cancelled. Imagine you were waiting for your appointment in agony, were on death’s door, or even just had a bad case of bronchitis…that’s not a cool hack, and so we can safely say that WannaCry painted the digital world black for a while."
+    },
+    {
+      "id": 13,
+      "debut": 429.83,
+      "fin": 459.53,
+      "temps_estime": false,
+      "titre": "Black hat motives: money, data, chaos, power, secrets",
+      "resume": "Black hats steal data to sell on the dark web or steal money from people and companies. Some act like the Joker, wanting chaos or a thrill, or are power hungry; most want cash, and others want government secrets.",
+      "mots_cles": [
+        "dark web",
+        "data theft",
+        "motives",
+        "chaos",
+        "greed",
+        "Joker",
+        "government secrets",
+        "power hungry"
+      ],
+      "texte": "Black hats might steal data and sell it on the dark web, or they might steal money from people and companies. Some of them, though, have a touch of The Joker in them, in that they take pride in creating chaos and the fact they have no other reason for doing it besides getting a thrill out of it. Black hats can just be power hungry, people bent on causing destruction without necessarily making money. But most times they want cash and they use their skills to steal. Other times they just want secrets, and that’s why governments keep a tight lid on their treasure troves of sensitive data."
+    },
+    {
+      "id": 14,
+      "debut": 459.53,
+      "fin": 478.91,
+      "temps_estime": false,
+      "titre": "Albert Gonzalez: record ATM and credit card theft",
+      "resume": "Albert Gonzalez is said to be behind the biggest ATM and credit card theft hack in history. He received 20 years and was a fully black hat motivated by greed, though a clever one.",
+      "mots_cles": [
+        "Albert Gonzalez",
+        "credit card theft",
+        "ATM hack",
+        "20 years sentence",
+        "greed",
+        "black hat example"
+      ],
+      "texte": "We won’t give you a list of black hat hackers because we’ve devoted an entire show to this topic, but to offer some short examples we will remind you of Albert Gonzalez, said to be the man behind the biggest ATM and credit card theft hack in history. He got 20 years, and there was no grey in his hat whatsoever. It was all about greed… but still clever."
+    },
+    {
+      "id": 15,
+      "debut": 478.91,
+      "fin": 541.39,
+      "temps_estime": false,
+      "titre": "Gary McKinnon: the biggest military hack and the extradition fight",
+      "resume": "Scottish hacker Gary McKinnon is said to be behind the biggest military computer hack of all time, disrupting military and NASA systems and embarrassing the U.S. by pointing out bad security. Facing up to 70 years if extradited, he was backed by human rights groups and celebrities including Pink Floyd, said to have autism and Asperger's, and claimed he was seeking evidence of extraterrestrial life; some black hats are blacker than others.",
+      "mots_cles": [
+        "Gary McKinnon",
+        "extradition",
+        "military hack",
+        "NASA",
+        "Pink Floyd",
+        "Asperger's",
+        "extraterrestrial life",
+        "70 years"
+      ],
+      "texte": "Then there was the Scottish man, Gary McKinnon, and he was black but we might say not exactly a very dark shade of black. It’s said he was behind the “biggest military computer hack of all time,” and he really embarrassed the U.S. government when he told certain departments that their security was terrible. He disrupted systems of the military and NASA and caused absolute mayhem, but still, there are people that have later cheered him on. Maybe he’s the typical anti-hero, but we think the U.S. government would safely say he is a villain. McKinnon was indicted and if extradited to the U.S. could have served up to 70 years for his playing with some of the country’s most sensitive computer systems. Human Rights organizations didn’t want him extradited, and neither did scores of celebrities and other famous people that supported him. Pink Floyd even got behind the man, who is said to suffer from Autism and Asperger’s Syndrome. McKinnon also always said his snooping in U.S. computers was because he just wanted to find evidence of extra-terrestrial life. So, this is what we meant at the start of the show, some black hats are blacker than others."
+    },
+    {
+      "id": 16,
+      "debut": 541.39,
+      "fin": 595.64,
+      "temps_estime": false,
+      "titre": "Outro: audience question on white, black and grey hacking",
+      "resume": "The hosts ask viewers when hacking is white, black, grey or hard to say, and invite comments. They point to another show, \"Why Is The Government Terrified Of This Hacker?\", and ask for likes, shares and subscriptions.",
+      "mots_cles": [
+        "comments question",
+        "hacking ethics",
+        "viewer discussion",
+        "other show",
+        "subscribe",
+        "outro"
+      ],
+      "texte": "What is your take on hacking? When is hacking white, black, grey, and when is it hard to say? Tell us in the comments. Also, be sure to check out our other show Why Is The Government Terrified Of This Hacker?. Thanks for watching, and as always, don’t forget to like, share and subscribe. See you next time."
+    }
+  ]
+}
