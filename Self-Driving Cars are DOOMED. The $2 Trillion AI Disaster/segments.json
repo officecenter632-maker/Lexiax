@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "video_id": "YlhMA1R4x48",
+  "titre_video": "Self-Driving Cars are DOOMED. The $2 Trillion AI Disaster",
+  "duree_s": 724.83,
+  "avancement": {
+    "lignes_traitees": 161,
+    "fin_traitee_s": 724.83,
+    "nb_lignes_total": 161,
+    "complet": true
+  },
+  "nb_segments": 20,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.24,
+      "fin": 27.76,
+      "temps_estime": false,
+      "titre": "Waymo is safer than humans, yet barely deployed",
+      "resume": "Humans are terrifying drivers and Waymo robotaxis cause far fewer injuries, being about 10.4 times safer. Yet by late 2025 only 2,500 robotaxis ran on U.S. roads versus 297 million human-driven cars, even though Waymo has the software, money and data.",
+      "mots_cles": [
+        "Waymo",
+        "robotaxis",
+        "safety",
+        "human drivers",
+        "10.4 times safer",
+        "2,500 robotaxis",
+        "297 million cars",
+        "self-driving cars"
+      ],
+      "texte": "Humans are terrifying drivers… and Waymo proves it. The company’s robotaxis have driven millions of miles… and caused far fewer injuries than humans. In fact, they’re almost 10.4 times safer. Yet by late 2025, there were only 2,500 robotaxis on U.S. roads, compared to 297 million human driven cars. The software works. Waymo has the brains, the money, and the data. But one question remains…"
+    },
+    {
+      "id": 2,
+      "debut": 27.76,
+      "fin": 73.92,
+      "temps_estime": false,
+      "titre": "Intro and how Waymo thinks like a machine",
+      "resume": "Host Josh introduces the question of why self-driving cars that work are not everywhere, and Chapter One, The Invisible Tracks. Waymo, owned by Alphabet, builds on cruise control, collision warnings and lane assist, combined with cameras, LIDAR and detailed Street View-like city maps.",
+      "mots_cles": [
+        "Waymo",
+        "Alphabet",
+        "LIDAR",
+        "cameras",
+        "detailed maps",
+        "Street View",
+        "Infographics Show",
+        "Invisible Tracks"
+      ],
+      "texte": "I’m Josh, and on today’s episode of The Infographics Show, we’re asking if self-driving cars work… where are they? Chapter One: The Invisible Tracks The Waymo system is actually more complicated than you think, which makes sense, considering its parent company is Alphabet. The Waymo autonomous vehicles engage with the road in a fundamentally different way than human drivers do. The greatest strength - and greatest weakness - of Waymo autonomous vehicles is that they think like a machine. They don’t reinvent driving; they take the tech we already use every day: cruise control, collision warnings, lane assist. They combine that with cameras, LIDAR sensors - that’s Light Detection and Ranging - and incredibly detailed maps of the cities they operate in, collected in a way that’s surprisingly similar to Google Street View."
+    },
+    {
+      "id": 3,
+      "debut": 73.92,
+      "fin": 108.72,
+      "temps_estime": false,
+      "titre": "A car on invisible tracks: bird's-eye view and puppeteering",
+      "resume": "Unlike humans who look in one direction at a time, Waymo sees everything from above, like tracing a finger across a map. The AI plots a fixed path in a 3D model of the world and controls the actuators for steering, acceleration and braking, like a remote-controlled car.",
+      "mots_cles": [
+        "bird's-eye view",
+        "3D model",
+        "fixed path",
+        "actuators",
+        "steering",
+        "braking",
+        "remote controlled",
+        "puppeteered"
+      ],
+      "texte": "While we can only look in one direction at a time - checking mirrors and blind spots - Waymo sees everything from above. It’s like the car is tracing its finger across a map, navigating the streets from a bird’s-eye view rather than from inside the driver’s seat. You’re sitting in a remote controlled car being piloted by an AI system which has plotted a fixed path. Once the route is mapped out in its 3D model of the world, the AI takes over. It controls the actuators, the systems that handle steering, acceleration, and braking. It’s less like driving… and more like the car is being puppeteered in real time."
+    },
+    {
+      "id": 4,
+      "debut": 108.72,
+      "fin": 151.2,
+      "temps_estime": false,
+      "titre": "Waymo's impressive safety statistics",
+      "resume": "Waymo cuts injury crashes with cyclists and motorcyclists by about 80 percent, intersection injury crashes by over 90 percent, and serious-injury crashes by about 92 percent. By June 2025 it had logged over 96 million miles with a lower accident rate than Uber and Lyft.",
+      "mots_cles": [
+        "safety statistics",
+        "92% fewer serious injuries",
+        "96 million miles",
+        "cyclists",
+        "intersections",
+        "Uber",
+        "Lyft",
+        "crash rate"
+      ],
+      "texte": "This is all pretty cutting edge stuff, tech that would seem exclusive to the world of science fiction like 20 years ago. But how does that account for those insanely impressive safety statistics? Because what it’s really doing is on another level. In addition to all those other stats, Waymo cars cause around 80% fewer incidents involving injured cyclists and motorcyclists. At intersections, injury crashes drop by over 90%. Overall, crashes involving suspected serious injuries are down by about 92% By June of 2025, Waymo was claiming to have logged over 96 million miles (154 million km), and its accident rate was far lower than human-driven ride-sharing services like Uber and Lyft."
+    },
+    {
+      "id": 5,
+      "debut": 151.2,
+      "fin": 180.56,
+      "temps_estime": false,
+      "titre": "Human error versus machine discipline",
+      "resume": "Human drivers bend rules, get distracted, and drive tired, upset, sick, drunk or high. Self-driving cars follow hard-coded rules, obstacle avoidance, predictive modeling and object detection, which makes them disciplined but also rigid, a potential problem.",
+      "mots_cles": [
+        "human error",
+        "distracted driving",
+        "drunk driving",
+        "hard-coded rules",
+        "obstacle avoidance",
+        "object detection",
+        "rigidity",
+        "discipline"
+      ],
+      "texte": "That’s all because of human error. People bend the rules when we think nobody is looking. Our minds wander off when we should be focusing. We drive tired, upset, sick, or in extreme cases, drunk or high. Self-driving cars don’t have that issue. They’ve got hard-coded rules, obstacle avoidance algorithms, predictive modeling, and object detection to keep them on the straight and narrow. Where people are sloppy, self-driving cars are disciplined. That can be a problem."
+    },
+    {
+      "id": 6,
+      "debut": 180.56,
+      "fin": 210.32,
+      "temps_estime": false,
+      "titre": "Cities change and the map must keep up",
+      "resume": "The rigid plan-following that makes Waymo safe is also its Achilles' heel. Cities are unpredictable, like living organisms, so a system relying on a detailed pre-built map requires that map to evolve just as fast.",
+      "mots_cles": [
+        "Achilles' heel",
+        "cities",
+        "pre-built map",
+        "unpredictable",
+        "urban driving",
+        "rigidity",
+        "map updates",
+        "robotaxi"
+      ],
+      "texte": "The exact rigidity in following the plan that makes a Waymo ride so safe is also one of its Achilles’ Heel.The real test for Waymo isn’t highways, it’s cities. Proving the system works there means it’s not just viable, but potentially the next step toward a world where no one needs to drive. Because cities aren’t static. They’re constantly changing, unpredictable, almost like living organisms. When your entire system depends on following a highly detailed, pre-built map, that map has to evolve just as fast."
+    },
+    {
+      "id": 7,
+      "debut": 210.32,
+      "fin": 248.64,
+      "temps_estime": false,
+      "titre": "Construction and broken maps leave Waymo unable to improvise",
+      "resume": "Water main bursts, failed traffic lights, new lanes, cones, detours and construction can break the map the car depends on. Waymo cannot improvise like a human, so the question is whether Alphabet can constantly remap every inch of a city.",
+      "mots_cles": [
+        "construction zones",
+        "orange cones",
+        "detours",
+        "remapping",
+        "traffic light failure",
+        "improvise",
+        "Alphabet",
+        "map breakdown"
+      ],
+      "texte": "If it doesn’t, everything starts to break down. Maybe a water main bursts. A traffic light fails. A new lane suddenly appears, or construction takes over the street. Orange cones, temporary signs, detours, workers in high-vis moving everywhere. For a human, it’s an inconvenience. Something that’s stopping you from getting home sooner. But for a Waymo car, it’s a different story. If Alphabet hasn’t updated the maps, this kind of thing is catastrophic. When you break the invisible track that all these cars operate on, they can’t improvise the way a human could. The only question is can Alphabet actually keep up with constantly remapping every inch of a city to make their driverless cars run smoothly?"
+    },
+    {
+      "id": 8,
+      "debut": 248.64,
+      "fin": 304.08,
+      "temps_estime": false,
+      "titre": "Alphabet's resources and Waymo's expansion",
+      "resume": "Chapter Two, The Long Tail of Terror, begins by noting Alphabet's market cap over $2 trillion and top engineers. Waymo adds cities each year, started rolling out 6th generation vehicles in February 2026, passed 200 million miles, and claims vision beyond human sight.",
+      "mots_cles": [
+        "Alphabet market cap",
+        "$2 trillion",
+        "6th generation",
+        "February 2026",
+        "200 million miles",
+        "Google Gemini",
+        "new cities",
+        "Long Tail of Terror"
+      ],
+      "texte": "Chapter Two: The Long Tail of Terror This might be a disadvantage for Waymo, and account for some of the barriers facing mass adoption of robotaxis, but remember what we said earlier? This isn’t some small Silicon Valley startup. Alphabet, Waymo’s parent company and owner of Google and YouTube, has a market cap of over $2 trillion. It also has access to the finest programming and engineering minds on the planet. Everything they touch seems to turn into gold, well except Google Gemini. They have clearly put their money where their mouth is, adapting the tech and upgrading their mapping game. Every year, they add more cities to their roster, with half a dozen at the time of this video’s production. In February of 2026, they also began the rollout of their 6th generation vehicles. By this point, they’d clocked over 200 million miles (322 million km), and a vision system that their official press releases describe as, quote, “far beyond the capabilities of human sight or standard automotive cameras.”"
+    },
+    {
+      "id": 9,
+      "debut": 304.08,
+      "fin": 330.32,
+      "temps_estime": false,
+      "titre": "Waymo's EARS and the scaling of remapping",
+      "resume": "Waymo cars now have EARS, External Audio Receivers that detect emergency vehicle sirens so they stay out of the way of ambulances, fire trucks and police. Alphabet can fund and scale mapping and remapping, so changing cities will not remain a barrier for long.",
+      "mots_cles": [
+        "EARS",
+        "External Audio Receivers",
+        "sirens",
+        "emergency vehicles",
+        "remapping cities",
+        "Alphabet",
+        "scaling",
+        "pet project"
+      ],
+      "texte": "The cars have EARS now, too. It’s short for External Audio Receivers. These devices mainly detect the sounds of emergency vehicle sirens to make sure Waymo doesn’t get in the way of ambulances, fire trucks, or police. Alphabet has the money and the resources to scale what had once been their pet project. They’re getting better and better at mapping and remapping cities, so it’s clear that the fluid nature of city structure isn’t going to be a barrier for long. But building new"
+    },
+    {
+      "id": 10,
+      "debut": 330.32,
+      "fin": 345.28,
+      "temps_estime": false,
+      "titre": "The Whack-A-Mole effect",
+      "resume": "Building new technology in the real world means fixing one problem while another pops up before Alphabet can react. Even if driverless cars understand locations, they may never understand people.",
+      "mots_cles": [
+        "Whack-A-Mole",
+        "new technology",
+        "understanding people",
+        "problems",
+        "driverless cars",
+        "Alphabet",
+        "limits of AI",
+        "real world"
+      ],
+      "texte": "technology in the real world comes with the Whack-A-Mole effect. Fix one problem, and another one pops up before Alphabet can even react. Even if driverless cars can get the sense of a location, they’re never going to understand people. It’s a genuine problem."
+    },
+    {
+      "id": 11,
+      "debut": 345.28,
+      "fin": 385.04,
+      "temps_estime": false,
+      "titre": "Edge cases and the long tail",
+      "resume": "Edge cases are bizarre, unpredictable scenarios that cannot be programmed in advance, the long tail of statistics. Examples include a truck spilling chicken crates or an inflatable dinosaur costume dropping a mirror that confuses sensors.",
+      "mots_cles": [
+        "edge cases",
+        "long tail",
+        "statisticians",
+        "chicken crates",
+        "dinosaur costume",
+        "sensor confusion",
+        "unpredictable",
+        "anomalies"
+      ],
+      "texte": "People in the zone call them “Edge Cases”. These are the bizarre, highly specific scenarios that are impossible to predict in advance or program a universal response for. It’s the horrors of “the long tail”, as statisticians put it. These are the rare but critical anomalies that humans can understand and react to instantly, but would leave a computer completely stumped. If a truck with a bed full of chicken crates took a turn too sharply and filled the road with screeching poultry, a person would know to slam the brakes. Would a Waymo? What if a car is driving down Main Street on a boozy Halloween night, and someone in an inflatable dinosaur costume drops a mirror that confuses the vehicle’s digital sensors?"
+    },
+    {
+      "id": 12,
+      "debut": 385.04,
+      "fin": 420.48,
+      "temps_estime": false,
+      "titre": "Real incidents: floodwaters, crime scenes and a dragged pedestrian",
+      "resume": "Self-driving cars have driven into floodwaters, failed to avoid active crime scenes with drawn guns, and in 2023 a non-Waymo self-driving car in San Francisco ran over a pedestrian and dragged them 20 feet, causing multiple serious injuries.",
+      "mots_cles": [
+        "floodwaters",
+        "crime scene",
+        "pedestrian dragged",
+        "San Francisco 2023",
+        "20 feet",
+        "serious injuries",
+        "edge cases",
+        "autonomous vehicle accidents"
+      ],
+      "texte": "Sure, they’re hypotheticals, but even more deranged things have actually happened. Self-driving cars have driven straight into floodwaters because they were never specifically programmed not to. They also don’t know how to avoid an active crime scene where police have their guns drawn, something a human driver would have the good sense to avoid most of the time. And in one of the most horrifying incidents we found, a non-Waymo self-driving car in San Francisco in 2023 ran over a pedestrian and dragged them 20 feet (6 meters), causing multiple serious injuries. That’s… not a very human choice."
+    },
+    {
+      "id": 13,
+      "debut": 420.48,
+      "fin": 471.68,
+      "temps_estime": false,
+      "titre": "High-profile Waymo incidents",
+      "resume": "Waymo has been criticized for speeding past stopped school buses, and was involved in a dog killing in 2023, a double crash into one truck, a cyclist and telephone pole hit in 2024, and the death of bodega cat Kitkat. A supervisor sought legislation to ban driverless cars, and a 2026 Waymo blocked an ambulance heading to a mass shooting.",
+      "mots_cles": [
+        "school buses",
+        "Kitkat",
+        "bodega cat",
+        "dog",
+        "cyclist",
+        "ambulance",
+        "mass shooting",
+        "San Francisco supervisor",
+        "Waymo incidents"
+      ],
+      "texte": "That said, it’s not like Waymo hasn’t been involved in some high profile cases that might’ve made the public a little nervous about getting into a driverless car. Waymo vehicles have consistently been criticized for speeding past stopped school buses at dangerous speeds. In 2023, a Waymo ran over a dog. In the same year, two cars crashed into the same truck in quick succession. In 2024, they hit a cyclist and ran into a telephone pole. And in one of the most bizarre long tail scenarios of all, Waymo attracted massive controversy in San Francisco when one of their cars hit and killed Kitkat, an internet famous Bodega Cat. It caused such an uproar, that a local Supervisor campaigned for legislation that would allow local governments to make self-driving cars illegal. And that feels pretty mild compared to a 2026 incident where a Waymo taxi blocked an ambulance heading to the scene of a mass shooting."
+    },
+    {
+      "id": 14,
+      "debut": 471.68,
+      "fin": 518.88,
+      "temps_estime": false,
+      "titre": "Machine error and the impossibility of training for every scenario",
+      "resume": "Humans suffer human error while driverless cars suffer machine error, familiar from generative AI. Real truth can be lost in raw data, and training on dangerous niche situations is risky and costly, while the chaotic world keeps producing new ones.",
+      "mots_cles": [
+        "machine error",
+        "generative AI",
+        "training data",
+        "dangerous scenarios",
+        "niche situations",
+        "chaotic world",
+        "human experience",
+        "critics"
+      ],
+      "texte": "Humans are victims of human error. Driverless vehicles can fall victim to machine error. That’s something we’ve all become a little more familiar with in the age of generative AI. These situations are the kinds of things that only humans can understand because, well, we’ve lived as humans. We can understand what’s happening from within. Sometimes, actual truth and reality can be lost in the reams of raw data that driverless cars are trained on. And critics have brought up that it’s hard to ever train computers on these scenarios. That’s because actually exposing the cars to niche dangerous situations would be both dangerous and extremely costly, given the risks exposed to the hardware. Even then, the problem with long-tail scenarios is simple: no matter how many you train for, the world is chaotic, and new ones will always pop up."
+    },
+    {
+      "id": 15,
+      "debut": 518.88,
+      "fin": 554.72,
+      "temps_estime": false,
+      "titre": "Virtual proving grounds and Waymo's hidden contingency plan",
+      "resume": "Virtual AI proving grounds let Waymo vehicles explore many scenarios and improve their batting average, but they cannot predict everything or react in real time. A car freezing in an unexpected situation could cause deaths, and Waymo has a hidden contingency plan that arguably undermines true self-driving.",
+      "mots_cles": [
+        "virtual proving grounds",
+        "simulation",
+        "AI training",
+        "freezing",
+        "contingency plan",
+        "real time",
+        "batting average",
+        "death toll"
+      ],
+      "texte": "One proposed solution is using virtual AI “proving grounds” where the computers that run Waymo vehicles can explore as many scenarios as possible. It improves their batting average, but the same problem remains… They still can’t predict everything or react in real time. If a Waymo car freezes up during an unexpected scenario, it might have a death toll. That’s the worst case but still an extremely possible scenario. However, in a dire situation, Waymo does have a hidden contingency plan in place. One that reveals a secret that some would argue goes against the entire point of true self-driving cars."
+    },
+    {
+      "id": 16,
+      "debut": 554.72,
+      "fin": 584.56,
+      "temps_estime": false,
+      "titre": "Chapter Three: remote technicians in the Philippines",
+      "resume": "After a short like-and-subscribe plug, Chapter Three, The Ghost In The Machine, argues that autonomy can be marketing spin: if an emergency disables self-driving, control likely goes to an overworked technician in the Philippines.",
+      "mots_cles": [
+        "Ghost In The Machine",
+        "marketing spin",
+        "remote technician",
+        "Philippines",
+        "emergency handover",
+        "autonomous vehicles",
+        "subscribe",
+        "overworked"
+      ],
+      "texte": "One advantage of self-driving cars? You’ve got more time to watch videos like this, so make sure to like, share and subscribe. Don’t worry, the car won’t judge if you binge watch. Chapter Three: The Ghost In The Machine Self-driving or autonomous vehicles can sometimes be as much a case of marketing spin as they can be a technical term for an emerging science. That’s because if an emergency disables the self-driving features, control of the car will likely be handed over to an overworked technician in the Philippines. That’s right."
+    },
+    {
+      "id": 17,
+      "debut": 584.56,
+      "fin": 609.68,
+      "temps_estime": false,
+      "titre": "Waymo's 'guidance' versus driving",
+      "resume": "In a true emergency a human thousands of miles away is expected to help, with each remote worker assigned up to 40 vehicles. Waymo says they only give guidance to the AI and do not drive, which the host calls semantics.",
+      "mots_cles": [
+        "remote assistance",
+        "40 vehicles",
+        "guidance",
+        "semantics",
+        "Waymo",
+        "human oversight",
+        "emergency",
+        "remote workers"
+      ],
+      "texte": "For all of Waymo’s talk about these autonomous cars being better than human drivers, in a true emergency it’s a human, thousands of miles away, who is expected to save you. Waymo has been squirrely about this, saying that these remote workers - who are often assigned to as many as 40 different vehicles - don’t drive the cars. They just provide “guidance” to the AI system. But at a point, isn’t that really just all semantics?"
+    },
+    {
+      "id": 18,
+      "debut": 609.68,
+      "fin": 653.52,
+      "temps_estime": false,
+      "titre": "Hacking risk and Senator Markey's warning",
+      "resume": "Relying on third-party remote drivers is less exciting than the hype and a safety risk because it opens the system to hacking. Senator Ed Markey warned overseas remote operations could be taken over by hostile actors, turning a taxi into a giant RC car.",
+      "mots_cles": [
+        "hacking",
+        "Ed Markey",
+        "remote takeover",
+        "foreign actors",
+        "overseas operations",
+        "cybersecurity",
+        "RC car",
+        "terrorist"
+      ],
+      "texte": "And relying on third-party emergency drivers isn’t nearly as exciting as the idea of a car that does everything the hype claims. It’s also a major safety risk, since it opens the system up to potential hacking by a malicious actor. In the words of Senator Ed Markey, who voiced opposition to the system, “Overseas remote assistance operations may be more susceptible to physical takeover by hostile actors… granting them driver-like control of thousands of vehicles… [they] could quickly become the weapons of foreign actors seeking to harm innocent Americans.” And when you put it in terms of “your cool driverless taxi might suddenly become a giant RC car for a terrorist ten thousand miles away”, you can see why this leaves people feeling a little concerned."
+    },
+    {
+      "id": 19,
+      "debut": 653.52,
+      "fin": 704.0,
+      "temps_estime": false,
+      "titre": "Chapter Four: the capital nightmare of remote assistance",
+      "resume": "A global fleet of 10 million driverless vehicles would need one remote agent per about 40 cars, meaning at least a quarter of a million technicians hired, trained, paid and equipped at all times. The up-front cost would hurt even Alphabet and makes a driver in the car seem simpler.",
+      "mots_cles": [
+        "Capital Nightmare",
+        "10 million vehicles",
+        "250,000 technicians",
+        "remote agents",
+        "cost",
+        "logistics",
+        "Alphabet",
+        "driver in the car"
+      ],
+      "texte": "Chapter Four: The Capital Nightmare When you pull back the curtain at the processes that make Waymo’s impressive safety stats possible, it becomes clear that getting this system online is far from a walk in the park. If the autonomous taxi industry eventually reaches a global fleet of, say, 10 million driverless vehicles, we’re looking at an emergency remote assistance agent to every 40 or so cars. That means at least a quarter of a million of these technicians need to be active and ready at all times. Think about the logistics. A huge number of employees that need to be hired, trained, paid, and given offices and equipment to do a job that is literally life or death. That kind of up-front development cost would hurt even for Alphabet. It makes you wonder: Doesn’t just having a driver in the car seem a lot less complicated, even if the risk of getting into an accident is superficially higher?"
+    },
+    {
+      "id": 20,
+      "debut": 704.0,
+      "fin": 724.83,
+      "temps_estime": false,
+      "titre": "Conclusion: Waymo just moved the driver",
+      "resume": "Waymo never really got rid of the driver, it just moved them. The host recommends a bus pass for affordable travel without driving, then points viewers to a video on how Jaguar destroyed its 102-year legacy.",
+      "mots_cles": [
+        "conclusion",
+        "driver moved",
+        "bus pass",
+        "affordable transport",
+        "Jaguar",
+        "102 year legacy",
+        "Waymo",
+        "outro"
+      ],
+      "texte": "Because the truth is, Waymo never really got rid of the driver. They just moved them. Ultimately, if you want to experience being taken from one place to another at affordable prices without needing to drive yourself… we recommend you look into getting a bus pass. Now check out “How Jaguar Destroyed Its 102 Year Legacy in 30 Seconds”, or watch this instead!"
+    }
+  ]
+}
