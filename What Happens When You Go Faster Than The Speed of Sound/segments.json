@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "video_id": "YY7Icxp07pw",
+  "titre_video": "What Happens When You Go Faster Than The Speed of Sound?",
+  "duree_s": 329.05,
+  "avancement": {
+    "lignes_traitees": 97,
+    "fin_traitee_s": 329.05,
+    "nb_lignes_total": 97,
+    "complet": true
+  },
+  "nb_segments": 12,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.11,
+      "fin": 37.21,
+      "temps_estime": false,
+      "titre": "Loud noises and the sonic boom of Concorde",
+      "resume": "The intro recalls the loudest sounds people can hear: gunshots, space shuttle launches and volcanic eruptions. A sonic boom can reach 200 decibels and was heard when the Concorde flew overhead. The sound barrier is about 767 mph (1,234 km/h), and Concorde's top speed was 1,334 mph (2,140 km/h).",
+      "mots_cles": [
+        "sonic boom",
+        "loudest noises",
+        "200 decibels",
+        "Concorde",
+        "sound barrier",
+        "767 mph",
+        "supersonic passenger plane"
+      ],
+      "texte": "You may have already seen our show on the loudest noises you can hear. Some of those include the sound that follows the pulling of a trigger on a gun; a space shuttle launching into space, and the crack of a volcano erupting. Another of the loudest things we can hear is that of a sonic boom, which can reach 200 decibels. The sound can be compared to an explosion, something some of you old enough to remember may have heard when the fastest passenger plane ever created, Concorde, went overhead. The ‘sound barrier’ had been broken in an aircraft many years prior to that, which is when an object travels faster than 767 miles per hour (1,234 kilometers per hour). Concorde’s top speed was 1,334 mph (2,140 km/h)."
+    },
+    {
+      "id": 2,
+      "debut": 37.21,
+      "fin": 66.66,
+      "temps_estime": false,
+      "titre": "What a sonic boom actually is",
+      "resume": "Introduces the episode's question and defines a sonic boom as the noise heard when something travels at supersonic speed, also called a supersonic boom. A plane faster than sound produces a noise like an explosion, but not all sonic booms are alike.",
+      "mots_cles": [
+        "sonic boom",
+        "supersonic speed",
+        "supersonic boom",
+        "definition",
+        "explosion noise",
+        "Infographics Show"
+      ],
+      "texte": "Today we’ll discuss the topic of speed and sound in this episode of the Infographics Show, What actually is a sonic boom? Don’t forget to subscribe and click the bell button so that you can be part of our Notification Squad. Simply put, a sonic boom is the noise we hear when something is travelling at what we call supersonic speed. That is why we also sometimes call a sonic boom a supersonic boom. When we hear a plane travelling faster than the speed of sound, it causes us to hear something that sounds like an explosion. Not all sonic booms are alike, though, as we will see."
+    },
+    {
+      "id": 3,
+      "debut": 66.66,
+      "fin": 86.86,
+      "temps_estime": false,
+      "titre": "Subsonic planes and changing pitch",
+      "resume": "Planes below the speed of sound emit sound in all directions. An approaching plane sounds higher pitched and a receding one lower, a phenomenon science once had to explain.",
+      "mots_cles": [
+        "subsonic",
+        "sound waves",
+        "pitch",
+        "approaching plane",
+        "receding plane",
+        "sound barrier"
+      ],
+      "texte": "Planes that don’t break the sound barrier, meaning those that travel at subsonic speeds, emanate their sound in all directions. As you will know, when a plane is approaching you, it makes a higher pitched noise the closer it gets, and then as it recedes into the distance that noise becomes lower in pitch. This might seem normal to us, but it was something science needed to figure out in the past."
+    },
+    {
+      "id": 4,
+      "debut": 86.86,
+      "fin": 110.92,
+      "temps_estime": false,
+      "titre": "The Doppler Effect",
+      "resume": "The Doppler Effect is named after an Austrian physicist who in 1842 explained the pitch change using a vehicle blowing its horn rather than planes. As a source approaches, waves reach the observer faster, which raises the frequency.",
+      "mots_cles": [
+        "Doppler Effect",
+        "Austrian physicist",
+        "1842",
+        "frequency",
+        "pitch",
+        "horn",
+        "sound waves"
+      ],
+      "texte": "We now call it the Doppler Effect, after an Austrian physicist in 1842 worked out why it happens. He didn’t use planes, but a vehicle blowing its horn as it approached people, sounding higher in pitch as it reached the listener and fading to a lower pitch as it passed. The reason? As something gets closer, the waves take less time to reach the observer, which increases the frequency. It all sounds obvious to us now."
+    },
+    {
+      "id": 5,
+      "debut": 110.92,
+      "fin": 146.5,
+      "temps_estime": false,
+      "titre": "Mach cone and compressed pressure waves",
+      "resume": "Concorde did not follow the Doppler pattern at supersonic speed. Below the speed of sound, waves spread ahead of and behind a plane like a boat's wake; as speed increases the waves are squeezed together and cannot escape, forming a Mach cone that contains all the pressure.",
+      "mots_cles": [
+        "Mach cone",
+        "pressure waves",
+        "supersonic",
+        "Concorde",
+        "boat wake",
+        "compressed waves",
+        "Doppler Effect"
+      ],
+      "texte": "Now, when Concorde flew overhead that wasn’t the case. The Doppler Effect was no more. When a plane is travelling slower than the speed of sound, the sound wavelets are both compressed at the front and back of the plane, much like a boat in water when it makes waves at both the front and the back. When a plane is travelling, you can just imagine pressure waves forming at the front and the back of the plane, but as the plane picks up speed, the waves become compressed. At supersonic level, they are virtually squeezed together and they can’t escape. This pressure forms a cone (known as a Mach cone) from the front to the back of the plane, and this cone contains all the pressure."
+    },
+    {
+      "id": 6,
+      "debut": 146.5,
+      "fin": 179.69,
+      "temps_estime": false,
+      "titre": "Why the boom arrives after the plane passes",
+      "resume": "When a supersonic plane passes overhead you first hear nothing because the sound is concentrated in the cone, then the boom as the cone passes. A boat-on-water analogy shows why the waves take time to reach the shore, and you hear the cone rather than the plane breaking the sound barrier.",
+      "mots_cles": [
+        "Mach cone",
+        "boom",
+        "boat analogy",
+        "shore waves",
+        "thunder crack",
+        "supersonic plane overhead"
+      ],
+      "texte": "When the plane travelling at supersonic speed travels above you, at first you hear nothing, as all the sound is concentrated in this cone, but as it travels past, you hear the wake of this pressure in the form of a boom. One person put it like this: Think of the boat traveling through the water again. As it sails through the water, it takes time for the waves to hit you at the shore. You are actually not hearing the plane break the speed of sound, but the crack of thunder is when your ears hear the cone. The cone, as we say, extends from the back of the plane and takes some time to hit you, just as that water takes time to reach the shore."
+    },
+    {
+      "id": 7,
+      "debut": 179.69,
+      "fin": 203.13,
+      "temps_estime": false,
+      "titre": "Window-shattering booms and the 2012 Brazilian Mirage incident",
+      "resume": "Sonic booms can shatter windows when a plane flies low, with loudness depending on plane size and shape and weather. In 2012 two Brazilian Air Force Mirage 2000s shattered windows at the country's supreme court during a public ceremony.",
+      "mots_cles": [
+        "shattered windows",
+        "Brazilian Air Force",
+        "Mirage 2000",
+        "supreme court",
+        "2012",
+        "low flying",
+        "viral video"
+      ],
+      "texte": "These booms can even shatter windows if the plane is flying low to the ground, and the noise that they emit all depends on the size and shape of the plane, as well as the weather conditions. If you want to see the power of a sonic boom, look no further than the viral video clip of two Brazilian Air Force planes shattering windows at the country’s supreme court. This happened in 2012 when two Mirage 2000s showed off their speed during a public ceremony, to shocking effect."
+    },
+    {
+      "id": 8,
+      "debut": 203.13,
+      "fin": 229.77,
+      "temps_estime": false,
+      "titre": "Felix Baumgartner breaks the sound barrier",
+      "resume": "Felix Baumgartner jumped from a balloon in 2012 from about 25 miles (38.6 km) up and reached 843.6 mph (1,357 km/h). Forums debate whether he made a sonic boom, as the atmosphere was very thin, though some videos reveal a sound that could be one.",
+      "mots_cles": [
+        "Felix Baumgartner",
+        "freefall",
+        "balloon jump",
+        "2012",
+        "843.6 mph",
+        "thin atmosphere",
+        "human breaks sound barrier"
+      ],
+      "texte": "Of course, not only planes break the sound barrier, and believe it or not a human being has done it. That was when Felix Baumgartner jumped out of a balloon in 2012 from New Mexico. He jumped from a distance of 25 miles (38.6km) and reached a maximum speed of 843.6 mph (1357 kph). On forums it is discussed whether he made a sonic boom or not. Some say yes, some say no because the atmosphere was so thin. However, some videos do reveal a sound that could be a sonic boom."
+    },
+    {
+      "id": 9,
+      "debut": 229.77,
+      "fin": 250.59,
+      "temps_estime": false,
+      "titre": "Other supersonic objects and the ThrustSSC",
+      "resume": "Whips, ping pong balls fired from cannons and bullets all break the sound barrier. The jet-propelled ThrustSSC became the fastest land vehicle in 1997 and the only one to break the sound barrier, at 763 mph (1,228 km/h).",
+      "mots_cles": [
+        "ThrustSSC",
+        "Supersonic Car",
+        "land speed record",
+        "1997",
+        "whip",
+        "ping pong ball",
+        "bullets"
+      ],
+      "texte": "Many things break the sound barrier, from whips, to ping pong balls fired from cannons, to bullets fired from guns. You’ve probably also heard of the Super Sonic Car, a jet-propelled car also known as the ThrustSSC. In 1997, it became the fastest car on land and the only land vehicle to break the sound barrier. It travelled at a speed of 763 mph (1,228 km/h)."
+    },
+    {
+      "id": 10,
+      "debut": 250.59,
+      "fin": 274.17,
+      "temps_estime": false,
+      "titre": "The ThrustSSC's double boom",
+      "resume": "The ThrustSSC created a sonic boom, described by one writer as a double bang after a silent approach. A double boom occurs first from the built-up pressure and then again when pressure returns to normal.",
+      "mots_cles": [
+        "ThrustSSC",
+        "double boom",
+        "pressure returns to normal",
+        "sonic boom",
+        "supersonic car",
+        "double bang"
+      ],
+      "texte": "But do all these things each create their own sonic boom? The super sonic car certainly did. As one writer put it, “The ThrustSSC was silent in its menacing and deliberate approach, until it finally passed you with a wallop of a double BANG as it crushed and broke through the sound barrier.” The reason we might hear a double boom is because we first hear the boom from all that built-up pressure and then a second boom when the pressure returns to normal."
+    },
+    {
+      "id": 11,
+      "debut": 274.17,
+      "fin": 315.18,
+      "temps_estime": false,
+      "titre": "Bullets and whips as miniature sonic booms",
+      "resume": "A supersonic bullet creates a miniature boom similar to a whip crack, and some say the whip was the first human invention to produce a sonic boom. The shooter hears only the gun's explosion, while a person passed by a supersonic bullet hears a crack, and even a zipping sound is a miniature boom.",
+      "mots_cles": [
+        "bullet",
+        "whip crack",
+        "miniature sonic boom",
+        "supersonic bullet",
+        "gunshot",
+        "first sonic boom invention",
+        "crack"
+      ],
+      "texte": "But what about a bullet, do we really hear the sonic boom of a bullet. The answer is yes, but these are just miniature booms, similar to the crack of a whip. In fact, some people say the whip was the first human invention to create a sonic boom. The firer of the gun won’t hear the boom, and only the explosion the gun makes. Another source we found says that as a bullet passes over your head, God forbid, you will hear a crack if it is travelling at supersonic speeds. The same source said that even if that sound is a zipping sound, it is just a miniature boom. This became the subject on one science website, and a poster who said he had military training stated that if the bullet passes over you, you are likely to hear the boom. It’s just not an experiment one would want to conduct!"
+    },
+    {
+      "id": 12,
+      "debut": 315.18,
+      "fin": 329.05,
+      "temps_estime": false,
+      "titre": "Outro and call to action",
+      "resume": "The hosts ask viewers to share their experiences with supersonic speeds and sonic booms in the comments. They point to another video, How Fast Can Humans Go, and ask viewers to like, share and subscribe.",
+      "mots_cles": [
+        "outro",
+        "comments",
+        "How Fast Can Humans Go",
+        "subscribe",
+        "like and share",
+        "Infographics Show"
+      ],
+      "texte": "We hope you enjoyed today’s show, and if you have any experience with supersonic speeds and sonic booms, please let us know in the comments! Also, be sure to check out our other video called How Fast Can Humans Go! Thanks for watching, and, as always, don’t forget to like, share, and subscribe. See you next time!"
+    }
+  ]
+}
