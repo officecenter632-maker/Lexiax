@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "video_id": "YHMkHCpDRXI",
+  "titre_video": "Do This If You Are Attacked By a Lion",
+  "duree_s": 541.64,
+  "avancement": {
+    "lignes_traitees": 142,
+    "fin_traitee_s": 541.64,
+    "nb_lignes_total": 142,
+    "complet": true
+  },
+  "nb_segments": 21,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 9.27,
+      "fin": 15.9,
+      "temps_estime": false,
+      "titre": "Introduction: nine dangerous animals and survival tips",
+      "resume": "The video announces a tour of nine of the most dangerous animals. For each one it promises practical tips on how to stay alive if you ever cross paths with it.",
+      "mots_cles": [
+        "dangerous animals",
+        "survival tips",
+        "nine animals",
+        "wildlife encounters",
+        "stay alive",
+        "introduction"
+      ],
+      "texte": "Today we're going to look at 9 of the most dangerous animals and teach you some tips on how to stay alive if you should ever cross paths."
+    },
+    {
+      "id": 2,
+      "debut": 15.9,
+      "fin": 36.0,
+      "temps_estime": false,
+      "titre": "Cape Buffalo: it will not run, so climb a tree",
+      "resume": "The African Cape Buffalo is terrifying even without big teeth or claws, because unlike most prey animals it turns and faces a threat head-on with its horns. If a buffalo charges, the best option is to find the nearest tree and climb it.",
+      "mots_cles": [
+        "Cape Buffalo",
+        "African buffalo",
+        "charging buffalo",
+        "horns",
+        "climb a tree",
+        "prey animal",
+        "Africa"
+      ],
+      "texte": "It might not have huge teeth or slashing claws, but the African Cape Buffalo is terrifying all the same. Unlike most prey animals, a Cape Buffalo will not run from a fight, choosing instead to turn and face a threat head-on... or horns-on more accurately. If faced with a charging buffalo, your best bet is to find the nearest tree and climb it."
+    },
+    {
+      "id": 3,
+      "debut": 36.0,
+      "fin": 64.99,
+      "temps_estime": false,
+      "titre": "Cape Buffalo: shooting it in the brain at 65 feet",
+      "resume": "Without a tree, an armed person needs nerves of steel: a charging buffalo reaches 35 mph and only a shot to the 4.5 inch brain stops it mid-charge. Hold your ground until it is about 65 feet (20 meters) away and lowers its head to gore you, which gives a clear brain shot.",
+      "mots_cles": [
+        "Cape Buffalo",
+        "charge speed 35 mph",
+        "brain shot",
+        "65 feet",
+        "hold your ground",
+        "armed",
+        "gore"
+      ],
+      "texte": "If there are no trees around you, however, and you happen to be armed, you're going to need nerves of steel. That's because Cape Buffalo can reach speeds of 35 mph (56 kph) when charging and are so powerful that nothing short of a shot directly to the brain can stop one mid-charge. With a 4.5 inch wide brain (12 cm wide), you have to hold your ground and wait until it's about 65 feet away (20 meters), when a buffalo will typically drop his head in preparation of goring you with its horns. This will give you a clear shot straight to the brain, and your only hope of surviving the attack."
+    },
+    {
+      "id": 4,
+      "debut": 64.99,
+      "fin": 95.42,
+      "temps_estime": false,
+      "titre": "Lion: predators avoid fights and rarely attack humans",
+      "resume": "Knowing how to handle a lion is useful near Cape Buffalo. Most predators avoid fights with unfamiliar prey because any injury, however slight, could leave them unable to hunt and spell death, so a lion will rarely attack a human.",
+      "mots_cles": [
+        "lion",
+        "predator behavior",
+        "avoid injury",
+        "unfamiliar prey",
+        "rarely attacks humans",
+        "hunting",
+        "Africa"
+      ],
+      "texte": "If you're hanging around Cape Buffalo, then it's probably good to know how to handle the next animal on our list: the lion. Surprisingly, most predators actively avoid getting into fights or attacking strange prey because they don't want to risk unnecessary injury, and an unfamiliar prey might have defenses the predator doesn't know or understand; any injury, no matter how slight, might spell death for a predator by leaving it unable to hunt. Therefore, a lion, while still dangerous, will rarely ever actually attack a human."
+    },
+    {
+      "id": 5,
+      "debut": 95.42,
+      "fin": 125.05,
+      "temps_estime": false,
+      "titre": "Lion: how to respond to mock charges",
+      "resume": "A lion charges once or twice in so-called mock charges to test your nerve, and running signals weakness and invites an attack. Maintain eye contact, back away slowly, and answer each mock charge by spreading your arms and shouting so you look bigger and unafraid, after which the lion will likely look for easier prey.",
+      "mots_cles": [
+        "lion",
+        "mock charge",
+        "eye contact",
+        "back away slowly",
+        "spread arms",
+        "shout",
+        "do not run"
+      ],
+      "texte": "Instead it will charge at you once or twice in what are known as 'mock charges'. These are meant to test your nerve; if you run, it will signal to the lion that you are weak and would make a good snack. Your best bet is to maintain eye contact with the charging lion and never break it, slowly backing away and responding to the mock charges by spreading your arms and shouting, making yourself appear bigger and signaling that you are not afraid and ready for a fight. More than likely, the lion will break off the attack and try to find something easier to munch on."
+    },
+    {
+      "id": 6,
+      "debut": 125.05,
+      "fin": 145.78,
+      "temps_estime": false,
+      "titre": "Leopard: a cautious solitary hunter",
+      "resume": "The leopard is the second most powerful savannah cat after the lion. As a solitary hunter it is far more cautious than lions and among the least aggressive predators, since it must stay in peak condition and avoids any risk of injury.",
+      "mots_cles": [
+        "leopard",
+        "solitary hunter",
+        "savannah",
+        "cautious predator",
+        "peak physical condition",
+        "least aggressive",
+        "big cats"
+      ],
+      "texte": "Continuing our tour of Africa leads us to the second most powerful cat of the savannah: the leopard. As solitary hunters, leopards are far more cautious than their lion cousins and thus much less likely to attack you. In fact, leopards are some of the least aggressive predators because they need to stay in peak physical condition in order to hunt, and will not take any unnecessary risks that might injure them."
+    },
+    {
+      "id": 7,
+      "debut": 145.78,
+      "fin": 165.34,
+      "temps_estime": false,
+      "titre": "Leopard: when it attacks and how to respond",
+      "resume": "A leopard will attack if you stumble on it while it is feeding or with its cubs. Do not run or back away; hold your ground and make as much noise as possible by clapping and shouting, and the leopard will usually decide you are not worth the risk.",
+      "mots_cles": [
+        "leopard attack",
+        "feeding",
+        "cubs",
+        "hold your ground",
+        "make noise",
+        "clapping",
+        "shouting"
+      ],
+      "texte": "However, if you accidentally stumble across one as it is feeding or is with its cubs you can expect the leopard to attack. In the event of a leopard attack, don't run or back away, instead hold your ground and make as much noise as possible, clapping your hands and shouting. More often than not, the leopard will decide you aren't worth the risk and will leave you alone."
+    },
+    {
+      "id": 8,
+      "debut": 165.34,
+      "fin": 188.1,
+      "temps_estime": false,
+      "titre": "Elephant: fast, usually peaceful, kills about 500 people a year",
+      "resume": "Elephants can run up to 25 mph and, although typically pacifists, kill an average of 500 people a year. They are most likely to attack when with their young or when a bull is in musth, a reproductive phase of high testosterone and extreme aggression.",
+      "mots_cles": [
+        "elephant",
+        "25 mph",
+        "500 deaths per year",
+        "musth",
+        "bull elephant",
+        "calves",
+        "aggression"
+      ],
+      "texte": "Next up is another African icon, the elephant. Surprisingly fast runners, elephants can reach speeds of up to 25 mph (40 kph). While typically pacifists, elephants kill an average of 500 people a year, and the two times an elephant is likely to attack is if it is with its young, or when a bull undergoes must, a reproductive phase during which the elephant is flooded with testosterone and is extremely aggressive."
+    },
+    {
+      "id": 9,
+      "debut": 188.1,
+      "fin": 217.65,
+      "temps_estime": false,
+      "titre": "Elephant: mock charges, trees, and playing dead as a last resort",
+      "resume": "Like lions, elephants usually do one or two mock charges, so hold your ground and make noise because running triggers the chase instinct. Climbing a tree fails because elephants tear most trees down, though hiding in or behind a hollow tree may work; as a last option play dead while protecting your head.",
+      "mots_cles": [
+        "elephant",
+        "mock charge",
+        "do not run",
+        "tree",
+        "hollow tree",
+        "play dead",
+        "protect your head"
+      ],
+      "texte": "Much like a lion, elephants will typically do one or two mock charges; it's important then that you hold your ground and make lots of noise, as running will trigger the instinct to chase. Don't try to climb up a tree as elephants are very powerful and will tear most trees down, though sometimes hiding inside a hollow one or hiding behind it may be enough to discourage the elephant. As an absolute last option, play dead while protecting your head with a bag or other item, the elephant might lose interest, hopefully without stomping on you first."
+    },
+    {
+      "id": 10,
+      "debut": 217.65,
+      "fin": 238.0,
+      "temps_estime": false,
+      "titre": "Hippopotamus: the most dangerous animal in Africa",
+      "resume": "The hippopotamus is called the most dangerous animal in Africa, killing more park rangers, hunters and tour guides than lions or elephants combined. Though herbivores, hippos are extremely aggressive and territorial, with six-inch tusks able to crush bone and rip flesh.",
+      "mots_cles": [
+        "hippopotamus",
+        "most dangerous in Africa",
+        "park rangers",
+        "territorial",
+        "tusks",
+        "herbivore",
+        "aggressive"
+      ],
+      "texte": "The next animal on our list is bar-none the most dangerous in all of Africa: the hippopotamus. Surprised? Don't be! Hippos kill more park rangers, hunters, and tour guides in Africa than lions or elephants combined. Extremely aggressive and territorial, they may be herbivores but their six-inch long tusks are able to crush bone and rip flesh apart."
+    },
+    {
+      "id": 11,
+      "debut": 238.0,
+      "fin": 263.57,
+      "temps_estime": false,
+      "titre": "Hippopotamus: run, and why even crocodiles fear it",
+      "resume": "With a top speed of 18 mph, running is the best response to a hippo attack, because once committed it will not be scared off by standing your ground or looking big and loud. Other apex predators fear hippos so much that hippo calves play among feeding crocodiles and nip at them without retaliation.",
+      "mots_cles": [
+        "hippopotamus",
+        "run away",
+        "18 mph",
+        "hippo calves",
+        "crocodiles",
+        "angry mother",
+        "apex predators"
+      ],
+      "texte": "With a top speed of 18 mph (30kph), your best bet if attacked by a hippopotamus is to run. Once committed to an attack, standing your ground or trying to make yourself seem big and loud won't scare one off. These are animals that other apex predators are so afraid of that hippo young are known to play amongst feeding crocodiles and even nip at them without retaliation; the crocodiles are fully aware of what an angry mother would do to them."
+    },
+    {
+      "id": 12,
+      "debut": 263.57,
+      "fin": 287.67,
+      "temps_estime": false,
+      "titre": "Feral dog packs: a common and dangerous threat",
+      "resume": "Wild or feral dog packs can be extremely dangerous and are found everywhere from Mumbai to Dallas. In May 2016 a pack of feral dogs bit a woman in a Dallas neighborhood over 100 times.",
+      "mots_cles": [
+        "feral dogs",
+        "dog pack",
+        "Mumbai",
+        "Dallas Texas",
+        "May 2016",
+        "dog attack",
+        "wild dogs"
+      ],
+      "texte": "Dogs are man's best friend, except when they are wild or feral. Feral packs of dogs can be extremely dangerous, and can be found in a surprising variety of places, from the streets of Mumbai in India to Dallas, Texas. In May, 2016, a pack of feral dogs attacked a woman in a Dallas neighborhood, biting her over 100 times. As the most likely of all the animals on this list for you to encounter, it's important to know how to spot an attack and protect yourself."
+    },
+    {
+      "id": 13,
+      "debut": 287.67,
+      "fin": 315.39,
+      "temps_estime": false,
+      "titre": "Feral dog packs: spotting an attack and protecting yourself",
+      "resume": "As the animals you are most likely to meet, dogs call for recognising attack signs: smaller or less aggressive members fan out around you while the alphas face you, preparing to strike from several angles. Climb something tall like an electrical box or a car roof; otherwise curl into a ball, make fists to protect your fingers, and cover your face and neck, and the dogs will lose interest.",
+      "mots_cles": [
+        "feral dogs",
+        "pack behavior",
+        "alpha dogs",
+        "fanning out",
+        "climb",
+        "curl into a ball",
+        "protect face and neck"
+      ],
+      "texte": "If faced with a pack, look for the smaller or less aggressive members to start fanning out around you while the alphas face you head-on. This signals that the pack is getting ready to attack as they will try to hit you from multiple angles at once. Your best bet at this point is to climb something tall, like an electrical box or the roof of a car. If you can't get away though, curl up into a ball and make your hands into fists to protect your fingers, then cover your face and neck with your arms. Not very likely to kill, the dogs will quickly lose interest and move away."
+    },
+    {
+      "id": 14,
+      "debut": 315.39,
+      "fin": 346.25,
+      "temps_estime": false,
+      "titre": "Great White Shark: feared but least likely to attack",
+      "resume": "The Great White Shark is the most feared animal yet the least likely to attack you. Sharks dislike humans as prey and attack by mistaken identity, since a thrashing swimmer or surfer looks like a seal from below, and they usually give up after one bite because they taste that it is not a seal.",
+      "mots_cles": [
+        "great white shark",
+        "mistaken identity",
+        "seal",
+        "surfer",
+        "single bite",
+        "taste buds",
+        "man-eater myth"
+      ],
+      "texte": "The Great White Shark- easily the most feared animal in the world, yet the least likely to ever attack you. Once known as man-eaters, it is now known that sharks actually dislike humans as prey, and often attack only due to cases of mistaken identity; a thrashing swimmer or surfer on a board can often look like a seal from below the water. Despite their enormous power and size, Great Whites actually kill the least amount of humans, and almost always give up an attack after only a single bite, when their taste buds kick in and tell the shark: “yuck, this isn't a seal!”."
+    },
+    {
+      "id": 15,
+      "debut": 346.25,
+      "fin": 379.51,
+      "temps_estime": false,
+      "titre": "Great White Shark: how to survive an attack",
+      "resume": "Do not thrash, which mimics injured prey; swim calmly and slowly to shore while keeping eye contact, since an ambush predator may abort if it cannot surprise you. If it attacks, thrash and punch hard and target the gills rather than the nose, because the mouth full of razor-sharp teeth is right under the nose.",
+      "mots_cles": [
+        "shark attack",
+        "do not thrash",
+        "eye contact",
+        "ambush predator",
+        "punch the gills",
+        "nose",
+        "swim to shore"
+      ],
+      "texte": "If you find yourself face to face with an attacking shark though, your best bet is to not thrash around, as you'll mimic injured and vulnerable prey. Instead, make your way to shore calmly and slowly, keeping eye contact with the shark at all times. As ambush predators, if the shark doesn't think it can get the jump on you, it might abort the attack altogether. If it does decide to attack though, thrash and punch as hard as you can; despite the popular advice of going for the nose, remember that right underneath that nose is a mouth full of razor-sharp teeth. Instead, try going for the gills to avoid putting your hand straight into the shark's mouth."
+    },
+    {
+      "id": 16,
+      "debut": 379.51,
+      "fin": 400.12,
+      "temps_estime": false,
+      "titre": "Crocodile: the most successful reptile and 2,500 attacks a year",
+      "resume": "Crocodiles are the world's most successful reptile, found almost everywhere humans live, and attack an average of 2,500 people a year. They reached evolutionary perfection in the age of the dinosaurs, when distant cousins the size of school buses preyed even on mighty dinosaurs.",
+      "mots_cles": [
+        "crocodile",
+        "2,500 attacks per year",
+        "evolution",
+        "dinosaurs",
+        "reptile",
+        "age of dinosaurs",
+        "ancient predator"
+      ],
+      "texte": "As the world's most successful reptile, crocodiles are found almost everywhere that humans are and attack an average of 2,500 people a year. Having been around almost as long as sharks, crocodiles seem to have reached evolutionary perfection all the way back during the age of the dinosaurs, when their distant cousins were the size of school buses and regularly made a snack of even the mightiest dinosaur!"
+    },
+    {
+      "id": 17,
+      "debut": 400.12,
+      "fin": 429.17,
+      "temps_estime": false,
+      "titre": "Crocodile: go for the eyes",
+      "resume": "The best way to survive is never to be attacked, but if caught your one hope is to go for the eyes. With the strongest bite in the world at 5,000 pounds per square inch and a hide that deflects lower caliber bullets, the eyes are the only weak spot, and a good jab often makes it let go.",
+      "mots_cles": [
+        "crocodile attack",
+        "go for the eyes",
+        "bite force 5,000 psi",
+        "armored hide",
+        "jaws",
+        "weak spot",
+        "bullets"
+      ],
+      "texte": "The best way to survive a crocodile attack is to never be attacked at all. But if you find yourself in its clutches, you only have one hope: go for the eyes. With the strongest bite in the world at a mind-blowing 5,000 pounds per square inch, you would need a hydraulic jack to pry open its jaws, and with a scaly hide thick enough to deflect lower caliber bullets, even a gun might not help. Like a fully armored knight, the eyes offer the only weak spot in its armor, and a good jab will often make a crocodile immediately let go of its prey."
+    },
+    {
+      "id": 18,
+      "debut": 429.17,
+      "fin": 457.41,
+      "temps_estime": false,
+      "titre": "Bears: avoid encounters and why you cannot outrun them",
+      "resume": "Habitat loss is putting outdoor enthusiasts face to face with aggressive bears more often, but bears usually avoid people, so make lots of noise while travelling through forest. If a bear is aggressive do not run or climb, since bears reach 35 mph and climb better than any human.",
+      "mots_cles": [
+        "bear",
+        "habitat loss",
+        "make noise",
+        "do not run",
+        "do not climb",
+        "35 mph",
+        "forest hiking"
+      ],
+      "texte": "Thanks to habitat loss, outdoor enthusiasts are finding themselves increasingly more often face to face with aggressive bears. As you’re not on the menu though, most of the time a bear will prefer to avoid you, so your best bet to avoid an attack is to make lots of noise as you travel through the forest, so as to let bears know of your presence. If you do find yourself dealing with an aggressive bear, don't run or climb; as the old adage goes: you'll only die tired. Bears can run up to 35 mph (56 kph) and climb better than any human."
+    },
+    {
+      "id": 19,
+      "debut": 457.41,
+      "fin": 506.1,
+      "temps_estime": false,
+      "titre": "Bears: play dead and stay down after the attack",
+      "resume": "Stay calm and walk away slowly, but if an attack comes, roll into a ball with your stomach to the earth and hands protecting your neck. Bear attacks are not predatory, so do not fight back; keep playing dead even after the bear leaves, because grizzlies may loiter for up to 20 minutes.",
+      "mots_cles": [
+        "bear attack",
+        "play dead",
+        "curl into a ball",
+        "protect neck",
+        "grizzly bear",
+        "do not fight back",
+        "20 minutes"
+      ],
+      "texte": "Instead, stay calm and slowly walk away, but if an attack does come immediately, roll up into a ball with your stomach towards the earth and your hands protecting your neck. Because bear attacks are not predatory behavior, the bear will only continue the attack as long as it thinks you are a threat; So, despite your instincts, don't try to fight back. Instead, continue playing dead and stay that way, even after the bear leaves; Grizzly bears are known to loiter around an area for up to 20 minutes to ensure a threat is truly neutralized."
+    },
+    {
+      "id": 20,
+      "debut": 506.1,
+      "fin": 528.74,
+      "temps_estime": false,
+      "titre": "Conclusion: stay home and subscribe to The Infographics Show",
+      "resume": "Because it is confusing to remember which animals to scare off and which not, the joking advice is to stay at home to avoid wild animal attacks altogether. It also invites viewers to subscribe to The Infographics Show for more videos.",
+      "mots_cles": [
+        "conclusion",
+        "stay at home",
+        "scare off animals",
+        "The Infographics Show",
+        "subscribe",
+        "wild animal attacks",
+        "joke"
+      ],
+      "texte": "It can be confusing to remember which animals you should try to scare off and which you shouldn't, so your best bet to avoid a wild animal attack altogether is to stay at home and subscribe to The Infographics Show for more great videos!"
+    },
+    {
+      "id": 21,
+      "debut": 528.74,
+      "fin": 541.64,
+      "temps_estime": false,
+      "titre": "Outro: comments, bear vs gorilla video, like and subscribe",
+      "resume": "The channel asks which wild animals viewers fear most and why, and to share in the comments. It promotes another video, bear vs gorilla, who would win, and asks for likes, shares and subscriptions before signing off.",
+      "mots_cles": [
+        "outro",
+        "comments",
+        "bear vs gorilla",
+        "like share subscribe",
+        "The Infographics Show",
+        "call to action",
+        "next video"
+      ],
+      "texte": "So, which wild animals are you afraid of the most and why? Let us know in the comments! Also, check out our other video, bear vs gorilla, who would win? Thanks for watching and as always, don’t forget to like, share and subscribe. See you next time!"
+    }
+  ]
+}
