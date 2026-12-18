@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "video_id": "HDMAQqoMzfI",
+  "titre_video": "How Did the Dinosaurs Die?",
+  "duree_s": 299.92,
+  "avancement": {
+    "lignes_traitees": 83,
+    "fin_traitee_s": 299.92,
+    "nb_lignes_total": 83,
+    "complet": true
+  },
+  "nb_segments": 17,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.29,
+      "fin": 19.11,
+      "temps_estime": false,
+      "titre": "The popular myth versus a more complicated reality",
+      "resume": "The video opens with the common image of stegosaurus and T-rexes panicking while fiery asteroids rain down and burn them all. It concedes that some dinosaurs were indeed killed by asteroids, but says the mass extinction of the dinosaurs is more complicated than that.",
+      "mots_cles": [
+        "dinosaur extinction",
+        "asteroid myth",
+        "stegosaurus",
+        "T-rex",
+        "popular misconception",
+        "mass extinction",
+        "complicated"
+      ],
+      "texte": "You probably already have a vague notion of stegosaurus and other dinosaurs running amuck and being trampled by roaring, panicked T-Rexs while fiery asteroids rain down from the heavens and burn them all to death. Well, yes, some dinosaurs were killed by asteroids, but the mass extinction of the dinosaurs is a little more complicated than that."
+    },
+    {
+      "id": 2,
+      "debut": 19.11,
+      "fin": 41.37,
+      "temps_estime": false,
+      "titre": "Dinosaurs lived about 200 million years across three periods",
+      "resume": "Dinosaurs are thought to have roamed the earth for about 200 million years, and many types likely died out long before the final extinction. They lived during three consecutive geologic periods of the Mesozoic Era: the Triassic, Jurassic and Cretaceous, each with different species.",
+      "mots_cles": [
+        "200 million years",
+        "Mesozoic Era",
+        "Triassic",
+        "Jurassic",
+        "Cretaceous",
+        "geologic time periods",
+        "dinosaur species"
+      ],
+      "texte": "First, it’s thought that dinosaurs roamed the earth for about 200 million years. It’s likely that many types of dinosaurs lived and died out long before extinction ended them for good. There are three consecutive geologic time periods within the Mesozoic Era during which the dinosaurs lived; the Triassic, Jurassic, and Cretaceous Periods. Different dinosaur species lived during each of these three periods."
+    },
+    {
+      "id": 3,
+      "debut": 41.37,
+      "fin": 55.53,
+      "temps_estime": false,
+      "titre": "Stegosaurus and Tyrannosaurus never met",
+      "resume": "The Jurassic Stegosaurus had been extinct for roughly 80 million years before the Cretaceous Tyrannosaurus appeared. Therefore Tyrannosaurus never trampled a Stegosaurus while fleeing asteroids.",
+      "mots_cles": [
+        "Stegosaurus",
+        "Tyrannosaurus",
+        "Jurassic",
+        "Cretaceous",
+        "80 million years",
+        "different eras",
+        "myth debunked"
+      ],
+      "texte": "The Jurassic period dinosaur the Stegosaurus already had been extinct for approximately 80 million years before the Cretaceous period dinosaur Tyrannosaurus came to be. So no, Tyrannosaurus never trampled a Stegosaurus while running from asteroids."
+    },
+    {
+      "id": 4,
+      "debut": 55.53,
+      "fin": 80.88,
+      "temps_estime": false,
+      "titre": "The K-T extinction 66 million years ago",
+      "resume": "At the end of the Cretaceous about 75% of life on earth, from fish to trees to T-rexes, was suddenly wiped out. This event is called the Cretaceous-Tertiary or K-T extinction, dated 66 million years ago, and no dinosaur remains are found in rocks younger than that.",
+      "mots_cles": [
+        "K-T extinction",
+        "mass extinction",
+        "75% of life",
+        "66 million years ago",
+        "end of Cretaceous",
+        "geological record",
+        "dinosaur remains",
+        "fossils"
+      ],
+      "texte": "At the end of the Cretaceous period there was a mass extinction where around 75% of life on earth was suddenly wiped out. This included everything from fish, to trees to T-rexs. This event is called the Cretaceous–Tertiary or K–T extinction which occurred 66 million years ago. The extinction is apparent in the geological record; no dinosaur remains have been found in rocks younger than 66 million years."
+    },
+    {
+      "id": 5,
+      "debut": 80.88,
+      "fin": 95.06,
+      "temps_estime": false,
+      "titre": "Time gap comparison: Stegosaurus, T-rex and humans",
+      "resume": "The 80 million years separating Stegosaurus and Tyrannosaurus is greater than the 66 million years separating Tyrannosaurus from modern humanity. The video presents this as a mind-bending fact about deep time.",
+      "mots_cles": [
+        "deep time",
+        "80 million years",
+        "66 million years",
+        "Stegosaurus",
+        "Tyrannosaurus",
+        "modern humans",
+        "time comparison"
+      ],
+      "texte": "Try to wrap your mind around this crazy fact--the time period separating the existence of Stegosaurus and Tyrannosaurus (80 million years) is greater than the time period separating Tyrannosaurus and modern humanity or you (66 million years)."
+    },
+    {
+      "id": 6,
+      "debut": 95.06,
+      "fin": 102.22,
+      "temps_estime": false,
+      "titre": "The old climate change theory",
+      "resume": "For many years paleontologists thought the mass die-off was most likely caused by climate change that disrupted the dinosaurs' food supply.",
+      "mots_cles": [
+        "climate change",
+        "paleontologists",
+        "food supply",
+        "old theory",
+        "dinosaur die-off",
+        "extinction hypothesis"
+      ],
+      "texte": "For many years, paleontologists thought the mass die-off was most likely caused by climate change which disrupted the dinosaurs’s food supply."
+    },
+    {
+      "id": 7,
+      "debut": 102.22,
+      "fin": 139.58,
+      "temps_estime": false,
+      "titre": "The Alvarez iridium discovery and impact hypothesis",
+      "resume": "In 1980 physicist Luis Alvarez and his geologist son Walter Alvarez, researching in Italy, found an iridium-rich clay layer at the K-Pg boundary with about 200 times more iridium than the strata before and after. Because iridium is rare on earth but common in space, they hypothesised that a large meteor, comet or asteroid impact deposited it and could have caused the dinosaur extinction.",
+      "mots_cles": [
+        "Luis Alvarez",
+        "Walter Alvarez",
+        "1980",
+        "iridium",
+        "K-Pg boundary",
+        "clay layer",
+        "Italy",
+        "asteroid impact hypothesis",
+        "meteor"
+      ],
+      "texte": "In 1980, nuclear physicist Luis Alverez and his son geologist Walter Alvarez were conducting research in Italy. They discovered a layer of iridium-rich clay in the K–Pg boundary which marks the end of the Cretaceous Period. This layer has about 200 more times the amount of iridium in it compared to the strata formed before and after. This was significant because iridium is rare on earth, but much more common in space. The Alvarezes hypothesised that the iridium was deposited because of an astronomical event where a large meteor, comet or asteroid collided with the earth. Furthermore, this enormous impact could have caused the extinction of the dinosaurs."
+    },
+    {
+      "id": 8,
+      "debut": 139.58,
+      "fin": 161.8,
+      "temps_estime": false,
+      "titre": "The Chicxulub Crater confirms the theory",
+      "resume": "In 1991 a massive crater was discovered at the edge of the Yucatan Peninsula extending into the Gulf of Mexico. The Chicxulub Crater, 112 miles (180 km) wide and named for a nearby village, convinced many scientists and made the Alvarez hypothesis the widely accepted theory for the extinction of non-avian dinosaurs.",
+      "mots_cles": [
+        "Chicxulub Crater",
+        "Yucatan Peninsula",
+        "Gulf of Mexico",
+        "1991",
+        "112 miles",
+        "180 km",
+        "Alvarez hypothesis",
+        "non-avian dinosaurs"
+      ],
+      "texte": "In 1991, a massive meteor crater was discovered on the edge of the Yucatán Peninsula, extending into the Gulf of Mexico. The Chicxulub Crater, which was named for a nearby village, is 112 miles in diameter (180 km). For many in the scientific community, this crater confirms the Alvarez hypothesis--it has become the widely accepted theory for the extinction of non avian dinosaurs."
+    },
+    {
+      "id": 9,
+      "debut": 161.8,
+      "fin": 177.03,
+      "temps_estime": false,
+      "titre": "Size, speed and energy of the asteroid",
+      "resume": "Researchers believe an asteroid 6 to 9 miles (9.6-14.5 km) across hit the earth about 66 million years ago at 40,000 miles per hour (64,373 kph). The impact released 2 million times more energy than the biggest nuclear bomb.",
+      "mots_cles": [
+        "asteroid size",
+        "6-9 miles",
+        "40,000 mph",
+        "impact energy",
+        "nuclear bomb",
+        "66 million years ago",
+        "asteroid speed"
+      ],
+      "texte": "Researchers believe that around 66 million years ago, an enormous asteroid somewhere between 6-9 miles in diameter (9.6-14.5 km) struck the earth at 40,000 miles per hour (64,373 kph). The impact released 2 million times more energy than the biggest nuclear bomb."
+    },
+    {
+      "id": 10,
+      "debut": 177.03,
+      "fin": 191.04,
+      "temps_estime": false,
+      "titre": "Wildfires from falling asteroid fragments",
+      "resume": "The video asks how an impact could kill most life, even dinosaurs thousands of miles away. One answer is that chunks breaking off the asteroid as it streaked across the sky may have ignited wildfires wherever they landed.",
+      "mots_cles": [
+        "wildfires",
+        "asteroid fragments",
+        "how dinosaurs died",
+        "mass extinction mechanism",
+        "distant impact",
+        "fire"
+      ],
+      "texte": "But even with such a massive impact, how could that kill the majority of life on earth, including dinosaurs thousands of miles from the impact zone? As the massive asteroid streaked across the sky, chucks may have broken off, igniting wildfires wherever they landed."
+    },
+    {
+      "id": 11,
+      "debut": 191.04,
+      "fin": 213.17,
+      "temps_estime": false,
+      "titre": "The impact plume and molten rock",
+      "resume": "The asteroid bored several miles into the Yucatan seafloor, creating a cauldron of melting rock and super hot gases. Heated seawater and lava were ejected mountain-high like a volcanic plume, then collapsed back into the sea, altering temperature, currents and land formation.",
+      "mots_cles": [
+        "impact plume",
+        "seafloor",
+        "molten rock",
+        "super hot gases",
+        "lava",
+        "seawater",
+        "ocean currents",
+        "Yucatan"
+      ],
+      "texte": "When the asteroid slammed into the Yucatan peninsula, it bore several miles down into the seafloor creating a bubbling cauldron of melting rock and super hot gases. This created an effect similar to a volcanic plume-heated seawater and lava were ejected mountain-high into the atmosphere. The plume quickly collapsed back into the sea where it cooled, altering temperature, currents and the land formation."
+    },
+    {
+      "id": 12,
+      "debut": 213.17,
+      "fin": 227.25,
+      "temps_estime": false,
+      "titre": "Sulfur gas, acid rain and ocean die-off",
+      "resume": "The impact vaporized sulfur-rich rocks, releasing an estimated 357 billion tons (325 billion metric tons) of sulfur gas. Some fell quickly as acid rain, acidifying the ocean and killing off most marine life.",
+      "mots_cles": [
+        "sulfur gas",
+        "acid rain",
+        "ocean acidification",
+        "marine life",
+        "357 billion tons",
+        "sulfur-rich rocks",
+        "vaporized"
+      ],
+      "texte": "The asteroid also vaporized sulfur rich rocks, releasing an estimated 357 billion tons (325 billion metric tons) of sulfur gas into the air. Some of the gas quickly fell as acid rain, acidifying the ocean and killing off most marine life."
+    },
+    {
+      "id": 13,
+      "debut": 227.25,
+      "fin": 243.26,
+      "temps_estime": false,
+      "titre": "Incineration and the giant tsunami",
+      "resume": "Virtually all life within about 1,000 miles (1,609 km) of the impact was incinerated by heat. The shock wave and displaced ocean water also formed a towering tsunami that might have reached as far inland as present-day Illinois.",
+      "mots_cles": [
+        "incineration",
+        "1,000 miles",
+        "shock wave",
+        "tsunami",
+        "Illinois",
+        "displaced ocean water",
+        "heat"
+      ],
+      "texte": "At the same time virtually all life within around 1,000 miles (1,609 km) of the impact was incinerated due to the heat. The impact also created a shock wave and displaced ocean water, forming a towering tsunami that might have traveled as far inland as present-day Illinois before receding."
+    },
+    {
+      "id": 14,
+      "debut": 243.26,
+      "fin": 261.38,
+      "temps_estime": false,
+      "titre": "Dust blocks the sun and the food chain collapses",
+      "resume": "Dust and gases thrown into the atmosphere blocked the sun, plunging the earth into darkness and cold. Without sunlight plants and trees rapidly died, the ecosystem collapsed through the whole food chain, and herbivores soon starved.",
+      "mots_cles": [
+        "blocked sunlight",
+        "darkness",
+        "cold temperatures",
+        "ecosystem collapse",
+        "food chain",
+        "plants died",
+        "herbivores starved",
+        "impact winter"
+      ],
+      "texte": "The particles of dust and gases tossed into the atmosphere blocked the sun, plunging the earth into darkness and cold temperatures. The lack of sunlight reaching plants caused a massive collapse of the ecosystem throughout the whole food chain. The majority of plants and trees rapidly died off. Shortly thereafter, herbivores starved to death because they had nothing to eat."
+    },
+    {
+      "id": 15,
+      "debut": 261.38,
+      "fin": 270.55,
+      "temps_estime": false,
+      "titre": "Carnivores last a little longer; most life dead within a month",
+      "resume": "Carnivorous dinosaurs survived somewhat longer by feeding on dead and dying herbivores. Within about a month of the impact, most life on earth had died.",
+      "mots_cles": [
+        "carnivorous dinosaurs",
+        "scavenging",
+        "herbivores",
+        "one month",
+        "most life died",
+        "extinction timeline"
+      ],
+      "texte": "The carnivorous dinosaurs lasted a little longer, since they could feast on the dead and dying herbivores. But within a month or so of the asteroid impact, most of the life on earth had died."
+    },
+    {
+      "id": 16,
+      "debut": 270.55,
+      "fin": 289.64,
+      "temps_estime": false,
+      "titre": "Survivors: small scavengers became modern reptiles and birds",
+      "resume": "Only small scavenging animals that adapted quickly survived, living on insects and seeds and burrowing underground to escape the cold. They evolved into modern reptiles and birds, so technically dinosaurs never fully went extinct and became canaries and chickens.",
+      "mots_cles": [
+        "survivors",
+        "small scavengers",
+        "burrowing",
+        "insects and seeds",
+        "modern reptiles",
+        "birds",
+        "chickens",
+        "canaries",
+        "dinosaurs not extinct"
+      ],
+      "texte": "Only small, scavenging animals that were quickly able to adapt survived. These animals, which most likely subsisted on insects and seeds, burrowed into the ground to escape the cold. Over time these creatures evolved into modern reptiles and birds. So technically dinosaurs never fully went extinct, they just became canaries and chickens."
+    },
+    {
+      "id": 17,
+      "debut": 289.64,
+      "fin": 299.92,
+      "temps_estime": false,
+      "titre": "Closing teasers for related videos",
+      "resume": "The video closes by asking whether an astronomical event could destroy life as we know it and points to another video. It also teases a crocodile versus great white shark matchup and invites viewers to see who would win.",
+      "mots_cles": [
+        "end screen",
+        "related videos",
+        "astronomical event",
+        "crocodile",
+        "great white shark",
+        "matchup",
+        "teaser"
+      ],
+      "texte": "Could an astronomical event destroy life as we know it on earth? Check out our answer here: If a crocodile fought a great white shark, who would win? Or are they evenly matched? See the victor here:"
+    }
+  ]
+}
