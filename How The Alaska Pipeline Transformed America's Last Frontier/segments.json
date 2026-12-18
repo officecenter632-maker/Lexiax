@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "video_id": "xfBSpe7iBnY",
+  "titre_video": "How The Alaska Pipeline Transformed America's Last Frontier",
+  "duree_s": 675.75,
+  "avancement": {
+    "lignes_traitees": 163,
+    "fin_traitee_s": 675.75,
+    "nb_lignes_total": 163,
+    "complet": true
+  },
+  "nb_segments": 21,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.1,
+      "fin": 50.4,
+      "temps_estime": false,
+      "titre": "Overview of the Trans-Alaska Pipeline",
+      "resume": "The Alaska pipeline runs over 800 miles (1,300 km) from Prudhoe Bay to Valdez, moving 700,000 to 2 million barrels of crude a day. Oil takes almost 12 days to cross Alaska at 3.7 mph. It was built through extreme terrain and winter temperatures as low as -70 degrees, and highways had to be built just to reach job sites.",
+      "mots_cles": [
+        "Alaska pipeline",
+        "Prudhoe Bay",
+        "Valdez",
+        "crude oil",
+        "barrels per day",
+        "engineering feat",
+        "extreme cold",
+        "modern wonder"
+      ],
+      "texte": "Often called one of the wonders of the modern world, the Alaskan pipeline is an incredible feat of engineering running over 800 miles (1,300 km) from Prudhoe Bay in the north of Alaska to Valdez in the south. The pipeline pumps crude oil at a rate of between 700,000 barrels of oil a day to as many as 2 million, taking almost 12 days to travel the length and breadth of Alaska at a speed of 3.7 miles per hour (6 km/h). Built across some of the most difficult terrain in the world, the pipeline was at the time of its construction known as one of the modern wonders of the world, and its construction was one of the defining feats of modern America. Construction continued throughout the Alaskan winter amd saw temperatures as extreme as -70 degrees below zero, and the wilderness the pipe runs through is so remote that highways had to be built just to get construction crews to their job sites."
+    },
+    {
+      "id": 2,
+      "debut": 50.4,
+      "fin": 75.5,
+      "temps_estime": false,
+      "titre": "Environmental fears versus the pipeline's safety record",
+      "resume": "Environmentalists feared spills would ruin some of the last pristine wilderness. To date the pipeline has proven one of the safest ways to transport oil, far safer than shipping through ice-filled seas where ice could tear a ship apart.",
+      "mots_cles": [
+        "environmentalists",
+        "oil spills",
+        "pristine wilderness",
+        "safety record",
+        "sea ice",
+        "oil tankers",
+        "safe transport"
+      ],
+      "texte": "Before, during, and long after its construction safety concerns and the fears of environmentalists raged, with many fearing that the pipeline would lead to disastrous spills that would ruin some of the world’s last untouched pristine wilderness, and yet to date the Alaska pipeline has proven to be one of the safest ways of transporting oil ever created- far safer than the alternative of shipping oil through seas filled with crushing ice that could tear a ship to pieces."
+    },
+    {
+      "id": 3,
+      "debut": 75.5,
+      "fin": 105.62,
+      "temps_estime": false,
+      "titre": "Early discovery of Alaskan petroleum by whalers",
+      "resume": "Mid-19th-century whalers recognized the substance the Inupiat called pitch as petroleum. Surveys confirmed oil seepage at several northern locations, but terrain and deadly winters killed interest until after World War I.",
+      "mots_cles": [
+        "whalers",
+        "Inupiat",
+        "pitch",
+        "petroleum seepage",
+        "19th century",
+        "Alaskan north",
+        "survey",
+        "First World War"
+      ],
+      "texte": "But the story of the pipeline starts nearly 150 years ago, with whalers in the mid 19th century recognizing the substance the local Inupiat people called pitch as petroleum. An initial survey of the Alaskan north confirmed petroleum seepage at several different locations, and it was clear that this remote wilderness was literally bursting with oil. However with difficult terrain and a deadly cold winter, any interest in developing these far-flung oil fields waned, at least until after the First World War."
+    },
+    {
+      "id": 4,
+      "debut": 105.62,
+      "fin": 152.51,
+      "temps_estime": false,
+      "titre": "Naval Petroleum Reserves and the USGS survey",
+      "resume": "As the Navy switched from coal to fuel oil, President Warren G. Harding set aside Naval Petroleum Reserves. The largest deposits were in northern Alaska, rivaling Texas or the Middle East, and the US Geological Survey mapped the region from 1923 to 1925.",
+      "mots_cles": [
+        "Navy",
+        "coal to fuel oil",
+        "Warren G. Harding",
+        "Naval Petroleum Reserves",
+        "US Geological Survey",
+        "northern Alaska",
+        "strategic reserve",
+        "1923-1925"
+      ],
+      "texte": "With the Navy converting its ships from coal to fuel oil, it became imperative that the United States maintain a strategic reserve of oil in case another major war came along. Thus President Warren G. Harding established a series of Naval Petroleum Reserves to be set aside for future drilling by the US Navy. These reserves spanned the United States, but some of the largest deposits of oil would be those found throughout Alaska. Out of the Alaskan oil reserves, those located along the northern coast would prove to be the most substantial, rivaling in size those located in Texas or the Middle East. Sending geologist to gauge the true petroleum and coal wealth of Alaska, the US Geological Survey mapped northern Alaska between 1923 and 1925, confirming that the land held rich reserves of coal and oil both."
+    },
+    {
+      "id": 5,
+      "debut": 152.51,
+      "fin": 187.6,
+      "temps_estime": false,
+      "titre": "Navy exploration in 1944 and Alaska's protective remoteness",
+      "resume": "Winters delayed exploitation until 1944, when the Navy funded exploration along the Brooks Range and found several oil fields. Weather and remoteness again discouraged development, since oil was cheaper to pump in the lower 48 or Canada, so Alaska stayed protected for the time being.",
+      "mots_cles": [
+        "1944",
+        "Brooks Range",
+        "Navy exploration",
+        "oil fields",
+        "remoteness",
+        "lower 48",
+        "Canada",
+        "harsh weather"
+      ],
+      "texte": "However the daunting challenge posed by Alaska's fierce winters delayed any exploitation of these reserves until after World War II, when in 1944 the US Navy funded exploration for oil all along the Brooks Range. Discovering several oil fields, the sheer difficulty presented by Alaska's weather and remoteness both once more discouraged their exploitation. Oil could be more easily pumped out of the ground in the milder climates of the lower 48, or even in less adverse weather conditions in Canada. For the immediate future, the pristine wilderness of Alaska would be protected by its remoteness and brutally cold winter."
+    },
+    {
+      "id": 6,
+      "debut": 187.6,
+      "fin": 201.68,
+      "temps_estime": false,
+      "titre": "Southern Alaska oil and the transport problem",
+      "resume": "Commercial oil production in southern Alaska drew interest to the state. Northern Alaska held some of the world's largest reserves, but getting the oil out of the region remained unsolved.",
+      "mots_cles": [
+        "southern Alaska",
+        "commercial oil fields",
+        "northern Alaska",
+        "oil reserves",
+        "transport problem"
+      ],
+      "texte": "Yet commercial exploitation of oil fields in southern Alaska eventually drew great interest to the state and its staggering reserves of oil. Northern Alaska held some of the world's largest reserves of oil, but the issue of transporting it out of the region remained."
+    },
+    {
+      "id": 7,
+      "debut": 201.68,
+      "fin": 230.13,
+      "temps_estime": false,
+      "titre": "The Alaskan Highway built in World War II",
+      "resume": "Fearing a Japanese invasion via Canada and Alaska, the Army Corps of Engineers built the Alaskan Highway. Before it, no road linked the lower 48 to Alaska and all travel was by air or ship. In peacetime it could link the far north to the US economy.",
+      "mots_cles": [
+        "Alaskan Highway",
+        "World War II",
+        "Army Corps of Engineers",
+        "Japanese invasion",
+        "lower 48",
+        "roads",
+        "troops"
+      ],
+      "texte": "Fearing a Japanese invasion into Canada and then into the United States via Alaska, the United States Army Corps of Engineers had constructed the Alaskan Highway during World War II. Until that point no true roads ran from the lower 48 states of the US to Alaska, and all travel was via air or ship. The new highway ensured that large numbers of troops could be quickly dispatched to head off a Japanese invasion, but in peacetime it could be used to link the far north with the rest of the US’s economy."
+    },
+    {
+      "id": 8,
+      "debut": 230.13,
+      "fin": 254.31,
+      "temps_estime": false,
+      "titre": "Ice-locked northern ports and the need for a solution",
+      "resume": "Alaska's only major commercial ports were in the ice-free southeast. Northern ports were frozen for most of the year, leaving a short summer shipping season, so a way to move northern oil out was desperately needed.",
+      "mots_cles": [
+        "ports",
+        "southeast Alaska",
+        "sea ice",
+        "northern ports",
+        "summer shipping season",
+        "oil transport"
+      ],
+      "texte": "Yet Alaska was still incredibly remote, and the only major commercial sea ports were on the southeast end of the state where the ocean remained largely ice free even during the bitter winter. Up north however the sea would lock down any port with thick ice for the majority of the year, leaving only a short summer season for ships to get in and out. A solution for pumping the incredible wealth of northern Alaska out of the ground was desperately needed."
+    },
+    {
+      "id": 9,
+      "debut": 254.31,
+      "fin": 282.17,
+      "temps_estime": false,
+      "titre": "Technical challenge of building a pipeline across Alaska",
+      "resume": "A pipeline was the obvious solution, but none in the world matched the needed length. Engineers feared an insurmountable challenge: moving oil almost a thousand miles and heating it in winter to keep it flowing.",
+      "mots_cles": [
+        "transport pipeline",
+        "longest pipeline",
+        "technical challenge",
+        "heated oil",
+        "winter",
+        "engineers"
+      ],
+      "texte": "The first and most obvious solution was the creation of a transport pipeline, yet at the time no pipeline in the world had ever been built that equaled the length of the one needed to cross the entirety of Alaska. Engineers feared that it was at present an unsurpassable technical challenge- oil would not only have to be transported almost a thousand miles, but it would have to be heated during the winter to keep the pipe flowing. The technical challenges were staggering, and so alternatives were sought out."
+    },
+    {
+      "id": 10,
+      "debut": 282.17,
+      "fin": 318.65,
+      "temps_estime": false,
+      "titre": "Alternative proposals: giant aircraft, submarines and railroad",
+      "resume": "Boeing proposed 12-engine tanker aircraft, which could not carry enough oil. General Dynamics proposed tanker submarines under the Arctic ice cap, judged too risky and costly. Extending the Alaskan Railroad to Prudhoe Bay lacked capacity to be profitable.",
+      "mots_cles": [
+        "Boeing",
+        "tanker aircraft",
+        "General Dynamics",
+        "tanker submarines",
+        "Arctic ice cap",
+        "Alaskan Railroad",
+        "alternatives",
+        "Prudhoe Bay"
+      ],
+      "texte": "Boeing proposed building a fleet of gigantic 12-engine tanker aircraft which would fly oil from the fields to southern ports, but no fleet of planes would be able to fly enough oil fast enough to make the enterprise commercially viable. General Dynamics, builders of many of the Navy's high tech submarines, proposed building a fleet of tanker submarines which would travel under the Arctic ice cap, but that too was deemed too risky and cost-ineffective. Yet another proposal involved extending the Alaskan Railroad all the way up north to Prudhoe Bay, which was appealing but still didn't provide enough transport capability to be truly profitable."
+    },
+    {
+      "id": 11,
+      "debut": 318.65,
+      "fin": 375.24,
+      "temps_estime": false,
+      "titre": "Icebreaker tankers and the SS Manhattan test",
+      "resume": "Icebreaking tankers were seen as the most feasible option, so Humble Oil sent the ice-fitted SS Manhattan through the Northwest Passage. It flooded cargo holds, was forced off course by ice and needed rescue by the CCGS John A. Macdonald, so tankers were deemed too risky and the pipeline idea returned.",
+      "mots_cles": [
+        "icebreaker tankers",
+        "SS Manhattan",
+        "Humble Oil",
+        "Northwest Passage",
+        "Beaufort Sea",
+        "CCGS John A. Macdonald",
+        "test voyage",
+        "ice damage"
+      ],
+      "texte": "Lastly, a fleet of ice breaking oil tankers were proposed, and fresh out of options, were ultimately seen as the most realistic and economically feasible idea. Thus the Humble Oil and Refining Company sent a specially fitted oil tanker, the SS Manhattan, up north to test the feasibility of transporting oil via ice-breaking tankers. The Manhattan was a powerful ship fitted with an ice-breaking bow, powerful engines, and hardened propellers to resist being crushed by ice flows. However during its test run through the Northwest Passage from the Atlantic to the Beaufort Sea, the ship suffered damage to several cargo holds which quickly flooded with seawater, and wind-blown ice forced the Manhattan to change course. Ultimately it was escorted to safety by the Canadian ice breaker the CCGS John A. Macdonald. Transporting oil out of the remote north via oil tanker was simply too risky, and so it was back to the original idea: figure out how to build the at the time world's longest pipeline."
+    },
+    {
+      "id": 12,
+      "debut": 375.24,
+      "fin": 402.68,
+      "temps_estime": false,
+      "titre": "Formation of TAPS and the 1969 route",
+      "resume": "The Trans-Alaska Pipeline System (TAPS) was formed from ARCO, British Petroleum and Humble Oil. In 1969 it asked the Department of the Interior for permission to run studies, though the companies had already chosen a route.",
+      "mots_cles": [
+        "TAPS",
+        "Trans-Alaska Pipeline System",
+        "ARCO",
+        "British Petroleum",
+        "Humble Oil",
+        "Department of the Interior",
+        "1969",
+        "pipeline route"
+      ],
+      "texte": "Even before the SS Manhattan had left its home port for its exploratory run through the north though, the Trans-Alaska Pipeline System- or TAPS- had already been formed from a coalition of ARCO, British Petroleum, and Humble Oil. In 1969 TAPS asked permission from the US's Department of the Interior to begin geological and engineering studies of the proposed pipeline route, but even before these feasibility studies had begun the three oil companies had already chosen a route for the pipeline."
+    },
+    {
+      "id": 13,
+      "debut": 402.68,
+      "fin": 453.18,
+      "temps_estime": false,
+      "titre": "Permafrost problem with burying the pipeline",
+      "resume": "The Interior Department found that burying the pipeline was unfeasible: hot oil would melt surrounding permafrost and cause failure and massive spills. Oil company engineers had underestimated digging in frozen ground and rushed plans for a late 1969 start.",
+      "mots_cles": [
+        "permafrost",
+        "buried pipeline",
+        "hot oil",
+        "Interior Department",
+        "engineering flaws",
+        "oil spill risk",
+        "rushed planning"
+      ],
+      "texte": "Planning to simply bury the pipeline as was standard everywhere around the world, work was all set to begin when the Interior department sent personnel to analyze both the proposed route and the oil companies plans. The investigation quickly discovered that the route and the choice to simply bury the pipeline was completely unfeasible, as the hot oil running through the buried pipeline would heat the permafrost around it and the pipeline would fail, spilling millions of barrels of oil in the process. The oil company engineers had underestimated the difficulty of digging in the frozen permafrost, and completely ignored the ramifications of heating that permafrost with hot oil. It was clear that the oil companies had rushed their preparations in anticipation of having the pipeline operational by late 1969, just months after beginning construction- a notion labeled as ludicrous by Interior Department personnel."
+    },
+    {
+      "id": 14,
+      "debut": 453.18,
+      "fin": 495.73,
+      "temps_estime": false,
+      "titre": "Native claims and conservationist opposition delay construction",
+      "resume": "Native claims for compensation and engineering problems froze construction, while conservationists argued Alaska should stay untouched. The Interior Department required an environmental impact study, and after three years of blocking, concessions included caribou crossing points and money to protect native species.",
+      "mots_cles": [
+        "Alaskan natives",
+        "compensation claims",
+        "conservationists",
+        "environmental impact study",
+        "construction delays",
+        "caribou crossings",
+        "concessions"
+      ],
+      "texte": "These fundamental engineering issues along with claims by local natives demanding compensation for the pipeline to pass through their lands brought along a freeze on any construction. Meanwhile conservationists rallied against the pipeline, claiming that Alaska was a pristine and untouched wilderness that should remain so. Spurred by these protests, the Interior Department forced the oil companies to undertake an environmental impact study for the proposed pipeline, a move that further delayed construction and added greatly to the cost of the project. For three years conservationists and Alaskan natives successfully blocked construction of the pipeline, winning several major concessions from the oil companies to include crossing points for caribou herds and money to help protect native species."
+    },
+    {
+      "id": 15,
+      "debut": 495.73,
+      "fin": 528.78,
+      "temps_estime": false,
+      "titre": "1973 Arab oil embargo and congressional approval",
+      "resume": "On October 17, 1973, OAPEC announced an oil embargo against the US over its support of Israel in the Yom Kippur War. The US imported 35% of its oil, gasoline prices soared and shortages followed, and two weeks later Congress approved immediate construction.",
+      "mots_cles": [
+        "oil embargo",
+        "OAPEC",
+        "Yom Kippur War",
+        "1973",
+        "gasoline shortages",
+        "US Congress",
+        "35% imported oil",
+        "legal blocks removed"
+      ],
+      "texte": "However, on October 17th, 1973, the Organization of Arab Petroleum Exporting Countries announced an oil embargo against the US in retaliation for its support of Israel during the Yom Kippur War. Importing 35% of its oil from foreign sources, the US was hard hit and gasoline prices skyrocketed, resulting in severe shortages across the nation. The American people demanded an answer, and two weeks later the US congress approved the immediate construction of the Trans-Alaska pipeline, removing all legal blocks to its construction."
+    },
+    {
+      "id": 16,
+      "debut": 528.78,
+      "fin": 558.79,
+      "temps_estime": false,
+      "titre": "Construction begins in 1974 and the wage-driven gold rush",
+      "resume": "After almost four years of delays, work began in March 1974 and continued year round through brutal cold and months of darkness. Wages up to three times the national average set off a modern gold rush of workers heading north.",
+      "mots_cles": [
+        "March 1974",
+        "construction",
+        "Alaskan winter",
+        "high wages",
+        "gold rush",
+        "pipeline workers",
+        "perpetual dark"
+      ],
+      "texte": "At last after almost 4 years of delays and tens of millions of dollars invested, the oil companies were free to start construction, and in March of 1974 work officially began on the massive pipeline. Work would go on year round, with workers facing brutally cold conditions and months of perpetual dark in the Alaskan winter. Yet the pipeline offered wages up to three times the national average, and a modern day gold rush began as men and women from all over the United States rushed up north to work on the pipeline."
+    },
+    {
+      "id": 17,
+      "debut": 558.79,
+      "fin": 574.84,
+      "temps_estime": false,
+      "titre": "Boomtown population growth",
+      "resume": "The influx of workers made towns across the remote Alaskan wilderness boom. Valdez grew from 1,350 people in 1974 to 8,253 two years later.",
+      "mots_cles": [
+        "Valdez",
+        "population boom",
+        "boomtowns",
+        "1,350 to 8,253",
+        "pipeline workers",
+        "Alaskan towns"
+      ],
+      "texte": "So great was the influx of workers that towns across the formerly remote Alaskan wilderness boomed in population, with the population in Valdez exploding from 1,350 in 1974 to 8,253 just two years later."
+    },
+    {
+      "id": 18,
+      "debut": 574.84,
+      "fin": 615.96,
+      "temps_estime": false,
+      "titre": "Crime and organized crime along the construction route",
+      "resume": "Population growth brought theft, murder, prostitution, and a boom in drugs, alcohol (banned for workers by the oil companies) and sex. Organized crime penetrated the project, and large thefts of equipment, materials and trucks were absorbed as losses by the oil companies.",
+      "mots_cles": [
+        "crime",
+        "organized crime",
+        "theft",
+        "drugs",
+        "alcohol",
+        "prostitution",
+        "stolen equipment",
+        "pipeline workers"
+      ],
+      "texte": "Along with the increase in population though came an explosion of crime, everything from theft to murder to prostitution, and in many towns criminal elements set themselves up to cater to the illicit needs of pipeline workers flush with cash. The sale of drugs, alcohol- which was illegal for pipeline workers by order of the oil companies- and sex boomed in towns all along the construction route, and eventually organized crime had penetrated deep into the very bones of the massive project. The theft of huge amounts of construction equipment, materials, and even brand new trucks was not uncommon, yet the oil companies were so deeply invested by this point and eager for construction to be done that they simply absorbed the losses."
+    },
+    {
+      "id": 19,
+      "debut": 615.96,
+      "fin": 647.05,
+      "temps_estime": false,
+      "titre": "Completion in 1977, cost and benefits",
+      "resume": "The pipeline was completed in 1977, and the first barrel reached Valdez on July 28, 1977. Tens of thousands labored for three years in extreme cold for over $8 billion, and it has safely delivered billions of barrels of oil, securing supply for international emergencies.",
+      "mots_cles": [
+        "completion 1977",
+        "July 28 1977",
+        "first barrel",
+        "Valdez",
+        "$8 billion",
+        "billions of barrels",
+        "energy security",
+        "construction workers"
+      ],
+      "texte": "Ultimately though the pipeline would be completed in 1977, and the first barrel of oil reached Valdez on July 28th, 1977. For three years tens of thousands of people labored in some of the greatest temperature extremes on the planet, and total construction costs would come up at over $8 billion dollars. However the pipeline would see the successful and safe extraction of billions of barrels of oil that would have remained locked up for decades without its construction, and ensure America's need for oil could be met in the event of international emergencies."
+    },
+    {
+      "id": 20,
+      "debut": 647.05,
+      "fin": 662.17,
+      "temps_estime": false,
+      "titre": "Declining output and the pipeline's future",
+      "resume": "Daily output has fallen to a trickle as northern Alaska fields dry up. Unless new fields are developed the pipeline will close, though development could keep it running until 2075.",
+      "mots_cles": [
+        "declining output",
+        "oil fields drying up",
+        "pipeline closure",
+        "new fields",
+        "2075",
+        "future"
+      ],
+      "texte": "Today though the pipeline's daily output has fallen to a trickle of its former output as fields in north Alaska are drying up. Unless new fields are developed, the pipeline will inevitably close, though ongoing development could see it last as far as 2075."
+    },
+    {
+      "id": 21,
+      "debut": 662.17,
+      "fin": 675.75,
+      "temps_estime": false,
+      "titre": "Closing question and channel call to action",
+      "resume": "The narrator asks whether viewers would have risked working in the Alaskan wilderness to build the pipeline. He promotes another video, Soldiers Caught in the Kajaki Landmine Trap, and asks viewers to like, share and subscribe.",
+      "mots_cles": [
+        "outro",
+        "call to action",
+        "like share subscribe",
+        "Kajaki Landmine Trap",
+        "Alaskan wilderness",
+        "viewer question"
+      ],
+      "texte": "Would you have risked working in the Alaskan wilderness to build this incredible pipeline?Also, check out our other video, Soldiers Caught in the Kajaki Landmine Trap. And as always if you enjoyed this video don't forget to Like, Share, and Subscribe for more great content!"
+    }
+  ]
+}
