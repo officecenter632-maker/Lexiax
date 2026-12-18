@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "video_id": "8MHf9H7H8jU",
+  "titre_video": "Deadliest High Speed Train Crash in History - Eschede Train Disaster",
+  "duree_s": 581.2,
+  "avancement": {
+    "lignes_traitees": 120,
+    "fin_traitee_s": 581.2,
+    "nb_lignes_total": 120,
+    "complet": true
+  },
+  "nb_segments": 21,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.28,
+      "fin": 26.8,
+      "temps_estime": false,
+      "titre": "ICE 884 racing toward disaster",
+      "resume": "ICE 884, a first-generation German bullet train, runs at 125 mph (200 km/h) just south of Eschede toward Hamburg. The narrator announces it will become one of the worst high-speed rail disasters in history and introduces The Infographics Show episode on the Eschede train disaster.",
+      "mots_cles": [
+        "ICE 884",
+        "Eschede",
+        "Germany",
+        "bullet train",
+        "high-speed rail disaster",
+        "Hamburg",
+        "Infographics Show"
+      ],
+      "texte": "ICE 884, one of Germany's first-generation bullet trains, is roaring down the tracks at 125 miles per hour (200 km/h). The train is just south of Eschede, a region in eastern Germany. Its blistering speed will put it in Hamburg in less than an hour. But ICE 884 will never arrive- instead it will go down as one of the worst high-speed rail disasters in history. In today’s episode of The Infographics Show, we’ll look at what actually happened during the Eschede Train Disaster."
+    },
+    {
+      "id": 2,
+      "debut": 26.8,
+      "fin": 52.88,
+      "temps_estime": false,
+      "titre": "Morning of June third: passengers board ICE 884",
+      "resume": "On a normal morning, German trains run punctually, including the ICE 1 series InterCity Express built for 175 mph. Commuters board ICE 884 in Munich for Hamburg, unaware that nearly half of them will be dead within an hour.",
+      "mots_cles": [
+        "June third",
+        "Munich",
+        "Hamburg",
+        "ICE 1",
+        "InterCity Express",
+        "German punctuality",
+        "commuters",
+        "ICE 884"
+      ],
+      "texte": "The morning of June third is just like any other. Germany's trains, famous for their punctuality, begin their morning runs. Among them is the InterCity Express, or ICE 1 series of bullet trains, engineered to travel along the rails at an astonishing 175 miles per hour. In Munich, commuters begin to board ICE 884 expecting another lazy commute to Hamburg. They have no idea that nearly half will be dead in less than an hour."
+    },
+    {
+      "id": 3,
+      "debut": 52.88,
+      "fin": 72.96,
+      "temps_estime": false,
+      "titre": "The Dittmann family in car 1",
+      "resume": "Jörg Dittmann, his wife and his son sit in car 1 at the front of the train on a familiar trip. The little boy presses against the window delighted by the scenery, a habit that will save him from a horrible fate.",
+      "mots_cles": [
+        "Jörg Dittmann",
+        "family",
+        "car 1",
+        "son",
+        "window",
+        "front of the train",
+        "passengers"
+      ],
+      "texte": "Jörg Dittmann, along with his wife and son settle into their seats in car 1 at the front of the train. It’s a trip they’ve made many times before. As the train gets up to speed, Jörg's son is pressed against the window, squealing in delight as trees and telephone poles whizz by. The little boy has no idea that his fun little pastime is about to save him from a horrible fate."
+    },
+    {
+      "id": 4,
+      "debut": 72.96,
+      "fin": 96.24,
+      "temps_estime": false,
+      "titre": "Passenger complaints about ICE 1 comfort and noise",
+      "resume": "Soon after the ICE 1 trains entered service, customers complained about hard, uncomfortable seats and a loud humming from below the floor at speed. The vibration made plates and glasses on the tables fall to the floor.",
+      "mots_cles": [
+        "passenger complaints",
+        "uncomfortable seats",
+        "humming noise",
+        "vibration",
+        "ICE 1",
+        "comfort",
+        "tables",
+        "customers"
+      ],
+      "texte": "The first ICE 1 trains hadn't been in operation long before customers began to complain about how uncomfortable they were. For starters, they lacked basic creature comforts with hard, uncomfortable seats- not ideal for long journeys. But, as it got up to speed, the entire train would emit a very loud humming noise from below the passengers feet- causing plates, glasses and anything else on the tables to fall to the floor"
+    },
+    {
+      "id": 5,
+      "debut": 96.24,
+      "fin": 114.16,
+      "temps_estime": false,
+      "titre": "Root cause: solid steel wheels and metal fatigue",
+      "resume": "The noise was traced to the single-piece solid steel wheels, which wore unevenly into flat spots and suffered metal fatigue, producing large vibrations at high speed. The German National Railway board focused on fixing the problem.",
+      "mots_cles": [
+        "solid steel wheels",
+        "monobloc wheel",
+        "flat spots",
+        "metal fatigue",
+        "vibration",
+        "uneven wear",
+        "German National Railway"
+      ],
+      "texte": "The root cause was traced back to the train's steel wheels. Made from a single, solid piece of steel, the wheels would experience uneven wear resulting in flat spots and metal fatigue. These small disfigurations would result in large amounts of vibration as the train ramped up to its full speed. The German National Railway board"
+    },
+    {
+      "id": 6,
+      "debut": 114.16,
+      "fin": 153.96,
+      "temps_estime": false,
+      "titre": "Railway's concerns and the costly options rejected",
+      "resume": "The railway worried about reputation and future sales, and about the wheel flaw causing serious damage to the train. Engineers proposed solutions including redesigning the tracks, but all were extremely costly and required shutting down operations, so a cheaper option was sought.",
+      "mots_cles": [
+        "reputation",
+        "cost",
+        "track redesign",
+        "shutting down operations",
+        "profit",
+        "engineers",
+        "German National Railway",
+        "economical solution"
+      ],
+      "texte": "immediately focused on fixing this problem. The concerns were two-fold: first, the uncomfortable rides would tarnish the railway's reputation with customers, hurting future sales. Second, the design flaw in the wheels could eventually lead to serious problems, including damage to the train. They had no idea just how right they were- though they fatally misjudged the cost to both the train and human lives. Engineers presented a number of solutions, including a redesign of the tracks, but all the options were extremely costly and would come with the added pressure of having to temporarily shut down operations. This would result in a serious blow to the profit sheet, so a more economical solution was found."
+    },
+    {
+      "id": 7,
+      "debut": 153.96,
+      "fin": 201.92,
+      "temps_estime": false,
+      "titre": "Tram-style rubber-damped wheels and ignored warning",
+      "resume": "The company copied a tram wheel design with an inner steel disc, a rubber cushion and an outer steel tire to dampen vibration. Despite cracking and fatigue in initial tests, the failure rate was deemed acceptable and the design was rolled out fleet-wide. Five years later the tram company warned that such tires needed a much shorter life, but the railway ignored it, claiming a different core design.",
+      "mots_cles": [
+        "rubber-damped wheel",
+        "tram wheel",
+        "wheel-tire design",
+        "fatigue tests",
+        "tire life expectancy",
+        "warning ignored",
+        "safety",
+        "fleet rollout"
+      ],
+      "texte": "The company turned to an old solution for a modern problem, taking inspiration from Germany’s tram network. Engineers were ordered to develop a similar wheel design to the one used by trams. This included an inner steel disc with a thick rubber cushion separating it from the outer steel tire. The rubber would help dampen the noise and vibration experienced by the passengers, meaning a smoother ride. Despite the new wheels experiencing cracking and fatigue during initial tests, the company deemed the failure rate acceptable and rolled out the new design to the entire fleet. Just five years later, the tram company that inspired the new wheels issued a warning about the operational life of their tires. They recommended that any companies using a similar wheel-base dramatically reduce their tire life expectancy. The German National Railway ignored this warning, claiming they had used a different core design."
+    },
+    {
+      "id": 8,
+      "debut": 201.92,
+      "fin": 217.0,
+      "temps_estime": false,
+      "titre": "Jörg and his family unaware of the danger",
+      "resume": "Aboard ICE 884, Jörg and his family know nothing about the tire problem. He smiles as his son presses his face to the window and his wife reads a newspaper.",
+      "mots_cles": [
+        "Jörg",
+        "family",
+        "unaware",
+        "tire safety issue",
+        "newspaper",
+        "son",
+        "ICE 884"
+      ],
+      "texte": "Back on ICE 884, Jörg and his family are completely unaware of the safety issue with the train's tires. Sitting across from his family, Jörg affords himself a smile as he watches his son press his face eagerly against the window as his wife reads a newspaper."
+    },
+    {
+      "id": 9,
+      "debut": 217.0,
+      "fin": 257.92,
+      "temps_estime": false,
+      "titre": "10:57 am: the tire snaps and pierces car 1",
+      "resume": "At 10:57 am a tire at the rear of the first passenger car breaks from undetected fatigue cracks. The steel tire unwinds in under a second and drives a jagged piece of metal through the car between the wife and son's seats, ripping through the armrest. Jörg moves his family out and warns others as he searches for the conductor.",
+      "mots_cles": [
+        "10:57",
+        "tire failure",
+        "metal fatigue",
+        "jagged metal",
+        "armrest",
+        "passenger car",
+        "narrow escape",
+        "wheel tire"
+      ],
+      "texte": "At exactly 10:57 am, one of the tires at the rear of the first passenger car snaps. The inner steel tire experienced severe metal fatigue leading to cracks which have gone completely unnoticed. Under the incredible stress of the high speeds, the tire unwinds itself in less than a second and is violently thrust upwards into the passenger car. Jörg watches in horror as a massive piece of jagged metal drills itself directly in between his wife and son's seats. To everyone's amazement, they have avoided being speared by the deadly metal sliver as it rips straight through the armrest. Jörg tells his terrified family to move out of the train car and warns others to do the same. As he frantically looks for the conductor,"
+    },
+    {
+      "id": 10,
+      "debut": 257.92,
+      "fin": 305.96,
+      "temps_estime": false,
+      "titre": "Conductor policy delays stopping the train",
+      "resume": "Jörg overlooks the emergency brake in the damaged car and finds the conductor in another car. Company policy requires the conductor to inspect the damage before stopping, and strict schedule adherence applies since the train was already a minute late. As they enter the damaged car it sways wildly, panic spreads, and disaster unfolds below their feet before they reach an emergency brake.",
+      "mots_cles": [
+        "conductor",
+        "emergency brake",
+        "company policy",
+        "schedule",
+        "visual inspection",
+        "train swaying",
+        "panic",
+        "delay"
+      ],
+      "texte": "Jörg fails to notice the emergency brake in the afflicted train car and the compartment linking it to the car behind it. Despite the damage, the train is still roaring along at full speed. Eventually, the conductor is located in a separate car. Jörg implores him to stop the train, but per company policy the conductor must visually inspect any damage before fully stopping the train- the company has a strict adherence to the schedule, and the train was already one minute late leaving the station. As they enter the stricken train car, it suddenly begins to sway wildly. The motion spreads to the other train cars behind, causing a surge of panic among the passengers. Jörg and the conductor fight against the violent shaking and desperately try to reach one of the emergency brakes, but before they can get there, an unstoppable disaster unfolds in mere seconds below their feet."
+    },
+    {
+      "id": 11,
+      "debut": 305.96,
+      "fin": 320.44,
+      "temps_estime": false,
+      "titre": "Derailed wheel, guide rail and the overpass ahead",
+      "resume": "A derailed wheel slips inside the guide rail and the impact pushes the rail up through the car floor. A large concrete overpass looms just 500 feet (150 m) ahead.",
+      "mots_cles": [
+        "derailed wheel",
+        "guide rail",
+        "car floor",
+        "concrete overpass",
+        "500 feet",
+        "Eschede"
+      ],
+      "texte": "A derailed wheel slips inside of the guide rail. The force of the impact pushes the guide rail up, penetrating the floor of the car. Just 500 feet (150m) ahead, looms a large concrete overpass. There is nothing that can stop the carnage that is about to come."
+    },
+    {
+      "id": 12,
+      "debut": 320.44,
+      "fin": 350.0,
+      "temps_estime": false,
+      "titre": "Points lever switches track: car three hits the bridge",
+      "resume": "A derailed wheel strikes a points lever and changes the switch setting, sending the rear wheels of the third car onto a parallel track. Car three slams sideways into two bridge support columns at 125 mph, killing everyone inside instantly.",
+      "mots_cles": [
+        "points lever",
+        "switch",
+        "parallel track",
+        "car three",
+        "support columns",
+        "125 mph",
+        "overpass",
+        "derailment"
+      ],
+      "texte": "One of the derailed wheels strikes a points lever, changing the setting. The rear wheels of the third car are now on a parallel track as the train passes under the concrete overpass at Eschede. While the locomotive and first two cars pass under safely, car three- now almost entirely sideways- smashes straight into two of the support columns at 125 miles per hour. The car and supports explode in a shower of metal and concrete shards, killing everyone inside the car instantly."
+    },
+    {
+      "id": 13,
+      "debut": 350.0,
+      "fin": 376.24,
+      "temps_estime": false,
+      "titre": "Overpass collapses; car four thrown into embankment",
+      "resume": "The overpass crumbles onto the railway below. Car four derails but narrowly passes before the collapse, is thrown toward an embankment and crushes three railway workers before stopping against trees.",
+      "mots_cles": [
+        "bridge collapse",
+        "car four",
+        "embankment",
+        "railway workers",
+        "derailed",
+        "trees",
+        "concrete overpass"
+      ],
+      "texte": "The concrete overpass crumbles from the massive impact, crashing down onto the railway below. Incredibly, car four is also derailed, but passes by just in the nick of time to avoid the collapsing overpass. It is thrown violently towards an embankment immediately behind the bridge. Three railway workers have no time to react and are instantly crushed by the runaway carriage as it careens wildly off the rails,hitting several trees until it comes to a stop."
+    },
+    {
+      "id": 14,
+      "debut": 376.24,
+      "fin": 416.4,
+      "temps_estime": false,
+      "titre": "Emergency braking and the crushed cars five and six",
+      "resume": "When car four tears away, the ruptured pneumatic connectors trigger full braking. The locomotive-side cars stop safely, including Jörg's family and the conductor, but cars five and six, including the restaurant car, are caught under the collapsing bridge at about 120 mph and crushed to just 6 inches (150 mm) high.",
+      "mots_cles": [
+        "pneumatic connectors",
+        "automatic braking",
+        "restaurant car",
+        "cars five and six",
+        "crushed 6 inches",
+        "collapsing bridge",
+        "120 mph",
+        "rescue workers"
+      ],
+      "texte": "As car 4 is torn loose from the rest of the train, the rupture of the pneumatic connectors immediately triggers a full braking action across the rest of the train. The two passenger cars at the lead, including Jörg, his family, and the conductor, come to a safe stop along with the wreckage of car 3. Cars 5 and 6 don't share this fortune, and are caught directly in the path of the collapsing bridge as they tear underneath it at around 120 mph. The crushing weight and high speed combine to completely demolish the two cars- one of which is the restaurant car. When rescue workers arrive they will be shocked to discover that both cars have been crushed to a height of only 6 inches (150mm)- slightly bigger than an iPhone."
+    },
+    {
+      "id": 15,
+      "debut": 416.4,
+      "fin": 440.24,
+      "temps_estime": false,
+      "titre": "Remaining eight cars pile into the wreckage",
+      "resume": "Rubble and wreckage block the track and the remaining eight cars cannot avoid it. The lead car jackknifes and its occupants die instantly, and the following cars fold like an accordion. The whole disaster lasts under thirty seconds.",
+      "mots_cles": [
+        "rubble",
+        "eight cars",
+        "jackknife",
+        "accordion",
+        "pile-up",
+        "thirty seconds",
+        "wreckage"
+      ],
+      "texte": "Rubble, debris and the twisted remains of the destroyed cars block the track, and the remaining eight cars can do nothing to avoid their fate. The lead car jackknives into the rubble- its occupants instantly killed. The following cars smash one after the other into the growing calamity, the metal of the cars folding like an accordian. It’s devastating. The entire incredible affair is over in less than thirty seconds,"
+    },
+    {
+      "id": 16,
+      "debut": 440.24,
+      "fin": 463.64,
+      "temps_estime": false,
+      "titre": "Casualties and first responders on site",
+      "resume": "101 people died instantly or soon after from their wounds, and 88 were severely injured, some with amputations. An elderly couple living near the tracks find a mangled car near their porch and hurry to alert authorities and give aid.",
+      "mots_cles": [
+        "101 dead",
+        "88 injured",
+        "amputations",
+        "casualties",
+        "elderly couple",
+        "authorities",
+        "first aid",
+        "near the tracks"
+      ],
+      "texte": "with 101 people either instantly killed or dying quickly due to their horrific wounds. 88 people are severely injured, some have had limbs amputated by the sheer force of the impact. An elderly couple living near the tracks step out of their home and discover the mangled wreckage of a train car mere feet away from their front porch. They hurry to notify the authorities and try to administer aid to the dying and wounded."
+    },
+    {
+      "id": 17,
+      "debut": 463.64,
+      "fin": 498.6,
+      "temps_estime": false,
+      "titre": "The locomotive driver learns the truth",
+      "resume": "The locomotive coasts a mile and a half past Eschede station while the driver feels only a slight jolt and loss of power. Believing the train is intact, he starts restart procedures until dispatchers radio him, and responders find him near-paralyzed at the controls.",
+      "mots_cles": [
+        "locomotive",
+        "driver",
+        "Eschede station",
+        "dispatchers",
+        "radio",
+        "loss of power",
+        "shock",
+        "worst high-speed rail accident"
+      ],
+      "texte": "Incredibly, the locomotive continues to coast for a mile and a half past the local station at Eschede. The driver is completely unaware of the fact that he just survived the worst high speed rail accident in history- to him the entire affair was marked only by a slight jolt followed by a loss in power. Believing the rest of the train is still attached, he begins routine procedures to restart the engines. It's not until the dispatchers at Eschede contact him over radio that he learns the horrible truth. When emergency responders finally reach him, they discover him in a near-paralyzed state at the controls, staring dumbly forward."
+    },
+    {
+      "id": 18,
+      "debut": 498.6,
+      "fin": 529.84,
+      "temps_estime": false,
+      "titre": "Trapped survivors and rescue difficulties",
+      "resume": "Survivors were trapped because the cars had no emergency exits and the thick high-speed windows could not be broken. Responders, including nearby British soldiers, waited hours for heavy equipment to cut through the metal. Identifying victims was hard with no passenger lists and severe trauma.",
+      "mots_cles": [
+        "no emergency exits",
+        "thick windows",
+        "trapped passengers",
+        "rescue",
+        "British soldiers",
+        "heavy equipment",
+        "victim identification",
+        "passenger lists"
+      ],
+      "texte": "But for those trapped in the wreckage, surviving the crash is only the start of the nightmare. The train cars have been designed with no emergency exits, and the thick windows are impossible to break as they were engineered for the stresses of high speeds. Emergency responders, including British soldiers stationed nearby, rush to provide aid but must wait hours for heavy equipment to arrive to tear through the metal of the cars and rescue those trapped inside. Identifying victims becomes difficult, due to the lack of passenger lists and the trauma suffered to their bodies."
+    },
+    {
+      "id": 19,
+      "debut": 529.84,
+      "fin": 550.64,
+      "temps_estime": false,
+      "titre": "Coincidences that limited the death toll",
+      "resume": "The train was only at 44% capacity, saving hundreds of lives. ICE 884 was a minute late while ICE 787 was two minutes early; on schedule, ICE 787 would have hit the wreckage.",
+      "mots_cles": [
+        "44% capacity",
+        "ICE 787",
+        "schedule",
+        "coincidence",
+        "lives saved",
+        "minute late",
+        "two minutes early"
+      ],
+      "texte": "Despite the tragedy, the train was only at 44% capacity, saving hundreds of lives. A second incredible coincidence is that while the doomed train was running a minute behind schedule, ICE 787 was running two minutes early. If both trains had been running to schedule, ICE 787 would have slammed straight into the wreckage of ICE 884."
+    },
+    {
+      "id": 20,
+      "debut": 550.64,
+      "fin": 575.96,
+      "temps_estime": false,
+      "titre": "Compensation, trial and plea deal",
+      "resume": "German National Railway paid over $30 million to survivors and victims' families. Two company officials and an engineer were charged with manslaughter, but after a 53-day trial a plea deal produced $12,000 fines for criminal neglect, while the board members who ignored safety warnings escaped punishment. The narrator then points viewers to another video.",
+      "mots_cles": [
+        "compensation",
+        "$30 million",
+        "manslaughter",
+        "53-day trial",
+        "plea deal",
+        "$12,000 fine",
+        "criminal neglect",
+        "board members"
+      ],
+      "texte": "German National Railway paid out over $30 million to survivors and families of victims. Two company officials along with one engineer were charged with manslaughter, but after a 53 day trial the case concluded with a plea deal- resulting in fines of $12,000 dollars for criminal neglect. The board members who made the decision to ignore safety warnings in the years before the accident escaped without punishment. Now go check out Surviving Most Extreme"
+    },
+    {
+      "id": 21,
+      "debut": 575.96,
+      "fin": 581.2,
+      "temps_estime": false,
+      "titre": "Outro: suggested next video",
+      "resume": "The narrator recommends watching the video on the most extreme mega tsunami in modern history or clicking another suggested video.",
+      "mots_cles": [
+        "outro",
+        "mega tsunami",
+        "recommended video",
+        "call to action",
+        "Infographics Show"
+      ],
+      "texte": "Mega Tsunami in Modern History- True Story, or click this other video instead!"
+    }
+  ]
+}
