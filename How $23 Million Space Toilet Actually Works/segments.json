@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "video_id": "R9TA3cVzxbM",
+  "titre_video": "How $23 Million Space Toilet Actually Works",
+  "duree_s": 710.88,
+  "avancement": {
+    "lignes_traitees": 147,
+    "fin_traitee_s": 710.88,
+    "nb_lignes_total": 147,
+    "complet": true
+  },
+  "nb_segments": 18,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.32,
+      "fin": 14.32,
+      "temps_estime": false,
+      "titre": "Spacewalk emergency: you have to pee",
+      "resume": "Opening scenario: an astronaut five hours into a spacewalk outside the International Space Station, 125 miles above Earth, suddenly needs to urinate. It frames the question of what astronauts do about bodily needs in space.",
+      "mots_cles": [
+        "spacewalk",
+        "astronaut",
+        "International Space Station",
+        "ISS",
+        "pee in space",
+        "bathroom emergency",
+        "extravehicular activity"
+      ],
+      "texte": "You’re an astronaut, going into your fifth hour on a spacewalk to perform some maintenance on the International Space Station, 125 miles above Earth. And then - reality hits: you have to pee, and you have to pee now. Where do you go? What do you do?"
+    },
+    {
+      "id": 2,
+      "debut": 14.32,
+      "fin": 37.44,
+      "temps_estime": false,
+      "titre": "How do astronauts pee in space? A bothersome topic",
+      "resume": "Poses the central question of how astronauts urinate in space. A 1970s NASA report called bathroom habits a bothersome aspect of spaceflight, and astronauts say bodily functions are the most frequent questions they get from children and adults.",
+      "mots_cles": [
+        "how do astronauts pee",
+        "NASA report 1970s",
+        "bodily functions",
+        "astronaut questions",
+        "space travel",
+        "bladder",
+        "ISS"
+      ],
+      "texte": "How do astronauts pee in space? An official NASA report from the 1970s called bathroom habits, quote, “a bothersome aspect...from the beginning.” Contemporary astronauts claim bodily functions are the most frequently-asked queries about space travel - from children and adults! As an astronaut on the ISS, it’s been a long journey to get where you are today - not just for you, but for your bladder."
+    },
+    {
+      "id": 3,
+      "debut": 37.44,
+      "fin": 94.88,
+      "temps_estime": false,
+      "titre": "Alan Shepard urinates in his suit on Freedom 7",
+      "resume": "On May 5, 1961, Alan Shepard, the first American in space, was stuck on the launch pad for hours during delays on a mission planned as a 15-minute suborbital flight. Ground crew refused to let him out, so he urinated in his suit, forcing them to turn off sensors, and his cotton undergarment absorbed most of it.",
+      "mots_cles": [
+        "Alan Shepard",
+        "Freedom 7",
+        "May 5 1961",
+        "Mercury",
+        "suborbital flight",
+        "launch delay",
+        "urinated in suit",
+        "liquid waste container",
+        "first American in space"
+      ],
+      "texte": "The first NASA astronaut to have to consider the question was Alan Shepard, the first American in space, on May 5, 1961. While NASA submitted designs to Congress that included a designated container for “liquid waste” in their one-man space capsule, the reality was much different - after all, they figured, Shepard was only scheduled for a 15-minute suborbital experience, nothing too crazy. Shepard entered his capsule hours before the expected launch time, remaining on his back as a series of weather and technical issues continued to push the launch time by another two hours! Eventually, Shepard told the ground crew he had to use the bathroom. Realizing it would further delay the launch if they let him out, the ground crew declined his request. So he urinated right there, the liquid splashing up his back in the process - they even had to turn off sensors in his suit to make sure they didn’t short circuit. Shepard later said the cotton undergarment he wore soaked most of it up, so he was good and dry by the time the Freedom 7 finally launched."
+    },
+    {
+      "id": 4,
+      "debut": 94.88,
+      "fin": 125.12,
+      "temps_estime": false,
+      "titre": "Yuri Gagarin pees on the bus tire",
+      "resume": "Yuri Gagarin, first human in space on April 12, 1961, had no toilet facilities for his 108-minute flight. He asked the bus driver to stop on the way to the launch site and urinated on the rear tire, starting a cosmonaut tradition that lasted almost 60 years.",
+      "mots_cles": [
+        "Yuri Gagarin",
+        "cosmonaut",
+        "April 12 1961",
+        "bus tire",
+        "Soviet space program",
+        "tradition",
+        "Vostok",
+        "first human in space"
+      ],
+      "texte": "By the way, the first human in space, Russian cosmonaut Yuri Gagarin, encountered a similar problem earlier that year, April 12. His trip lasted 108 minutes from launch to landing, and he didn’t have any facilities aboard his capsule, either. How did the Soviet space program solve his bathroom needs? Simple - on the way to the launch site, Gagarin asked the bus driver to pull over. He then got out and peed on the right back tire, starting a cosmonaut tradition that lasted almost 60 years. He made his flight without any reported incidents."
+    },
+    {
+      "id": 5,
+      "debut": 125.12,
+      "fin": 163.28,
+      "temps_estime": false,
+      "titre": "Gus Grissom and the rubber pants stopgap",
+      "resume": "Shepard's experience showed NASA it needed a waste disposal plan. On Gus Grissom's July 1961 flight, legend says nurse Dee O'Hara made a condom-and-girdle device, but in reality he wore two pairs of rubber pants that trapped the urine, a temporary solution.",
+      "mots_cles": [
+        "Gus Grissom",
+        "Dee O'Hara",
+        "rubber pants",
+        "condom and girdle legend",
+        "July 1961",
+        "waste disposal plan",
+        "Mercury program",
+        "temporary solution"
+      ],
+      "texte": "Meanwhile, back at NASA, the issue with Shepard demonstrated a problem for the American space program: if they wanted to continue putting people in space, they needed to come up with a waste disposal plan. And that meant some creative solutions to the problem. July 1961 - Gus Grissom is the next American to fly into space. Popular legend had nurse Dee O’Hara solving the bathroom issue by buying a condom and a girdle, and fixing them together to give the astronaut needed relief. In reality, Grissom was given two pairs of rubber pants, trapping whatever urine he expelled, and making for easy cleanup. A solution that NASA knew was more temporary than permanent."
+    },
+    {
+      "id": 6,
+      "debut": 163.28,
+      "fin": 212.0,
+      "temps_estime": false,
+      "titre": "James McBarron's Urine Transfer System",
+      "resume": "James McBarron designed the Urine Collection Device, based on the condom and researched by trying several brands himself. It became the Urine Transfer System (UTS) for the remaining Mercury missions: an open-ended roll-on cuff in three sizes connected to a bag with a nylon strap, undergarment and spring-loaded clamp.",
+      "mots_cles": [
+        "James McBarron",
+        "Urine Collection Device",
+        "UCD",
+        "Urine Transfer System",
+        "UTS",
+        "roll-on cuff",
+        "sheath",
+        "Mercury missions",
+        "condom design"
+      ],
+      "texte": "Even before Grissom took off, James McBarron was hard at work on an official Urine Collection Device - or UCD - to make nature’s call more suitable for outer space. McBarron went practical, basing his design on the condom - his research consisted of buying several brands and trying them on himself...though given the final version, we don’t know that that thoroughness was completely necessary - fun for him, though! The result became the official Urine Transfer System, or UTS, for the remaining Mercury missions. Open-ended on both sides, the “roll-on-cuff” or “sheath” came in three sizes - small, medium, and large - and was worn by astronauts on one end, with the other end wrapped around the opening of a bag. A nylon strap secured the cuff to the bag, and the astronaut’s undergarment held the bag in place. A spring-loaded metal clamp kept the urine from leaking, so it could be disposed"
+    },
+    {
+      "id": 7,
+      "debut": 212.0,
+      "fin": 268.64,
+      "temps_estime": false,
+      "titre": "Fecal Containment Device and low-residue diets",
+      "resume": "Charlie Duke described the jockstrap-like waist garment with a hole for the sheath and an open back for the Fecal Containment Device, which he compared to a ladies' girdle. The FCD was essentially a plastic bag with a finger pocket; astronauts sealed it, kneaded in a bactericide, and sometimes returned samples to Earth, while diets and drugs were used to slow digestion.",
+      "mots_cles": [
+        "Fecal Containment Device",
+        "FCD",
+        "Charlie Duke",
+        "Apollo 16",
+        "plastic bag",
+        "bactericide",
+        "low residue diet",
+        "defecation",
+        "girdle"
+      ],
+      "texte": "of later. Apollo 16’s Charlie Duke claimed it was then attached to a sort-of jockstrap astronauts wore about their waist, with one hole in front to roll on the sheath, and an open back for the so-called Fecal Containment Device, which Duke compared to, quote, “a ladies’ girdle.” Of course, that brought a whole different aspect to things - the FCD may have been a girdle, but what it held in place was basically a plastic bag, with a little finger-pocket to make sure nothing got stuck to the body. After doing their business, astronauts would then have to seal the bag, detach it, and knead it in order to mix whatever they evacuated with the liquid bactericide inside, stabilizing the fecal matter so it could be expunged - or, in some cases, brought back to Earth for observation and research. The entire system was messy and imperfect, but it would have to do ‘til NASA could come up with something else - in the meantime, diets were adjusted - food became limited, low residue meals, and some drugs were even used to slow down the whole digestion-to-evacuation process."
+    },
+    {
+      "id": 8,
+      "debut": 268.64,
+      "fin": 315.92,
+      "temps_estime": false,
+      "titre": "John Glenn's 27 ounces and fluids shifting in microgravity",
+      "resume": "John Glenn was the first US astronaut to use the new system on his nearly five-hour orbit. He felt no urge until just before reentry, when he expelled 27 ounces, 7 more than a bladder normally holds, because in microgravity body fluids shift upward, which also makes astronauts look puffy.",
+      "mots_cles": [
+        "John Glenn",
+        "27 ounces",
+        "bladder capacity",
+        "microgravity",
+        "weightlessness",
+        "fluid shift",
+        "puffy face",
+        "urge to pee",
+        "Mercury orbit"
+      ],
+      "texte": "John Glenn was the first US astronaut to experience this new contraption, and he used it during his nearly five-hour orbit around the globe. During that trip, he reported no abnormalities in his functions - like astronauts today, Glenn said he only went when he finally felt the need, no different from the feeling on Earth. However, when he finally vacated his bladder just before reentry, he expelled 27 ounces of liquid - 7 ounces more than the average human bladder holds at maximum capacity! Why didn’t he feel the need before? The weightlessness of even microgravity affects bodily fluids the same as it does everything else: everything travels up. This explains why astronauts tend to look puffier in space compared to when they’re grounded - the blood flow has traveled up - and why, like Glenn, by the time they feel the need to answer nature’s call, it’s already too late."
+    },
+    {
+      "id": 9,
+      "debut": 315.92,
+      "fin": 334.08,
+      "temps_estime": false,
+      "titre": "Apollo-era use of the UTS and Buzz Aldrin on the moon",
+      "resume": "McBarron's UTS design remained the standard for manned flights through the Apollo missions. Buzz Aldrin has said he was the second man on the moon and the first to pee on the moon.",
+      "mots_cles": [
+        "Buzz Aldrin",
+        "Apollo 11",
+        "first man to pee on the moon",
+        "UTS standard",
+        "McBarron design",
+        "Apollo missions",
+        "moon landing"
+      ],
+      "texte": "Still, zero-g bladder functions weren’t reflective of the UTS’s effectiveness, and McBarron’s design became the standard for manned spaceflights, all the way through to the Apollo missions. Even Apollo 11’s Buzz Aldrin has talked about using this system - proudly proclaiming himself not just the second man on the moon, but the first man to pee on the moon."
+    },
+    {
+      "id": 10,
+      "debut": 334.08,
+      "fin": 375.44,
+      "temps_estime": false,
+      "titre": "Sheath sizes and astronaut ego",
+      "resume": "The color-coded sheaths came in small, medium and large, and astronauts became sensitive about sizes. Apollo 9's Russell Schweickart explained that a size too small pinches off flow and too large leaks, so the labels were reportedly changed to large, gigantic and humongous.",
+      "mots_cles": [
+        "sheath sizes",
+        "small medium large",
+        "Russell Schweickart",
+        "Apollo 9",
+        "ego",
+        "humongous",
+        "gigantic",
+        "leaking",
+        "condom sizes"
+      ],
+      "texte": "But now a new, unexpected, unscientific problem arose: size. As we said, each “sheath,” as the condoms were now called, came in various, color-coordinated sizes - small, medium, and large - a designation which some astronauts got very sensitive about. According to Apollo 9’s Russell Schweickart, “if you get too small a size it effectively pinches off the flow and you just...can’t go; and if on the other hand you’ve got an ego problem and you decide on a large when you should have a medium...you end up with half of the urine outside the bag on you.” Reportedly, that happened enough that the size designations were then changed to “large,” “gigantic,” and “humongous.” Because scientific progress is equal parts ego and practicality."
+    },
+    {
+      "id": 11,
+      "debut": 375.44,
+      "fin": 417.68,
+      "temps_estime": false,
+      "titre": "Apollo waste management system and urine dumping",
+      "resume": "Apollo spacecraft had a waste management system with a hose to a line in the walls that dumped urine into space, with lines for the UTS and the Urine Receptacle Assembly (URA) valve. Dumping had to be timed so urine did not escape into the ship or form a cloud blocking scheduled scientific observations.",
+      "mots_cles": [
+        "Apollo waste management",
+        "urine dump",
+        "Urine Receptacle Assembly",
+        "URA",
+        "hose",
+        "honeycomb",
+        "urine cloud",
+        "zero-g",
+        "observations"
+      ],
+      "texte": "With more men spending longer hours in larger spacecraft, new systems of waste disposal were developed for the Apollo missions. A designated waste management system included a hose connected to a line within the walls of the spacecraft that could collect urine and dump it into space. The hose had two lines inside - one for the UTS, and one for the Urine Receptacle Assembly, URA, a valve that allowed astronauts to use the bathroom on the shuttle, with a honeycombed system that kept the urine stable through zero-g. The dumping process had its limitations, however - it had to be timed just right so that urine didn’t escape into the ship itself, or timed so that the urine cloud that formed outside wouldn’t obstruct the view at a time when scientific observations of activity outside the craft were scheduled."
+    },
+    {
+      "id": 12,
+      "debut": 417.68,
+      "fin": 485.28,
+      "temps_estime": false,
+      "titre": "Apollo 13: no urine dumping and Fred Haise's infection",
+      "resume": "During the April 1970 Apollo 13 emergency after an oxygen tank explosion, the crew powered down the command module and crowded into the lunar module for a four-day return. NASA asked them not to dump urine since it could affect trajectory and power, so they peed in bags; Fred Haise kept his UTS on, got dehydrated and developed a kidney infection and UTI.",
+      "mots_cles": [
+        "Apollo 13",
+        "April 1970",
+        "Fred Haise",
+        "kidney infection",
+        "UTI",
+        "lunar module",
+        "water rationing",
+        "urine bags",
+        "oxygen tank explosion"
+      ],
+      "texte": "One scenario where dumping the urine wasn’t an option came up in April 1970, during the famous Apollo 13 flight. You probably remember the movie: an explosion in the service module resulted in the loss of two oxygen tanks and damaged life support systems. The astronauts were forced to power down the command module, saving its resources for reentry; cram together in the still-attached lunar module; loop around the moon; and return to Earth - a trip that lasted four days. Even with them rationing water to 7 ounces per person a day, urination would still be a necessity - but not only could a pee dump reduce what little electrical resources they had left, it could also have affected their trajectory. NASA asked them not to dump any more urine, so they had to start peeing in bags stored around the limited space, adding another unpleasant element to an already not-ideal situation. Fred Haise solved the problem his own way: he kept his UTS on, so if he had to pee, he could do so in his suit; otherwise, the three astronauts agreed to hold off urinating as much as possible. Between the lack of water, holding his bladder for too long, and continuing to soak in what he did expel, Haise wound up developing a kidney infection and a UTI."
+    },
+    {
+      "id": 13,
+      "debut": 485.28,
+      "fin": 548.0,
+      "temps_estime": false,
+      "titre": "Space shuttle toilet design and female astronauts",
+      "resume": "With space shuttles, stations, long missions and female astronauts, bathrooms changed. The shuttle toilet had foot straps, handles, a four-inch opening, pressurized vacuum suction and a urine hose with a funnel: one design for men and three for women, with special training and a camera to position correctly.",
+      "mots_cles": [
+        "space shuttle toilet",
+        "female astronauts",
+        "urine funnel",
+        "vacuum suction",
+        "foot straps",
+        "handles",
+        "toilet training camera",
+        "four-inch opening",
+        "dual ops"
+      ],
+      "texte": "The next couple of decades saw the advent of space shuttles, space stations, months-long missions - and the introduction of female astronauts. Bathroom habits had to change. The original design for the space shuttle toilet included straps to keep the feet in place, handles to keep the astronauts from flying off, a four-inch opening that required perfect aim for other business - and a hose attachment for going number one. The toilet and hose were pressurized and included vacuum suction, powered on by switches at the base and by the arm, the better to, uh, “grab” whatever was coming out. To ensure as little urine as possible floated away, a funnel was attached to the hose - for men, a single, simple design, one that needed to be held a little away from the body to avoid pooling. For women, three separate designs, all of which could be held flush against the skin. The whole execution was precarious enough to require special training on Earth - including a camera to make sure you positioned yourself on the toilet seat just right - and many female astronauts have discussed sharing tips with each other on the best way to arrange things to allow for...dual ops."
+    },
+    {
+      "id": 14,
+      "debut": 548.0,
+      "fin": 591.76,
+      "temps_estime": false,
+      "titre": "ISS Universal Waste Management System and recycled urine",
+      "resume": "The modern ISS toilet, the Universal Waste Management System, keeps straps, handles and the funnel hose but lets the hose and seat be used simultaneously at female astronauts' request. Airflow starts automatically, and urine is treated with acids, filtered and recycled into drinking water, as Jessica Meir joked: today's coffee is tomorrow's coffee.",
+      "mots_cles": [
+        "Universal Waste Management System",
+        "UWMS",
+        "ISS toilet",
+        "urine recycling",
+        "drinking water",
+        "Jessica Meir",
+        "airflow suction",
+        "water recovery",
+        "filtration"
+      ],
+      "texte": "With some adjustments, it’s not too dissimilar from the smaller, sleeker, modern toilet on today’s International Space Station. The Universal Waste Management System still has the straps and handles, still uses the hose with funnel attachment, though that’s in a more convenient place than it was before. Per female astronauts’ request, the new design allows for both the hose and the seat to be used simultaneously, if necessary, with the pee funnel’s design adjusted with women’s needs specifically in mind. Air flow is now automatic when the seat is lifted or the hose detached, sucking the pee away. That pee is then treated with acids in a filtration system that recycles the urine through the station’s water system, where it can be reused as drinking water. Or as astronaut Jessica Meir put it, “Today’s coffee is tomorrow’s coffee.”"
+    },
+    {
+      "id": 15,
+      "debut": 591.76,
+      "fin": 626.32,
+      "temps_estime": false,
+      "titre": "SpaceX Crew Dragon and Inspiration4 toilet in the cupola",
+      "resume": "Space tourism has led to new toilet designs. As of August 2021 the Crew Dragon toilet was still secret, but it sits in the capsule nose, which for Inspiration4 became a 360-degree domed cupola window instead of a docking port, with a privacy curtain.",
+      "mots_cles": [
+        "SpaceX Crew Dragon",
+        "Inspiration4",
+        "space tourism",
+        "cupola",
+        "domed window",
+        "capsule nose",
+        "privacy curtain",
+        "August 2021"
+      ],
+      "texte": "The evolution of space tourism has also led to some original re-designs of the space toilet. The mechanics of the one for SpaceX’s Crew Dragon are still shrouded in secrecy as of August 2021, but we do know that the bathroom will be located in the nose of the space capsule. That section is usually reserved for docking, but the Inspiration4 won’t be connecting to the ISS. Instead, the nose will be turned into a 360-degree domed window, a cupola, offering magnificent views of the Earth...that can be enjoyed while astronauts sit down and attend to their business. A privacy curtain separates the area from the rest of the ship."
+    },
+    {
+      "id": 16,
+      "debut": 626.32,
+      "fin": 647.6,
+      "temps_estime": false,
+      "titre": "Back to the spacewalk: pressurized suit and long hours",
+      "resume": "Returning to the spacewalk scenario: the pressurized suit with its own oxygen and water must be worn hours in advance to avoid the bends, and spacewalks last five to nine hours. That raises the question of how to pee in the suit.",
+      "mots_cles": [
+        "spacewalk",
+        "spacesuit",
+        "pressurized suit",
+        "the bends",
+        "extravehicular activity",
+        "five to nine hours",
+        "oxygen supply",
+        "pee in suit"
+      ],
+      "texte": "All that toilet talk is fine for the space vehicles - but back to you and your spacewalk. Because your spacesuit is pressurized, with its own oxygen and water supplies, you’ve had to don it several hours in advance to get your body used to it - that way you don’t get the bends. After that, your work during the spacewalk can take anywhere between five and nine hours. A long time to go without peeing. So what do you do?"
+    },
+    {
+      "id": 17,
+      "debut": 647.6,
+      "fin": 702.32,
+      "temps_estime": false,
+      "titre": "DACT and Maximum Absorbent Garment for spacewalks",
+      "resume": "Women's entry into the space program ended the condom-based UTS and brought the Disposable Absorption Containment Trunk (DACT) and then the Maximum Absorbent Garment (MAG), essentially adult diapers. Sodium polyacrylate absorbs up to two quarts of urine, menstrual blood or excrement, men adopted it too, and each astronaut gets three: launch, reentry and spacewalks.",
+      "mots_cles": [
+        "Maximum Absorbent Garment",
+        "MAG",
+        "DACT",
+        "adult diaper",
+        "sodium polyacrylate",
+        "spacewalk",
+        "female astronauts",
+        "absorbent",
+        "launch and reentry"
+      ],
+      "texte": "This is where the introduction of women into the space program led to some necessary - and convenient - innovations. The old condom-based UTS was obviously unusable for female astronauts. In its place came the Disposable Absorption Containment Trunk, or DACT, and then later, the Maximum Absorbent Garment, or MAG. Different names, same overall design and principle: designed to be pulled up onto the body like a pair of shorts, they resemble adult diapers...and they pretty much are. Except they are more absorbent, thanks to the sodium polyacrylate powder woven into the fabric, which can absorb up to two quarts of liquid - urine, menstrual blood, excrement, etc. - pulling it away from the skin to prevent irritation. The convenience of the MAGs led to male astronauts also adopting them. Every astronaut receives three: one for the initial launch, one for reentry, and one for extravehicular activities, which usually include...yup, spacewalks. Go ahead - let loose."
+    },
+    {
+      "id": 18,
+      "debut": 702.32,
+      "fin": 710.88,
+      "temps_estime": false,
+      "titre": "Outro: what happens to your body if you die in space",
+      "resume": "Closing call to action pointing viewers to another video about what happens to the human body if you die in space.",
+      "mots_cles": [
+        "outro",
+        "die in space",
+        "next video",
+        "call to action",
+        "human body in space"
+      ],
+      "texte": "Now go watch what really happens to your body if you die in space, or click this other video instead!"
+    }
+  ]
+}
