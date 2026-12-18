@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "video_id": "YVBjrJX2Y78",
+  "titre_video": "How Long Would it Take to Get to the Nearest Habitable Planets ( TRAPPIST-1 )?",
+  "duree_s": 353.52,
+  "avancement": {
+    "lignes_traitees": 95,
+    "fin_traitee_s": 353.52,
+    "nb_lignes_total": 95,
+    "complet": true
+  },
+  "nb_segments": 14,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.92,
+      "fin": 37.62,
+      "temps_estime": false,
+      "titre": "Intro: space hype and the TRAPPIST-1 travel question",
+      "resume": "The video opens by tying current space excitement (Star Wars, NASA, SpaceX) to the TRAPPIST-1 discovery. It poses the central question of what it would take to travel there with today's technology.",
+      "mots_cles": [
+        "TRAPPIST-1",
+        "space travel",
+        "NASA",
+        "SpaceX",
+        "colonization",
+        "exoplanets",
+        "Infographics Show",
+        "introduction"
+      ],
+      "texte": "From the fantasies of Star Wars and Guardians of The Galaxy, to the growing advancements within NASA and SpaceX, space is pretty hot right now. Well, actually, it’s pretty cold, but anyway. With space being featured on the news so often these days, most of us have surely heard about TRAPPIST-1. It’s an exciting, new discovery that might one day lead to us being able to study and even potentially colonize other planets. But it’s left us wondering...with today’s technology, what would it take to travel to TRAPPIST-1? Let’s put on our space suits and go exploring in this episode of the Infographics Show; How the Hell are We Going to get to TRAPPIST-1?"
+    },
+    {
+      "id": 2,
+      "debut": 37.62,
+      "fin": 61.36,
+      "temps_estime": false,
+      "titre": "The TRAPPIST-1 system: distance, star and planets",
+      "resume": "TRAPPIST-1 lies about 12 parsecs (39 light-years) from the Solar System. Its star is about 12 times less massive than the Sun and hosts at least seven rocky exoplanets, the most Earth-sized planets found in one star's habitable zone.",
+      "mots_cles": [
+        "TRAPPIST-1",
+        "39 light-years",
+        "12 parsecs",
+        "habitable zone",
+        "seven rocky planets",
+        "exoplanets",
+        "NASA announcement"
+      ],
+      "texte": "TRAPPIST-1 is a planetary system located about 12 parsecs from our Solar system, or about 39 light-years away. NASA just recently announced that this system has the most Earth-sized planets found in a habitable zone of a single star. Its sun is roughly 12 times less massive than our own, and there are at least seven rocky planets in its orbit. Since these planets are outside of our solar system, they are known as exoplanets."
+    },
+    {
+      "id": 3,
+      "debut": 61.36,
+      "fin": 94.84,
+      "temps_estime": false,
+      "titre": "Why the TRAPPIST-1 planets matter: Earth-like and possibly watery",
+      "resume": "The planets are comparable to Earth in size and mass and receive similar amounts of light. NASA reports all seven could hold liquid water, making them top targets for studying atmospheres of potentially habitable worlds.",
+      "mots_cles": [
+        "Earth-sized planets",
+        "liquid water",
+        "habitability",
+        "atmospheres",
+        "exoplanets",
+        "stellar light",
+        "NASA",
+        "TRAPPIST-1"
+      ],
+      "texte": "So why is this so important? Well, astronomers have found these exoplanets to be comparable to Earth not only in terms of size, but also mass. Due to their distance from their sun and their sun’s temperature, scientists have deduced that the exoplanets receive an amount of light similar to the planets in our own solar system. NASA has reported that every one of these seven rocky worlds could have liquid water, which is the key to life as we know it. As such, the exoplanets of TRAPPIST-1 are the best targets that scientists have discovered for studying the atmospheres of potentially habitable, Earth-sized worlds."
+    },
+    {
+      "id": 4,
+      "debut": 94.84,
+      "fin": 119.0,
+      "temps_estime": false,
+      "titre": "Getting there: 39 years at the speed of light",
+      "resume": "Colonizing a TRAPPIST-1 planet first requires figuring out how to reach it. Even at light speed the trip would take 39 years, and no modern spacecraft comes close to that speed.",
+      "mots_cles": [
+        "colonization",
+        "speed of light",
+        "39 years",
+        "interstellar travel",
+        "spacecraft speed",
+        "TRAPPIST-1",
+        "feasibility"
+      ],
+      "texte": "It’s reasonable to think that one day we might be able to colonize and live on one of the exoplanets of TRAPPIST-1, but before that, we’d have to first figure out how to get there. Is it even possible? Well, since Trappist-1 is 39 light-years away, that means it would take 39 years to get to its current location if we could travel at the speed of light. However, no modern spacecraft even comes close to being that fast."
+    },
+    {
+      "id": 5,
+      "debut": 119.0,
+      "fin": 149.92,
+      "temps_estime": false,
+      "titre": "Food for a 39-year trip",
+      "resume": "Even at light speed, feeding the crew for 39 years is a problem. With NASA's average of 1.83 lb (0.83 kg) of food per meal and three meals a day, each astronaut would need about 67,000 lb (30,390 kg) of food.",
+      "mots_cles": [
+        "food supply",
+        "crew",
+        "astronaut",
+        "NASA",
+        "1.83 pounds per meal",
+        "30,390 kilograms",
+        "long-duration spaceflight",
+        "provisions"
+      ],
+      "texte": "Even if a spacecraft could travel at that speed, we’d still have to worry about feeding the crew for those 39 years. According to NASA, the average crew member eats about 1.83 pounds, or .83 kilograms of food per meal. That would mean that for every astronaut making the trip to TRAPPIST-1, traveling at the speed of light and eating 3 meals a day, the spacecraft would have to carry close to 67,000 lbs or 30,390 kilograms, of food! I haven’t seen that much food since the last episode of My 600 lb Life."
+    },
+    {
+      "id": 6,
+      "debut": 149.92,
+      "fin": 196.84,
+      "temps_estime": false,
+      "titre": "Water needs and fuel cells",
+      "resume": "An average person uses about 35 gallons (132 liters) of water a day, versus roughly 3 gallons (11 liters) allowed on the International Space Station because water is heavy. Fuel cells combining hydrogen and oxygen produce electricity and water that is recycled for astronauts.",
+      "mots_cles": [
+        "water",
+        "International Space Station",
+        "fuel cells",
+        "hydrogen",
+        "oxygen",
+        "water recycling",
+        "35 gallons",
+        "astronauts",
+        "weight"
+      ],
+      "texte": "But it’s not just food we’d have to worry about; water is an issue as well. On Earth, the average person uses about 35 gallons, or 132 liters of water every day. These numbers aren’t just for drinking H2O, but everything a person does that uses water; like showers and toilets. On board the International Space station, astronauts have to limit their water use to about 3 gallons, or 11 liters of water a day since water is so heavy. Water is often produced on space shuttles as a byproduct from fuel cells. Simply put, fuel cells make electricity when hydrogen and oxygen are combined. When these atoms combine, they don’t just make electricity, but also water. This water is recycled and then used by astronauts. If fuel cells weren't utilized on a ship that could travel at the speed of light, scientists would have to think of another way for their astronauts to get their water needs!"
+    },
+    {
+      "id": 7,
+      "debut": 196.84,
+      "fin": 224.1,
+      "temps_estime": false,
+      "titre": "New Horizons: 817,000 years to TRAPPIST-1",
+      "resume": "Since no spacecraft travels at light speed, the video computes real travel times. NASA's New Horizons, launched in 2006 and past Pluto in 2015, moves at about 32,000 mph (51,500 km/h) and would need 817,000 years.",
+      "mots_cles": [
+        "New Horizons",
+        "Pluto",
+        "32,000 mph",
+        "817,000 years",
+        "travel time",
+        "NASA",
+        "2006 launch",
+        "calculation"
+      ],
+      "texte": "Considering that none of our spacecraft can travel at the speed of light, we did a few calculations to figure out how long it would currently take us to reach Trappist-1. One of the fastest spacecraft to ever launch was NASA’s New Horizons back in 2006. New Horizons flew past Pluto in 2015 and is currently traveling out of our solar system at a rate of 32,000 mph, or 51,500 kilometers per hour. At that rate, it would take 817,000 years to travel to TRAPPIST-1."
+    },
+    {
+      "id": 8,
+      "debut": 224.1,
+      "fin": 255.95,
+      "temps_estime": false,
+      "titre": "Juno: fastest man-made object, still 159,000 years",
+      "resume": "NASA's Juno briefly hit about 165,000 mph (265,500 km/h) approaching Jupiter, the fastest man-made object recorded. Sustaining that speed would still take about 159,000 years, and Juno and New Horizons were unmanned.",
+      "mots_cles": [
+        "Juno",
+        "Jupiter",
+        "165,000 mph",
+        "fastest spacecraft",
+        "159,000 years",
+        "unmanned probes",
+        "NASA",
+        "travel time"
+      ],
+      "texte": "Alternatively, NASA’s Juno spacecraft momentarily was able to fly faster than New Horizons during its approach to Jupiter when it clocked in at around 165,000 mph, or 265,500 kilometers per hour. This makes it the fastest man-made object ever recorded, but even if a spacecraft could constantly travel at that speed, it would still take around 159,000 years to make the journey to TRAPPIST-1. Not to mention, both Juno and New Horizons were not manned spaceships."
+    },
+    {
+      "id": 9,
+      "debut": 255.95,
+      "fin": 281.9,
+      "temps_estime": false,
+      "titre": "Space shuttle speed: over 1.5 million years",
+      "resume": "The space shuttle reached a maximum of about 17,500 mph (25,920 km/h) around Earth, which would make the trip take over 1.5 million years. Speeds vary by location in space, but none make a human journey to TRAPPIST-1 feasible.",
+      "mots_cles": [
+        "space shuttle",
+        "17,500 mph",
+        "1.5 million years",
+        "travel time",
+        "human spaceflight",
+        "NASA",
+        "TRAPPIST-1",
+        "speed limits"
+      ],
+      "texte": "NASA’s space shuttle was only able to travel around the Earth at a maximum speed of 17,500 mph, or 25,920 kilometers per hour. That would make the trip take over a whopping 1.5 million years! Granted, different spacecraft might be able to go at different speeds depending on where they are at in space, but none of these speeds even come close to enabling humans to make the journey from our solar system to TRAPPIST-1."
+    },
+    {
+      "id": 10,
+      "debut": 281.9,
+      "fin": 300.75,
+      "temps_estime": false,
+      "titre": "Breakthrough Starshot: laser-propelled probes in about 200 years",
+      "resume": "Breakthrough Starshot, advocated by Stephen Hawking, aims for tiny laser-propelled probes reaching 20 percent of light speed (60,000 km/s). At that speed the trip to TRAPPIST-1 would take around 200 years.",
+      "mots_cles": [
+        "Breakthrough Starshot",
+        "Stephen Hawking",
+        "laser propulsion",
+        "20 percent speed of light",
+        "200 years",
+        "light sail",
+        "probes",
+        "TRAPPIST-1"
+      ],
+      "texte": "One technology that could potentially make the trip a viable option in the future is the Breakthrough Starshot initiative. Advocated by the great Stephen Hawking, this program hopes to create tiny, laser-propelled probes that could theoretically travel as fast as 20 percent the speed of light, or 134,216,177 mph (60,000 kilometers per second). With that technology, it would take only around 200 years to get to TRAPPIST-1."
+    },
+    {
+      "id": 11,
+      "debut": 300.75,
+      "fin": 316.21,
+      "temps_estime": false,
+      "titre": "Starshot's limits: a paper-clip-sized chip, not humans",
+      "resume": "Starshot has not been realized, and it is meant only for a chip weighing about a paper clip and the size of a postage stamp. Humans could not make the trip, joked about with Ant-Man and Paul Rudd.",
+      "mots_cles": [
+        "Breakthrough Starshot",
+        "postage stamp chip",
+        "paper clip weight",
+        "crewed travel",
+        "limitations",
+        "Ant-Man",
+        "Paul Rudd",
+        "technology"
+      ],
+      "texte": "However, this has yet to come to pass, and even if it did, the program is only meant for a chip weighing about as much as a paper clip and the size of a postage stamp. Maybe Ant-Man could fit in there, but not the rest of us. Who knew Paul Rudd might be the greatest astronaut of our time!"
+    },
+    {
+      "id": 12,
+      "debut": 316.21,
+      "fin": 333.58,
+      "temps_estime": false,
+      "titre": "Conclusion: no TRAPPIST-1 trip with today's technology",
+      "resume": "With current spacecraft and technology no one could reach TRAPPIST-1 in a lifetime. Interstellar cruises should wait for future advances, with a joke about exploring space in the new Mass Effect instead.",
+      "mots_cles": [
+        "conclusion",
+        "interstellar travel",
+        "current technology",
+        "human lifetime",
+        "future technology",
+        "TRAPPIST-1",
+        "Mass Effect"
+      ],
+      "texte": "With the spacecraft and technology of today, there’s really no way anyone could make a trip to TRAPPIST-1 in his/her lifetime. Maybe the future will bring us a way to get there, but for right not it’s probably best to hold off on planning any interstellar space cruises to the new planetary system. Oh well, at least we’ll be able to explore space when the new Mass Effect comes out."
+    },
+    {
+      "id": 13,
+      "debut": 333.58,
+      "fin": 341.81,
+      "temps_estime": false,
+      "titre": "Viewer questions: will we see TRAPPIST-1, or colonize Mars first?",
+      "resume": "The video asks viewers whether we will ever reach TRAPPIST-1 in our lifetime, when it might happen, and whether Mars is a much more likely candidate for colonization.",
+      "mots_cles": [
+        "audience questions",
+        "TRAPPIST-1",
+        "Mars",
+        "colonization",
+        "lifetime",
+        "discussion",
+        "comments"
+      ],
+      "texte": "Do you think we’ll ever see Trappist-1 in our lifetime? If not, when do you think we’ll see it, if at all? Do you think Mars is much more likely candidate for colonization?"
+    },
+    {
+      "id": 14,
+      "debut": 341.81,
+      "fin": 353.52,
+      "temps_estime": false,
+      "titre": "Outro: call to action and thanks",
+      "resume": "The hosts ask viewers to like, share and subscribe, and thank the community for its support in building the show and looking forward to the future.",
+      "mots_cles": [
+        "like and subscribe",
+        "outro",
+        "community",
+        "call to action",
+        "Infographics Show",
+        "thanks"
+      ],
+      "texte": "Thanks for watching and, as always, don’t forget to give this video a like, share it with your friends, and subscribe so you can keep up with the show! We really appreciate everyone’s support so far in helping us build a community here and we can’t wait to see where the future takes us!"
+    }
+  ]
+}
