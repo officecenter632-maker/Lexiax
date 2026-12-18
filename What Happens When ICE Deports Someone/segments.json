@@ -1,0 +1,588 @@
+{
+  "version": 1,
+  "video_id": "LeHLuHC160I",
+  "titre_video": "What Happens When ICE Deports Someone",
+  "duree_s": 1074.46,
+  "avancement": {
+    "lignes_traitees": 230,
+    "fin_traitee_s": 1074.46,
+    "nb_lignes_total": 230,
+    "complet": true
+  },
+  "nb_segments": 30,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.08,
+      "fin": 32.32,
+      "temps_estime": false,
+      "titre": "Cold open: ICE agents arrive at Mateo's workplace",
+      "resume": "Opens with Mateo, a repair technician at Lone Star MedTech, noticing three ICE agents checking names at his workplace. The narrator announces that the video will break down how an ICE raid works, starting from the moment it begins, long before the agents arrive.",
+      "mots_cles": [
+        "ICE raid",
+        "Mateo",
+        "Lone Star MedTech",
+        "Immigration and Customs Enforcement",
+        "workplace raid",
+        "three agents",
+        "video introduction"
+      ],
+      "texte": "Mateo glances up from the circuit board he’s fixing. Something’s off. His coworkers aren’t focused on their work – they’re muttering nervously, straining to see something at the far end of the room. Then, he sees them. Three Immigration and Customs Enforcement, or ICE, agents, moving with purpose, checking names. A voice calls out. Suddenly, all eyes are trained on him. The agents move forward. He already knows what’s happening – it’s an ICE raid. And we’re about to break down exactly how it works. But we aren’t only interested in what happens next. To truly understand an ICE raid, we have to go back – to the moment it all begins."
+    },
+    {
+      "id": 2,
+      "debut": 32.32,
+      "fin": 86.35,
+      "temps_estime": true,
+      "titre": "ICE Dallas Field Office and its arrest record",
+      "resume": "The raid begins at ICE's Dallas Field Office, one of 25 field offices in Enforcement and Removal Operations (ERO), each covering an Area of Responsibility. The Dallas office covers North Texas and Oklahoma and made the most arrests between 2020 and 2024, with figures as of September 30, 2024 for convictions, pending charges and immigration violators. Agents there plan operations, review records and decide who to target.",
+      "mots_cles": [
+        "Dallas Field Office",
+        "ERO",
+        "Enforcement and Removal Operations",
+        "Area of Responsibility",
+        "North Texas",
+        "Oklahoma",
+        "arrests 2020-2024",
+        "North Stemmons Freeway"
+      ],
+      "texte": "And, no, we aren’t talking about the moment the ICE agents set foot in Lone Star MedTech - the medical equipment repair company where Mateo works.This starts earlier – long before any doors are opened, or any names are called. It begins at ICE’s Dallas Field Office in Texas. This is just one of 25 field offices in ICE’s Enforcement and Removal Operations (ERO), each overseeing a specific region known as an Area of Responsibility. The Dallas office, in particular, covers North Texas and Oklahoma. This is also the field office that has made the most arrests between 2020 and 2024. As of September 30, 2024, this office has arrested almost 20,500 individuals with criminal convictions, 8,800 individuals with pending criminal charges and 19,000 immigration violators with no known criminal convictions or pending criminal charges. From their headquarters on North Stemmons Freeway, ICE agents plan operations, review records, and decide who to target."
+    },
+    {
+      "id": 3,
+      "debut": 86.35,
+      "fin": 112.32,
+      "temps_estime": true,
+      "titre": "ICE raids versus ICE audits",
+      "resume": "Contrasts an ICE raid, which usually targets specific individuals, with an ICE audit, a routine check of employee paperwork and documentation. Raids are never random and are based on prior investigations and intelligence.",
+      "mots_cles": [
+        "ICE raid",
+        "ICE audit",
+        "targeted raids",
+        "employee documentation",
+        "paperwork check",
+        "intelligence",
+        "prior investigations",
+        "not random"
+      ],
+      "texte": "That last part is crucial to understanding an ICE raid. It’s what makes it different from an ICE audit. An ICE audit is a more routine process. It’s all about checking paperwork to ensure all employees have proper documentation. But ICE raids… they’re usually focused on detaining specific individuals. And they are never random. ICE doesn’t conduct raids or sweeps looking for just anyone and everyone. The agency focuses its efforts based on prior investigations and intelligence."
+    },
+    {
+      "id": 4,
+      "debut": 112.32,
+      "fin": 147.6,
+      "temps_estime": false,
+      "titre": "Leads from data: the I-94 Arrival/Departure Record",
+      "resume": "ICE agents rely on data and tips to identify people who may pose a risk to national security or public safety. In Mateo's case the lead comes from the I-94 Arrival/Departure Record database owned by U.S. Customs and Border Protection (CBP), which flags people who entered but never departed so ICE can investigate visa overstays.",
+      "mots_cles": [
+        "I-94",
+        "Arrival/Departure Record",
+        "CBP",
+        "U.S. Customs and Border Protection",
+        "visa overstay",
+        "data and tips",
+        "lead",
+        "national security",
+        "public safety"
+      ],
+      "texte": "It all starts with information. ICE agents rely on data and tips to identify people who may pose a risk to national security or public safety. In Mateo’s case, the data comes from the I-94 Arrival/Departure Record database. This database is owned by the U.S. Customs and Border Protection (CBP), an agency that often works closely with ICE. The I-94 Arrival/Departure Record database helps ICE agents identify individuals who have overstayed their visas or violated other immigration rules. If someone’s missing from the records – if they entered the U.S. but didn’t depart – this raises a flag for ICE to investigate further."
+    },
+    {
+      "id": 5,
+      "debut": 147.6,
+      "fin": 166.72,
+      "temps_estime": false,
+      "titre": "Visa overstays: Mateo and the 2023 numbers",
+      "resume": "Mateo's case stems from a visa overstay, a common violation. In fiscal year 2023, 565,000 people overstayed their visas, which was 1.45% of 39 million admissions by air or sea.",
+      "mots_cles": [
+        "visa overstay",
+        "565,000",
+        "fiscal year 2023",
+        "1.45%",
+        "39 million admissions",
+        "air and sea",
+        "overstay rate"
+      ],
+      "texte": "And this is just what happened with Mateo – he overstayed his visa. Of course, he’s far from the only one to do so. For instance, 565,000 individuals overstayed their visas in the 2023 fiscal year alone. That was 1.45% of the total 39 million admissions to the country via air or sea."
+    },
+    {
+      "id": 6,
+      "debut": 166.72,
+      "fin": 203.84,
+      "temps_estime": false,
+      "titre": "Case file and target folder (EARM)",
+      "resume": "After the lead is confirmed, agents create a case file titled Mateo Flores in the Enforcement and Removal Operations Master Case File (EARM) and update it with each discovery. They compile a target folder with his potential criminal record, employment history and immigration violations to justify an arrest, in a careful, methodical process.",
+      "mots_cles": [
+        "EARM",
+        "case file",
+        "Mateo Flores",
+        "target folder",
+        "Enforcement and Removal Operations Master Case File",
+        "criminal record",
+        "employment history",
+        "immigration violations",
+        "arrest justification"
+      ],
+      "texte": "After the initial lead on Mateo is confirmed, the agents get to work. They create a case file titled “Mateo Flores.” This case file will be part of the Enforcement and Removal Operations Master Case File (EARM) – a database for tracking individuals under investigation. Each time they make a new discovery, ICE agents update their files. This is where things start to get serious. ICE agents compile everything they know about Mateo – his potential criminal record, employment history, and immigration violations. The target folder holds all the relevant data that helps them build a case and confirm that an arrest is justified. This is a careful, methodical process. Nothing is left to chance."
+    },
+    {
+      "id": 7,
+      "debut": 203.84,
+      "fin": 225.04,
+      "temps_estime": false,
+      "titre": "Surveillance before the raid",
+      "resume": "Data for the target folder often comes from surveillance, such as watching Mateo's workplace, checking where he lives and following his routine. ICE uses field surveillance and digital tools, and may question coworkers or neighbors to learn where he is, what he does and who he associates with.",
+      "mots_cles": [
+        "surveillance",
+        "field surveillance",
+        "digital tools",
+        "workplace",
+        "routine",
+        "coworkers",
+        "neighbors",
+        "target location"
+      ],
+      "texte": "The data for the target folder often comes from surveillance. For Mateo, this could mean watching his workplace, checking where he lives, or even following his routine. ICE uses both field surveillance and digital tools to verify information. The agents need to know exactly where Mateo is, what he does, and who he associates with. This might include questioning coworkers or neighbors before the raid."
+    },
+    {
+      "id": 8,
+      "debut": 225.04,
+      "fin": 256.16,
+      "temps_estime": false,
+      "titre": "Operations plan and pre-operational briefing",
+      "resume": "Once agents have enough information they write an operations plan that guides every move of the raid at Mateo's company. The day before, a pre-operational briefing reviews the plan and assigns roles, with the goal of apprehending the right person without mistakes or chaos.",
+      "mots_cles": [
+        "operations plan",
+        "pre-operational briefing",
+        "assign roles",
+        "raid preparation",
+        "apprehend",
+        "day before the raid"
+      ],
+      "texte": "Once they have enough information, the ICE agents create an operations plan for the raid. This document outlines how the operation will unfold. It will guide their every move at Mateo’s company. The day before the raid, ICE agents have a pre-operational briefing. This is where they go over the plan, assign roles, and ensure everyone knows their part in the operation. The goal is to make sure that everything runs smoothly and no mistakes are made during the raid. They’re not there to cause chaos. They’re there with one objective – to apprehend the right person. Now, let’s see how that part plays out."
+    },
+    {
+      "id": 9,
+      "debut": 256.16,
+      "fin": 275.92,
+      "temps_estime": false,
+      "titre": "Raid day: Monday morning and possible raid hours",
+      "resume": "The raid happens on a Monday at 9 a.m. while Mateo works unaware that agents are getting into position. The narrator notes that ICE raids can occur anywhere between 6 a.m. and 10 p.m., and even at night with the right permissions.",
+      "mots_cles": [
+        "raid timing",
+        "6 a.m. to 10 p.m.",
+        "night raids",
+        "Monday morning",
+        "9 a.m.",
+        "permissions",
+        "agents in position"
+      ],
+      "texte": "It’s Monday morning. 9 a.m. It’s a bright and sunny morning – the quiet before the storm. An ICE raid can happen anywhere between 6 a.m. and 10 p.m. They can even take place during the night - with the right permissions. But this time, it’s a regular start to a workday. Mateo’s busy with his usual routine at Lone Star MedTech, unaware that the agents are already getting into position."
+    },
+    {
+      "id": 10,
+      "debut": 275.92,
+      "fin": 339.42,
+      "temps_estime": true,
+      "titre": "Mateo's H-1B visa and how it lapsed",
+      "resume": "Mateo came to the U.S. on a valid H-1B work visa, one of 65,000 issued per year for specialty occupations that require advanced knowledge and typically a bachelor's degree. A family emergency in Mexico made him lose track of his visa renewal, so the three years of validity expired unnoticed, and the narrator stresses that the law still applies.",
+      "mots_cles": [
+        "H-1B visa",
+        "65,000 per year",
+        "specialty occupations",
+        "bachelor's degree",
+        "medical equipment repair",
+        "visa renewal",
+        "family emergency",
+        "Mexico",
+        "visa expiration"
+      ],
+      "texte": "Mateo didn’t mean for this to happen. Like many others, he came to the U.S. seeking a better life. He arrived on a valid H-1B visa, one of the 65,000 issued per year. This work visa is specifically designed for “specialty occupations” that require advanced knowledge in a specialized field. In his case, that field was medical equipment repair – a job that demands technical expertise and problem-solving skills. The H-1B program typically requires applicants to hold at least a bachelor’s degree in a relevant area, ensuring they meet the qualifications for their role. Mateo had the right intentions and the right paperwork. But over time, life happened. A family emergency back home in Mexico caused Mateo to lose track of his visa renewal process. He was consumed with making calls, arranging travel, and figuring out how to send money back home for medical expenses. And during this time, he put aside everything else. His life. His work. His immigration paperwork. And just like that, the looming visa deadline slipped away unnoticed. The three years of validity were over. This happens more often than most people realize. But the law still applies, even in these situations."
+    },
+    {
+      "id": 11,
+      "debut": 339.42,
+      "fin": 403.52,
+      "temps_estime": true,
+      "titre": "Where ICE can act: public versus private areas of a business",
+      "resume": "ICE can conduct enforcement at businesses, and earlier restrictions on places like schools or churches have changed. Agents may enter public areas such as lobbies without a warrant but still need reasonable cause to stop or arrest someone, while private areas like back offices, staff rooms and private parking lots require the business's permission or a judicial warrant. Mateo's workshop is a private area.",
+      "mots_cles": [
+        "public areas",
+        "private areas",
+        "judicial warrant",
+        "reasonable cause",
+        "business permission",
+        "lobby",
+        "workshop",
+        "enforcement locations",
+        "schools and churches"
+      ],
+      "texte": "So, here we are – on the doorstep of Lone Star MedTech, a reputable medical equipment company in Dallas. ICE has the authority to conduct enforcement actions in a wide range of locations, and businesses are no exception. While it’s true that certain locations, like schools or churches, used to have restrictions on enforcement, those guidelines have changed. But, the law is still very specific about where exactly ICE can conduct its enforcement. Agents can enter public areas of a business – like the lobby, reception areas, or dining sections of a restaurant – without needing any special permission or a warrant. But that doesn’t mean they can stop or arrest anyone they choose just by being in those spaces. They still need a reasonable cause. Things change when it comes to private areas of a business. If ICE agents want to enter spaces that aren’t open to the general public – like back offices, staff rooms, or private parking lots – they need the business’s permission or a judicial warrant. Without them, ICE can’t just barge into private offices or areas of the workplace. As a repair technician, Mateo is currently in the company’s workshop. This is very much a private workplace area."
+    },
+    {
+      "id": 12,
+      "debut": 403.52,
+      "fin": 439.4,
+      "temps_estime": true,
+      "titre": "Arrival at the front desk and the company's designated representative",
+      "resume": "The agents enter Lone Star MedTech through the front door and reach receptionist Eleanor, who phones Ashley Chen, the company's designated representative. Most companies have an ICE raid response plan with a representative managing the situation, and Ashley is responsible for activating it.",
+      "mots_cles": [
+        "Eleanor",
+        "Ashley Chen",
+        "receptionist",
+        "designated representative",
+        "response plan",
+        "front entrance",
+        "Lone Star MedTech",
+        "ICE raid response plan"
+      ],
+      "texte": "The ICE agents approach the front entrance of the company, scanning the exterior of the building. The company’s logo hangs proudly above the door, but it’s the employees inside they’re concerned with now. They enter through the front door and reach the receptionist – Eleanor. Slightly surprised, Eleanor signals to them to wait as she makes a call. On the other end of the phone is Ashley Chen - Lone Star MedTech’s designated representative in this scenario. Most companies have a well-established response plan in place for ICE raids. These plans always require a representative tasked with managing the situation. In this case, Ashley is the linchpin in ensuring the company’s plan is activated swiftly."
+    },
+    {
+      "id": 13,
+      "debut": 439.4,
+      "fin": 474.88,
+      "temps_estime": true,
+      "titre": "ICE ruses: masks, plain clothes and posing as police",
+      "resume": "Describes tactics ICE agents sometimes use, such as masks, presenting themselves as local police, bulletproof vests, plain clothes and unmarked cars. These ruses are usually used when agents cannot obtain judicial warrants, to get people to let them into private spaces or to move people into public spaces where they can identify them.",
+      "mots_cles": [
+        "ICE ruses",
+        "masks",
+        "plain clothes",
+        "unmarked cars",
+        "posing as local police",
+        "bulletproof vests",
+        "judicial warrant",
+        "private spaces"
+      ],
+      "texte": "Sometimes, ICE agents wear masks when conducting raids. It’s a tactic agents use to gain access to a location without initially revealing their true identity or intent. That’s why they often present themselves as local police, sometimes even sporting bulletproof vests to make the whole thing more believable. They can also arrive in plain clothes and unmarked cars, making it almost impossible to connect them to the agency. However, these ruses are usually used when ICE agents can’t obtain judicial warrants. They help the agents get people to let them in private spaces or move them into a public space where they’re allowed to identify them. In this case, the ICE agents don’t need a ruse."
+    },
+    {
+      "id": 14,
+      "debut": 474.88,
+      "fin": 492.32,
+      "temps_estime": false,
+      "titre": "Agents arrive with a judicial warrant",
+      "resume": "In Mateo's case no ruse is needed because the agents hold a judicial warrant, which a missed hearing related to his visa status allowed them to obtain even for a civil violation. They arrive in uniform with tactical vests marked ICE, so Eleanor immediately calls Ashley.",
+      "mots_cles": [
+        "judicial warrant",
+        "missed hearing",
+        "civil violation",
+        "ICE uniforms",
+        "tactical vests",
+        "visa status",
+        "Eleanor",
+        "Ashley"
+      ],
+      "texte": "They’ve got a judicial warrant. A missed hearing related to Mateo’s visa status allowed the ICE agents to obtain a judicial warrant even for a civil violation. So, the agents have arrived in their uniforms, dressed in tactical vests, clearly marked with “ICE\" on their gear.” This allowed Eleanor to immediately pick up the phone and call Ashley."
+    },
+    {
+      "id": 15,
+      "debut": 492.32,
+      "fin": 537.12,
+      "temps_estime": false,
+      "titre": "Ashley's response and the company's ICE response team",
+      "resume": "Ashley, trained for unexpected ICE visits, politely introduces herself and tells the agents she is contacting the company's legal counsel per company policy, aiming to keep everything within the company's legal rights. The company's response team includes legal counsel, a representative, security personnel and senior management, who make sure ICE does not enter restricted areas without a valid warrant.",
+      "mots_cles": [
+        "ICE response team",
+        "legal counsel",
+        "company policy",
+        "security personnel",
+        "senior management",
+        "restricted areas",
+        "employer rights",
+        "Ashley",
+        "cooperation"
+      ],
+      "texte": "Ashley arrives at the reception area - she’s been trained for situations like this. She knows how to handle unexpected ICE visits and how to ensure everything remains within the company’s legal rights. Her first action is to calmly approach the agents, offering a polite but firm introduction. She then informs the ICE agents that she’s contacting the company’s legal counsel, as per company policy. This ensures that there’s no confusion about the company’s cooperation or understanding of the process. Lone Star MedTech, like many other companies, has a full ICE response team. Besides the legal counsel and a representative, this includes security personnel and senior management who are all on standby to assist Ashley as needed. Among other things, this team will ensure that ICE doesn’t enter restricted areas without proper authorization. In other words, the legally obtained warrant."
+    },
+    {
+      "id": 16,
+      "debut": 537.12,
+      "fin": 572.63,
+      "temps_estime": true,
+      "titre": "Verifying the agents' identification",
+      "resume": "Ashley checks the identification of the three agents, Cruz, Vasquez and a third, confirming that each badge shows ICE, a badge number and a photo ID. All three badges are from the Department of Homeland Security and identify the agents as part of the ICE division.",
+      "mots_cles": [
+        "agent identification",
+        "badge",
+        "Agent Cruz",
+        "Agent Vasquez",
+        "Department of Homeland Security",
+        "photo ID",
+        "verifying agents",
+        "ICE credentials"
+      ],
+      "texte": "But first, Ashley must check the identification of the three agents inside the building. They might have a huge “ICE” plastered across their uniforms, but it’s crucial to confirm that they are who they say they are. The first agent, a middle-aged man with a no-nonsense attitude, steps forward and hands her his badge. Agent Cruz. His badge clearly reads “ICE” along with his badge number and a photo ID, confirming his identity. Next is Agent Vasquez. She presents her ID, which matches the details provided by Agent Cruz. The final agent hands her his credentials. All three badges are from the Department of Homeland Security and identify the agents as part of the ICE division."
+    },
+    {
+      "id": 17,
+      "debut": 572.63,
+      "fin": 641.2,
+      "temps_estime": true,
+      "titre": "Checking the warrant: judge's signature and scope",
+      "resume": "Ashley asks lead officer Cruz for a copy of the warrant and first looks for the judge's signature and date confirming it is a judicial warrant. She reviews what it allows agents to search and seize, such as employee records, payroll records or I-94 forms, and sees that it names Mateo Flores and authorizes his arrest.",
+      "mots_cles": [
+        "judicial warrant",
+        "judge's signature",
+        "warrant scope",
+        "payroll records",
+        "employee records",
+        "I-94 forms",
+        "Mateo Flores",
+        "arrest authority",
+        "seize documents"
+      ],
+      "texte": "While this identification is key to knowing who the agents are, Ashley’s next task is even more critical – verifying whether they have a proper warrant. She asks Agent Cruz – the lead officer – for a copy of the warrant, which he hands over without hesitation. Ashley first looks for the most important details – the signature and date from a judge, confirming that this is, in fact, a judicial warrant. Next, she reviews the specifics of what the warrant allows. A judicial warrant will describe exactly what is to be searched. This could include employee records, payroll records, or other specific documents like I-94 forms. It will also specify what items or individuals can be targeted, such as certain employees or specific records that the agents are allowed to seize. In this case, Ashley sees that the judicial warrant specifically names “Mateo Flores.” The warrant clearly states that the agents are authorized to search for any documents, records, or items related to him - such as employment records, payroll documents, or any identification that links him to the company. It also specifies that they are targeting his personal files and work records, possibly even any correspondence tied to him or his activities within the company. This warrant also grants ICE agents the authority to arrest Mateo."
+    },
+    {
+      "id": 18,
+      "debut": 641.2,
+      "fin": 692.5,
+      "temps_estime": true,
+      "titre": "Warrant validity: timeframe, premises and counsel confirmation",
+      "resume": "Ashley, anxious but composed, checks the search timeframe, the validity period and the description of the premises and areas covered. A warrant missing these details may be invalid and would require consulting legal counsel immediately, but here everything checks out and the company's counsel confirms it, so the agents may proceed.",
+      "mots_cles": [
+        "warrant validity",
+        "search timeframe",
+        "premises description",
+        "address",
+        "legal counsel",
+        "invalid warrant",
+        "Ashley",
+        "authorized search"
+      ],
+      "texte": "Beneath Ashley’s calm exterior, there’s a quiet knot of anxiety. She knows how crucial this moment is. Yet, she pushes those concerns aside. She can’t let emotion cloud her judgment. So, she keeps checking each section of the warrant carefully. She checks the timeframe for the search next. The warrant should state when the search can occur and how long the warrant is valid, ensuring that the agents are only operating within a legally defined window of time. Another important factor Ashley looks for is the description of the premises that are covered by the warrant. The address and the exact areas to be searched should be listed to avoid any confusion about which parts of the company can be accessed. If the warrant doesn’t include all of these details, it may not be valid. In this case, Ashley would need to consult legal counsel immediately. However, everything seems to check out, which the company’s counsel confirms shortly after. This means that the ICE agents are legally authorized to proceed with their search."
+    },
+    {
+      "id": 19,
+      "debut": 692.5,
+      "fin": 732.96,
+      "temps_estime": true,
+      "titre": "The search proceeds with Ashley monitoring",
+      "resume": "Because Mateo has no criminal history and the company is not large, three agents (Cruz, Vasquez and Lee) conduct the search while at least three more wait outside. Ashley follows closely to keep them within the warrant's bounds, takes detailed notes on documents examined or taken, and logs their conversations with employees for later legal use.",
+      "mots_cles": [
+        "Agent Lee",
+        "search",
+        "warrant limits",
+        "documentation",
+        "notes",
+        "employee conversations",
+        "agents waiting outside",
+        "legal record",
+        "no criminal history"
+      ],
+      "texte": "Since Mateo has no criminal history – and Lone Star MedTech isn’t a giant company – only the three agents will conduct this search, while at least three more wait outside. With the warrant confirmed, Agents Cruz, Vasquez, and Lee start moving through the building. Ashley stays close behind - she still has a job to do. She must ensure the agents remain within the bounds of the warrant, only accessing the areas and documents they are authorized to. While they comb through the relevant areas, Ashley makes sure to take detailed notes, tracking which documents or files are being examined and what is being taken. She also logs any conversations they have with employees. She remains careful not to interfere with their actions but documents everything for legal purposes later on."
+    },
+    {
+      "id": 20,
+      "debut": 732.96,
+      "fin": 798.56,
+      "temps_estime": false,
+      "titre": "Mateo sees the agents: fear and the urge to flee",
+      "resume": "The agents reach the workshop, where Mateo notices the office going quiet and sees three ICE agents. One calls out his name; his first instinct is to flee, but he knows it would make things worse, and he reflects on the missed visa paperwork that led to this moment.",
+      "mots_cles": [
+        "Mateo",
+        "workshop",
+        "ICE agents",
+        "fear",
+        "flee",
+        "name called",
+        "visa renewal delay",
+        "arrest moment",
+        "dread"
+      ],
+      "texte": "The agents move efficiently as the search unfolds through Lone Star MedTech. In just a few minutes, they’ll reach the workshop. There, they’ll find Mateo sitting at his station. His hands tremble slightly as he adjusts the delicate circuit board in front of him. He’s focused, trying to get the wiring just right, but something feels wrong. The hum of the office around him seems quieter now, the low buzz of machinery fading in the background. A few people glance over their shoulders, while a few others even stand up from their desks, all looking toward the door. And then, Mateo sees what’s causing all this commotion – three ICE agents. A wave of dread washes over him, and his palms begin to sweat. He doesn’t even need to ask what’s going on. He knows. His mind races.. Then, as if in slow motion, one of the agents steps forward and calls out. He says Mateo’s name. This name echoes through the space, and everyone in the room turns toward him. His first instinct is to flee. Many people have the same instinct in the same situation. But there’s nowhere to run. And this would only make things worse. His mind briefly flashes to everything that led up to this moment – the slight delay on his visa renewal, the missed paperwork, the quiet dread that’s been on the back of his mind for months."
+    },
+    {
+      "id": 21,
+      "debut": 798.56,
+      "fin": 829.84,
+      "temps_estime": false,
+      "titre": "Myths about who ICE targets",
+      "resume": "Addresses beliefs that long-standing legal status, family citizenship or a clean record protect someone from ICE. Roughly 80% of the 130,000 people ICE arrests per year have a criminal conviction or pending charges, but that can be as minor as a traffic violation, and a delayed visa renewal or missed court date can also lead to enforcement.",
+      "mots_cles": [
+        "ICE misconceptions",
+        "130,000 arrests per year",
+        "80% criminal conviction",
+        "traffic violation",
+        "missed court date",
+        "delayed visa renewal",
+        "legal status",
+        "who ICE targets"
+      ],
+      "texte": "Many people believe that ICE won’t come for them. They may feel that their long-standing legal status or their family’s citizenship status would protect them. Others assume that ICE only targets those with criminal records or more serious immigration violations. But this simply isn’t the case. It’s true that roughly 80% of the 130,000 people arrested by ICE per year have a criminal conviction or pending criminal charges. But this can be something as simple as a traffic violation. Plus, a delayed visa renewal or a missed court date can certainly lead to an enforcement action."
+    },
+    {
+      "id": 22,
+      "debut": 829.84,
+      "fin": 869.76,
+      "temps_estime": true,
+      "titre": "Spanish-speaking ICE agents in Dallas",
+      "resume": "The agent speaks to Mateo in Spanish, which is not random: many officers in areas with large Spanish-speaking populations receive basic language training. In Dallas, where roughly 1.6 million people speak Spanish at home, agents such as Agent Cruz are often fluent.",
+      "mots_cles": [
+        "Spanish",
+        "language training",
+        "Agent Cruz",
+        "Dallas",
+        "1.6 million Spanish speakers",
+        "bilingual agents",
+        "communication",
+        "ICE officers"
+      ],
+      "texte": "And now, standing in front of the agents, Mateo’s fears have come true. The agent’s voice cuts through the tension. But the words spoken to him are in Spanish, not English. This catches Mateo off guard. The fact that the agent is speaking Spanish isn’t random. While fluency in Spanish isn’t a requirement for all ICE agents, many officers in areas with large Spanish-speaking populations undergo basic language training. Since we’re in Dallas, Texas – a city where roughly 1.6 million people speak Spanish at home – ICE agents are often fluent in Spanish. Just like Agent Cruz. At that moment, the language almost feels like a bridge between the agent and Mateo – a subtle acknowledgment that this is a man just doing his job. But that doesn’t make this any easier."
+    },
+    {
+      "id": 23,
+      "debut": 869.76,
+      "fin": 899.59,
+      "temps_estime": true,
+      "titre": "Right to remain silent, asking for a lawyer, and arrest",
+      "resume": "Mateo remembers his rights and keeps quiet. The agent tells him he is not required to speak with them but they are authorized to arrest him, and Mateo says he wants to speak to a lawyer. The agent signals the others to proceed and Mateo is taken in.",
+      "mots_cles": [
+        "right to remain silent",
+        "lawyer request",
+        "arrest",
+        "Mateo",
+        "authorized to arrest",
+        "legal rights",
+        "ICE agent",
+        "taken in"
+      ],
+      "texte": "Mateo opens his mouth to speak, but he remembers his rights. He knows enough to keep quiet – to avoid saying anything that could be used against him. The agent tells him, “You aren’t required to speak with us, but we are authorized to arrest you and take you in.” Then, he moves closer to Mateo. “I want to speak to a lawyer,” Mateo finally says, his voice surprisingly steady despite the circumstances. The words are his right, and even though he’s terrified of what’s next, he knows they’re all he has. The agent nods slightly as if acknowledging the request, and gestures for the others to proceed. Mateo is taken in."
+    },
+    {
+      "id": 24,
+      "debut": 899.59,
+      "fin": 916.17,
+      "temps_estime": true,
+      "titre": "ICE arrests of Mexican nationals, 2020 to 2024",
+      "resume": "Mateo's arrest is compared to the 144,000 people from Mexico arrested by ICE between 2020 and 2024, the highest number from any country. Honduras ranks second with just under 51,000, almost three times fewer than Mexico.",
+      "mots_cles": [
+        "Mexico",
+        "144,000 arrests",
+        "Honduras",
+        "51,000",
+        "2020-2024",
+        "arrests by country",
+        "ICE statistics"
+      ],
+      "texte": "Just like the 144,000 people from Mexico arrested by ICE between 2020 and 2024 – the highest number of arrests from any country. In comparison, the second-highest, Honduras, saw significantly fewer arrests, with just under 51,000 – almost three times less than Mexico."
+    },
+    {
+      "id": 25,
+      "debut": 916.17,
+      "fin": 942.61,
+      "temps_estime": true,
+      "titre": "Company obligations after the raid",
+      "resume": "After Mateo is taken, the company must document the raid, including how many agents were involved, how they were dressed, who was detained and any property seized. It must also provide information on where he was taken, and its legal counsel assesses next steps such as communicating with ICE, reviewing the legality of the operation and notifying Mateo's family.",
+      "mots_cles": [
+        "post-raid documentation",
+        "company response",
+        "legal counsel",
+        "property seized",
+        "detainee location",
+        "notify family",
+        "review legality",
+        "employer"
+      ],
+      "texte": "After Mateo is taken, his company will face several immediate actions. First, it must document the details of the raid – how many ICE agents were involved, how they were dressed, any individuals detained, and any property seized. Since Mateo was arrested, the company will also need to provide information about where he was taken. The company’s legal counsel will then assess the next steps, which could include communication with ICE, reviewing the legality of the operation, and notifying Mateo’s family."
+    },
+    {
+      "id": 26,
+      "debut": 942.61,
+      "fin": 960.76,
+      "temps_estime": true,
+      "titre": "ICE post-raid debrief and transport to detention",
+      "resume": "The agents return to their command center for a post-raid debrief on how the operation unfolded, any safety issues, and what was seized. They also gather a report on Mateo and start the process of transporting him to the appropriate detention center.",
+      "mots_cles": [
+        "post-raid debrief",
+        "command center",
+        "report",
+        "seized items",
+        "safety issues",
+        "transport",
+        "detention center",
+        "arrest documentation"
+      ],
+      "texte": "As for the ICE agents, they return to their command center. They’ll conduct a post-raid debrief, discussing how the operation unfolded, evaluating any safety issues, and documenting everything they seized and the arrest they made. They’ll also gather a report on Mateo and initiate the process of transporting him to the appropriate detention center."
+    },
+    {
+      "id": 27,
+      "debut": 960.76,
+      "fin": 990.4,
+      "temps_estime": true,
+      "titre": "Detention intake, court proceedings and bond",
+      "resume": "At the detention center Mateo's identification documents are taken, he is fingerprinted and he is held in custody while awaiting proceedings. Because his case warrants regular court deportation proceedings he has the right to see a judge, and his case is reviewed to decide whether he can be released on bond; bond is not available to everyone, especially people with criminal records or previous deportations.",
+      "mots_cles": [
+        "detention center",
+        "fingerprinting",
+        "identification documents",
+        "bond",
+        "deportation proceedings",
+        "immigration judge",
+        "custody",
+        "previously deported",
+        "criminal record"
+      ],
+      "texte": "At the detention center, Mateo’s identification documents will be taken, and he will be fingerprinted and placed in custody while awaiting further legal proceedings. Since Mateo’s case warrants regular court deportation proceedings, he’ll have the right to see a judge. While in detention, Mateo will be kept under supervision, as his case is reviewed to determine the next steps. This includes whether he can be released on bond or if he must remain in custody during legal proceedings. Bond isn’t available to everyone, especially those with criminal records or who have been previously deported."
+    },
+    {
+      "id": 28,
+      "debut": 990.4,
+      "fin": 1018.59,
+      "temps_estime": true,
+      "titre": "Deportation hearings, fear interviews and the court backlog",
+      "resume": "Mateo will face deportation hearings where he can present his case. Fear interviews, which assess risk of harm in the home country, exist for some detainees but not for him as part of a regular judicial deportation process. He can fight the deportation, but U.S. immigration courts have a backlog of 3.6 million cases, so the battle can last years during which he cannot work.",
+      "mots_cles": [
+        "deportation hearings",
+        "fear interview",
+        "immigration court backlog",
+        "3.6 million cases",
+        "fight deportation",
+        "cannot work",
+        "judicial deportation",
+        "legal battle"
+      ],
+      "texte": "Mateo will then face deportation hearings where he can present his case. In some cases, detainees may be eligible for a fear interview, which assesses whether they’re at risk of harm if returned to their home country. Mateo, as part of a regular judicial deportation process, can’t ask for this. He can, however, fight the deportation, which could result in a lengthy legal battle. That’s because the U.S. immigration courts have a backlog of 3.6 million cases. During this battle, which can last for years, he won’t be able to work."
+    },
+    {
+      "id": 29,
+      "debut": 1018.59,
+      "fin": 1058.16,
+      "temps_estime": true,
+      "titre": "Removal to Mexico, re-entry bans and the cycle of re-arrest",
+      "resume": "If ICE determines Mateo has no legal right to stay, he will be deported to Mexico, likely by bus, and banned from re-entering the U.S. for several years, most often 10 years but sometimes permanently. Many deported people try to return for work, family or to escape hardship, which leads to re-arrest, detention and deportation again, with harsher conditions the second time.",
+      "mots_cles": [
+        "deportation to Mexico",
+        "re-entry ban",
+        "10-year ban",
+        "permanent ban",
+        "re-arrest",
+        "repeated deportation",
+        "harsher conditions",
+        "by bus",
+        "cycle"
+      ],
+      "texte": "Some detainees can’t even stay in the U.S. in the interim. If ICE determines that Mateo has no legal right to stay in the U.S., he’ll be deported to his country of origin – in this case, Mexico. He’ll likely be taken there by bus, given Mexico’s proximity. He’ll also be banned from re-entering the U.S. for several years. Most bans are for 10 years, but they can also be permanent. Still, many individuals caught in these raids eventually attempt to re-enter the U.S., driven by the need to work, be with family, or escape hardship in their home country. However, this often leads to the same cycle. Arrest, or in this case, re-arrest. Detention. And then deportation. And individuals who’ve already been deported face much harsher conditions the second time around."
+    },
+    {
+      "id": 30,
+      "debut": 1058.16,
+      "fin": 1074.46,
+      "temps_estime": false,
+      "titre": "Closing questions and video recommendation",
+      "resume": "The narrator asks whether ICE raids are an effective enforcement tool or create bigger issues, and whether the way operations are conducted should change, and invites comments. The video ends by recommending another video about ways people cross the Mexican-American border illegally.",
+      "mots_cles": [
+        "ICE raids effectiveness",
+        "enforcement policy",
+        "comments",
+        "viewer questions",
+        "outro",
+        "border crossing video",
+        "Mexican-American border"
+      ],
+      "texte": "Are ICE raids an effective enforcement tool, or do they create bigger issues? Should there be changes to how these operations are conducted, or is the system working as intended? Let us know in the comments below. Now go check out Insane Ways People Cross The Mexican-American Border Illegally or click on this video instead."
+    }
+  ]
+}
