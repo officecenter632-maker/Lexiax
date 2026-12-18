@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "video_id": "_a5kAltzAZ8",
+  "titre_video": "I Tried Kerbal Space Program For The First Time || KPS Gameplay Challenge",
+  "duree_s": 695.04,
+  "avancement": {
+    "lignes_traitees": 166,
+    "fin_traitee_s": 695.04,
+    "nb_lignes_total": 166,
+    "complet": true
+  },
+  "nb_segments": 20,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.24,
+      "fin": 20.08,
+      "temps_estime": false,
+      "titre": "Intro: the Infographics Show lab rat tries KSP",
+      "resume": "The host introduces another let's play in which The Infographics Show's expendable writer tries popular games. He was bad at Minecraft, and the question is whether he does better at Kerbal Space Program. The pandemic limits the challenges they can run.",
+      "mots_cles": [
+        "Kerbal Space Program",
+        "KSP",
+        "let's play",
+        "Infographics Show",
+        "challenge",
+        "Minecraft",
+        "pandemic",
+        "intro"
+      ],
+      "texte": "It's time for another let's play featuring The Infographics Show's favorite lab rat. Thanks to a pandemic we're a bit limited on the challenges we can send our most expendable writer on, so instead we're having him try out some of the net's favorite games! Turns out, he was pretty bad at minecraft, but is he any better at Kerbal Space Program? Stay tuned and find out!"
+    },
+    {
+      "id": 2,
+      "debut": 20.08,
+      "fin": 44.0,
+      "temps_estime": false,
+      "titre": "Why he wanted to play KSP",
+      "resume": "The writer says KSP had been on his Steam wishlist and he is glad Infographics bought it for him. He loves space and sandbox games and knows some spaceflight from general knowledge and a friend who worked at NASA and then the ESA. He jokes that she would not reveal where the aliens are.",
+      "mots_cles": [
+        "Steam wishlist",
+        "sandbox games",
+        "space",
+        "NASA",
+        "ESA",
+        "friend",
+        "aliens",
+        "motivation"
+      ],
+      "texte": "Alright, Kerbal Space Program- now this game I've had my eye on for a while. It was actually sitting on my steam wishlist so I was kind of stoked for Infographics to buy me a copy and have me play it as a challenge. I love space, and I love sandbox style games, plus I know about space flight already from my general knowledge and the fact that one of my friends used to work for NASA before moving to Europe to work for the ESA. No, I don't know where the aliens are at, and she wouldn't tell me."
+    },
+    {
+      "id": 3,
+      "debut": 44.0,
+      "fin": 58.96,
+      "temps_estime": false,
+      "titre": "Watching tutorials and installing mods",
+      "resume": "To avoid the pain of playing blind as with Minecraft, he watches tutorials first. The player in the tutorial recommended some mods, which he installs to make the game easier before starting to conquer space Kerbal style.",
+      "mots_cles": [
+        "tutorials",
+        "mods",
+        "preparation",
+        "learning curve",
+        "Minecraft",
+        "Kerbal style",
+        "beginner"
+      ],
+      "texte": "Ok, so I figured I'd watch some tutorials before hopping on and avoid some of the pain of jumping into the game blind like I did with Minecraft, and the guy I was watching playing recommended a few mods so I installed them to make life easier for myself. Next, it was time to conquer space- Kerbal style."
+    },
+    {
+      "id": 4,
+      "debut": 58.96,
+      "fin": 83.76,
+      "temps_estime": false,
+      "titre": "First mission: launching a rocket",
+      "resume": "The first mission is to launch a rocket with only about three parts. The booster accelerates so hard that Jeb is pressed against the capsule, and the parachute opens only a few inches from the ground. He says Jeb rode the rocket to near doom like a pro.",
+      "mots_cles": [
+        "first mission",
+        "launch",
+        "rocket",
+        "Jeb",
+        "Jebediah",
+        "parachute",
+        "acceleration",
+        "capsule"
+      ],
+      "texte": "First mission, launch a rocket. Simple enough, especially given the fact that I have like three rocket parts to work with. (use video 1) I fired up my booster and in seconds my Kerbal was having to peel his face off the interior of the capsule thanks to the incredible acceleration. I nearly panicked though when after deploying my chute it decided to not open up until the rocket was like six inches from the ground. I owe Jeb a cold one, he rode a rocket to nearly certain doom like a pro."
+    },
+    {
+      "id": 5,
+      "debut": 83.76,
+      "fin": 111.04,
+      "temps_estime": false,
+      "titre": "Why astronauts float: orbit as free fall",
+      "resume": "For the orbit Kerbin mission he explains that reaching orbit means moving sideways as fast as the planet pulls you down. Astronauts are weightless because they are in perpetual free fall, always missing the planet thanks to sideways momentum. He compares it to a free-falling elevator, except that an orbiting astronaut never hits the floor.",
+      "mots_cles": [
+        "orbit",
+        "free fall",
+        "weightlessness",
+        "horizontal speed",
+        "orbit Kerbin",
+        "elevator analogy",
+        "physics",
+        "momentum"
+      ],
+      "texte": "Next mission- orbit Kerbin. (use video 2) Alright, so to get into orbit I know that you have to move sideways as fast or faster than the planet is pulling you down. Astronauts only appear weightless in orbit because they're in free fall, perpetually 'missing' the planet as it pulls them down thanks to their sideways momentum. It's like when you're in an elevator that's in free fall and experience the same weightlessness- only an astronaut's body won't turn into jello on impact with the bottom floor because they never really stop falling, they just keep always missing the earth."
+    },
+    {
+      "id": 6,
+      "debut": 111.04,
+      "fin": 155.04,
+      "temps_estime": false,
+      "titre": "Reaching Kerbin orbit and re-entry scare",
+      "resume": "He launches on a diagonal trajectory with lots of horizontal speed instead of going straight up, using the Kerbal Engineer addon and a delta V subway map for Kerbin. Flying is hairy but he reaches orbit, grabs the science from the goo canisters to avoid losing it, and deorbits with a retrograde burn. The goo canisters still explode on re-entry, scaring him.",
+      "mots_cles": [
+        "gravity turn",
+        "delta V",
+        "subway map",
+        "Kerbal Engineer",
+        "orbit",
+        "goo canisters",
+        "science",
+        "re-entry",
+        "retrograde burn"
+      ],
+      "texte": "So, I had to launch up on a trajectory with a lot of horizontal speed. Now, you can go straight up and then at the apex of your trajectory start pushing sideways, but that's like walking along the sides of a square building to get from one side to the other. You can cheat instead by cutting the distance roughly in half and just go diagonal. Thanks to the Kerbal engineer addon I could see the delta V I needed to achieve orbit, and I got the Kerbin values from a handy dandy subway map I found online. Actually flying the rocket was a bit hairy, but we got into orbit no problem. Then, I snatched up my science from the goo canisters because the tutorial I watched online warned about stuff getting vaporized on re-entry, and then fired my engine retrograde to drop out of orbit. Sure enough, the goo canisters exploded and I panicked for a moment thinking my capsule was going kablam."
+    },
+    {
+      "id": 7,
+      "debut": 155.04,
+      "fin": 239.36,
+      "temps_estime": false,
+      "titre": "Mun flyby attempt 1: unstable rocket and Bob's survival",
+      "resume": "For a Munar flyby he sends a two-man crew, Jebediah and Bob, on a multi-stage liquid fuel rocket. At about 8,000 meters it flips end over end as fuel drain shifts the center of gravity, and he forgot a capsule parachute. Both Kerbals bail out; Jeb's chute opens but Bob has none and survives the ocean splashdown by firing his RCS jetpack.",
+      "mots_cles": [
+        "Mun flyby",
+        "Jeb",
+        "Bob",
+        "center of gravity",
+        "unstable rocket",
+        "parachute",
+        "RCS jetpack",
+        "splashdown",
+        "multi-stage rocket"
+      ],
+      "texte": "My goal was a Munar landing, so the next step was to achieve a flyby of the Mun. (use video 3) I decided I'd fly a two man mission, bringing Jebediah and Bob along so that Bob could do handy science stuff. I used my handy delta v subway map again and built a multi-stage rocket with liquid fuel boosters- I decided the solid fuel boosters were overkill for my current needs and made my rockets a bit uncontrollable. Well, everything was going great until about 8,000 meters when the rocket started flipping end over end. I realized that in this current design, as the fuel drained it changed the center of gravity of the rocket and made it extremely unstable in thick atmosphere. Oh, also, I forgot to put a parachute on the capsule. I was determined to save my Kerbal's lives though, so I decoupled the capsule and decided that the only way to survive was to jump for it. Now, Jeb's parachute opened no problem, and he floated serenely down, enjoying the view of an out of control rocket loaded with fuel flying around over his head. Bob however, well I don't know if it's a bug or maybe only pilots get parachutes, but Bob had no chute. Moving at 50 meters a second towards a very pancakey death on the ocean, all Bob could do was put his helmet back on- safety first, kids- and then start firing his RCS jetpack as furiously as he could. That shaved like a whole 1 meter per second off his fall speed, but incredibly, Bob survived his splash down! Nevermind that at those speeds a human would have had every bone in their body shattered, and their shins would've ended up in their skull if they hit feet first- somehow Bob actually survived."
+    },
+    {
+      "id": 8,
+      "debut": 239.36,
+      "fin": 283.92,
+      "temps_estime": false,
+      "titre": "Mun flyby attempt 2: running out of delta V",
+      "resume": "The second attempt is a one-man mission with a lighter design and a parachute. Orbit goes well, but during the Munar injection burn the delta V runs out even though his subway map said the final stage had enough. He reverts to the vehicle assembly building and jokes that real missions could do the same and save taxpayer billions.",
+      "mots_cles": [
+        "Munar injection burn",
+        "delta V",
+        "inefficient orbit",
+        "revert",
+        "vehicle assembly",
+        "subway map",
+        "attempt 2",
+        "taxpayer"
+      ],
+      "texte": "My rocket needed a redesign, and Bob needed a loooong vacation. So it was Mun shot number 2 for me. (use videos 4 and 5) Attempt number 2, a one-man mission because Bob and I weren't exactly on speaking terms. New, lighter and improved design, featuring an honest-to-god parachute on the capsule for a safe return this time! Lift off and orbit went without a hitch, but when I began my Munar injection burn I kind of realized... my delta v was looking pretty low. I knew I hadn't exactly achieved the most efficient orbit in the world, but according to my delta v subway map of the Kerbal system, I should've had more than enough delta v in my final stage to fly by the mun. With the engine sputtering to a stop, it was time to revert to vehicle assembly- wouldn't it be nice if real missions could do the same? Would save billions in tax payer dollars that's for sure."
+    },
+    {
+      "id": 9,
+      "debut": 283.92,
+      "fin": 307.68,
+      "temps_estime": false,
+      "titre": "Mun flyby attempt 3: still short on fuel",
+      "resume": "In attempt 3 he skips recording the liftoff, completes the Munar injection but again lacks fuel to deorbit and return. After more tinkering he is still short on delta V and wonders whether his delta V map is outdated across KSP versions.",
+      "mots_cles": [
+        "attempt 3",
+        "Munar injection",
+        "deorbit",
+        "delta V map",
+        "KSP versions",
+        "fuel shortage",
+        "revert"
+      ],
+      "texte": "Ok, attempt number 3! (Use video 6) I skipped recording the liftoff this time because you guys get it by now, and I successfully completed a munar injection burn- only to realize that I again was short on go-juice to deorbit and land back home. Once more, revert to assembly. Time for more tinkering- I'm still coming up short in delta v. There's been so many versions of KSP I found out, that maybe I was using an old delta v map or something?"
+    },
+    {
+      "id": 10,
+      "debut": 307.68,
+      "fin": 345.68,
+      "temps_estime": false,
+      "titre": "Mun flyby attempt 4: overengineered success and awe",
+      "resume": "Attempt 4 is deliberately overengineered with plenty of fuel, and it works: he reaches the Mun and has enough to come home. Cruising a few thousand meters above the surface he reflects on how awe inspiring spaceflight is despite the modest graphics, and wishes he had been on an Apollo mission.",
+      "mots_cles": [
+        "attempt 4",
+        "Mun flyby",
+        "overengineered",
+        "fuel",
+        "Munar surface",
+        "graphics",
+        "Apollo",
+        "awe",
+        "spaceflight"
+      ],
+      "texte": "Attempt number 4! (use video 7) Alright, this time I know I overengineered this mission, with more than enough fuel. If I came up short again, my flying and engineering skills must really suck. But no, I managed to make it out to the moon and had more than enough fuel to deorbit and make it back home. As I was cruising within a few thousand meters of the Munar surface though, I couldn't help but think of how awe inspiring this all was. I mean, I know the graphics are not the best- and they really can't be in games like this or it'll melt your computer- but there is just something about space flight that's so awesome. I would've given anything to have been on one of the original Apollo missions, since apparently the USA has given up on doing anything awesome in space."
+    },
+    {
+      "id": 11,
+      "debut": 345.68,
+      "fin": 375.04,
+      "temps_estime": false,
+      "titre": "Deorbit burn at apoapsis and flying through Kerbin",
+      "resume": "After leaving the Mun's sphere of influence he fires the deorbit burn at apoapsis, which is more fuel efficient. When he speeds up time the ship passes straight through Kerbin and out the other side, which he attributes to the simulation running in chunks. He declares the mission accomplished anyway.",
+      "mots_cles": [
+        "apoapsis",
+        "deorbit burn",
+        "sphere of influence",
+        "time warp",
+        "physics bug",
+        "re-entry",
+        "fuel efficiency",
+        "mission accomplished"
+      ],
+      "texte": "After exiting the mun's sphere of influence, I waited to get to apoapsis and fired my deorbit burn. It's always best to fire at apoapsis since it's more fuel efficient, though to be honest I had so much fuel left over I could've been as sloppy and inefficient as I wanted to. Everything was going well until I sped up the game and... I flew straight through Kerbin and popped out the other side. I guess this is because the game simulates in chunks and if it's moving too fast it'll simulate straight through re-entry... you know what, as far as I'm concerned, this is a mission accomplished."
+    },
+    {
+      "id": 12,
+      "debut": 375.04,
+      "fin": 431.92,
+      "temps_estime": false,
+      "titre": "Mun landing design and Bob's fall on the launch pad",
+      "resume": "For the Mun landing he builds a multi-stage rocket with an injection stage and a combined descent and return stage, limited by his tech tree. He admits an Apollo-style lander would be better but that more boosters solve everything. While trying to grab free science from his new science module on the pad, Bob falls off the capsule onto the boosters and the ground.",
+      "mots_cles": [
+        "Mun landing",
+        "multi-stage rocket",
+        "tech tree",
+        "Apollo lander",
+        "boosters",
+        "science module",
+        "Bob",
+        "launch pad",
+        "EVA"
+      ],
+      "texte": "Time for a Mun landing! (use video 8) Alright, I designed a multi-stage rocket with a munar injection stage, and then a combined descent and return stage. My tech tree was kind of lacking, so I don't know if there's better tech out there to do this with, but I was stuck with what I had. This design was definitely inefficient, and building something more along the lines of an apollo lander would have been way better. But as I was quickly learning, this was kerbal space program, and there's no problem that can't be solved with more boosters. So sitting on the launch pad I decided I'd try to snag some quick science using my brand new science module. It's free science, so why not? I sent Bob out of the capsule and tried to sloooowwwllly edge him downwards to get in range of the science module so he could nab the science and reset it- I wanted to use it again in flight. And that's when Bob totally biffed it, falling off the capsule and smacking against the boosters before landing flat on his face on the ground. Ok, my science greed needed to get under control. I'm so sorry- again- Bob, I'll make it up to you one day..."
+    },
+    {
+      "id": 13,
+      "debut": 431.92,
+      "fin": 463.92,
+      "temps_estime": false,
+      "titre": "Landing attempts 2 and 3: gravity turn, fins and booster separators",
+      "resume": "In attempt 2 a gravity turn begun too early at about 9,000 meters flips the rocket. He adds fins and booster separators to stop a mid-air collision. In attempt 3 the fins and separation work, but the burn to orbit is very inefficient, so he does off-camera research for better tech.",
+      "mots_cles": [
+        "gravity turn",
+        "fins",
+        "booster separators",
+        "stability",
+        "attempt 2",
+        "attempt 3",
+        "inefficient orbit burn",
+        "research"
+      ],
+      "texte": "Attempt number 2, and I decided to just launch. Everything went peachy until about 9,000 meters, when I tried to do a gravity turn way too early and the whole thing flipped out of control. I figured I'd throw some fins on this bad boy and sort out the stability problems. Also, it couldn't hurt to put some booster separators on my big boosters. Last thing I needed was a mid-air collision. Ok, attempt no. 3, Rome wasn't built in a day. The fins worked great, booster separation went off without a hitch... and then I realized that my burn to orbit was hugely inefficient. Alright, I did some off-camera research to try to get better"
+    },
+    {
+      "id": 14,
+      "debut": 463.92,
+      "fin": 494.88,
+      "temps_estime": false,
+      "titre": "Landing attempt 4: fuel lines and one-man lander",
+      "resume": "Attempt 4 uses different boosters and fuel lines so the main engine fires with the boosters but draws their fuel, saving ascent stage fuel, and he switches to a one-man lander without Bob. The design is unstable and flips out of control, though the boosters looked slick.",
+      "mots_cles": [
+        "fuel lines",
+        "boosters",
+        "asparagus staging",
+        "one-man lander",
+        "unstable design",
+        "attempt 4",
+        "ascent stage",
+        "delta V"
+      ],
+      "texte": "tech and came back for attempt no.4. (use video 9) This time I'd use different boosters and fuel lines so that my main engine could fire at the same time as my boosters, but use fuel from the boosters rather than from its own reserve. This way I could gain all that acceleration without using any of my main ascent stage's fuel. Also, I switched to a one-man lander. Sorry Bob, but you gotta sit this one out. I can't spare the delta v and I was getting pretty sick at failing. Sadly the design was pretty unstable and inevitably flipped out of control. Too bad, because the boosters looked pretty slick."
+    },
+    {
+      "id": 15,
+      "debut": 494.88,
+      "fin": 522.32,
+      "temps_estime": false,
+      "titre": "Landing attempt 5: the big dumb brute-force rocket",
+      "resume": "He makes a completely new design, going bigger with new size fuel tanks and a new engine to brute force his way. Because the initial thrust to weight ratio would waste delta V low in the atmosphere he adds two boosters. He didn't expect the dumb-looking design to work, but it reaches orbit with delta V to spare.",
+      "mots_cles": [
+        "new fuel tanks",
+        "new engine",
+        "brute force",
+        "thrust to weight ratio",
+        "boosters",
+        "orbit",
+        "delta V to spare",
+        "redesign"
+      ],
+      "texte": "Ok, complete new design, time for a new attempt. (use video 10). This time I decided that bigger was better, and used the brand new size fuel tanks and a new engine to brute force my way to victory. The initial thrust to weight ratio was gonna kill my delta v though low in the atmosphere, so I strapped on a pair of boosters and lit that firecracker up. To be honest, I didn't expect this design to work for some reason, probably because it looks so... dumb. But, sometimes dumb just works, and I was in orbit with delta v to spare."
+    },
+    {
+      "id": 16,
+      "debut": 522.32,
+      "fin": 549.6,
+      "temps_estime": false,
+      "titre": "Valentina runs out of fuel on the Mun",
+      "resume": "His descent burn to the Mun is inefficient, so Valentina lands without enough fuel to return, and he reverts rather than leave her stranded. He notes he avoids crashing things but is bad at flying efficiently, loses count of attempts, and jokes that real NASA never screwed up this badly.",
+      "mots_cles": [
+        "Valentina",
+        "descent burn",
+        "fuel shortage",
+        "revert launch",
+        "efficiency",
+        "attempts",
+        "NASA",
+        "Mun landing"
+      ],
+      "texte": "Or so I thought. (use video 11). I'm pretty sure my descent burn to the mun was pretty inefficient, because by the time Valentina touched down she definitely did not have enough fuel to get back home. Rather than let poor V die on the mun alone, it was time to revert the launch once more. Man, I'm doing a good job of not crashing things which I feel is the most important part of this game, but I am crap at figuring out how to fly efficiently. Alright, attempt number... I forget to be honest. Let's all be grateful the real NASA didn't screw up this badly. (use videos 12 and 13)."
+    },
+    {
+      "id": 17,
+      "debut": 549.6,
+      "fin": 604.32,
+      "temps_estime": false,
+      "titre": "Jeb's Mun landing with a suicide burn",
+      "resume": "After a redesign Jeb ends up piloting, making him the first Kerbal on the Mun. The new design reaches orbit with spare fuel, he picks a landing spot on the sun side, avoids a giant crater with trajectory changes, and falls at over 100 meters per second toward the surface. A last-second suicide burn lands him at about 1 meter per second.",
+      "mots_cles": [
+        "Jeb",
+        "first Kerbal on the Mun",
+        "suicide burn",
+        "crater",
+        "landing site",
+        "piloted landing",
+        "descent",
+        "trajectory"
+      ],
+      "texte": "I had meant for Valentina to be the first Kerbal on the Mun, hashtag girlpower, but when I redesigned the whole ship I accidentally let Jeb pilot it. At this point, I just wanted to plant a damn flag on the damn Mun already, so it was mission go with Jeb enroute to be the first Kerbal to stand on a heavenly object. The new design worked pretty well and I even made it into orbit with some spare fuel in the ascent stage. That was good, because I was pretty sure I would need it for the descent on the Mun. I made it to the Mun in one piece and then eyeballed a good landing spot on the sun side, only to realize I was about to go over the edge of a giant crater so I fired to change my trajectory to just short of the crater. After a few burns to adjust my landing area, I screamed towards the surface at over 100 meters a second, waiting for a last second suicide burn to land safely. It was ballsy, but you know what- I have faith in the math, and the math didn't lie. The suicide burn was successful and I hit the surface at about 1 meter a second. Not too shabby for a piloted landing!"
+    },
+    {
+      "id": 18,
+      "debut": 604.32,
+      "fin": 657.44,
+      "temps_estime": false,
+      "titre": "Flag, bounces and the flight home with a re-entry light show",
+      "resume": "On the Mun he bounces, plants a flag and finds it isn't cheese, but with little science equipment there is little to do. For the return he burns straight back into Kerbin's sphere of influence instead of orbiting, then deorbits at apoapsis on fumes. The first burn is too steep, so he readjusts, and the landing stage burns up ahead of the capsule like Apollo, making an awesome light show.",
+      "mots_cles": [
+        "flag",
+        "Mun surface",
+        "return trip",
+        "sphere of influence",
+        "apoapsis",
+        "deorbit",
+        "re-entry",
+        "light show",
+        "Apollo"
+      ],
+      "texte": "Now it was time to do a few bounces, plant a flag, and discover that the Mun was not made out of cheese after all. Then, well, I hadn't really brought much science to do or anything, it was all pretty bare bones to be honest, so there wasn't much to do but fly home. Instead of flying straight into an orbit and wasting fuel, instead I got to a decent height and burned a trajectory straight back into Kerbin's sphere of influence. Then I flew back up to apoapsis and with literal fumes left in the tank managed to successfully deorbit- a bit too aggressively with my first burn putting me on a suicide run straight into Kerbin's surface at an extremely steep trajectory. I readjusted to something a little less.. 'suicidey', and time warped for a nice re-entry into the atmosphere. Much like the real apollo mission, I let my landing stage burn up in the atmosphere ahead of my capsule, leading to one heck of an awesome light show. Man, is there anything cooler than rockets, or re-entry? No, the answer is no."
+    },
+    {
+      "id": 19,
+      "debut": 657.44,
+      "fin": 682.56,
+      "temps_estime": false,
+      "titre": "Touchdown on Kerbin and mission accomplished",
+      "resume": "Jeb lands safely on Kerbin, though the Smart A.S.S. was left on retrograde so the capsule keeps flipping. The mission is complete and he compares his space program to the US's, joking that after half a century it has only sat in low Earth orbit.",
+      "mots_cles": [
+        "Kerbin landing",
+        "Smart A.S.S.",
+        "retrograde",
+        "capsule",
+        "mission completed",
+        "Mun landing accomplished",
+        "US space program",
+        "low Earth orbit"
+      ],
+      "texte": "A few minutes later Jebediah was back safely on the surface of Kerbin, except I realized I left the Smart A.S.S. On retrograde and his capsule kept flipping over trying to align retrograde. Oh well, Jeb was safe back home, even if it was the middle of nowhere, and my mission was completed. Mun landing accomplished, and my Kerbal space program was basically as advanced as the US's- despite the US having half a century to do something other than sit in low earth orbit."
+    },
+    {
+      "id": 20,
+      "debut": 682.56,
+      "fin": 695.04,
+      "temps_estime": false,
+      "titre": "Verdict: KSP over Minecraft and outro",
+      "resume": "He says he had a blast and liked KSP much better than Minecraft, though he will keep playing both long term. The video ends with suggestions to watch the 'I played Minecraft for the first time' video or another video.",
+      "mots_cles": [
+        "verdict",
+        "Kerbal Space Program",
+        "Minecraft",
+        "comparison",
+        "long term",
+        "outro",
+        "related videos",
+        "conclusion"
+      ],
+      "texte": "I had a blast with this one, I definitely liked KSP much better than Minecraft, though in the end, I feel like I'm going to be playing both games long term. Ready for more action? Check out I played Minecraft for the first time! Or watch this other video instead!"
+    }
+  ]
+}
