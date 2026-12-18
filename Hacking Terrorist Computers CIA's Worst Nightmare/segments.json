@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "video_id": "VqhptspcQx0",
+  "titre_video": "Hacking Terrorist Computers: CIA's Worst Nightmare",
+  "duree_s": 530.32,
+  "avancement": {
+    "lignes_traitees": 132,
+    "fin_traitee_s": 530.32,
+    "nb_lignes_total": 132,
+    "complet": true
+  },
+  "nb_segments": 21,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.08,
+      "fin": 13.76,
+      "temps_estime": false,
+      "titre": "Israeli jets launched toward Syria",
+      "resume": "Cold open: Israeli fighter jets and bombers cross the Syrian border after Mossad reports that North Korean nuclear scientists have been working in Syria. The pilots know world stability may depend on hitting the target in time.",
+      "mots_cles": [
+        "Israeli jets",
+        "Syrian border",
+        "Mossad",
+        "North Korean nuclear scientists",
+        "airstrike",
+        "Syria",
+        "weapons of mass destruction"
+      ],
+      "texte": "Israeli fighter jets and bombers are launched across the Syrian border. Reports from Mossad spies indicate that North Korean nuclear scientists have been working in Syria for some time now. The pilots know that the stability of the world may be at stake if they don’t hit their target in time."
+    },
+    {
+      "id": 2,
+      "debut": 13.76,
+      "fin": 64.08,
+      "temps_estime": false,
+      "titre": "Mossad watches Assad and the Syria-North Korea ties",
+      "resume": "In 2000 Mossad starts monitoring newly elected Syrian President Bashar al-Assad. After North Korean dignitaries visit Syria in 2001, evidence mounts that North Korea is helping Syria build a facility for weapons of mass destruction, which could threaten Israel and the world.",
+      "mots_cles": [
+        "Mossad",
+        "Bashar al-Assad",
+        "Syria",
+        "North Korea",
+        "2001 dignitaries",
+        "weapons of mass destruction",
+        "nuclear capabilities",
+        "Israel"
+      ],
+      "texte": "In 2000 Mossad, Israel’s foreign intelligence service, began closely observing the newly elected Syrian President Bashar al-Assad. They were unsure exactly what type of leader he would be, but soon after taking power, Assad met with some very unsettling people. In 2001 several North Korean dignitaries were welcomed into Syria. It was not clear what their true intentions were, but in the coming years, a secret would be uncovered that would force Israel to risk all-out war. Mossad continued to keep tabs on the Syria-North Korea relations when something truly scary was discovered. There was mounting evidence that North Korea was helping Syria develop some sort of facility capable of constructing weapons of mass destruction. At this point, it was only a rumor, but if Syria had nuclear capabilities, it could be disastrous for Israel and the rest of the world. Worse yet, if the nuclear weapons were being developed by North Korea it meant that their own agenda may have been at play in Syria."
+    },
+    {
+      "id": 3,
+      "debut": 64.08,
+      "fin": 93.12,
+      "temps_estime": false,
+      "titre": "2004 intercepts lead to al-Kibar",
+      "resume": "Israel and the United States dig deeper. In 2004 U.S. intelligence intercepts Syria-North Korea communications and the CIA traces the calls to a remote spot in the Syrian desert called al-Kibar, which Israel adds to its watchlist.",
+      "mots_cles": [
+        "2004 intercepted communications",
+        "CIA",
+        "al-Kibar",
+        "Syrian desert",
+        "watchlist",
+        "U.S. intelligence",
+        "Syria",
+        "North Korea"
+      ],
+      "texte": "In collaboration with the United States, Israel began to dig deeper. In 2004 U.S. intelligence intercepted several communications between Syria and North Korea. It was not entirely clear what was being discussed, but the CIA was eventually able to trace the calls to an isolated location in the Syrian desert. This area was called al-Kibar and it was immediately added to Israel’s watchlist. The question still remained, however. What were Syria and North Korea working on in the desert? Could they be building weapons of mass destruction? More information was needed."
+    },
+    {
+      "id": 4,
+      "debut": 93.12,
+      "fin": 131.92,
+      "temps_estime": false,
+      "titre": "2006 Mossad operation in London",
+      "resume": "In 2006 Mossad launches a covert operation in London to recover intelligence and possibly assassinate a top Syrian official, probably Ibrahim Othman, head of Syria's Atomic Energy Commission. The documents are still classified, but the target held vital information that would lead to the bombing of al-Kibar.",
+      "mots_cles": [
+        "Mossad",
+        "London operation",
+        "2006",
+        "Ibrahim Othman",
+        "Atomic Energy Commission of Syria",
+        "covert operation",
+        "classified documents",
+        "assassination"
+      ],
+      "texte": "Then in 2006 Mossad launched a covert operation to recover intelligence and assassinate a top Syrian official. This would occur in an unlikely location. The operation was not to be carried out in the Middle East but in London. Recent evidence suggests the man being targeted by Mossad was the head of the Atomic Energy Commission of Syria, Ibrahim Othman. The documents containing information about the mission are still classified, so it is not entirely clear if Othman was the person Israeli intelligence was after. Regardless of precisely who was being tracked by Mossad in London, one thing was for sure; this person had vital information that Israel desperately needed. And at the end of their daring operation, Israel would uncover secrets that would result in the bombing of al-Kibar."
+    },
+    {
+      "id": 5,
+      "debut": 131.92,
+      "fin": 160.64,
+      "temps_estime": false,
+      "titre": "Hotel break-in and the bugged computer",
+      "resume": "The Syrian official lands at Heathrow under a false name and is tailed by Israeli agents. While he is out at the embassy and shopping, the Neviot Division, specialists in infiltration and hacking, break into his hotel room and bug his computer to extract its data.",
+      "mots_cles": [
+        "Heathrow",
+        "false name",
+        "hotel room break-in",
+        "Neviot Division",
+        "hacking",
+        "bugged computer",
+        "Syrian official",
+        "surveillance"
+      ],
+      "texte": "The Syrian official landed at Heathrow Airport under a false name. Israeli agents followed him as he made his way to London. After the official checked into his hotel, several undercover agents set up locations in the area to monitor his activity and take the shot if needed. Eventually, they caught a break. The official left his hotel room to head to the Syrian embassy and go shopping in the city. While he was out, the agents broke into his room. Members of the Neviot Division, who specialize in infiltration and hacking, bugged the Syrian official’s computer and extracted as much information as they could from it."
+    },
+    {
+      "id": 6,
+      "debut": 160.64,
+      "fin": 183.92,
+      "temps_estime": false,
+      "titre": "Kidon standby and spyware installed on the laptop",
+      "resume": "Kidon Division assassins are also on the mission, but the plan never reaches that point. Shocked by what the computer contains, Mossad orders agents to gather more intelligence without alerting Syria, and they install software that lets Mossad monitor the device.",
+      "mots_cles": [
+        "Kidon Division",
+        "assassination unit",
+        "spyware",
+        "remote monitoring",
+        "Mossad",
+        "computer intelligence",
+        "covert surveillance",
+        "Syrian official"
+      ],
+      "texte": "There were also other agents on this mission. They were part of the Kidon Division who specialized in the assassination of high-profile targets. It would seem that the plan may have been to assassinate the Syrian official, but it never came to that. Instead, the information found on the official’s computer shocked Mossad. The agents were ordered to gather as much intelligence as they could without alerting Syria that they were on to them. They installed software that gave Mossad access to the system and allowed them to monitor the activity on the device."
+    },
+    {
+      "id": 7,
+      "debut": 183.92,
+      "fin": 215.76,
+      "temps_estime": false,
+      "titre": "Blueprints reveal the al-Kibar nuclear reactor",
+      "resume": "Analysts find hundreds of photos and blueprints of the nearly finished al-Kibar facility. A photograph shows North Korean nuclear official Chon Chibu meeting Ibrahim Othman, proving the site is a plutonium-enrichment nuclear plant built jointly by North Korea and Syria.",
+      "mots_cles": [
+        "al-Kibar",
+        "blueprints",
+        "photographs",
+        "Chon Chibu",
+        "Ibrahim Othman",
+        "plutonium",
+        "nuclear plant",
+        "North Korea Syria cooperation"
+      ],
+      "texte": "As the analysts at Mossad sifted through the data, they were horrified at what they found. Right there in front of them were hundreds of pictures and blueprints of the al-Kibar facility. It seemed to be nearing completion, and what it was being built for was Israel’s worst nightmare. In one photograph, North Korean nuclear official Chon Chibu met with Ibrahim Othman. This could only mean one thing. North Korea and Syria were in fact working together to create some type of military site within Syrian borders. And all evidence suggested that the mysterious facility being built at al-Kibar was in fact a nuclear plant to enrich plutonium."
+    },
+    {
+      "id": 8,
+      "debut": 215.76,
+      "fin": 246.08,
+      "temps_estime": false,
+      "titre": "Prime Minister informed and Iran's funding exposed",
+      "resume": "Mossad briefs Israel's Prime Minister on the threat on its border. It also emerges that Iran has been funneling about one billion dollars into the Syria-North Korea nuclear venture as a backup in case its own enrichment program failed.",
+      "mots_cles": [
+        "Israeli Prime Minister",
+        "Iran",
+        "one billion dollars",
+        "funding",
+        "enrichment program",
+        "North Korean scientists",
+        "Syria",
+        "weapons of mass destruction"
+      ],
+      "texte": "At this point, Mossad informed the Prime Minister of the threat being constructed just beyond Israel’s borders. North Korean nuclear scientists were actively working in Syria to help finish the facility, which would allow them to create weapons of mass destruction. But there was even worse news coming to light. Another player in the construction of al-Kibar was being uncovered, and it was one of the last people Israel wanted to be involved with. Iran had been funneling money into the Syria-North Korean nuclear venture this whole time. They did this in case their own enrichment program failed. It was estimated that Iran had invested around one billion dollars in the project."
+    },
+    {
+      "id": 9,
+      "debut": 246.08,
+      "fin": 262.8,
+      "temps_estime": false,
+      "titre": "Spies infiltrate the site disguised as workers",
+      "resume": "Needing more information, Mossad sends spies disguised as workers into the facility. They gather details and take photographs, and find the site not yet complete but further along than Israel had hoped.",
+      "mots_cles": [
+        "Mossad spies",
+        "infiltration",
+        "disguised as workers",
+        "photographs",
+        "facility",
+        "al-Kibar",
+        "intelligence gathering"
+      ],
+      "texte": "Israel desperately needed to gather more information about the nuclear threat that was being constructed in Syria with the help of North Korea and Iran. Mossad sent spies to infiltrate the facility disguised as workers. They gathered more details and took pictures of the site. It was not yet completed but was further along than Israel had hoped."
+    },
+    {
+      "id": 10,
+      "debut": 262.8,
+      "fin": 282.8,
+      "temps_estime": false,
+      "titre": "Why Mossad sends in a commando unit",
+      "resume": "The spies' access is limited and Israel needs proof of what al-Kibar will produce. To avoid blowing the spies' cover, Mossad decides to send the Sayeret Matkal reconnaissance commandos to raid the site for hard evidence of nuclear development.",
+      "mots_cles": [
+        "Sayeret Matkal",
+        "commando raid",
+        "hard evidence",
+        "reconnaissance",
+        "Mossad",
+        "nuclear development",
+        "spies' cover"
+      ],
+      "texte": "However, the spies only had so much access to the facility, and Israel needed more detailed intel on what exactly would be made at al-Kibar. They didn’t want to blow the cover of their spies, so Mossad decided to send in a commando unit from the Sayeret Matkal reconnaissance division to raid the site. Their mission was to bring back hard evidence that the structure was being used for nuclear development."
+    },
+    {
+      "id": 11,
+      "debut": 282.8,
+      "fin": 328.88,
+      "temps_estime": false,
+      "titre": "Sayeret Matkal raid on al-Kibar",
+      "resume": "Without hard proof Israel cannot justify action, so 12 commandos are flown in at night by two helicopters. They photograph the site and collect soil samples, are spotted by Syrian soldiers, fight a firefight with suppressing fire and are evacuated safely.",
+      "mots_cles": [
+        "Sayeret Matkal",
+        "12 commandos",
+        "two helicopters",
+        "soil samples",
+        "night raid",
+        "firefight",
+        "extraction",
+        "al-Kibar"
+      ],
+      "texte": "The pictures of the facility were very suggestive, but without hard proof, Israel could not justify taking action. The commando team made up of 12 men went in at night. They were carried by two helicopters and dropped off just outside the facility. Using the cover of darkness, they made their way to al-Kibar. They stealthy moved through the facility doing their best not to engage any of the guards on duty. The commando team took pictures, but more importantly, collected soil samples to be analyzed. If the soil showed signs of radiation then Israel would have the evidence they needed to justify moving on al-Kibar. The commando team was in the middle of gathering additional intel when they were spotted by Syrian soldiers. A firefight broke out. The commandos covered one another as they made their way out of the facility. Using suppressing fire, they were able to evacuate to the extraction site where they were ferried back to safety. Although the team’s mission was cut short, they managed to"
+    },
+    {
+      "id": 12,
+      "debut": 328.88,
+      "fin": 353.28,
+      "temps_estime": false,
+      "titre": "Irradiated soil confirms the suspicions",
+      "resume": "Lab analysis in Israel finds the soil was irradiated, confirming that North Korean scientists were helping Syria build a nuclear facility. Israel fears completion could destabilize the region and even lead to nuclear war.",
+      "mots_cles": [
+        "irradiated soil",
+        "lab analysis",
+        "radiation",
+        "North Korean scientists",
+        "nuclear facility",
+        "regional destabilization",
+        "nuclear war"
+      ],
+      "texte": "take numerous photos and collect soil samples. Upon landing in Israel the soil was sent to a lab for analysis. When the results came back, it was as they had feared. The soil was irradiated. This confirmed all of Israel's suspicions. The North Korean scientists were there to help the Syrians build a nuclear facility. The cat was out of the bag. Israel knew that if the North Koreans and Syrians were allowed to complete their project, it could destabilize the whole region, perhaps even leading to a nuclear war."
+    },
+    {
+      "id": 13,
+      "debut": 353.28,
+      "fin": 382.24,
+      "temps_estime": false,
+      "titre": "U.S. and Israel disagree on an airstrike",
+      "resume": "The U.S. and Israel discuss bombing the site, but the CIA fears it would trigger war, while Israeli intelligence says a covert strike would draw no Assad retaliation. U.S. leaders prefer public condemnation, so Israel decides to strike without its biggest ally; the U.S. still claims it did not support it.",
+      "mots_cles": [
+        "United States",
+        "CIA",
+        "airstrike debate",
+        "Assad retaliation",
+        "covert strike",
+        "public condemnation",
+        "Israel",
+        "war risk"
+      ],
+      "texte": "There were talks between the United States and Israel about an airstrike on the facility, but to this day, the U.S. claims that they did not support what happened next. The fear from the CIA was that if the site was bombed, it would certainly lead to war. But Israeli intelligence assured them that if it were done covertly and not publicized, Assad would not retaliate. U.S. leaders were not convinced and preferred to condemn Syria publicly rather than take direct action. Israel felt this would have no effect on Syria’s decisions, and therefore, they were going to carry out the airstrike without the support of their biggest ally."
+    },
+    {
+      "id": 14,
+      "debut": 382.24,
+      "fin": 398.96,
+      "temps_estime": false,
+      "titre": "North Korean cargo ship at Tartus",
+      "resume": "Days before the planned attack, a North Korean cargo ship docks at the Syrian port of Tartus. Its shipment is labeled as cement, but it could disguise critical equipment or nuclear materials destined for al-Kibar.",
+      "mots_cles": [
+        "North Korean cargo ship",
+        "Tartus",
+        "cement shipment",
+        "nuclear materials",
+        "Syrian port",
+        "al-Kibar"
+      ],
+      "texte": "As Israel planned their bombing mission into Syria, a new threat began to unfold. Days before the planned attack, a North Korean cargo ship docked at the Syrian port of Tartus. The shipment it was carrying was labeled as cement, but this could have been a disguise for critical equipment or even nuclear materials that were being brought to the al-Kibar facility."
+    },
+    {
+      "id": 15,
+      "debut": 398.96,
+      "fin": 408.32,
+      "temps_estime": false,
+      "titre": "Israel decides it is time to strike",
+      "resume": "Israel concludes it has enough evidence to justify action: the North Korea-Syria collaboration, the photographic evidence and the irradiated soil.",
+      "mots_cles": [
+        "decision to strike",
+        "evidence",
+        "North Korea Syria collaboration",
+        "photographic evidence",
+        "irradiated soil",
+        "Israel"
+      ],
+      "texte": "Israel decided that it was time to strike. Between the North Korea and Syria collaboration, the photographic evidence, and the irradiated soil, they had enough evidence to justify their next move."
+    },
+    {
+      "id": 16,
+      "debut": 408.32,
+      "fin": 454.4,
+      "temps_estime": false,
+      "titre": "Operation: the September 6, 2007 airstrike",
+      "resume": "On September 6, 2007, ten F-15I Ra'am jets with laser-guided bombs, escorted by F-16I Sufa fighters, use electronic warfare to take over Syrian air defenses and feed them false data. They destroy the Tall al-Abuad radar site, then Shaldag commandos laser-designate al-Kibar and it is destroyed with no Israeli losses.",
+      "mots_cles": [
+        "September 6 2007",
+        "F-15I Ra'am",
+        "F-16I Sufa",
+        "electronic warfare",
+        "Syrian air defense",
+        "Tall al-Abuad radar",
+        "Shaldag commandos",
+        "laser-guided bombs"
+      ],
+      "texte": "On September 6, 2007, Israel launched ten F-15I Ra'am fighter jets armed with laser-guided bombs. They were escorted by a squadron of F-16I Sufa fighter jets. In order to mask their flight path, Israel used electronic warfare to take over Syrian air-defense systems and fed them false data. They made it appear that the skies were clear when in fact the strike force was well on its way. Their first target was a Syrian radar site at Tall al-Abuad. They destroyed it using conventional precision bombs and then moved on to their primary target. On the ground was a squad of Israeli Shaldag commandos that used a targeting laser to identify and sight the facility for the bombers. They waited at a safe distance until the bombs were dropped, then confirmed that the site had been destroyed, and made their way back to safety. All Israeli aircraft and soldiers returned home. The mission was a success."
+    },
+    {
+      "id": 17,
+      "debut": 454.4,
+      "fin": 476.64,
+      "temps_estime": false,
+      "titre": "Olmert's message to Assad via Turkey",
+      "resume": "Right after the bombing, Israeli Prime Minister Ehud Olmert asks the Turkish Prime Minister to relay a message to Assad: Israel will not allow a nuclear facility in the region, but no further action will follow if Syria stays quiet.",
+      "mots_cles": [
+        "Ehud Olmert",
+        "Turkish Prime Minister",
+        "message to Assad",
+        "de-escalation",
+        "nuclear facility",
+        "Syria silence",
+        "Israel"
+      ],
+      "texte": "Immediately after the bombing, Israeli Prime Minister Ehud Olmert contacted the Turkish Prime Minister and asked him to relay a message to Bashar al-Assad. The message stated that Israel would not allow a nuclear facility to be built in the region, but no further action would be taken against them at this time. It was also mentioned that Israel only wanted peace and that if Syria did not draw attention to what happened, neither would Israel, and everything could go back to normal."
+    },
+    {
+      "id": 18,
+      "debut": 476.64,
+      "fin": 495.28,
+      "temps_estime": false,
+      "titre": "Assad stays silent while North Korea condemns",
+      "resume": "The tactic works: Assad initially stays silent and seems to want the event kept quiet. North Korea condemns Israel first, calling it a dangerous provocation that violates Syrian sovereignty.",
+      "mots_cles": [
+        "Assad silence",
+        "North Korea condemnation",
+        "provocation",
+        "Syrian sovereignty",
+        "regional peace",
+        "Israel",
+        "airstrike aftermath"
+      ],
+      "texte": "This tactic worked as Assad initially remained silent. It seemed as if he wanted to keep what happened in Syria as quiet as possible. It was actually North Korea who condemned Israel’s actions first. In a statement, North Korean leaders said: “This is a very dangerous provocation little short of wantonly violating the sovereignty of Syria and seriously harassing the regional peace and security.”"
+    },
+    {
+      "id": 19,
+      "debut": 495.28,
+      "fin": 512.0,
+      "temps_estime": false,
+      "titre": "CIA director Hayden on the reactor's danger",
+      "resume": "In 2008 CIA director Michael Hayden says al-Kibar could have produced enough plutonium for one or two weapons per year, and that it closely resembled North Korea's Yongbyon Nuclear Scientific Research Center.",
+      "mots_cles": [
+        "Michael Hayden",
+        "CIA director",
+        "plutonium",
+        "one or two weapons per year",
+        "Yongbyon",
+        "North Korea",
+        "al-Kibar",
+        "2008"
+      ],
+      "texte": "The following year Michael Hayden, the director of the CIA, made it clear the danger that the North Korea-Syrian collaboration would have posed. He stated that the al-Kibar site could have produced “enough plutonium for one or two weapons per year” and that the facility was very similar to North Korea's Yongbyon Nuclear Scientific Research Center."
+    },
+    {
+      "id": 20,
+      "debut": 512.0,
+      "fin": 521.68,
+      "temps_estime": false,
+      "titre": "Conclusion: was bombing al-Kibar justified?",
+      "resume": "The narrator notes that whether Israel was right to bomb al-Kibar can be debated, but the site clearly threatened world stability and had to be dealt with one way or another.",
+      "mots_cles": [
+        "al-Kibar",
+        "Israel bombing debate",
+        "world stability",
+        "nuclear risk",
+        "conclusion",
+        "Syria"
+      ],
+      "texte": "Whether Israel was right to bomb the facility at al-Kibar or not can be debated. But there is no doubt that the site posed a risk to the stability of the world and needed to be addressed one way or the other."
+    },
+    {
+      "id": 21,
+      "debut": 521.68,
+      "fin": 530.32,
+      "temps_estime": false,
+      "titre": "Outro: suggested follow-up videos",
+      "resume": "Closing call to action recommending the videos about the North Korea vs United States 2021 military comparison and 50 facts about nuclear weapons.",
+      "mots_cles": [
+        "outro",
+        "North Korea vs United States",
+        "2021 military comparison",
+        "nuclear weapons facts",
+        "recommended videos"
+      ],
+      "texte": "Now watch “North Korea vs United States (USA) - 2021 Military / Army Comparison.” Or check out “50 Facts About Nuclear Weapons You Didn't Know.”"
+    }
+  ]
+}
