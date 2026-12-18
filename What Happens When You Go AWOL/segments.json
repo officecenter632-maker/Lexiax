@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "video_id": "CTsLdVvMev8",
+  "titre_video": "What Happens When You Go AWOL?",
+  "duree_s": 389.8,
+  "avancement": {
+    "lignes_traitees": 100,
+    "fin_traitee_s": 389.8,
+    "nb_lignes_total": 100,
+    "complet": true
+  },
+  "nb_segments": 14,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.81,
+      "fin": 28.17,
+      "temps_estime": false,
+      "titre": "The all-volunteer US military and its benefits",
+      "resume": "The US military prides itself on being an all-volunteer force, and data suggests volunteers outperform conscripts. Soldiers receive decent pay, medical benefits, and a generous education package meant to entice civilians to enlist.",
+      "mots_cles": [
+        "all-volunteer force",
+        "US military",
+        "conscripts",
+        "enlistment benefits",
+        "pay",
+        "medical benefits",
+        "education benefits"
+      ],
+      "texte": "The United States military has long prided itself on being an all-volunteer force, and data from around the world has proven time and time again that volunteer soldiers routinely outperform and outfight conscripted soldiers. American soldiers can enjoy decent- if not great- pay, medical benefits during and after serving, a very generous education benefits package, and a slew of other benefits all meant to entice everyday people to give up their normal lives and become a soldier."
+    },
+    {
+      "id": 2,
+      "debut": 28.17,
+      "fin": 50.54,
+      "temps_estime": false,
+      "titre": "Why soldiers go AWOL",
+      "resume": "Some soldiers find service too burdensome, realize military life is not for them, or object to combat deployment out of cowardice or morality. For many the drastic solution is to go AWOL, absent without leave. The narrator introduces the question of what happens next.",
+      "mots_cles": [
+        "AWOL",
+        "absent without leave",
+        "reasons for going AWOL",
+        "combat zone",
+        "cowardice",
+        "morality",
+        "military life"
+      ],
+      "texte": "But sometimes service is too much of a burden, or a new recruit realizes that military life simply isn't something they are cut out for. Perhaps a soldier objects to being sent to a combat zone either out of cowardice or on grounds of morality. For many of these soldiers, the only solution is a drastic one: to go AWOL, or absent without leave. But what happens when you go AWOL?"
+    },
+    {
+      "id": 3,
+      "debut": 50.54,
+      "fin": 84.4,
+      "temps_estime": false,
+      "titre": "How common AWOL is and what it means",
+      "resume": "Around 50,000 US service members went AWOL between 2001 and 2012 during the war on terror. The military defines AWOL as not being where ordered at the instructed time, so even being late to formation counts. Most cases are unintended, such as bad travel plans, and last a day or two, though some intend to leave permanently.",
+      "mots_cles": [
+        "AWOL statistics",
+        "50,000 service members",
+        "war on terror",
+        "AWOL definition",
+        "late to formation",
+        "unintended AWOL",
+        "permanent departure"
+      ],
+      "texte": "Between 2001 and 2012, during the height of the global war on terror, approximately 50,000 US service members went AWOL- either permanently or for short amounts of time. The military defines AWOL status as not being where ordered to be at the time instructed to be there, so technically being late to formation can count as being AWOL. Overwhelmingly most soldiers go AWOL for completely unintended reasons such as being stuck with bad travel plans, or are AWOL for only a day or two before returning to their unit. Some however go AWOL with the intention to leave the military permanently."
+    },
+    {
+      "id": 4,
+      "debut": 84.4,
+      "fin": 112.38,
+      "temps_estime": false,
+      "titre": "Thirty days, deserter status, and court-martial",
+      "resume": "After thirty days AWOL a soldier is officially listed as a deserter, and punishment depends on time gone and conduct meanwhile. Returning or being captured leads to a court-martial, a military-only court similar to a civilian one with notable exceptions. Punishments are proportionate to the violation.",
+      "mots_cles": [
+        "thirty days",
+        "deserter",
+        "court-martial",
+        "military court",
+        "apprehension",
+        "proportionate punishment",
+        "AWOL status"
+      ],
+      "texte": "Once AWOL you have thirty days to report back to duty before you are officially listed as a deserter, and the punishment you face varies depending on how long you were gone and what you did during that time. Once you return from AWOL status, or are captured by law enforcement, you will face a military court-martial, which is the same as a civilian court with some notable exceptions and is exclusively for military service members. Punishments can vary though, and as mentioned before are typically meted out proportionate to the violation."
+    },
+    {
+      "id": 5,
+      "debut": 112.38,
+      "fin": 130.36,
+      "temps_estime": false,
+      "titre": "Informal punishment for short AWOL",
+      "resume": "Going AWOL for a day or two may bring disciplinary action from the commanding officer, ranging from administrative and legal action to off-the-record punishments. These include harsh mandatory PT sessions and unpleasant chores.",
+      "mots_cles": [
+        "commanding officer",
+        "disciplinary action",
+        "off the record punishment",
+        "mandatory PT",
+        "chores",
+        "short AWOL",
+        "administrative action"
+      ],
+      "texte": "Going AWOL for a day or two might earn you disciplinary action from your commanding officer, and can vary depending on their own judgment from everything from administrative and legal action, to 'off the record' punishments such as harsh mandatory PT sessions and a bevy of very unpleasant chores that will make sure you no longer have any free time."
+    },
+    {
+      "id": 6,
+      "debut": 130.36,
+      "fin": 182.02,
+      "temps_estime": false,
+      "titre": "Article 87: missing movement",
+      "resume": "Under Article 87 of the UCMJ, missing a unit's movement or deployment is punished in two ways. A deliberate miss can bring dishonorable discharge, forfeiture of pay, reduction to lowest enlisted grade, and up to two years of confinement. A negligent miss can bring a bad-conduct discharge (Big Chicken Dinner) and up to one year; punishments can be cumulative.",
+      "mots_cles": [
+        "Article 87",
+        "UCMJ",
+        "missing movement",
+        "deployment",
+        "dishonorable discharge",
+        "bad-conduct discharge",
+        "Big Chicken Dinner",
+        "confinement"
+      ],
+      "texte": "Under Article 87 of the Uniform Code of Military Justice, or the laws which govern military service members, individuals who miss movements- or the departure of a soldier's unit for a deployment- can be punished in one of two ways. If a soldier misses the movement on purpose, as in refuses to deploy when ordered, they can be dishonorably discharged, have all pay and allowances forfeited for a period of time, be reduced to the lowest enlisted grade- the lowest rank in their service- or be confined for up to two years. If the soldier missed their deployment because of their own neglect, but not on purpose, they may receive a bad-conduct discharge- or Big Chicken Dinner as it's known in military parlance- forfeit pay and allowances for a period of time, be reduced to the lowest rank, or be confined for up to one year. It's important to note that punishments can be cumulative, so for example you may be forced to forfeit all pay for six months and be reduced in rank."
+    },
+    {
+      "id": 7,
+      "debut": 182.02,
+      "fin": 213.58,
+      "temps_estime": false,
+      "titre": "Article 86: failing to report to duty",
+      "resume": "Under Article 86, soldiers who fail to report to their place of duty, for example by being late, leaving early, or missing an appointment, face up to one month of confinement, reduction to lowest rank, and forfeiture of two-thirds pay for a month. These punishments are unlikely for occasional lateness but possible if it becomes a habit.",
+      "mots_cles": [
+        "Article 86",
+        "failure to report",
+        "late to work",
+        "leaving work early",
+        "new duty station",
+        "confinement one month",
+        "forfeiture of pay"
+      ],
+      "texte": "Under Article 86, soldiers who go absent without leave are subject to various penalties depending on the nature of their offense. Soldiers who fail to report to their appointed place of duty- as in being late for work, leaving work early, not reporting to a new duty station, or miss an appointment- can be subject to confinement for one month, reduction to the lowest rank, and forfeit two-thirds of their pay for one month. Harsh, but it's unlikely you'll face any of these punishments if you're just late to work a few times a month, but make it a habit and you could very well face one of these punishments, or multiple."
+    },
+    {
+      "id": 8,
+      "debut": 213.58,
+      "fin": 240.66,
+      "temps_estime": false,
+      "titre": "Leaving a post or guard duty",
+      "resume": "A soldier who leaves a post on guard or watch duty without intent to abandon it can face three months of confinement, reduction in rank, and forfeiture of two-thirds pay. If the soldier intended to abandon the post, penalties include a bad-conduct discharge, forfeiture of all pay, and six months of confinement.",
+      "mots_cles": [
+        "leaving post",
+        "guard duty",
+        "watch duty",
+        "abandon post",
+        "bad-conduct discharge",
+        "confinement three months",
+        "forfeiture of pay"
+      ],
+      "texte": "If a soldier leaves their post without authorization while on guard or watch duty, but does so without the intent to abandon that post, then they can face the following punishments: confinement for three months, reduction to lowest rank, and forfeiture of two-thirds pay for three months. If a soldier leaves their post but with the intent to actually abandon their post, the soldier could receive a bad-conduct discharge, forfeiture of all pay and allowances, reduction to the lowest rank, and confinement for six months."
+    },
+    {
+      "id": 9,
+      "debut": 240.66,
+      "fin": 280.78,
+      "temps_estime": false,
+      "titre": "Penalties by length of AWOL absence",
+      "resume": "Absence up to three days can bring one month of confinement; more than three but up to thirty days, six months. More than thirty days can bring dishonorable discharge, loss of all pay, and one year of confinement, plus eighteen more months if the soldier was apprehended.",
+      "mots_cles": [
+        "AWOL length",
+        "three days",
+        "thirty days",
+        "dishonorable discharge",
+        "apprehension",
+        "eighteen months",
+        "confinement",
+        "forfeiture of pay"
+      ],
+      "texte": "If a soldier goes absent for no more than three days they can face the following: confinement for one month, reduction to lowest rank, and forfeiture of two-thirds pay for one month. Going absent for more than three days but not more than thirty days can land you confinement for six months, reduction to the lowest rank, and forfeiture of two-thirds pay for six months. If a soldier goes awol for more than thirty days they can face dishonorable discharge, forfeiture of all pay and allowances, reduction to the lowest rank, and confinement for one year. If they are awol for more than thirty days and their official awol status is terminated by apprehension, meaning the soldier got caught, they face all the same penalties plus confinement for eighteen months."
+    },
+    {
+      "id": 10,
+      "debut": 280.78,
+      "fin": 294.0,
+      "temps_estime": false,
+      "titre": "AWOL to avoid field exercises",
+      "resume": "A soldier who goes AWOL only to avoid field exercises or maneuvers, without intending to leave permanently, can face a bad-conduct discharge, forfeiture of all pay and allowances, reduction to lowest rank, and six months of confinement.",
+      "mots_cles": [
+        "field exercises",
+        "maneuvers",
+        "avoiding duty",
+        "bad-conduct discharge",
+        "six months confinement",
+        "reduction in rank",
+        "AWOL"
+      ],
+      "texte": "If a soldier only goes awol to avoid field exercises or maneuvers, and not to permanently leave the military, that soldier can face a bad-conduct discharge, forfeiture of all pay and allowances, reduction to the lowest rank, and confinement for six months."
+    },
+    {
+      "id": 11,
+      "debut": 294.0,
+      "fin": 311.91,
+      "temps_estime": false,
+      "titre": "When AWOL becomes desertion",
+      "resume": "A soldier AWOL for more than thirty days can be considered a deserter, provided it is found they never intended to return. Desertion is the most serious offense, and punishment depends on how the soldier was discovered and why they deserted.",
+      "mots_cles": [
+        "desertion",
+        "deserter",
+        "intent not to return",
+        "thirty days",
+        "serious offense",
+        "military justice",
+        "AWOL"
+      ],
+      "texte": "Once a soldier is awol for more than thirty days they can officially be considered a deserter- although there is a prerequisite that they be found as having gone awol with no intention of ever returning. Desertion is the most serious of offenses, and punishments vary on how the soldier was discovered after deserting, and why they deserted."
+    },
+    {
+      "id": 12,
+      "debut": 311.91,
+      "fin": 348.25,
+      "temps_estime": false,
+      "titre": "Punishments for desertion",
+      "resume": "A deserter who turns themselves in faces dishonorable discharge, lowest rank, loss of pay, and two years of confinement; if apprehended it is three years. Deserting to avoid hazardous duty such as combat deployment brings five years, and desertion in wartime can bring a death sentence or life in prison.",
+      "mots_cles": [
+        "desertion punishment",
+        "turning yourself in",
+        "apprehended",
+        "hazardous duty",
+        "five years",
+        "death penalty",
+        "life in prison",
+        "wartime"
+      ],
+      "texte": "If a soldier willingly turns themselves in, they face a dishonorable discharge, reduction to the lowest rank, forfeiture of all pay and allowances, and confinement for two years. If the soldier is apprehended by law enforcement and does not willingly turn themselves in, they face the same punishments except a three year jail sentence instead of two years. If however a soldier deserted in order to avoid hazardous duty or shirk important service- such as a deployment to a combat zone- then they face all the previous punishments and a jail sentence of five years. If however a soldier deserts during a time of war, the military court has the right to sentence the soldier to death or life in prison."
+    },
+    {
+      "id": 13,
+      "debut": 348.25,
+      "fin": 379.81,
+      "temps_estime": false,
+      "titre": "Why the military rarely pursues deserters",
+      "resume": "Only about 5% of AWOL soldiers or deserters ever face punishment. Usually only those who draw attention to themselves, such as anti-war protesters, are caught. The military is happy to let low-morale troops go and train a replacement, since new volunteers are plentiful.",
+      "mots_cles": [
+        "5% punished",
+        "anti-war protesters",
+        "low morale",
+        "enforcement",
+        "replacement volunteers",
+        "deserters caught",
+        "cost of chasing deserters"
+      ],
+      "texte": "Surprisingly though, the US military very rarely ever goes after soldiers who go awol or desert, and only around 5% of awol soldiers or deserters ever face punishment. Typically only those who leave the military and then draw attention to themselves, such as by becoming anti-war protesters, are caught by law enforcement, with the military generally happy to let a low-morale troop go and save money by simply training a new one. With such attractive enlistment boons there's little reason for the military to waste time and money chasing down a deserter, a new volunteer is never far away."
+    },
+    {
+      "id": 14,
+      "debut": 379.81,
+      "fin": 389.8,
+      "temps_estime": false,
+      "titre": "Outro and audience question",
+      "resume": "The narrator asks viewers whether they would ever desert the military and why, and invites comments. The video closes with a request to like, share, and subscribe.",
+      "mots_cles": [
+        "viewer question",
+        "comments",
+        "like and subscribe",
+        "outro",
+        "desert the military",
+        "call to action"
+      ],
+      "texte": "Do you think you would ever desert the military? Why or why not? Let us know in the comments! And as always if you enjoyed this video don't' forget to Like, Share, and Subscribe for more great content!"
+    }
+  ]
+}
