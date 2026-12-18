@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "video_id": "4lHQCZtMLW0",
+  "titre_video": "How Does Real Life CSI ACTUALLY Solve Murders?",
+  "duree_s": 679.3,
+  "avancement": {
+    "lignes_traitees": 186,
+    "fin_traitee_s": 679.3,
+    "nb_lignes_total": 186,
+    "complet": true
+  },
+  "nb_segments": 19,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.3,
+      "fin": 31.26,
+      "temps_estime": false,
+      "titre": "The CSI Effect and unrealistic expectations",
+      "resume": "TV crime dramas lead viewers to expect a brilliant investigator to find every clue, identify a suspect and catch the killer within a 60 minute episode. This is called the CSI Effect, and experts worry that the public and even juries misunderstand how crimes are really solved.",
+      "mots_cles": [
+        "CSI effect",
+        "TV crime dramas",
+        "unrealistic expectations",
+        "juries",
+        "solving a murder",
+        "60 minute episode"
+      ],
+      "texte": "Thanks to the popularity of TV crime dramas, we might just have some unrealistic expectations about what it takes to solve a murder. We expect the handsome and brilliant investigator to find all of the elusive pieces of evidence at the scene, catch that obscure clue that’s revealed during the autopsy, put all of those details together to come up with a suspect, hunt down and capture the killer, and bring them swiftly to justice - all within a neat, 60 minute episode. Dubbed “The CSI Effect”, experts worry that the general public - and even juries - don’t understand the realities of solving a crime."
+    },
+    {
+      "id": 2,
+      "debut": 31.26,
+      "fin": 60.46,
+      "temps_estime": false,
+      "titre": "What really happens in a crime autopsy",
+      "resume": "Introduces the question of how real life CSI solves murders. Public knowledge of autopsies comes from sensational whodunnit shows and celebrity deaths, while in reality a great deal of work and expertise goes into determining how someone died, starting long before the body reaches the morgue.",
+      "mots_cles": [
+        "real life CSI",
+        "crime autopsy",
+        "whodunnit shows",
+        "foul play",
+        "cause of death",
+        "morgue",
+        "video introduction"
+      ],
+      "texte": "So, what really goes on during a crime autopsy? How does real life CSI solve murders? TV dramas like CSI tend to make solving a murder look like a piece of cake, and most of what the general public knows about crime autopsies comes from these sensational ‘whodunnit’ shows and high profile celebrity deaths. But in real life, there’s actually a tonne of work and expertise that goes into determining how someone died and if foul play was involved, and that work starts long before the body finds its way to the morgue for an autopsy."
+    },
+    {
+      "id": 3,
+      "debut": 60.46,
+      "fin": 100.07,
+      "temps_estime": false,
+      "titre": "What an autopsy is and when it is done",
+      "resume": "An autopsy is the internal and external examination of a body by a trained pathologist to determine the cause and circumstances of death. The College of American Pathologists recommends one for every death, but it is often skipped when the cause seems obvious or the family declines the 3 to 5 thousand dollar cost; for suspicious deaths it is essential legal evidence.",
+      "mots_cles": [
+        "autopsy definition",
+        "pathologist",
+        "College of American Pathologists",
+        "autopsy cost",
+        "suspicious death",
+        "legal evidence",
+        "cause of death"
+      ],
+      "texte": "An autopsy is the internal and external examination of a body after death, when a trained pathologist uses a variety of surgical techniques, laboratory tests and other strategies to determine the exact cause and circumstances of death. Even though the College of American Pathologists recommends that an autopsy be completed for every death, that doesn’t always happen - sometimes the cause of death seems obvious or the family declines to pay 3 to 5 thousand dollars to have an autopsy performed. But when a death is suspicious or the police suspect foul play, the autopsy is an essential part of the investigation and can provide important legal evidence that can help solve the crime or determine who is responsible for the victim’s death."
+    },
+    {
+      "id": 4,
+      "debut": 100.07,
+      "fin": 152.24,
+      "temps_estime": false,
+      "titre": "The medical examiner leads the crime scene",
+      "resume": "Contrary to TV, it is the medical examiner, not the detective, who assesses the scene, notices key details and decides what evidence to collect. The examiner helps organize the scene, defines the perimeter, secures evidence and coordinates the team, and links the body's location and position to the cause of death, as in the elderly man with a heart condition found by a snow shovel.",
+      "mots_cles": [
+        "medical examiner",
+        "crime scene",
+        "detectives on TV",
+        "scene perimeter",
+        "coordinating investigation",
+        "body position",
+        "heart attack example"
+      ],
+      "texte": "On TV, the heroic detectives always seem to be the ones who find that key piece of evidence at the scene, but in reality, it’s actually the same medical examiner who will later perform the autopsy that has the training and expertise to assess the scene, notice the important details and determine what evidence should be collected. The medical examiner is a leading member of the investigation team, and they actually help to organize the scene and coordinate the investigation. They are instrumental in defining the perimeter of the crime scene, securing the evidence, and coordinating and tracking the activities of the many other people involved in the investigation. It’s their job to uncover if a crime was committed, and to determine how the location and position of the body could be linked to the cause of death - for example, if an elderly man with a history of heart conditions is found dead in the snowbank next to a shovel outside of his home, it’s the medical examiner who will make the call that he likely suffered a heart attack while shovelling snow."
+    },
+    {
+      "id": 5,
+      "debut": 152.24,
+      "fin": 188.2,
+      "temps_estime": false,
+      "titre": "Scene investigation matters more than the autopsy",
+      "resume": "The medical examiner's work begins at the call about a suspicious death, and scene investigation is often more important than the autopsy itself. An autopsy on a healthy 30 year old with no toxicology findings may be inconclusive, but seeing the body next to an electrical outlet with a screwdriver reveals electrocution.",
+      "mots_cles": [
+        "scene investigation",
+        "autopsy limits",
+        "toxicology",
+        "electrocution example",
+        "cause of death",
+        "medical examiner call",
+        "healthy 30 year old"
+      ],
+      "texte": "The medical examiner’s job actually starts the moment they get the call informing them of a suspicious death, and there’s a mountain of work involved before they even get to the autopsy. In fact, scene investigation is often more important than the autopsy itself, and a thorough investigation may reveal the cause of death before the body even gets to the morgue. For example, an autopsy on a healthy 30 year old with no medical history and no toxicology findings may not be able to provide a firm cause of death. Only by attending the scene and noticing the body laying in a pool of water next to an electrical outlet with a screwdriver stuck in it can the medical examiner know for sure how the subject died."
+    },
+    {
+      "id": 6,
+      "debut": 188.2,
+      "fin": 210.35,
+      "temps_estime": false,
+      "titre": "First steps after the call about a body",
+      "resume": "As soon as the medical examiner is notified of a found body, they gather information before arriving: approximate age and gender, early signs of foul play, and, if the family has been notified, a medical and personal history of the deceased.",
+      "mots_cles": [
+        "medical examiner",
+        "body found",
+        "preliminary information",
+        "age and gender",
+        "medical history",
+        "early evidence of foul play"
+      ],
+      "texte": "As soon as the medical examiner gets the call that a body has been found, their work starts. Even before they get to the scene, they start to gather as much information about the body as possible. At the very least, they try to determine the approximate age and gender of the deceased and if there is any early evidence of foul play. If the deceased has already been identified and the family has been notified, the examiner will also start to gather a medical and personal history."
+    },
+    {
+      "id": 7,
+      "debut": 210.35,
+      "fin": 250.71,
+      "temps_estime": false,
+      "titre": "The medical examiner's scene toolkit",
+      "resume": "The examiner packs protective gear (apron, gloves, hair and shoe covers, face shield) to avoid contaminating the scene, comfort items like flashlights, rain gear and sunscreen, evidence supplies such as swabs, containers and bags, and documentation tools: pen and paper, tape recorder and camera.",
+      "mots_cles": [
+        "toolkit",
+        "protective equipment",
+        "contamination",
+        "evidence bags",
+        "swabs",
+        "camera",
+        "tape recorder",
+        "scene documentation"
+      ],
+      "texte": "Next, the medical examiner will get ready to head to the scene and will gather all of the tools and equipment they’ll need to complete their investigation. Among the many important items in their tool kit, they’ll make sure to have an apron, gloves, hair and shoe covers, and a face shield to protect the scene from contamination - and to protect themselves. Depending on the location of the scene and the weather, they may bring along things like flashlights, rain gear, bug spray and sunscreen to keep themselves as comfortable as possible during the often gruelling and always meticulous process. They’ll make sure to have a good supply of swabs, containers, and plastic bags to collect important pieces of evidence. Most importantly, they will bring along tools to help them carefully document the scene - pen and paper, a tape recorder and a camera."
+    },
+    {
+      "id": 8,
+      "debut": 250.71,
+      "fin": 288.94,
+      "temps_estime": false,
+      "titre": "Preserving the scene and key questions to answer",
+      "resume": "Every death scene is a potential crime scene until proven otherwise, and the first rule is not to disturb or contaminate it, so the examiner avoids sitting or leaning on anything. After securing the scene, the examiner asks whether the death occurred there, whether it was natural, whether anything is out of place and whether there are signs of violence.",
+      "mots_cles": [
+        "potential crime scene",
+        "contamination",
+        "protective equipment",
+        "natural causes",
+        "signs of violence",
+        "systematic examination",
+        "scene safety"
+      ],
+      "texte": "The medical examiner’s first job is to determine if a crime was committed at the death scene - every death scene is a potential crime scene until proven otherwise. The first and most important rule of crime scene investigation is not to disturb or contaminate the scene. The examiner must wear protective equipment and avoid sitting on any surfaces or leaning on any walls. After making sure that the scene is safe and secure, the medical examiner will begin their systematic and thorough examination of the scene and attempt to answer some very important questions, like “Did the death occur at this location?”, “Can the death be attributed to natural causes?”, “Is anything out of place at the scene?” and “Are there any signs of violence or foul play?”."
+    },
+    {
+      "id": 9,
+      "debut": 288.94,
+      "fin": 328.8,
+      "temps_estime": false,
+      "titre": "Directing evidence collection: observe, do not touch",
+      "resume": "If foul play is suspected, the examiner guides investigators to collect latent impressions, trace evidence and possible weapons or medications. Another TV misconception: the examiner mostly observes, with four major tasks of notetaking, videography, photography and sketching, while crime scene technicians do the hands-on work.",
+      "mots_cles": [
+        "foul play",
+        "latent impressions",
+        "trace evidence",
+        "murder weapon",
+        "notetaking",
+        "photography",
+        "sketching",
+        "crime scene technicians"
+      ],
+      "texte": "If foul play is suspected, the medical examiner will guide the investigators in further processing the scene, directing them to collect latent impressions, trace evidence, and anything else relevant to the investigation, like possible murder weapons or medications found nearby. This is yet another misconception about crime scene investigation that comes from watching too many crime dramas - although the medical examiner plays a lead role in this stage of the investigation, their job is to observe a great deal, but to actually do very little. Their 4 major tasks are notetaking, videography, photography and sketching - the rest of the hands-on work will be done by other investigators and crime scene technicians at the medical examiner’s direction."
+    },
+    {
+      "id": 10,
+      "debut": 328.8,
+      "fin": 376.11,
+      "temps_estime": false,
+      "titre": "Documenting the death scene in detail",
+      "resume": "The examiner records every detail from the moment of notification: date, time, who called, arrival and personnel, then a full scene description covering layout, furniture, weather and nearby containers like trash cans and ashtrays. They also document blood spatter shape and flow patterns and track assignments given to team members.",
+      "mots_cles": [
+        "scene documentation",
+        "scene description",
+        "blood spatter",
+        "notes",
+        "weather",
+        "assignments",
+        "ashtrays and trash cans"
+      ],
+      "texte": "The medical examiner will take great care to document every detail of the death scene, starting from the moment they are notified of the death. Their highly detailed notes will start with details about the date, time and method of notification and any details known about the deceased at that time. When they arrive on the scene, they will document how they got there and when, and what personnel are on scene. Then, they’ll turn their attention to crafting a full scene description, noting everything from the layout of the scene to the furniture and structures nearby, to even the weather. They will also take note of any containers nearby that might hold other pieces of evidence, like trash cans and ashtrays. They will document and analyze any blood spillage or spatter, noting the shape and flow patterns of the blood. The medical examiner will also have to be careful to keep track of any assignments they’ve made to other team members, such as doing a walk-through of the scene or collecting evidence."
+    },
+    {
+      "id": 11,
+      "debut": 376.11,
+      "fin": 431.37,
+      "temps_estime": false,
+      "titre": "Describing and examining the body at the scene",
+      "resume": "Only after the scene is described does the examiner turn to the body, noting position, rigor mortis and decomposition. The body is photographed as found, turned face up and examined head to toe for wounds, bruising, clothing, jewelry and identification, to form a working theory of the cause of death and whether death occurred where the body was found.",
+      "mots_cles": [
+        "victim description",
+        "rigor mortis",
+        "decomposition",
+        "body position",
+        "head-to-toe examination",
+        "wounds and bruising",
+        "working theory",
+        "photographing the body"
+      ],
+      "texte": "Only once the scene has been thoroughly investigated and described does the medical examiner turn their attention to the body itself. They will create a highly detailed victim description that outlines the physical condition of the body at the death scene, noting things like the body’s position, any rigor mortis or death stiffness, and the level of decomposition. Generally, the more contorted the position of the body, the more sudden the death was - the victim may have literally fallen in their tracks. They will carefully photograph the body in the position it was found before carefully moving it into a face-up position and beginning a head-to-toe examination. Starting from the top and working their way down, the examiner will push aside clothing without removing it to carefully check every inch of the body for any visible wounds or bruising, and the presence or absence of clothing, jewelry and identification. The most important goal of this preliminary examination is to establish a working theory of the cause of death and to determine if the death occurred at the same location that the body was found."
+    },
+    {
+      "id": 12,
+      "debut": 431.37,
+      "fin": 454.96,
+      "temps_estime": false,
+      "titre": "Preparing and transporting the body to the morgue",
+      "resume": "The examiner oversees moving the body to the mortuary with minimal loss of evidence. Bags are secured over the hands, feet and head and the body is placed in a body bag to retain loose fibres during transport in a hearse.",
+      "mots_cles": [
+        "body transport",
+        "body bag",
+        "loose fibres",
+        "evidence preservation",
+        "hearse",
+        "mortuary",
+        "hands bagged"
+      ],
+      "texte": "Once the death scene investigation is complete, the medical examiner is also responsible for preparing the body and overseeing the transportation of the corpse to the mortuary for the autopsy itself, while ensuring the least possible disturbance or loss of evidence. They will place and secure bags over the deceased’s hands, feet and head and place the body in a body bag to retain any evidence like loose fibres as it’s being transported to the morgue in a hearse."
+    },
+    {
+      "id": 13,
+      "debut": 454.96,
+      "fin": 480.72,
+      "temps_estime": false,
+      "titre": "Autopsy timing versus the 60 minute TV timeline",
+      "resume": "An autopsy usually takes 2 to 4 hours, but results can take up to 6 weeks, unlike the neatly wrapped 60 minute TV investigation. Autopsies are best done within 24 hours of death, though decomposed or exhumed bodies can still yield vital information.",
+      "mots_cles": [
+        "autopsy duration",
+        "6 weeks results",
+        "24 hours after death",
+        "decomposed bodies",
+        "exhumed bodies",
+        "TV misconception",
+        "organ deterioration"
+      ],
+      "texte": "The autopsy itself usually only takes between 2 to 4 hours to perform, but it can take up to 6 weeks for the results to be ready - yet another misconception from TV, where we’ve come to expect the entire investigation to be neatly wrapped up within the timeline of a 60 minute episode. Autopsies are best performed within 24 hours of death before the organs begin to deteriorate, but even autopsies performed on decomposed or exhumed bodies can still provide vital new information."
+    },
+    {
+      "id": 14,
+      "debut": 480.72,
+      "fin": 521.71,
+      "temps_estime": false,
+      "titre": "The external examination at the autopsy",
+      "resume": "The autopsy begins with another careful inspection, reflecting the layers of duplication and redundancy in real investigations. The body is weighed and measured, characteristics recorded, then clothing is removed to look for trace evidence, injuries and identifying marks, with an x-ray for broken bones or bullets, all recorded on a body diagram and in verbal notes.",
+      "mots_cles": [
+        "external examination",
+        "redundancy",
+        "x-ray",
+        "bullets",
+        "tattoos and scars",
+        "body diagram",
+        "trace evidence",
+        "weighing and measuring"
+      ],
+      "texte": "The autopsy itself starts with yet another careful inspection of the body. Something else we don’t see much of on TV are the many, many layers of duplication and redundancy that go into a real life investigation. The medical examiner will carefully weigh and measure the body and document its characteristics like age, gender, and hair and eye colour. Once the clothing has been removed, they will examine the body yet again, this time looking for trace evidence, signs of injury like bruising, scratches or wounds, and identifying marks like tattoos or scars. An x-ray may be done to look for any broken bones, skeletal abnormalities or to locate bullets lodged in the body. The medical examiner will meticulously record all of these findings on both a body diagram and in recorded verbal notes."
+    },
+    {
+      "id": 15,
+      "debut": 521.71,
+      "fin": 573.34,
+      "temps_estime": false,
+      "titre": "The internal examination: torso and brain",
+      "resume": "The internal exam starts with a y-shaped incision on the torso and a saw through the rib cage. Organs are examined in place, removed and weighed, tissue, blood and urine samples are taken for drug and infection tests and the stomach contents examined. The scalp is cut ear to ear, the skull opened with a special saw and the brain removed for inspection.",
+      "mots_cles": [
+        "internal examination",
+        "y-shaped incision",
+        "rib cage",
+        "organ weighing",
+        "toxicology samples",
+        "stomach contents",
+        "skull saw",
+        "brain removal"
+      ],
+      "texte": "Once the outside of the body has been thoroughly examined, it’s time for the internal exam. The dissection starts with making a large, y-shaped incision on the torso, from the shoulders to the mid chest and all the way down to the pelvic region. Then, a saw is used to cut through the cartilage and rib cage to expose the internal organs. The organs are first examined and documented in place, and then removed one by one to be weighed and carefully inspected. Tissues samples may be taken, along with blood and urine samples, to be tested for drugs or infections. The stomach is also emptied so that the contents can be examined and tested. Next the examiner makes a precise incision around the back of the head from ear to ear and pulls the skin forward to expose the skull. A specially designed saw is used to open the cranium without damaging the soft brain tissue below, the skull cap is removed, and finally, gingerly, the medical examiner removes the brain for closer inspection and further testing."
+    },
+    {
+      "id": 16,
+      "debut": 573.34,
+      "fin": 608.97,
+      "temps_estime": false,
+      "titre": "Restoring the body and preparing it for the funeral",
+      "resume": "After samples are preserved and catalogued, organs are bagged and returned to the body, the cavity is stuffed with wool, the rib cage replaced and the incision sewn with the baseball stitch. The body is washed and delivered to the funeral home, and respectful work means it can still be shown in an open casket.",
+      "mots_cles": [
+        "baseball stitch",
+        "body restoration",
+        "funeral home",
+        "open casket",
+        "organs returned",
+        "wool",
+        "respect for the deceased"
+      ],
+      "texte": "After carefully preserving and cataloguing the various tissue and organ samples, the organs are carefully set back into place inside the body, after being sealed in bags to prevent leakage. The rest of the body cavity is stuffed with wool, the rib cage is set back in place, and the large incision is sewn back up using the characteristic “baseball stitch” so famous from the big screen. Finally, the body is carefully washed and prepared to be delivered to the funeral home. The professional who performs the autopsy undertakes their work with the utmost care and respect, so even a body that has undergone a thorough autopsy can still be presented in an open casket to allow friends and family to see their loved one one last time."
+    },
+    {
+      "id": 17,
+      "debut": 608.97,
+      "fin": 637.37,
+      "temps_estime": false,
+      "titre": "The official report on cause and manner of death",
+      "resume": "The examiner uses notes, voice recordings, sketches, photographs, video and test results to prepare the official report on cause and manner of death. Investigators use it to seek justice, but unlike on TV this can take months or years, if the case is solved at all.",
+      "mots_cles": [
+        "official report",
+        "cause and manner of death",
+        "documentation",
+        "test results",
+        "months or years",
+        "unsolved cases",
+        "justice for the victim"
+      ],
+      "texte": "With the crime scene thoroughly investigated and the autopsy carefully performed, the medical examiner will use their mountains of documentation - their copious notes and voice recordings, their carefully drawn sketches, the countless crime scene photographs and video, the test results, and more - to prepare their official report on the cause and manner of death. This report will be used by investigators to hopefully solve the crime and get justice for the victim, but unlike in the TV shows, this process can take months or even years, if it even gets solved at all."
+    },
+    {
+      "id": 18,
+      "debut": 637.37,
+      "fin": 666.43,
+      "temps_estime": false,
+      "titre": "Conclusion: real CSI is slower but impressive",
+      "resume": "Because of the CSI effect people expect TV speed, but real crime scene investigation is less flashy and much slower, yet equally impressive. The medical examiner plays a key role from the moment the body is found until it is prepared for the funeral, and real life CSI could hardly solve murders without them.",
+      "mots_cles": [
+        "CSI effect",
+        "conclusion",
+        "medical examiner role",
+        "real vs TV",
+        "crime scene investigation",
+        "funeral preparation"
+      ],
+      "texte": "Thanks to the CSI effect, we seem to expect crime scene investigation to be like what we see on TV, but real life is not as flashy, as exciting or nearly as fast. It is every bit as impressive, though. The medical examiner plays a key role in the investigation from the very first moment that the body is found right up until the body is sewn back together and prepared for the funeral home. The examiner oversees the investigation of the crime scene, completes the crime autopsy and it’s hard to imagine how real-life CSI could solve murders without them!"
+    },
+    {
+      "id": 19,
+      "debut": 666.43,
+      "fin": 679.3,
+      "temps_estime": false,
+      "titre": "Outro and related video recommendations",
+      "resume": "The narrator recommends other videos, including one called What Happens When You Dig Up a Body?, and closes by asking viewers to like, share and subscribe.",
+      "mots_cles": [
+        "outro",
+        "related videos",
+        "dig up a body",
+        "like and subscribe",
+        "thanks for watching"
+      ],
+      "texte": "If you thought this video was fascinating, be sure and check out our other videos, like this video called “What Happens When You Dig Up a Body?”, or perhaps you’ll like this other video instead. As always, thanks for watching, and don’t forget to like, share and subscribe! See you next time!"
+    }
+  ]
+}
