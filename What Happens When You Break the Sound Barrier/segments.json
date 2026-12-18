@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "video_id": "OwDiONfCt2s",
+  "titre_video": "What Happens When You Break the Sound Barrier",
+  "duree_s": 537.12,
+  "avancement": {
+    "lignes_traitees": 118,
+    "fin_traitee_s": 537.12,
+    "nb_lignes_total": 118,
+    "complet": true
+  },
+  "nb_segments": 15,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.24,
+      "fin": 31.92,
+      "temps_estime": false,
+      "titre": "Experiencing a sonic boom from the ground",
+      "resume": "A second-person scenario: a supersonic jet approaches in silence, the flames from its engines are visible through binoculars and trees seem to bend, then a sudden pressure increase and a deafening boom as it passes overhead. This is the sonic boom.",
+      "mots_cles": [
+        "sonic boom",
+        "supersonic jet",
+        "silent approach",
+        "pressure",
+        "deafening boom",
+        "aircraft flyover",
+        "Mach speed"
+      ],
+      "texte": "You look up into the sky and see an aircraft flying towards you at Mach speed. Everything is silent as the plane approaches. You expected to be able to hear the roar of its engines as it got closer, but this is not the case. You look through a pair of binoculars at the object and can see the flames from the jets coming out of the back, yet there is still no sound. When you glance down at the trees below the plane, it seems as if some unseen force is bending them. The supersonic jet passes over you. There is a sudden increase of pressure and a deafening boom! You just experienced a sonic boom from the aircraft that flew over you."
+    },
+    {
+      "id": 2,
+      "debut": 31.92,
+      "fin": 52.64,
+      "temps_estime": false,
+      "titre": "Mach 1 and the questions about sonic booms",
+      "resume": "Mach 1 is the speed of sound, and anything faster creates a sonic boom whose loudness depends on several factors. The video asks what a sonic boom is, what causes it and what the dangers of standing in its path are.",
+      "mots_cles": [
+        "Mach 1",
+        "speed of sound",
+        "supersonic",
+        "sonic boom",
+        "intensity",
+        "dangers",
+        "introduction"
+      ],
+      "texte": "Mach 1 means that an object is traveling at the speed of sound. Anything over Mach 1 means an object is going faster than the speed of sound and will create a sonic boom. The loudness and intensity of this phenomenon is determined by several factors. But what is a sonic boom, and what actually causes it? Or perhaps a better question is: what are the dangers of standing in the path of a sonic boom?"
+    },
+    {
+      "id": 3,
+      "debut": 52.64,
+      "fin": 88.08,
+      "temps_estime": false,
+      "titre": "Chuck Yeager and the sound barrier problem",
+      "resume": "On October 14, 1947, U.S. Air Force Captain Chuck Yeager became the first person to fly faster than sound. Earlier aircraft approaching the speed of sound suffered pressure build-up and violent shaking that tore some planes apart and killed pilots, so many believed the barrier could not be crossed.",
+      "mots_cles": [
+        "Chuck Yeager",
+        "sound barrier",
+        "1947",
+        "U.S. Air Force",
+        "turbulence",
+        "pressure build-up",
+        "pilots",
+        "violent shaking"
+      ],
+      "texte": "On October 14, 1947, U.S. AirForce pilot Captain Chuck Yeager was the first person to travel faster than the speed of sound. For years the military had been trying to break the sound barrier, but every aircraft that approached the speed of sound experienced intense turbulence. The aircraft would shake so violently that some were torn apart, costing the lives of several pilots. The problem was that as an aircraft approached the speed of sound, there would be a build-up of pressure pushing on the plane from all sides. The vessel would then begin shaking violently, which would continue until the pilot slowed down. This led many to assume that the sound barrier was something that humans were just not meant to get past."
+    },
+    {
+      "id": 4,
+      "debut": 88.08,
+      "fin": 124.24,
+      "temps_estime": false,
+      "titre": "The Bell X-1 flight of October 14, 1947",
+      "resume": "Yeager flew the orange Bell X-1 'Glamorous Glennis', dropped from a B-29 at 25,000 feet over Dry Lake, California, and rocketed to 40,000 feet at over 662 mph. His piloting and the X-1's aerodynamic and stability modifications made the first supersonic flight possible.",
+      "mots_cles": [
+        "Bell X-1",
+        "Glamorous Glennis",
+        "B-29",
+        "Dry Lake California",
+        "first supersonic flight",
+        "40,000 feet",
+        "aerodynamic modifications",
+        "Yeager"
+      ],
+      "texte": "But Chuck Yeager proved them wrong. On a sunny October day, Chuck Yegar was strapped into his bright orange Bell X-1 aircraft named “Glamorous Glennis” after his wife. The X-1 was loaded onto a B-29 and flown to an altitude of 25,000 feet above Dry Lake, California. The X-1 was released through the bomb bay doors and rocketed to 40,000 feet at over 662 miles per hour. This meant Yeager was traveling faster than the speed of sound at that altitude. It was a combination of Yeager’s piloting skills and modifications made to the X-1 that allowed it to be more aerodynamic and stable during the turbulence that allowed humans to achieve their first supersonic flight."
+    },
+    {
+      "id": 5,
+      "debut": 124.24,
+      "fin": 166.24,
+      "temps_estime": false,
+      "titre": "Air as a fluid: sound waves and the shockwave",
+      "resume": "Air can be pictured as a fluid, with a plane producing sound waves like a boat produces ripples. When an aircraft moves faster than its own sound waves it seems silent until it passes, and a sudden pressure change between nose and tail creates a shockwave, the sonic boom.",
+      "mots_cles": [
+        "air as fluid",
+        "boat ripples analogy",
+        "sound waves",
+        "supersonic",
+        "shockwave",
+        "pressure change",
+        "silent approach",
+        "sonic boom"
+      ],
+      "texte": "But what does this actually mean? A good way to think about the concept of sonic booms is to imagine that air is a fluid. When a boat travels through water, it creates ripples that radiate outward from the front of the boat. The same thing happens with a plane in the air. As an aircraft travels through the air, the sound waves it generates radiate out in a similar way to ripples in water from a moving boat. However, when an aircraft goes supersonic or exceeds the speed of sound, it means that the plane is moving faster than the soundwaves it is creating. This is why an aircraft that is approaching you at Mach speeds appears to be silent until it passes over you. This phenomena results in a sudden change of pressure between the front and tail of the aircraft, which results in a shockwave or what we call a sonic boom. But a sonic boom is"
+    },
+    {
+      "id": 6,
+      "debut": 166.24,
+      "fin": 193.92,
+      "temps_estime": false,
+      "titre": "The Mach cone and what a sonic boom really is",
+      "resume": "A sonic boom forms a cone, the Mach cone, so anyone inside it hears the boom even without being directly under the plane. The boom is not engine noise but the sharp release of pressure as the built-up shockwave collapses into the space the aircraft left.",
+      "mots_cles": [
+        "Mach cone",
+        "sonic boom",
+        "shockwave",
+        "pressure release",
+        "not engine noise",
+        "cone shape",
+        "collapse of pressure"
+      ],
+      "texte": "not just generated at a single point. It is actually a cone shape called the Mach cone. Anyone within the area of the Mach cone will experience the sonic boom of an aircraft going faster than the speed of sound. So, the plane does not need to fly directly above you. The sonic boom is not the noise of the jet engines or the object itself; it is actually the sharp release of pressure that occurs between the built-up shockwave in front of the aircraft that collapses into the space the aircraft previously occupied as it moves through the air."
+    },
+    {
+      "id": 7,
+      "debut": 193.92,
+      "fin": 249.6,
+      "temps_estime": false,
+      "titre": "Hand-waving analogy for pressure filling the gap",
+      "resume": "Waving a hand shows air molecules flowing in to fill the low-pressure space left behind, equalizing pressure. A hand moving at 761 mph would make a mini sonic boom, and in the same way the high pressure in front of a supersonic plane instantly fills the space behind its tail.",
+      "mots_cles": [
+        "hand analogy",
+        "air molecules",
+        "low pressure",
+        "pressure equalization",
+        "761 mph",
+        "tail of the plane",
+        "sonic boom cause"
+      ],
+      "texte": "An easier way to think of it is that due to the natural forces of physics, the incredibly high pressure that builds up in front of the plane wants to fill in the space that the aircraft occupies. A simplified example of this can be seen when you wave your hand back and forth. You can feel the air “move” over your hand. This is because as your hand moves, the air molecules around it flow over your hand to fill the empty space that your hand once occupied. This all has to do with changes in pressure; the space where your hand was has a lower concentration of air molecules than the surrounding area. This causes the molecules to flow towards the area of low concentration in order to equalize the pressure. If you could move your hand at 761 miles per hour, you would create a mini sonic boom as your hand moved through the air. The same thing happens when an aircraft reaches supersonic speeds. The build-up of pressure at the front of the plane instantly fills the space behind the tail of the plane where the aircraft was a moment before. This is what causes the sonic boom."
+    },
+    {
+      "id": 8,
+      "debut": 249.6,
+      "fin": 280.24,
+      "temps_estime": false,
+      "titre": "Aircraft weight, size and shape affect boom intensity",
+      "resume": "The size, weight and shape of an aircraft, plus its speed, altitude and flight path, influence the Mach cone and boom. A large heavy aircraft displaces more air than a small thin one, producing a stronger and louder sonic boom.",
+      "mots_cles": [
+        "aircraft size",
+        "weight",
+        "shape",
+        "air displacement",
+        "boom intensity",
+        "Mach cone",
+        "flight path",
+        "loudness"
+      ],
+      "texte": "The size and distance of the sonic boom created by the Mach cone is influenced by several factors. Things like the weight, size, and shape of the aircraft all impact the sonic boom's intensity. Also, the speed, altitude, and flight path the aircraft takes will affect the Mach cone. A large, heavy aircraft will displace a lot more air than a thin, small aircraft. This means that the larger aircraft’s sonic boom will be much stronger and louder. The more air displaced by an object going supersonic speeds, the bigger and stronger the sonic boom will be when the pressure change occurs."
+    },
+    {
+      "id": 9,
+      "debut": 280.24,
+      "fin": 341.28,
+      "temps_estime": false,
+      "titre": "Altitude, the speed of sound and Thrust SSC vs. Concorde",
+      "resume": "A higher-flying aircraft creates a wider Mach cone, and altitude changes the speed of sound: about 761 mph at sea level but about 660 mph at the Concorde's 55,000 feet. Andy Green's Thrust SSC broke the barrier on land at 763 mph by just over 2 mph, needing far more speed than the Concorde.",
+      "mots_cles": [
+        "altitude",
+        "speed of sound",
+        "761 mph",
+        "Concorde",
+        "Thrust SSC",
+        "Andy Green",
+        "land speed record",
+        "55,000 feet",
+        "sea level"
+      ],
+      "texte": "Altitude also plays an important factor in how intense a sonic boom is. The higher a supersonic aircraft is flying, the wider the area of the Mach cone will be. This is because the shock wave needs to travel a further distance to reach the surface of the Earth than a low-flying object. However, altitude also influences the speed at which sound moves. At sea level, the speed of sound is around 761 miles per hour. This means any object that travels faster than that speed will break the sound barrier. The record for fastest land speed is held by Andy Green, who drove a Thrust SSC 763 miles per hour, breaking the sound barrier by just over 2 miles per hour. When the Concorde was still in operation, it flew passengers across the Atlantic at about 55,000 feet above sea level. At this altitude the sound barrier is approximately 660 miles per hour, almost 100 miles per hour slower than at sea level. Both created sonic booms when they passed the sound barrier, but the Thrust SCC needed to travel much faster than the Concord to achieve this phenomenon due to its lower elevation."
+    },
+    {
+      "id": 10,
+      "debut": 341.28,
+      "fin": 378.88,
+      "temps_estime": false,
+      "titre": "The boom carpet and its width",
+      "resume": "The area inside the Mach cone where the boom is heard is the boom carpet, about one mile wide per 1,000 feet of altitude, so 60 miles for a jet at 60,000 feet. Intensity is greatest directly beneath the aircraft and weaker farther from the flight line.",
+      "mots_cles": [
+        "boom carpet",
+        "Mach cone",
+        "width",
+        "one mile per 1,000 feet",
+        "60,000 feet",
+        "flight line",
+        "intensity",
+        "directly beneath"
+      ],
+      "texte": "The area within a Mach cone where the sonic boom can be heard is called the boom carpet. Researchers can calculate the exact dimensions of the boom carpet to know how much area will be affected by the sonic boom of an aircraft flying overhead. The width of the boom carpet is about one mile for every 1,000 feet of altitude. This means that if a supersonic jet is flying at 60,000 feet, its boom carpet will be about 60 miles in width. That being said, not all points within the boom carpet will experience the same intensity of shock waves. The spot directly beneath the aircraft will have the highest intensity and experience the most powerful sonic boom. The further away someone is from the flight line of an aircraft, the less intense the sonic boom will be."
+    },
+    {
+      "id": 11,
+      "debut": 378.88,
+      "fin": 433.52,
+      "temps_estime": false,
+      "titre": "Two sonic booms and the space shuttle example",
+      "resume": "Any supersonic object makes two booms, one from the pressure build-up at the nose and one from the pressure returning to normal at the tail. The gap between them depends on aircraft size, which is why large space shuttles on reentry produced a clearly noticeable double boom while small jets seem to give one.",
+      "mots_cles": [
+        "two sonic booms",
+        "double boom",
+        "nose",
+        "tail",
+        "aircraft size",
+        "space shuttle",
+        "reentry",
+        "NASA",
+        "time between booms"
+      ],
+      "texte": "Any object traveling faster than the speed of sound actually generates two sonic booms. This is because there are two changes in pressure as an object travels quickly through the air. The first is at the front of the plane, where a huge amount of pressure builds up around the nose. The second is at the tail of the aircraft, where the pressure suddenly returns to normal. The two sonic booms are normally about the same strength. The time between the two is dependent only on how large the aircraft is. The longer and bulkier a plane is, the more time there will be between the two sonic booms. Conversely, if an aircraft is small and thin, the time between the two sonic booms will be so short that it may seem like there is just a single shockwave. However, this is just an illusion as every aircraft going over Mach 1 creates two sonic booms. A good example of this phenomenon occurred when NASA used to utilize space shuttles for their missions. During reentry, the shuttles would be traveling much faster than the speed of sound. Since these crafts were so large, the time between the two sonic booms was very noticeable."
+    },
+    {
+      "id": 12,
+      "debut": 433.52,
+      "fin": 469.52,
+      "temps_estime": false,
+      "titre": "Speed and maneuvers: what changes boom intensity",
+      "resume": "Speed matters less than expected: intensity rises significantly just above Mach 1, up to about Mach 1.3, and changes little beyond that. Maneuvers such as an S turn can greatly increase the boom through greater pressure build-up.",
+      "mots_cles": [
+        "Mach 1.3",
+        "boom intensity",
+        "speed",
+        "S turn",
+        "maneuvers",
+        "pressure buildup",
+        "supersonic flight",
+        "shockwave"
+      ],
+      "texte": "Interestingly, speed doesn’t have as much of an effect on the intensity of a sonic boom as you might think. The faster an aircraft goes over Mach 1 does not necessarily correlate to a bigger sonic boom. At speeds slightly faster than Mach 1, like Mach 1.3, there is a significant increase in the power of a sonic boom. However, at speeds faster than Mach 1.3, the change in the intensity of a sonic boom is negligible. On the other hand, the maneuvers an aircraft makes while traveling at supersonic speeds can have a huge impact on its shockwave. Maneuvers like an “S” turn can significantly increase the intensity of a sonic boom due to a greater buildup of pressure."
+    },
+    {
+      "id": 13,
+      "debut": 469.52,
+      "fin": 503.28,
+      "temps_estime": false,
+      "titre": "Restrictions on supersonic flight over populated areas",
+      "resume": "Supersonic flight over populated areas is restricted because booms affect people, animals and structures. Concorde booms disrupted daily life, startled people, were linked to anxiety and in rare cases could cause hearing loss, so supersonic aircraft use routes away from populated areas or slow down over land.",
+      "mots_cles": [
+        "supersonic restrictions",
+        "populated areas",
+        "Concorde",
+        "anxiety",
+        "hearing loss",
+        "animals",
+        "structures",
+        "flight routes",
+        "noise complaints"
+      ],
+      "texte": "Currently, supersonic aircraft are restricted from flying over populated areas due to the effects sonic booms can have on people, animals, and structures. During the time that the Concorde was being used, people who lived along the flight paths would complain about the disruptions the sonic booms had on their daily lives. The sonic booms from these jets passing overhead would startle people and were even connected to increased levels of anxiety. In unique circumstances, the sonic booms from the Concords could even cause hearing loss. Therefore, aircraft that fly above Mach 1 take routes that are away from populated areas or decrease their speeds when above land inhabited by people."
+    },
+    {
+      "id": 14,
+      "debut": 503.28,
+      "fin": 528.8,
+      "temps_estime": false,
+      "titre": "Measuring sonic booms in pounds per square foot",
+      "resume": "Sonic booms are measured in pounds per square foot because they are a pressure change rather than loudness. A Concorde at Mach 2 and 52,000 feet produces 1.94 psf, enough for mild discomfort below and possibly minor damage such as cracked glass.",
+      "mots_cles": [
+        "psf",
+        "pounds per square foot",
+        "pressure change",
+        "Concorde SST",
+        "Mach 2",
+        "1.94 psf",
+        "cracked glass",
+        "structural damage"
+      ],
+      "texte": "It is important to note that sonic booms are measured in pounds per square foot because they are the result of a change in pressure and not the loudness of a sound. A Concorde SST flying Mach 2 at 52,000 feet generates a sonic boom of 1.94 psf. This is enough to cause mild discomfort for someone standing directly below the aircraft and could even result in minor damage to structures, such as the cracking of glass."
+    },
+    {
+      "id": 15,
+      "debut": 528.8,
+      "fin": 537.12,
+      "temps_estime": false,
+      "titre": "Outro and related video suggestions",
+      "resume": "The closing lines recommend two other videos: one on the supersonic submarine as a possible new US Army development, and one on how a US military spy plane drove the USSR crazy.",
+      "mots_cles": [
+        "related videos",
+        "supersonic submarine",
+        "US Army",
+        "spy plane",
+        "USSR",
+        "outro"
+      ],
+      "texte": "Now watch “The Supersonic Submarine - New Secret US Army Development?” Or check out “How US Military Spy Plane Drove the USSR Crazy.”"
+    }
+  ]
+}
