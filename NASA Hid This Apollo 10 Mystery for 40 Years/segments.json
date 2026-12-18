@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "video_id": "_tNZ36Ry4-0",
+  "titre_video": "NASA Hid This Apollo 10 Mystery for 40 Years",
+  "duree_s": 772.56,
+  "avancement": {
+    "lignes_traitees": 762,
+    "fin_traitee_s": 772.56,
+    "nb_lignes_total": 762,
+    "complet": true
+  },
+  "nb_segments": 24,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.36,
+      "fin": 36.91,
+      "temps_estime": false,
+      "titre": "Cold open: the whistling heard on the far side of the Moon",
+      "resume": "In May 1969, during Apollo 10's orbit of the Moon's far side, the three astronauts heard an eerie high-pitched whistle in their headsets for almost an hour. The narrator asks whether it was interference, a glitch or a signal not meant for humans, and introduces the 'Infographics' episode.",
+      "mots_cles": [
+        "Apollo 10",
+        "whistling sound",
+        "far side of the Moon",
+        "eerie noise",
+        "headsets",
+        "May 1969",
+        "signal",
+        "interference"
+      ],
+      "texte": "Three astronauts, one cramped spacecraft, 240,000 miles of empty space between them and Earth. One would have expected silence, but the Universe had other plans. In May 1969 , as Apollo 10 orbited the far side of the Moon, cut off from Earth, something eerie pierced the static. A high-pitched whistling sound filled their headsets not for seconds, but for almost an hour. Interference, a harmless glitch, or a signal not intended for the human ear. In today's episode of \"Infographics, \" we look for evidence to uncover the truth. Grab your space suits and buckle up. And don't forget to subscribe"
+    },
+    {
+      "id": 2,
+      "debut": 36.91,
+      "fin": 69.16,
+      "temps_estime": false,
+      "titre": "Apollo 10 as the final dress rehearsal for the Moon landing",
+      "resume": "Apollo 10 flew everywhere Apollo 11 would go except the landing, two months before Armstrong's first step. NASA treated it as the final dress rehearsal, and a failure could have postponed or cancelled the landing.",
+      "mots_cles": [
+        "Apollo 10",
+        "Apollo 11",
+        "dress rehearsal",
+        "Neil Armstrong",
+        "May 1969",
+        "NASA",
+        "moon landing",
+        "lunar orbit"
+      ],
+      "texte": ". We've all heard of Apollo 11, but even before Neil Armstrong took his famous first step on the moon , another crew flew straight to the edge of history. This is the story of Apollo 10, a mission that went everywhere Apollo 11 went, except for the landing. It's May 1969, just 2 months before the world gathers around its televisions for humanity's greatest leap. And NASA is beginning what it calls the final dress rehearsal for the big show. Apollo 10 was crucial. If something went off the rails, the moon landing could have been postponed or, worse, canceled altogether."
+    },
+    {
+      "id": 3,
+      "debut": 69.16,
+      "fin": 95.96,
+      "temps_estime": false,
+      "titre": "Mission goals and crew: Young, Stafford, Cernan",
+      "resume": "The mission was to test everything except the landing: lunar orbit, lunar module separation, descent toward the Moon, rendezvous and docking. The crew was John Young in the command module Charlie Brown, and Tom Stafford and Gene Cernan in the lunar module Snoopy.",
+      "mots_cles": [
+        "John Young",
+        "Tom Stafford",
+        "Gene Cernan",
+        "Charlie Brown",
+        "Snoopy",
+        "command module",
+        "lunar module",
+        "rendezvous",
+        "docking"
+      ],
+      "texte": "The mission's goal was to test everything except the landing. This meant reaching lunar orbit, separating the lunar module, descending to the Moon, and then performing a precision rendezvous and docking maneuver in orbit, all without actually landing. This crew consisted of three veterans of the US space program. John Young remained in the command module under the nickname Charlie Brown. Meanwhile, Tom Stafford and Gene Cernin piloted the lunar module, affectionately named Snoopy. Apollo 10"
+    },
+    {
+      "id": 4,
+      "debut": 95.96,
+      "fin": 132.54,
+      "temps_estime": false,
+      "titre": "Descent to nine miles above the Moon, with too little fuel to land",
+      "resume": "Snoopy was to descend lower than any spacecraft before, about 9 miles or 47,500 feet above the surface, near Apollo 11's future landing zones. NASA deliberately did not load enough fuel for a powered descent and return, so nobody could be tempted to land.",
+      "mots_cles": [
+        "lunar module",
+        "9 miles",
+        "47,500 feet",
+        "landing zones",
+        "fuel",
+        "powered descent",
+        "Stafford",
+        "Cernan",
+        "temptation"
+      ],
+      "texte": "was to lower the lunar module lower than any spacecraft had ever descended to it, just 9 miles above the lunar surface, or about 47,500 feet. That's slightly higher than a commercial airliner flying over Earth. In fact, Stafford and Cernin almost saw the landing zones that Neil Armstrong would descend to later in July. That must have been very painful. After all those years of training, NASA knew that the crew might be tempted by the prospect of touching down on the Moon and launching. As expected, they intentionally did not load Snoop with enough fuel for a powered descent and return, in case someone thought of becoming the first man on the Moon. However, this"
+    },
+    {
+      "id": 5,
+      "debut": 132.54,
+      "fin": 162.91,
+      "temps_estime": false,
+      "titre": "The risky separation and rendezvous maneuver succeeds",
+      "resume": "The critical maneuver was separating the lunar module from the command module, orbiting separately and reuniting, with the risk of being stranded in lunar orbit until the oxygen ran out. Apollo 10 performed every maneuver as planned, giving NASA the confidence to greenlight Apollo 11.",
+      "mots_cles": [
+        "separation",
+        "rendezvous",
+        "lunar orbit",
+        "stranded",
+        "oxygen",
+        "trajectory correction",
+        "Apollo 11",
+        "greenlight",
+        "high stakes"
+      ],
+      "texte": "mission was anything but routine. One critical maneuver involved separating the lunar module from the command module, making a separate orbit around the Moon, and then reuniting in lunar orbit. A delicate ballet with high stakes. If something goes wrong during this close encounter, Stafford and Cernin could be stuck forever, doomed to orbit the Moon until they run out of oxygen. But Apollo 10 managed it. Every system check, every maneuver, every trajectory correction worked according to plan. This gave NASA the confidence it needed to greenlight the historic Apollo 11 landing."
+    },
+    {
+      "id": 6,
+      "debut": 162.91,
+      "fin": 201.01,
+      "temps_estime": false,
+      "titre": "The far side of the Moon and the communications blackout",
+      "resume": "Apollo 10 flew low over a landscape no one had seen up close. The far side of the Moon gets sunlight but always faces away from Earth, so for about 45 minutes per orbit a spacecraft has no radio, telemetry or flight control contact.",
+      "mots_cles": [
+        "far side of the Moon",
+        "dark side",
+        "radio blackout",
+        "45 minutes",
+        "telemetry",
+        "isolation",
+        "low orbit",
+        "sunlight",
+        "silence of space"
+      ],
+      "texte": "What made Apollo 10 truly unique was n't just how close it came. It was a tension, the realization that they were so close to the surface, flying above it in a low orbit, peering out the window at a landscape no one had ever set foot on before. But unlike the dark side of the Moon from science fiction movies, the far side of the Moon receives sunlight, but it's called far for a reason . It is always turned away from the Earth. And this means that for about 45 minutes in each orbit, any spacecraft there is completely alone. No radio, no telemetry, no flight controls, just the empty silence of space and whatever squeaky equipment you happen to bring with you. On"
+    },
+    {
+      "id": 7,
+      "debut": 201.01,
+      "fin": 250.96,
+      "temps_estime": false,
+      "titre": "May 22, 1969: the whistle begins during the descent rehearsal",
+      "resume": "On May 22, 1969, Stafford and Cernan were flying the lunar module low over the far side doing system checks while Young orbited in Charlie Brown. A faint, then unmistakable, high-pitched whistling like musical radio interference filled their headsets while they were in the blackout zone with the radio off.",
+      "mots_cles": [
+        "May 22 1969",
+        "whistling",
+        "descent rehearsal",
+        "blackout zone",
+        "headsets",
+        "Stafford",
+        "Cernan",
+        "Young",
+        "musical sound"
+      ],
+      "texte": "May 22, 1969, 4 days after the launch of the Apollo 10 mission, Tom Stafford and Gene Cernin soared in the lunar module as it flew low over the cratered far side of the Moon. They were in the middle of a descent rehearsal, performing routine system checks, navigating by numbers. Meanwhile, John Young, orbiting in the Charlie Brown, watched their progress, hidden on the other side of the silent curvature of the Moon. And then there was a sound, faint at first, then unmistakable, a strange high-pitched whistling sound, like musical radio interference or an eerie cosmic noise. He filled their headsets. The sounds were unlike anything they had heard before. The radio was turned off. They were in the blackout zone. No signals from Earth, just two astronauts drifting above the lifeless moon plane, listening for something that shouldn't be there. Cernin and Stafford did not panic, but uncertainty could be heard in the mission transcripts"
+    },
+    {
+      "id": 8,
+      "debut": 250.96,
+      "fin": 280.77,
+      "temps_estime": false,
+      "titre": "'Strange music' remark and 'No one will believe us'",
+      "resume": "The crew double-checked systems and diagnostics, and everything was fine. Cernan remarked it was really strange music and described it as a kind of whistle, while Young replied they would have to figure it out and that no one would believe them.",
+      "mots_cles": [
+        "strange music",
+        "diagnostics",
+        "mission transcripts",
+        "Cernan quote",
+        "John Young",
+        "no one will believe us",
+        "whistle",
+        "space music"
+      ],
+      "texte": ". Was it an obstacle, a failure, something worse? They double-checked the systems. They performed diagnostics. Everything was fine. Czernin remarked, \"Boy, this is really strange music .\" This prompted a quick response from John Young in the command module. \" We'll have to figure that out.\" \"No one will believe us.\" Czernin described it as a kind of whistle. You know, something like a space thing. To the modern ear, this may sound almost funny. Two astronauts casually discuss strange space music while flying in a lunar lander."
+    },
+    {
+      "id": 9,
+      "debut": 280.77,
+      "fin": 317.26,
+      "temps_estime": false,
+      "titre": "Unease and the stigma against reporting unexplained phenomena",
+      "resume": "Beneath the low-key jokes there was unease and perhaps fear, and the question of whether NASA should be told. At the time there was a stigma around reporting unexplained phenomena, since pilots worried it could jeopardize future flights and that they would seem to be cracking under pressure.",
+      "mots_cles": [
+        "stigma",
+        "unexplained phenomena",
+        "future flights",
+        "Apollo discipline",
+        "engineering precision",
+        "fear",
+        "cracking under pressure",
+        "unreported anomalies"
+      ],
+      "texte": "But beneath their low-key jokes, there was something else. A pause, a glimmer of unease, and perhaps just a trace of fear. Because the question remained unspoken. Should NASA tell us about this? Ultimately, Czernin said, \"No one will believe us.\" It was a tense observation. At the time, there was a silent stigma about reporting anything that even resembled unexplained phenomena. Some pilots worried that this would jeopardize future flights. After all, if you came back from space saying you heard strange music on the moon, would they think you would break under the pressure? The Apollo program was built on discipline, logic, and engineering precision, so there was little room for weirdness"
+    },
+    {
+      "id": 10,
+      "debut": 317.26,
+      "fin": 354.2,
+      "temps_estime": false,
+      "titre": "The astronauts decide not to report the sound in flight",
+      "resume": "Stafford and Cernan confirmed they both heard it, checked equipment and considered a VHF radio cause, but found no convincing explanation. They did not report it to flight control and agreed to raise it in the post-mission debriefing rather than risk looking unreliable.",
+      "mots_cles": [
+        "not reported",
+        "flight control",
+        "post-mission debriefing",
+        "VHF radio",
+        "no explanation",
+        "unreliable",
+        "Cernan recollection",
+        "isolation of orbit"
+      ],
+      "texte": ". So instead, Stafford and Cernin discussed the noise in real time. They checked their equipment, confirmed that they had both heard it, and wondered aloud what could have caused it. They were investigating a VHF radio station or radio system. They noted the isolation of their orbit and mentally considered all possible options, but there was no convincing explanation during the flight, and importantly, they did not report it to flight control once communication was restored. Czernin later recalled that the sound surprised us somewhat, but neither he nor Stafford considered it dangerous. However, they agreed not to make a big deal out of it. It's better to raise this issue during post-mission debriefing than to risk looking unreliable in flight."
+    },
+    {
+      "id": 11,
+      "debut": 354.2,
+      "fin": 376.0,
+      "temps_estime": false,
+      "titre": "The whistle stops and the mission is judged flawless",
+      "resume": "The whistling lasted nearly the whole far-side flyby and then stopped as mysteriously as it began. After returning to Earth in May 1969, Apollo 10 was seen as a flawless rehearsal, and NASA engineers reviewed logs, telemetry and every system while everything looked normal in public.",
+      "mots_cles": [
+        "whistling stopped",
+        "far side flyby",
+        "flawless rehearsal",
+        "flight logs",
+        "telemetry review",
+        "splashdown",
+        "NASA engineers",
+        "public perception"
+      ],
+      "texte": "The whistling continued for almost the entire duration of their flyby of the far side of the Moon. Then, as mysteriously as it had begun, it stopped. After the Apollo 10 astronauts returned to Earth in May 1969, their mission was seen as a flawless rehearsal for the Moon landing. NASA engineers carefully reviewed flight logs, analyzed telemetry data, and tested every system. In public, everything looked normal."
+    },
+    {
+      "id": 12,
+      "debut": 376.0,
+      "fin": 414.94,
+      "temps_estime": false,
+      "titre": "NASA classifies the whistle during the Cold War",
+      "resume": "The inexplicable whistle was kept out of the headlines and classified. In the Cold War, anomalies were seen through a national security lens, with fears it might be a Soviet signal, so the Apollo 10 flight recorders were marked confidential, sealed and stored in NASA archives.",
+      "mots_cles": [
+        "classified",
+        "Cold War",
+        "national security",
+        "Soviet Union",
+        "flight recorders",
+        "confidential",
+        "NASA archives",
+        "cover-up",
+        "space race"
+      ],
+      "texte": "But there was one detail in NASA's vaults that didn't make the headlines. That strange, inexplicable whistle heard on the far side of the Moon. NASA decided to keep it classified. At the height of the Cold War, the space program was more than just science. It was a geopolitical weapon, a symbol of American dominance over the Soviet Union. Every anomaly, glitch, or inexplicable event was filtered through the prism of national security. Could this sound have been a Soviet signal? Rather than cause confusion or, worse, conspiracy, the decision was made, for better or worse, to hide the Apollo 10 flight recorders. They were marked confidential, sealed, and stored deep in NASA archives, and"
+    },
+    {
+      "id": 13,
+      "debut": 414.94,
+      "fin": 438.16,
+      "temps_estime": false,
+      "titre": "Astronaut silence and NASA's culture of sticking to the script",
+      "resume": "Stafford and Cernan gave vague, measured answers in later interviews, rarely mentioning the sound. NASA's unspoken Apollo-era culture was not to speculate or improvise, which paid off for Cernan, who three years later became the last person to walk on the Moon.",
+      "mots_cles": [
+        "astronaut culture",
+        "don't speculate",
+        "stick to the script",
+        "interviews",
+        "Gene Cernan",
+        "last man on the Moon",
+        "vague answers",
+        "Apollo era"
+      ],
+      "texte": "the astronauts were professionals. When Stafford and Sernin were asked about their mission in later interviews, they gave vague, measured answers, if they mentioned sound at all. The unspoken culture of NASA during the Apollo era was : “Don’t speculate, don’t improvise, stick to the script. \" That's how you deserve another flight.\" This was not unusual for Sernin. It even paid off. Three years later, he became the last person to leave his footprints on the surface of the"
+    },
+    {
+      "id": 14,
+      "debut": 438.16,
+      "fin": 475.94,
+      "temps_estime": false,
+      "titre": "Other Apollo oddities: Apollo 8, Apollo 12 and Apollo 16",
+      "resume": "Across the Apollo program astronauts reported flashes of light, equipment failures and strange noises, most later explained technically. The Apollo 8 Santa Claus broadcast remains controversial, Apollo 12 was struck by lightning after launch, and a strange flash on camera in Apollo 16 fueled UFO theories.",
+      "mots_cles": [
+        "Apollo 8",
+        "Santa Claus broadcast",
+        "Apollo 12",
+        "lightning strike",
+        "Apollo 16",
+        "UFO theories",
+        "strange flash",
+        "Apollo anomalies"
+      ],
+      "texte": "Moon. Throughout the Apollo program, astronauts occasionally reported oddities, brief flashes of light, sudden equipment failures, strange noises. Most of them were later filled with technical explanations. The others, well, just disappeared into silence. For example, the famous Santa Claus broadcast from Apollo 8 still causes controversy, fueling speculation that the crew may have seen something incomprehensible. Apollo 12 experienced a burst of space drama when lightning struck the rocket just seconds after launch, momentarily plunging the crew into darkness. And then there was Apollo 16, where a strange flash caught on camera sent UFO theories into orbit, adding another eerie chapter to the legacy of the lunar mission."
+    },
+    {
+      "id": 15,
+      "debut": 475.94,
+      "fin": 509.12,
+      "temps_estime": false,
+      "titre": "2008: NASA quietly releases the Apollo 10 transcripts",
+      "resume": "For nearly four decades the Apollo 10 space music stayed buried in NASA vaults. In 2008 NASA quietly released thousands of pages of audio transcripts, including previously classified Apollo 10 lunar orbit recordings, which at first caused little stir outside dedicated space history fans.",
+      "mots_cles": [
+        "2008",
+        "declassified",
+        "transcripts",
+        "thousands of pages",
+        "public archive",
+        "flight recordings",
+        "40 years",
+        "space history fans"
+      ],
+      "texte": "For nearly four decades, the strange space music heard on Apollo 10 remained buried in NASA vaults. Few people knew about her. Even fewer people knew what the astronauts were actually saying. Then, in 2008, that silence was broken. NASA has quietly released thousands of pages of audio transcripts from the Apollo missions, including previously classified flight recordings from Apollo 10's orbit around the moon. At first, it didn't cause much of a stir. Most of the documents immediately went into the public archive. Unnoticed by all but a group of the most dedicated space history fans, but then someone started reading."
+    },
+    {
+      "id": 16,
+      "debut": 509.12,
+      "fin": 532.54,
+      "temps_estime": false,
+      "titre": "The 2016 Science Channel documentary 'NASA's Mysterious Files'",
+      "resume": "Once the quote appeared the media pounced, and in 2016 the Science Channel aired 'NASA's Mysterious Files' with a long-lost Apollo 10 recording at its center. The episode used eerie music, reconstructions and voice-over to ask whether the astronauts heard alien signals on the far side of the Moon.",
+      "mots_cles": [
+        "Science Channel",
+        "NASA's Mysterious Files",
+        "2016",
+        "documentary",
+        "alien signals",
+        "Apollo 10 recording",
+        "eerie music",
+        "media sensation"
+      ],
+      "texte": "As soon as the quote appeared, the media pounced on it. In 2016, the Science Channel aired a documentary called \" NASA's Mysterious Files, \" in which the central mystery was a long-lost recording of the Apollo 10 mission. The episode's transcript was edited with eerie music, atmospheric reconstructions, and a voice-over that posed the central question: Did the astronauts hear alien signals on the far side of the moon? Question:"
+    },
+    {
+      "id": 17,
+      "debut": 532.54,
+      "fin": 573.76,
+      "temps_estime": false,
+      "titre": "Internet theories and the 'hidden for 40 years' fascination",
+      "resume": "Clips went viral on YouTube and Reddit threads, with theories ranging from faulty equipment and Soviet jamming to extraterrestrial broadcasts. Apollo 10 became associated with paranormal activity, and the idea that astronauts hid it for 40 years reignited public wonder.",
+      "mots_cles": [
+        "YouTube",
+        "Reddit",
+        "social media",
+        "conspiracy theories",
+        "Soviet jamming",
+        "extraterrestrial broadcasts",
+        "paranormal",
+        "declassification",
+        "wonder"
+      ],
+      "texte": "The explosion of the Internet. Clips from the show were uploaded to YouTube. The threads on Reddit came to life. Social media has caught on. Theories ranged from faulty equipment to Soviet jamming signals and extraterrestrial broadcasts. Some were joking, others were completely serious. And then suddenly Apollo 10, once known as a dress rehearsal mission, was now associated with paranormal activity. What fascinated people the most was the idea that something strange had happened beyond the Moon and that the astronauts had been hiding it for 40 years. The declassification reignited a sense of wonder that had long since faded from public memory. Because, let's face it, when astronauts say that music even sounds cosmic, it's hard not to wonder what else"
+    },
+    {
+      "id": 18,
+      "debut": 573.76,
+      "fin": 609.97,
+      "temps_estime": false,
+      "titre": "NASA's explanation: VHF radio interference between the two craft",
+      "resume": "According to NASA the answer is mundane: radio interference, specifically feedback between VHF radio systems of the Charlie Brown command module and the Snoopy lunar module. The VHF transmitters operated in the 30 to 300 MHz range for short-range communication between the two vehicles in lunar orbit.",
+      "mots_cles": [
+        "NASA explanation",
+        "VHF radio",
+        "radio interference",
+        "feedback",
+        "30 to 300 MHz",
+        "command module",
+        "lunar module",
+        "short-range communication"
+      ],
+      "texte": "we don't know. So what was that strange whistling space music that Apollo 10 heard on the far side of the Moon? According to NASA, the answer is much more mundane. Radio interference, particularly feedback between the VHF or very high frequency radio systems used by the command module and the lunar module. During the Apollo missions, both spacecraft, the Charlie Brown command module and the Snoopy lunar module, were equipped with VHF transmitters for short-range communication between the two vehicles. These radios operated in the 30 to 300 MHz range, allowing astronauts to talk to each other while they were separated in lunar orbit."
+    },
+    {
+      "id": 19,
+      "debut": 609.97,
+      "fin": 651.3,
+      "temps_estime": false,
+      "titre": "How the feedback loop made the whistle on May 22",
+      "resume": "Two radios transmitting and receiving in close proximity, especially in a vacuum where reflections behave differently, can create a feedback loop like a walkie-talkie held near a loudspeaker. On May 22, 1969, the lunar module's VHF radios were active with Young in the command module, and the closed radio loop produced an eerie musical tone.",
+      "mots_cles": [
+        "feedback loop",
+        "walkie-talkie",
+        "loudspeaker",
+        "high-pitched whistle",
+        "lunar module",
+        "VHF",
+        "vacuum",
+        "cross-radio communication",
+        "May 22 1969"
+      ],
+      "texte": "Now, when two radios transmit and receive simultaneously in close proximity, and especially in a vacuum where signal reflections behave differently, they can create a feedback loop. Think of it like holding a walkie-talkie too close to a loudspeaker. What you hear is a high-pitched, wavy whistle that can sound like music to the untrained ear. This is exactly what happened on May 22, 1969. When Stafford and Cernin were flying around the Moon in the lunar module, out of contact with Earth, their VHF radios were still active, communicating with Young in the command module. The spacecraft's position , closed radio loop, and lack of atmospheric interference on the Moon created ideal conditions for cross- radio communication that mimicked an eerie musical tone."
+    },
+    {
+      "id": 20,
+      "debut": 651.3,
+      "fin": 679.37,
+      "temps_estime": false,
+      "titre": "Engineers confirm it was VHF interaction; similar anomalies elsewhere",
+      "resume": "NASA communications engineers explained the whistle as an artifact of VHF signal interaction when both modules were powered up close together, no more supernatural than conference call feedback. Similar VHF anomalies occurred on other Apollo missions with omnidirectional antennas but were usually ignored or not recorded.",
+      "mots_cles": [
+        "VHF signal interaction",
+        "NASA engineers",
+        "conference call feedback",
+        "omnidirectional antennas",
+        "other Apollo missions",
+        "ignored anomalies",
+        "powered up modules",
+        "explanation"
+      ],
+      "texte": "NASA communications engineers explained this in detail. The whistling, they told later Apollo missions, was known to be an artifact of VHF signal interaction when both modules were powered up in close proximity. It was no more supernatural than the feedback you get on a conference call. Similar VHF anomalies were noted during other Apollo missions , especially when both spacecraft were operating on omnidirectional antennas in dense formations. But in most of these cases, the sound was simply ignored or not even recorded on"
+    },
+    {
+      "id": 21,
+      "debut": 679.37,
+      "fin": 701.65,
+      "temps_estime": false,
+      "titre": "It wasn't actually sound: electromagnetic signals in the headsets",
+      "resume": "There is no air in space, so the astronauts did not hear sound traveling through a vacuum. They heard electromagnetic interference converted into audio by the spacecraft communications systems, like static on a car radio becoming crackles.",
+      "mots_cles": [
+        "no sound in space",
+        "vacuum",
+        "electromagnetic signals",
+        "audio conversion",
+        "headsets",
+        "car radio static",
+        "communications system",
+        "interference"
+      ],
+      "texte": "tape. Another important point, it wasn't actually sound . There is no air in space , so the astronauts didn't hear sound traveling through a vacuum. These were electromagnetic signals processed through the audio systems of their headsets. The interference was converted into an audio signal through the spacecraft's communications systems , much like the static on a car radio is converted into the familiar crackles and"
+    },
+    {
+      "id": 22,
+      "debut": 701.65,
+      "fin": 732.95,
+      "temps_estime": false,
+      "titre": "Why it took 40 years to understand and how the myth grew",
+      "resume": "Space technology was complex, 1960s systems were cutting edge, documentation was dense and fragmented, and nobody thought a radio whistle during a power outage was worth publishing. A strange transcript, a modern documentary and a mystery-loving internet turned a technical quirk into the Moon's greatest unsolved mystery.",
+      "mots_cles": [
+        "40 years",
+        "documentation",
+        "1960s technology",
+        "technical quirk",
+        "unsolved mystery",
+        "transcript",
+        "documentary",
+        "internet",
+        "power outage"
+      ],
+      "texte": "sounds of wine. So why did it take almost 40 years to figure this out? Well, space technology is complex. These systems were cutting edge in the 60s, and engineers often solved problems on the fly. The documentation was dense, fragmented, and sometimes ambiguous. And, to be honest , no one thought the strange radio whistle heard during a power outage was worth publishing. Until it happened. A strange transcript, a modern documentary, and a mystery-loving internet have turned an everyday technical quirk into the Moon's greatest unsolved mystery. But in the end, the"
+    },
+    {
+      "id": 23,
+      "debut": 732.95,
+      "fin": 760.42,
+      "temps_estime": false,
+      "titre": "Conclusion: Occam's razor, curiosity and science",
+      "resume": "The narrator concludes that Occam's razor applies and the simplest scientific explanation is usually correct. The Apollo 10 music was not proof of aliens but showed how little separates curiosity from mystery and science from awe, and that space is full of questions, risks and meaning.",
+      "mots_cles": [
+        "Occam's razor",
+        "simplest explanation",
+        "aliens",
+        "curiosity",
+        "science",
+        "awe",
+        "mystery",
+        "space full of questions"
+      ],
+      "texte": "AAM razor wins. The simplest explanation based on science is usually the correct one. Apollo 10 left no traces on the Moon, but it left something equally important. A miracle is coming. This music was not proof of the existence of aliens, but it showed how little separates curiosity from mystery, science from awe. As you prepare for your return, this may be the most important reminder of all. Because space is not empty . It is full of questions, risks, and meaning. But mysterious"
+    },
+    {
+      "id": 24,
+      "debut": 760.42,
+      "fin": 772.56,
+      "temps_estime": false,
+      "titre": "Outro: Apollo 13 recommendation",
+      "resume": "The narrator notes that mysterious sounds weren't the only thing that haunted NASA's Apollo program. Viewers are pointed to a video about the Apollo 13 disaster, NASA's most terrifying rescue mission.",
+      "mots_cles": [
+        "Apollo 13",
+        "space disaster",
+        "NASA rescue mission",
+        "next video",
+        "Apollo program",
+        "outro"
+      ],
+      "texte": "sounds weren't the only thing that haunted NASA's Apollo program . Watch the Apollo 13 space mission disaster every hour to relive NASA's most terrifying rescue mission. Or click on this video."
+    }
+  ]
+}
