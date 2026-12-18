@@ -1,0 +1,812 @@
+{
+  "version": 1,
+  "video_id": "ZjozDAryWs0",
+  "titre_video": "Inside America's First Permanent Moon Base",
+  "duree_s": 1462.8,
+  "avancement": {
+    "lignes_traitees": 339,
+    "fin_traitee_s": 1462.8,
+    "nb_lignes_total": 339,
+    "complet": true
+  },
+  "nb_segments": 44,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.08,
+      "fin": 19.84,
+      "temps_estime": false,
+      "titre": "Introduction: NASA's plan to stay on the Moon",
+      "resume": "The Apollo program made the Moon feel close, and now NASA is sending humans back under the Artemis program. This time the long-term plan is not a visit but a permanent stay, and the host Josh of The Infographics Show introduces the topic of building a city on the Moon.",
+      "mots_cles": [
+        "Artemis",
+        "Apollo",
+        "NASA",
+        "Moon city",
+        "permanent presence",
+        "Infographics Show",
+        "lunar base"
+      ],
+      "texte": "For a brief moment, the Apollo program made the Moon feel closer than ever - now, after 50 years, NASA is sending humans back. It may look like just a flyby under the Artemis program - but this time, the long-term plan isn’t to visit. It’s to stay. Hi, I'm Josh and on today's episode of The Infographics Show, we'll reveal how NASA will build a city on the moon."
+    },
+    {
+      "id": 2,
+      "debut": 19.84,
+      "fin": 45.28,
+      "temps_estime": false,
+      "titre": "Artemis I and Artemis II milestones",
+      "resume": "Artemis I flew an uncrewed Orion spacecraft around the Moon in 2022, proving the hardware works. Artemis II, scheduled for 2026, will carry astronauts on the same loop to test life support, flight systems and every human-rated component during a lunar flyby.",
+      "mots_cles": [
+        "Artemis I",
+        "Artemis II",
+        "Orion spacecraft",
+        "lunar flyby",
+        "2026 launch",
+        "life support",
+        "crewed mission"
+      ],
+      "texte": "NASA’s Artemis program has already given us some impressive milestones. In 2022, Artemis I sent an uncrewed Orion spacecraft on a successful loop around the Moon and back - proving, at least, that the hardware works. Artemis II, scheduled to launch in 2026. This time, astronauts will be aboard. The mission will retrace that journey around the Moon - testing life support, flight systems, and every human-rated component during a high-stakes lunar flyby."
+    },
+    {
+      "id": 3,
+      "debut": 45.28,
+      "fin": 98.64,
+      "temps_estime": false,
+      "titre": "Why NASA targets the south pole instead of the equator",
+      "resume": "Apollo astronauts landed near the lunar equator between 1969 and 1972 because the terrain was flat and safe for 1960s technology. Artemis instead targets Shackleton Crater at about 89 degrees south, a calculated pivot to the one location that could make a permanent human presence possible.",
+      "mots_cles": [
+        "Shackleton Crater",
+        "south pole",
+        "Apollo landing sites",
+        "lunar equator",
+        "Artemis target",
+        "permanent presence",
+        "89 degrees south"
+      ],
+      "texte": "So what comes after the flyby missions? And why does NASA even want to go back to the moon? The truth of it is that NASA isn’t just going back to the Moon - they’re heading somewhere no human has ever set foot before. This time, the target is deeper, darker, and far more extreme. When the Apollo astronauts touched down on lunar soil between 1969 and 1972, they all landed near the lunar equator. And it made sense. The equator had flat terrain and predictable landing conditions - it was a relatively safe environment for 1960s technology. It was the cosmic equivalent of dipping your toes in the shallow end of the pool. Mission accomplished, flags planted, humanity inspired. But future Artemis missions will throw out that entire playbook. Their eventual target is Shackleton Crater, at roughly 89 degrees south - at the Moon’s south pole. And this isn’t random. It’s a calculated pivot to the one location that could make a permanent human presence actually possible."
+    },
+    {
+      "id": 4,
+      "debut": 98.64,
+      "fin": 158.8,
+      "temps_estime": false,
+      "titre": "Peaks of Eternal Light and the Moon's tiny axial tilt",
+      "resume": "The lunar south pole holds mountain rims and crater edges bathed in near-constant sunlight, called the Peaks of Eternal Light. The Moon's axial tilt is only 1.54 degrees versus Earth's 23.5, so the Sun crawls along the horizon and places like the Shackleton rim and Malapert Mountain rarely see darkness.",
+      "mots_cles": [
+        "Peaks of Eternal Light",
+        "axial tilt",
+        "1.54 degrees",
+        "Midnight Sun",
+        "Malapert Mountain",
+        "Shackleton rim",
+        "sunlight",
+        "south pole"
+      ],
+      "texte": "To understand why, you need to grasp one of the most bizarre paradoxes in our solar system. The lunar south pole is a fascinating case study in celestial survivability. Within just a few miles of each other, you’ll find two opposite extremes that shouldn’t coexist. At least not logically. On one hand, you’ve got the Peaks of Eternal Light - mountain rims and crater edges that are bathed in sunlight. Not all day, but pretty close. It’s a lot like living near the parts of Earth’s poles that experience the “Midnight Sun.” Now, why does this happen? Earth’s poles get 6 months of darkness because our planet tilts at 23.5 degrees. The moon? Its axial tilt is just 1.54 degrees. So barely tilted at all. This means the sun never climbs high in the lunar polar sky. It just sort of crawls along the horizon, endlessly circling the same lateral plane. Some peaks catch that low-angle sunlight almost continuously - locations like the rim of Shackleton Crater and Malapert Mountain where the sun basically never sets - unlike the lunar equator."
+    },
+    {
+      "id": 5,
+      "debut": 158.8,
+      "fin": 181.44,
+      "temps_estime": false,
+      "titre": "Equatorial 14-day nights versus near-constant polar power",
+      "resume": "A base at the lunar equator would face about 14 days of freezing darkness and need a massive battery system, an economic and logistical nightmare. The south pole offers near-constant solar power, which the speaker calls a cheat code NASA wants to exploit.",
+      "mots_cles": [
+        "lunar night",
+        "14 days of darkness",
+        "battery system",
+        "solar power",
+        "south pole",
+        "equator base",
+        "logistics"
+      ],
+      "texte": "A permanent base at the lunar equator would face around 14 days of pitch-black freezing cold darkness. You’d need a massive battery system just to keep the lights on during those two-week blackouts. It’s an economical and logistical nightmare waiting to happen. But at the south pole, you get near-constant solar power. It’s like finding a cheat code in the Moon’s operating system. And NASA wants to exploit that."
+    },
+    {
+      "id": 6,
+      "debut": 181.44,
+      "fin": 211.2,
+      "temps_estime": false,
+      "titre": "Permanently shadowed craters and extreme cold",
+      "resume": "Close to the sunlit peaks lie hundreds of permanently shadowed craters that have not seen sunlight in over 2 billion years. Temperatures stay below -200 degrees Celsius, cold enough to freeze oxygen solid, and anything that drifts inside is locked in place for eternity.",
+      "mots_cles": [
+        "permanently shadowed craters",
+        "-200 Celsius",
+        "cold traps",
+        "2 billion years",
+        "lunar shadows",
+        "frozen oxygen",
+        "extreme temperatures"
+      ],
+      "texte": "Now here’s where things get wild. Just a stone’s throw away from these sunlit peaks, you’ve got the exact opposite. Permanently shadowed craters that haven’t seen a single photon of sunlight in over 2 billion years. That’s not an exaggeration, either. There are hundreds of these permanently shadowed craters known on the moon, each maintaining temperatures lower than -200 degrees Celsius (-328 Fahrenheit) - cold enough to freeze oxygen solid. Anything that’s unlucky enough to drift into one of these shadows will get locked in place, effectively frozen in time for eternity."
+    },
+    {
+      "id": 7,
+      "debut": 211.2,
+      "fin": 259.68,
+      "temps_estime": false,
+      "titre": "Water ice in the PSRs and how scientists revised the dry Moon",
+      "resume": "Permanently shadowed regions, or PSRs, hold water ice worth far more than Moon rocks. Chandrayaan-1 data suggested about 600 million metric tons in the north polar PSRs and Lunar Prospector estimated 6 billion tons across both poles, overturning the Apollo-era belief that the Moon was anhydrous.",
+      "mots_cles": [
+        "water ice",
+        "PSR",
+        "Chandrayaan-1",
+        "Lunar Prospector",
+        "600 million metric tons",
+        "6 billion tons",
+        "anhydrous Moon",
+        "Apollo samples"
+      ],
+      "texte": "And that’s what brings us to the Moon’s most valuable resource. Inside these perpetually shadowed regions - scientists call them PSRs - lies something worth infinitely more than Moon rocks… water ice. A NASA probe on India’s Chandrayaan-1 mission detected approximately 600 million metric tons of water ice in just the north polar PSR alone. NASA’s Lunar Prospector estimated 6 billion metric tons scattered across both poles combined. For decades, scientists actually thought the Moon was bone-dry. Analyses of Apollo soil samples seemed to show it was completely anhydrous, or waterless. And that made sense. Any water vapor on the sunlit surface gets instantly decomposed by solar radiation, But those permanently shadowed craters? Total game changer."
+    },
+    {
+      "id": 8,
+      "debut": 259.68,
+      "fin": 294.8,
+      "temps_estime": false,
+      "titre": "The forms of lunar water: ice chunks, bonded water, traces",
+      "resume": "Lunar water exists as small ice chunks of about 10 centimeters or less mixed into regolith like frozen gravel, and as water chemically bonded to minerals. In the top few feet of regolith concentrations range from about 5 to 30 percent by weight, while traces in the thin atmosphere and on sunlit surfaces are minor by comparison.",
+      "mots_cles": [
+        "lunar water forms",
+        "regolith",
+        "bonded water",
+        "5 to 30 percent",
+        "ice chunks",
+        "cold traps",
+        "lunar atmosphere",
+        "hydrated minerals"
+      ],
+      "texte": "Lunar water exists in multiple forms. You've got small chunks of ice - maybe 4 inches (10 centimeters) across or smaller - mixed into the regolith, or lunar dust, like frozen gravel in dirt. But there’s another form of water too - chemically bonded with minerals at the molecular level. It’s not pooled or flowing; it’s dispersed, locked into the soil itself. In the top few feet of the lunar regolith, concentrations range from about 5 to 30% by weight. Scientists have even detected trace water molecules in the Moon’s ultra-thin atmosphere and tiny amounts on the sunlit surface - but those pale in comparison to the reserves in the cold traps."
+    },
+    {
+      "id": 9,
+      "debut": 294.8,
+      "fin": 315.36,
+      "temps_estime": false,
+      "titre": "Conservative ice estimates and why water means survival",
+      "resume": "Even the most conservative estimate of 100 million to 1 billion metric tons of water ice per pole could sustain lunar operations for a long time. For NASA engineers water is the difference between a brief visit and actually living on the Moon.",
+      "mots_cles": [
+        "water ice estimate",
+        "100 million to 1 billion tons",
+        "lunar operations",
+        "survival",
+        "living on the Moon",
+        "NASA engineers"
+      ],
+      "texte": "Even if we take the most conservative estimate - from 100 million to 1 billion metric tons of water ice per pole - we’re still looking at enough water to sustain lunar operations for a long time. And that’s what’s making NASA engineers excited. Because on the Moon, water isn’t just water. It’s survival. The difference between a brief visit… and actually living there."
+    },
+    {
+      "id": 10,
+      "debut": 315.36,
+      "fin": 349.92,
+      "temps_estime": false,
+      "titre": "Water for air: electrolysis and oxygen production",
+      "resume": "Human survival in space needs oxygen, propellant and radiation shielding, normally shipped from Earth at huge cost. Water solves all three: electrolysis splits it into hydrogen and oxygen, so breathable air can be produced on site with just power, ice and simple equipment.",
+      "mots_cles": [
+        "electrolysis",
+        "oxygen",
+        "breathable air",
+        "hydrogen",
+        "life support",
+        "in-situ resources",
+        "water splitting"
+      ],
+      "texte": "Think about what it takes to keep a human alive in space. You need air - specifically oxygen - to breathe. You need propellant and fuel to move spacecraft around. You need shielding from the relentless cosmic radiation. Normally, all of that has to come from Earth - at a huge cost. But water? Water is all three problems solved with one resource. Run an electrical current through it - a process called electrolysis - and you split water into hydrogen and oxygen. That oxygen becomes breathable air. Now you don’t need regular shipments from Earth to breathe. You just need some power, ice, and some relatively simple equipment."
+    },
+    {
+      "id": 11,
+      "debut": 349.92,
+      "fin": 362.08,
+      "temps_estime": false,
+      "titre": "Hydrolox propellant and refueling on the Moon",
+      "resume": "The hydrogen and oxygen from electrolysis can be combined as liquid propellants known as Hydrolox, one of the most efficient chemical rocket fuels. This lets spacecraft refuel on the Moon.",
+      "mots_cles": [
+        "Hydrolox",
+        "liquid hydrogen",
+        "liquid oxygen",
+        "rocket propellant",
+        "lunar refueling",
+        "chemical propellant"
+      ],
+      "texte": "And that same hydrogen and oxygen you just produced? Combine them as liquid propellants and you've got Hydrolox - one of the most efficient chemical rocket propellants possibles. Spacecraft can now refuel on the Moon."
+    },
+    {
+      "id": 12,
+      "debut": 362.08,
+      "fin": 392.32,
+      "temps_estime": false,
+      "titre": "Water as a radiation shield",
+      "resume": "Cosmic radiation on the Moon is roughly 100 to 200 times higher than Earth's background level, slicing through metal and damaging DNA. Water blocks radiation better than aluminum, so water tanks around a habitat serve both as a shield and as a resource reserve.",
+      "mots_cles": [
+        "cosmic radiation",
+        "radiation shielding",
+        "water tanks",
+        "DNA damage",
+        "100 to 200 times",
+        "aluminum",
+        "habitat shield"
+      ],
+      "texte": "Then there's radiation. Cosmic rays are a massive problem for long-term lunar habitation. Radiation levels are significantly higher than Earth’s background radiation - up to 100 - 200 times more. They slice through metal, they damage DNA - they're a silent killer. And that’s exactly where water becomes a lifesaver. It’s phenomenal at blocking that radiation. Better than aluminum, better than most materials we could realistically transport. Surround your habitat with water tanks and you've got a radiation shield and a resource reserve."
+    },
+    {
+      "id": 13,
+      "debut": 392.32,
+      "fin": 431.68,
+      "temps_estime": false,
+      "titre": "Launch costs per kilogram and the price of water from Earth",
+      "resume": "Launching to orbit historically cost $10,000 to $25,000 per kilogram, and reusable rockets like Falcon 9 and Falcon Heavy cut that to roughly $2,000 to $5,000. Even so, sending a single ton of water from Earth costs about $2 to $5 million.",
+      "mots_cles": [
+        "launch cost per kilogram",
+        "Falcon 9",
+        "Falcon Heavy",
+        "reusable rockets",
+        "$2 to $5 million per ton",
+        "space economics",
+        "strategic resource"
+      ],
+      "texte": "Now, let’s talk dollars - this is where the lunar south pole shifts from a scientific curiosity to strategic goldmine. Historically, launching anything into orbit costs between $10,000 and $25,000 per kilogram. Today, reusable rockets like SpaceX’s Falcon 9 and Falcon Heavy have slashed that figure to roughly $2,000–$5,000 per kilogram under typical commercial pricing. That’s a revolution by historical standards. But space is still brutally unforgiving. Want to send a single ton of water for drinking, life support, or fuel production? You’re still looking at roughly $2–$5 million. All for something that literally falls from the sky on Earth."
+    },
+    {
+      "id": 14,
+      "debut": 431.68,
+      "fin": 487.84,
+      "temps_estime": false,
+      "titre": "One-sixth gravity and the Moon as a gas station",
+      "resume": "Lunar gravity is one-sixth of Earth's, so launching water or fuel from the Moon takes a fraction of the energy and cost. A Mars mission would need hundreds of tons of water and propellant, so mining Moon ice and launching from there turns the Moon into a gas station, water plant, construction yard and launchpad.",
+      "mots_cles": [
+        "lunar gravity",
+        "one-sixth gravity",
+        "Mars mission",
+        "gas station in space",
+        "propellant",
+        "ice mining",
+        "launchpad",
+        "239,000 miles"
+      ],
+      "texte": "But the Moon's gravity is one-sixth of ours, about 5.32 feet per second squared (1.6 meters per second squared) versus Earth's crushing 32.2 (9.8). That’s not only easier to launch, it’s significantly cheaper. Sending a ton of water from the lunar surface takes a fraction of the energy, a fraction of the fuel, and a fraction of the cost compared to launching it from Earth. A mission to Mars needs hundreds of tons of water for drinking, oxygen for breathing, and propellant for the journey. Launch all that from Earth, and you’re looking at billions of dollars in fuel costs alone, fighting gravity every part of the way. Or…you could mine the ice on the Moon, process it into fuel and life support, and launch from a celestial body with one-sixth the gravity. The spacecraft leaves the Moon already fueled, already stocked, and ready for the real journey. Suddenly, the Moon becomes a gas station almost 239,000 miles (384633 km) from Earth. Not only that, but a water treatment plant. A construction yard. And a launchpad."
+    },
+    {
+      "id": 15,
+      "debut": 487.84,
+      "fin": 500.96,
+      "temps_estime": false,
+      "titre": "Why Shackleton Crater matters: infrastructure potential",
+      "resume": "The equator offers sunlight and pretty vistas, but the south pole offers infrastructure potential. If Apollo proved humans could visit, Artemis hopes to prove they can stay.",
+      "mots_cles": [
+        "Shackleton Crater",
+        "infrastructure",
+        "Apollo versus Artemis",
+        "south pole",
+        "stay on the Moon"
+      ],
+      "texte": "This is why Shackleton Crater matters. The equator has sunlight and pretty vistas. The south pole has infrastructure potential. If Apollo proved we could visit, Artemis hopes to prove we can stay. And that changes everything."
+    },
+    {
+      "id": 16,
+      "debut": 500.96,
+      "fin": 552.16,
+      "temps_estime": false,
+      "titre": "Lunar dust: how regolith forms and why it is so abrasive",
+      "resume": "The greatest threat to the plan is dust, which nearly derailed Apollo. Regolith is the product of 4 billion years of meteorite impacts with no atmosphere, oceans or wind to smooth it, so it is jagged, glass-hard (5 to 7 on the hardness scale) and ranges from talcum-fine to sand-grain size.",
+      "mots_cles": [
+        "lunar regolith",
+        "Moon dust",
+        "meteorite impacts",
+        "hardness 5 to 7",
+        "abrasive",
+        "4 billion years",
+        "regolith depth"
+      ],
+      "texte": "But before we can harvest ice and build bases… we first have to face the Moon’s deadliest threat. It’s not meteors. Or the radiation. It’s not even the insane temperature swings. It’s the dust. And it can ruin all of NASA’s plans - it nearly derailed the Apollo program. Lunar regolith - the technical term for Moon dust and soil - is unlike anything on Earth. It's the result of 4 billion years of meteorite impacts relentlessly pulverizing Moon rock into progressively finer particles. Without an atmosphere to burn up projectiles, oceans to absorb impacts, or wind to smooth surfaces, the Moon’s dust is unlike anything on Earth. Jagged and sharp, it ranges from talcum-powder fine to sand-grain size. With a hardness of 5 to 7 - comparable to actual glass. The regolith layer averages between 13 to 16 feet (4 - 5 meters deep) across the Moon’s flat mare regions."
+    },
+    {
+      "id": 17,
+      "debut": 552.16,
+      "fin": 584.64,
+      "temps_estime": false,
+      "titre": "Regolith depth and how dust damaged Apollo equipment",
+      "resume": "Regolith is 4 to 5 meters deep on the mare regions and 10 to 15 meters in the highlands, with Apollo measuring up to 12 meters in places. It is electrically charged and sticks to everything, penetrating sealed equipment and eroding spacesuit boots, camera mechanisms, sample containers, vacuum seals and visors.",
+      "mots_cles": [
+        "regolith depth",
+        "electrostatic dust",
+        "Apollo equipment damage",
+        "spacesuit wear",
+        "vacuum seals",
+        "visors",
+        "highlands",
+        "mare"
+      ],
+      "texte": "That’s just the beginning. It’s 33 to 49 feet (10 - 15 meters) deep in the highlands. Apollo missions measured depths up to 39 feet (12 meters) in some locations. At the granular level it is “sharp, corrosive…potentially fatal,” and since it’s electrically charged, too, well, it also sticks to absolutely everything. Apollo astronauts reported dust penetrating multiple layers of sealed equipment. It got everywhere, eroding layers of their spacesuit boots, camera mechanisms, and sample containers. The vacuum seals on their carefully engineered equipment got compromised. It even scratched their visors."
+    },
+    {
+      "id": 18,
+      "debut": 584.64,
+      "fin": 626.8,
+      "temps_estime": false,
+      "titre": "Lunar hay fever and the health risks of Moon dust",
+      "resume": "Apollo 17 astronauts inhaled dust after removing helmets inside the lunar module and suffered sneezing, watery eyes and sore throats that Harrison Schmitt called lunar hay fever. The dust is not especially poisonous, but it contains sharp crystalline silica like that behind silicosis, and in one-sixth gravity the particles stay suspended longer and penetrate deeper into the lungs.",
+      "mots_cles": [
+        "lunar hay fever",
+        "Apollo 17",
+        "Harrison Schmitt",
+        "crystalline silica",
+        "silicosis",
+        "dust inhalation",
+        "lung tissue",
+        "astronaut health"
+      ],
+      "texte": "And that’s not the worst part. When Apollo 17 astronauts came back inside the Lunar module and removed their helmets, they inhaled trace amounts of dust. Several moonwalkers reported symptoms - sneezing, watery eyes, sore throat, nasal congestion. Harrison Scmidt called it “lunar hay fever,” and in some cases, it lasted for days. Recent studies show this dust isn’t especially poisonous - you’re more likely to get sick from everyday pollution here on Earth than from lunar regolith.But it does contain sharp crystalline silica particles, the same stuff that causes silicosis - permanent lung scoring - in miners. And in the Moon’s one-sixth gravity, these microscopic particles stay suspended longer and penetrate deeper into lung tissue."
+    },
+    {
+      "id": 19,
+      "debut": 626.8,
+      "fin": 665.2,
+      "temps_estime": false,
+      "titre": "Landing exhaust blasts and the landing-pad catch-22",
+      "resume": "Rocket exhaust blasts regolith outward at extreme speeds, as when Apollo 12 debris damaged Surveyor 3 about 160 meters away. Future settlements need a landing pad to protect habitats, but building one requires landing construction equipment without a pad, a catch-22 that could halt lunar exploration.",
+      "mots_cles": [
+        "landing exhaust",
+        "Apollo 12",
+        "Surveyor 3",
+        "landing pad",
+        "catch-22",
+        "debris damage",
+        "high-velocity regolith"
+      ],
+      "texte": "But here’s the real problem. When a rocket descends to the lunar surface, its exhaust blasts regolith outward at extreme speeds. During Apollo 12, the Surveyor 3 spacecraft - just 525 feet (160 meters) away - sustained surface damage from the landing debris. In a future Moon settlement, with multiple landers nearby, each touchdown could hurl high-velocity debris, damaging nearby habitats and infrastructure. So…that’s a problem. For long-term habitation, you need a landing pad. But you can’t build a landing pad without landing construction equipment. And you can’t land construction equipment without a landing pad. This is the catch-22 that could halt lunar exploration before it begins."
+    },
+    {
+      "id": 20,
+      "debut": 665.2,
+      "fin": 689.04,
+      "temps_estime": false,
+      "titre": "NASA's Moon to Mars Architecture: stop visiting, start building",
+      "resume": "The proposed solution is NASA's Moon to Mars Architecture Planning framework. Apollo was flags and footprints, while Artemis aims to incrementally build infrastructure so the Moon becomes a proving ground and launching point for Mars.",
+      "mots_cles": [
+        "Moon to Mars Architecture",
+        "Artemis strategy",
+        "flags and footprints",
+        "infrastructure",
+        "proving ground",
+        "Mars launch point"
+      ],
+      "texte": "What’s the solution? Enter NASA’s Moon to Mars Architecture Planning program. It’s a comprehensive framework that can fundamentally change how we think about space exploration. The gist of it is simple but revolutionary. Stop visiting; start building. Apollo was flags-and-footprints. Artemis is different. The long-term goal is to incrementally build the infrastructure to use the Moon as a proving ground and launching point for Mars."
+    },
+    {
+      "id": 21,
+      "debut": 689.04,
+      "fin": 725.76,
+      "temps_estime": false,
+      "titre": "The five architecture elements and the infrastructure timeline",
+      "resume": "The architecture has five key elements, including transportation with rockets, landers and pressurized rovers, and surface habitation with living quarters, storage and workspaces for months-long stays. Landings and construction roles run through the late 2020s, with key surface infrastructure extending through the 2030s and beyond.",
+      "mots_cles": [
+        "surface habitation",
+        "pressurized rovers",
+        "landers",
+        "Gateway",
+        "2030s",
+        "lunar construction",
+        "living quarters",
+        "timeline"
+      ],
+      "texte": "The Mars to Moon Architecture breaks down into 5 key elements. Transportation, using rockets, landers, and pressurized rovers for long-distance travel. Surface habitation, meaning actual living quarters, storage facilities, and places where humans can work for months - not just days. This is the real game-changer. NASA’s Artemis missions have planned lunar landings and construction roles through the late 2020s. These include early moon landings and the orbital Gateway assembly. But their long-term plans for building key surface infrastructure extends through the 2030s and beyond. Feels like forever away, right? But these plans are coming together in real time."
+    },
+    {
+      "id": 22,
+      "debut": 725.76,
+      "fin": 762.96,
+      "temps_estime": false,
+      "titre": "Building on the Moon: why Earth concrete will not work",
+      "resume": "On Earth concrete is simple to make, but on the Moon NASA needs something akin to concrete for regolith-free landing pads and structures. Flying the equivalent of dirt and water from Earth would be economically impossible.",
+      "mots_cles": [
+        "lunar concrete",
+        "construction on the Moon",
+        "landing pads",
+        "cement",
+        "aggregate",
+        "transport cost",
+        "regolith structures"
+      ],
+      "texte": "But to get to lunar habitation and Moon bases, we have to go back to the stick problem of those landing pads. The problem of actually building stuff on the Moon. So let’s talk about concrete for a second. On Earth, making concrete is simple. Mix sand, water, cement, and aggregate, pour it, wait for it to harden, and you’re done. We’ve been making concrete for millennia. It’s the bedrock of civilization. But on the Moon, it’s a completely different game. NASA believes it will need something akin to concrete to make reliable, regolith-free landing pads and structures for long-term living on the Moon. The costs of flying the equivalent of dirt and water would be economically impossible."
+    },
+    {
+      "id": 23,
+      "debut": 762.96,
+      "fin": 793.28,
+      "temps_estime": false,
+      "titre": "Project Olympus with ICON and BIG Architects",
+      "resume": "NASA partnered with 3D-printing construction company ICON and BIG Architects on Project Olympus, launched in October 2020 and backed by a $57.2 million contract awarded in 2022. The goal is roads, landing pads and habitats built from pure regolith and energy with no imported materials.",
+      "mots_cles": [
+        "Project Olympus",
+        "ICON",
+        "BIG Architects",
+        "3D printing buildings",
+        "$57.2 million contract",
+        "regolith construction",
+        "lunar habitats"
+      ],
+      "texte": "So NASA did something clever. They partnered with ICON, a construction technology company that specializes in 3D printing buildings, and BIG Architects, the firm behind some of the world’s most innovative structures. Together, they launched Project Olympus in October 2020, backed by a $57.2 million contract awarded in 2022. This is the start of what NASA hopes will be the key to building roads, landing pads, and habitats on the Moon without any imported materials. Just pure regolith, and energy."
+    },
+    {
+      "id": 24,
+      "debut": 793.28,
+      "fin": 842.48,
+      "temps_estime": false,
+      "titre": "Laser sintering of regolith instead of water-based concrete",
+      "resume": "Water cannot be mixed with regolith because in the Moon's low pressure it freezes or boils away, so NASA tested heat instead. A robotic 3D printer stacks regolith in layers and a focused laser heats it to 1,200 to 1,500 degrees Celsius, in a process called sintering where particle surfaces melt and bond.",
+      "mots_cles": [
+        "sintering",
+        "laser",
+        "3D printer",
+        "regolith layers",
+        "1,200 to 1,500 Celsius",
+        "low pressure",
+        "no water concrete"
+      ],
+      "texte": "You can’t just mix regolith with water, even if you had the water to spare. It wouldn’t work. The Moon’s low-pressure environment means water either freezes solid or boils away instantly. Chemical reactions that require liquid water, yeah, they simply don’t happen. NASA soon started experimenting with heat, not water. Specifically, high-powered lasers. Scientists and experts believe you can take the lunar regolith and shape it into whatever form you want using a robotic 3D printer. Just stack it up, layer by layer, like lego bricks. Then you blast it with a focused laser beam that heats the regolith to temperatures between 1,200 and 1,500 degrees Celsius (2,192 - 2,732 Fahrenheit). Hot enough to melt the particles, fusing them together. It’s a process called sintering. The particles don’t fully liquify, they just get hot enough that their surfaces melt and bond to each other."
+    },
+    {
+      "id": 25,
+      "debut": 842.48,
+      "fin": 879.44,
+      "temps_estime": false,
+      "titre": "Properties of sintered regolith and radiation protection",
+      "resume": "Sintered regolith becomes solid rock-like material strong enough for lunar gravity, tough against temperature extremes and dense enough to block radiation. Metallic iron particles in regolith absorb laser energy well, and its compressive strength matches weaker Earth concrete, so a couple of feet around a habitat blocks most cosmic radiation.",
+      "mots_cles": [
+        "sintered regolith",
+        "compressive strength",
+        "metallic iron",
+        "radiation blocking",
+        "habitat shielding",
+        "lunar gravity",
+        "abrasive dust advantage"
+      ],
+      "texte": "When it cools, you’ve got solid, rock-like material. Strong enough to support structures in the Moon’s gravity. Tough enough to withstand temperature extremes. Dense enough to block radiation. It works because the lunar regolith has metallic iron particles in it that are actually excellent at absorbing laser energy. The stuff that is abrasive and clingy is actually perfect for this application. The sintered regolith’s compressive strength is comparable to weaker forms of concrete on Earth. But the lunar gravity helps, since that means you don’t need the same structural strength. Stack a couple feet of this stuff around your habitat, and you’ve just blocked the vast majority of cosmic radiation."
+    },
+    {
+      "id": 26,
+      "debut": 879.44,
+      "fin": 913.28,
+      "temps_estime": false,
+      "titre": "Hexagonal landing pads and the risk of the first landing",
+      "resume": "NASA plans to build hexagonal landing pads about 10 to 15 meters across, with construction that could be almost fully autonomous after a robotic lander touches down. The first landing is risky, as shown by Apollo 11 when Neil Armstrong had about 45 to 50 seconds of fuel left while steering Eagle past a boulder field.",
+      "mots_cles": [
+        "hexagonal landing pad",
+        "autonomous construction",
+        "robotic lander",
+        "Apollo 11",
+        "Neil Armstrong",
+        "Eagle",
+        "boulder field",
+        "fuel remaining"
+      ],
+      "texte": "NASA hopes to use this sintering process to build its lunar landing pads first. The design calls for hexagonal pads about 33 - 40 feet (10-15 meters) in diameter. Big enough for a lunar lander with some margin for error. Building this pad could be almost fully autonomous. A robotic lander could touch down - and that first landing? Risky, no question about it. History has already shown just how dangerous it can be. During Apollo 11, Neil Armstrong had about 45 to 50 seconds of fuel remaining as he manually guided Eagle to the surface, skimming over a hazardous boulder field the computer had targeted."
+    },
+    {
+      "id": 27,
+      "debut": 913.28,
+      "fin": 940.16,
+      "temps_estime": false,
+      "titre": "Robotic pad construction and progressively safer landings",
+      "resume": "After a safe landing the robotic lander deploys a mobile 3D printing system that lays down and laser-fuses regolith to build the pad in sections over a few days. Each pad protects nearby infrastructure, so the second landing is safer, the third safer still, and so on.",
+      "mots_cles": [
+        "mobile 3D printer",
+        "landing pad construction",
+        "laser fusing",
+        "incremental safety",
+        "robotic lander",
+        "nearby infrastructure"
+      ],
+      "texte": "Once it lands safely, the robotic lander would deploy a mobile 3D printing system. It would move across the landing zone, laying down regolith layer by layer, fusing it solid with lasers, and constructing the pad in sections over just a few days. Once that first pad is complete, the robot could move to a new location and build the second. The second landing would already be safer because nearby infrastructure is protected. The third will be even safer; the fourth, safer still."
+    },
+    {
+      "id": 28,
+      "debut": 940.16,
+      "fin": 985.44,
+      "temps_estime": false,
+      "titre": "MMPACT: autonomous construction beyond landing pads",
+      "resume": "The MMPACT project (Moon-to-Mars Planetary Autonomous Construction Technology) aims for a proof-of-concept mission by the end of the decade. Its ambitions include curved habitat walls, roads, blast walls, berms, and eventually hangars, rover garages and solar storm shelters.",
+      "mots_cles": [
+        "MMPACT",
+        "Moon-to-Mars Planetary Autonomous Construction Technology",
+        "habitat walls",
+        "roads",
+        "blast walls",
+        "berms",
+        "hangars",
+        "solar storm shelter"
+      ],
+      "texte": "MMPACT–that’s Moon-to-Mars Planetary Autonomous Construction Technology–aims for a proof of concept mission by the end of this decade. Its ambitions lay far beyond the landing pad. Habitat walls, curved for structural strength and maximum radiation protection. Roads connecting different base facilities, giving rovers smooth surfaces to travel on instead of churning up dusty, corrosive regolith trails. Blast walls positioned around critical equipment to shield from debris during landings and launches. Berms and embankments to direct regolith spray away from critical areas. Eventually? Vertical structures. Hangars for spacecraft maintenance. Garages for rovers. Safe havens for astronauts during solar storms when radiation spikes to deadly levels. The MMPACT team is already thinking ahead. They’re dreaming bigger."
+    },
+    {
+      "id": 29,
+      "debut": 985.44,
+      "fin": 1015.92,
+      "temps_estime": false,
+      "titre": "Jennifer Edmunson's vision of a lunar economy",
+      "resume": "Geologist Jennifer Edmunson, who manages the project, imagines enough structures to make things safe for crews, perhaps even a lunar hotel, tourists, and mining districts for rare Earth elements. The speaker describes a lunar economy with mining, research stations and far-side radio telescopes free of Earth's radio noise.",
+      "mots_cles": [
+        "Jennifer Edmunson",
+        "lunar hotel",
+        "lunar economy",
+        "rare Earth elements",
+        "mining",
+        "far side radio telescope",
+        "research stations",
+        "tourism"
+      ],
+      "texte": "\"I want there to be sufficient structures there to make things safe for crew so if we want to build a hotel on the Moon, we could,\" remarked Jennifer Edmunson, the geologist managing this project. \"We could have tourists going there, mining districts pulling rare Earth elements from the Moon. We could do that and get a lot of resources that way.\" It would be a lunar economy, in essence. Mining operations. Research stations. Radio telescopes on the far side where there’s zero interference from Earth’s radio noise. All of it enabled by the ability to build using what’s already there."
+    },
+    {
+      "id": 30,
+      "debut": 1015.92,
+      "fin": 1040.8,
+      "temps_estime": false,
+      "titre": "Power for construction: sunlight at the Shackleton rim",
+      "resume": "There is enough regolith to build multiple cities, but building requires power. NASA plans to use the eternal sunlight near the Shackleton Crater rim and the Peaks of Eternal Light to power its regolith-hardening lasers.",
+      "mots_cles": [
+        "lunar power",
+        "Shackleton rim",
+        "Peaks of Eternal Light",
+        "regolith-hardening lasers",
+        "solar energy",
+        "multiple cities"
+      ],
+      "texte": "There’s enough regolith scattered across the Moon to build xcities. Multiple cities. But to do that, you’d need the power. This takes us back to the wisdom of landing at the lunar south pole, near the Shackleton Crater rim. There, NASA will harness the eternal sun’s energy to power its regolith-hardening lasers. If NASA can position itself along the right ridge near those Peaks of Eternal Light and catch that endless low-angle sunlight, it might have a shot."
+    },
+    {
+      "id": 31,
+      "debut": 1040.8,
+      "fin": 1081.92,
+      "temps_estime": false,
+      "titre": "Vertical solar arrays and 40 kilowatts for a small base",
+      "resume": "Solar panel efficiency of 15 to 22 percent is the same as on Earth, but the Moon lacks clouds, seasons and atmospheric scattering. NASA's design uses vertical arrays facing the horizon sun, with redundant arrays on multiple peaks, and a base for 4 to 6 people needs about 40 kilowatts, roughly 30 American homes.",
+      "mots_cles": [
+        "vertical solar arrays",
+        "40 kilowatts",
+        "solar efficiency",
+        "redundancy",
+        "4 to 6 crew",
+        "30 American homes",
+        "continuous power"
+      ],
+      "texte": "Solar panel efficiency is the same on Earth as it is on the Moon, between 15-22% conversion of sunlight to electricity. But on the Moon, you don’t have clouds, seasonal variation, or atmosphere to scatter light. NASA’s design uses vertical solar arrays like walls facing the sun as it circles the horizon. You can even have multiple arrays on different peaks for redundancy. If one dips into the shadows, others compensate. For a small lunar base supporting 4-6 people, you’d need about 40 kilowatts of continuous power, covering life support, heating, cooling, scientific equipment, and everything else required to keep humans alive. It doesn’t sound like much, but that’s basically enough to power 30 average American homes."
+    },
+    {
+      "id": 32,
+      "debut": 1081.92,
+      "fin": 1134.48,
+      "temps_estime": false,
+      "titre": "Fission Surface Power as nuclear backup",
+      "resume": "Vertical solar farms with follow-the-sun rotation need a backup for when the Sun dips or equipment fails, and NASA's answer is the Fission Surface Power Project. The 40 kW reactor, ready in the early 2030s, masses under 6 metric tons, runs at least 10 years without refueling, and is Mars-ready; combined with solar it could support a 10 to 20 person base.",
+      "mots_cles": [
+        "Fission Surface Power",
+        "nuclear reactor",
+        "40 kW",
+        "6 metric tons",
+        "10 years",
+        "Mars dust storms",
+        "backup power",
+        "10 to 20 person base"
+      ],
+      "texte": "NASA thinks its vertical solar farms armed with native “follow-the-sun” rotational capabilities might just do the trick. But in those rare moments when the sun goes down at the south pole or equipment breaks, you’d need a reliable backup. You’d need nuclear power. And NASA’s got a solution. They call it the Fission Surface Power Project, a 40kw reactor ready for deployment in the early 2030s. The entire system masses under 6 metric tons and runs for a minimum of 10 years without refueling. That’s enough to power 30 American homes for a decade. It works in total darkness, through dust storms and equipment failures. And the best part? It’s Mars-ready. Since Martian dust-storms can last months, the nuclear reactor has to operate independently and reliably. The complete system - 30-40 kW of solar, and backup fission reactors of 40 kW each, would be enough for a 10-20 person base."
+    },
+    {
+      "id": 33,
+      "debut": 1134.48,
+      "fin": 1161.36,
+      "temps_estime": false,
+      "titre": "Water and life support needs of a crew",
+      "resume": "One person needs roughly 3 to 4 liters of drinking water per day plus water for hygiene, food prep, cooling and oxygen. For a 4-person crew over 6 months that means thousands of liters and millions of dollars in launch costs, again economically unsustainable.",
+      "mots_cles": [
+        "water per person",
+        "3 to 4 liters per day",
+        "crew of four",
+        "6 months",
+        "launch costs",
+        "life support",
+        "logistics"
+      ],
+      "texte": "To make that a reality, NASA would have to solve one more problem. Water and life support. A single person needs roughly 3-4 liters of drinking water per day, plus things like water for hygiene, food prep, equipment cooling, and oxygen generation. Do the math on a 4-person crew staying for 6 months - it’s thousands of liters, translating to millions of dollars in launch costs. Again, it’s logistically and economically unsustainable. A running theme of humanity’s lunar dreams, it would seem."
+    },
+    {
+      "id": 34,
+      "debut": 1161.36,
+      "fin": 1205.68,
+      "temps_estime": false,
+      "titre": "Autonomous rovers mining cold regolith",
+      "resume": "As with construction, the solution is autonomous rovers that go into permanently shadowed regions 1.6 to 3.2 km from the base instead of humans. They drill or scoop in zones where orbital sensors suggest 5 to 30 percent water by weight, more like cosmic permafrost than a frozen lake, so you mine very cold dirt rather than ice.",
+      "mots_cles": [
+        "autonomous rovers",
+        "drills",
+        "permafrost",
+        "orbital sensors",
+        "water concentration",
+        "PSR mining",
+        "bonded water",
+        "very cold dirt"
+      ],
+      "texte": "The solution utilizes the same approach as the problem of laser-concrete. Autonomous rovers. Why send a human into those permanently shadow regions within 1 to 2 miles (1.6 - 3.2 km) of the base when you can send a robot to do the work for you? The rovers carry drills or scopes, depending on the terrain. They dig down, targeting the zones where orbital sensors suggest water ice concentrations between 5 and 30% by weight. Again, this isn’t some frozen lake caught in a pitch-black crater. It’s more like cosmic permafrost - tiny fragments of ice, maybe a few inches across, scattered through the dust. And some of that water isn’t even ice at all. It’s chemically bonded to minerals at the molecular level. Meaning… You don’t mine the ice. You mine dirt. Very, very cold dirt."
+    },
+    {
+      "id": 35,
+      "debut": 1205.68,
+      "fin": 1239.12,
+      "temps_estime": false,
+      "titre": "Processing regolith into drinking water by sublimation",
+      "resume": "Rovers scoop regolith at about -238 Celsius and haul it to a mobile processing unit that heats it to 100 to 200 Celsius, where the ice sublimates from solid to vapor. The vapor is captured in cold traps and condensed into water, which insulated tanks carry back to base before the cargo can refreeze.",
+      "mots_cles": [
+        "sublimation",
+        "mobile processing unit",
+        "cold trap",
+        "water extraction",
+        "-238 Celsius",
+        "insulated tanks",
+        "drinking water",
+        "supply chain"
+      ],
+      "texte": "The rover has to scoop up the regolith at roughly -238ºC (-396 Fahrenheit). The soil gets hauled to a mobile processing unit, where it’s heated to 100-200º C (212 - 392 Fahrenheit) and from there, the ice doesn’t melt. It sublimates. Straight from solid to vapor. That vapor is captured, funneled into cold traps, and condensed back into usable water. Congratulations. You’ve just made drinking water out of Moon dust. Insulated tanks then shuttle that water back to base, covering a few miles before the cargo freezes solid again. On the Moon, even your supply chain is fighting physics."
+    },
+    {
+      "id": 36,
+      "debut": 1239.12,
+      "fin": 1272.88,
+      "temps_estime": false,
+      "titre": "Water yield per ton of regolith and the scale of mining",
+      "resume": "One ton of processed regolith yields about 50 to 76 kilograms of water, roughly a hundred bottles, depending on ice concentration. A large habitat may need hundreds of liters daily even with recycling, so crews would mine one to ten tons of lunar soil per day in a full industrial operation.",
+      "mots_cles": [
+        "water yield",
+        "50 to 76 kilograms",
+        "per ton of regolith",
+        "industrial mining",
+        "daily water demand",
+        "one to ten tons per day",
+        "hostile environment"
+      ],
+      "texte": "The yield for one ton of processed regolith is anywhere from 110 to 168 pounds (50 to 76 kilograms) of water, or about a hundred bottles of water, depending on the ice concentration. That sounds manageable - until you remember that even with aggressive recycling, a large lunar habitat could require hundreds of liters of water every single day for life support, food prep, hygiene, oxygen production, and thermal control. So, to stay alive, you’re mining anywhere between one and ten tons of lunar soil, every day. That’s a full-blown industrial operation, all in one of the most hostile environments in the solar system."
+    },
+    {
+      "id": 37,
+      "debut": 1272.88,
+      "fin": 1296.16,
+      "temps_estime": false,
+      "titre": "ISS-style recycling: today's coffee becomes tomorrow's coffee",
+      "resume": "Once water flows into the base, survival becomes less fragile thanks to decades of ISS experience. Modern systems recover 98 percent of wastewater, including urine, sweat and breath humidity, and purify it to water cleaner than most supplies on Earth.",
+      "mots_cles": [
+        "ISS water recycling",
+        "98 percent recovery",
+        "wastewater",
+        "urine recycling",
+        "purified water",
+        "closed-loop life support"
+      ],
+      "texte": "But once that water starts flowing into the base, the real magic begins and survival stops being fragile. NASA’s decades aboard the ISS have turned recycling into an art form. Modern systems recover 98% of all wastewater - urine, sweat, even humidity from every breath - purifying it into water cleaner than most supplies on Earth. As astronauts like to joke: Today’s coffee becomes tomorrow’s coffee."
+    },
+    {
+      "id": 38,
+      "debut": 1296.16,
+      "fin": 1314.88,
+      "temps_estime": false,
+      "titre": "Keeping the habitat Earth-like against a hostile exterior",
+      "resume": "Habitats must keep stable pressure, balanced gases and microscopic leak tolerances while the outside is vacuum, radiation and lethal extremes. Compacted regolith shielding keeps space at bay, but everything outside remains an unforgiving system.",
+      "mots_cles": [
+        "habitat pressure",
+        "leak tolerance",
+        "vacuum",
+        "radiation",
+        "regolith shielding",
+        "Earth-like conditions"
+      ],
+      "texte": "Inside the habitat, conditions must remain relentlessly Earth-like: stable pressure, balanced gases, microscope leak tolerances. Outside is a vacuum. There’s radiation and lethal extremes. Shielding made from compacted regolith keeps space itself at bay. But everything outside is a system at its most unforgiving."
+    },
+    {
+      "id": 39,
+      "debut": 1314.88,
+      "fin": 1336.48,
+      "temps_estime": false,
+      "titre": "Can humans thrive: from week-long stays to 12-month missions",
+      "resume": "The video asks whether humans can truly thrive on the Moon and who would go. Early Artemis crews may stay only a week, but by the mid-2030s NASA projects missions of 6 to 12 months, as long as an ISS tour but with no emergency ride home.",
+      "mots_cles": [
+        "long-duration missions",
+        "Artemis crews",
+        "mid-2030s",
+        "6 to 12 months",
+        "ISS tour",
+        "no emergency return",
+        "human thriving"
+      ],
+      "texte": "Which raises the ultimate question: Can humans truly thrive here? And if so, who would actually go? Early Artemis crews may stay only a week. Brief missions where crewed landers touch, test, and return. But by the mid-2030s, NASA is already projecting missions of 6 to 12 months - the same length as an ISS tour - only this time with no emergency ride home."
+    },
+    {
+      "id": 40,
+      "debut": 1336.48,
+      "fin": 1368.8,
+      "temps_estime": false,
+      "titre": "Who would volunteer: scientists, engineers and meaning over wealth",
+      "resume": "The volunteers will not be thrill-seekers or tourists but scientists chasing discoveries, engineers wanting to leave a mark on history, geologists, low-gravity physicians and the insatiably curious. NASA astronaut pay is comfortable but not extravagant and even contractors will not live like billionaires, so people go for meaning.",
+      "mots_cles": [
+        "moon base volunteers",
+        "astronaut salary",
+        "scientists",
+        "geologists",
+        "physicians",
+        "curiosity",
+        "private contractors",
+        "meaning over wealth"
+      ],
+      "texte": "So who volunteers? Not the thrill-seekers, or tourists. Scientists chasing discoveries that rewrite textbooks will volunteer, as will engineers who want their work stamped across history. Geologists studying planetary origins, physicians exploring low-gravity medicine, and people wired with that deeply human defect of an insatiable curiosity. NASA astronauts earn respectable salaries, comfortable, not extravagant. Even private lunar contractors won’t be handing out billionaire lifestyles. But nobody goes for wealth. They go for meaning."
+    },
+    {
+      "id": 41,
+      "debut": 1368.8,
+      "fin": 1395.04,
+      "temps_estime": false,
+      "titre": "Daily life: tiny quarters and the mandatory two-hour workout",
+      "resume": "Personal space would be about the size of a large walk-in closet and schedules relentlessly structured (wake, eat, work, maintain, exercise, sleep). A non-negotiable two-hour daily workout counters bone density and muscle loss in one-sixth gravity, which often requires rehabilitation after returning to Earth.",
+      "mots_cles": [
+        "daily routine",
+        "personal space",
+        "two-hour workout",
+        "bone density loss",
+        "muscle loss",
+        "one-sixth gravity",
+        "rehabilitation",
+        "crew schedule"
+      ],
+      "texte": "A day in the lunar life won’t be anything to write home about. Personal space will be modest. Probably about the size of a large walk-in closet. Schedules would be unrelentingly unforgiving: Wake, eat, work, maintain, exercise, sleep The 2-hour daily workout is non-negotiable. In one-sixth gravity, bones quietly lose density. Muscles follow suit. Astronauts often undergo intense rehabilitation after returning to Earth to rebuild muscle strength."
+    },
+    {
+      "id": 42,
+      "debut": 1395.04,
+      "fin": 1430.08,
+      "temps_estime": false,
+      "titre": "Food, recycled water and the psychology of isolation",
+      "resume": "Food is much better than in the Apollo era with hundreds of meal options, though none fresh, and hydroponic lettuce acts as a morale strategy. Water is thoroughly recycled, probably from your own urine, and the real adversary is isolation with a social circle of just 2 to 6 people.",
+      "mots_cles": [
+        "lunar food",
+        "hydroponic lettuce",
+        "recycled urine",
+        "molecularly purified",
+        "isolation",
+        "psychological challenge",
+        "morale",
+        "small crew"
+      ],
+      "texte": "Food is vastly better than the Apollo era, though “better” remains relative. Hundreds of meal options will be available, though none of them fresh. Hydroponic lettuce becomes less a vegetable and more a morale strategy. And the water? It’s recycled…thoroughly…repeatedly…probably from your own urine. Astronauts learn to appreciate phrases like “molecularly purified.” Living on the moon would be a psychological gauntlet. Isolation would be the real adversary, with a social circle of just 2 to 6 humans. But ask anyone involved, and the complaints about food, the regolith, and the solar flares will seem inconsequential."
+    },
+    {
+      "id": 43,
+      "debut": 1430.08,
+      "fin": 1454.72,
+      "temps_estime": false,
+      "titre": "Conclusion: Artemis as an arrival, not a return",
+      "resume": "The next decade may reshape humanity's future, with Artemis marking an arrival rather than a return, building the foundation for permanence, the gateway to Mars and a first step beyond Earth. Despite its importance the topic gets little attention, and Artemis may give humanity an extra-terrestrial civilization where Apollo gave footprints.",
+      "mots_cles": [
+        "Artemis",
+        "permanent Moon presence",
+        "gateway to Mars",
+        "Apollo footprints",
+        "extra-terrestrial civilization",
+        "next decade",
+        "conclusion"
+      ],
+      "texte": "The next decade may quietly reshape humanity’s future. Artemis will not mark a return to the Moon, but an arrival. The foundation for permanence, the gateway to Mars, and the first true step beyond Earth. And yet, for something this tangible, this historic, this close, we’re barely talking about it. Apollo gave us footprints; Artemis may give us an extra-terrestrial civilization. And that’s worth exploring."
+    },
+    {
+      "id": 44,
+      "debut": 1454.72,
+      "fin": 1462.8,
+      "temps_estime": false,
+      "titre": "Outro: recommended follow-up video",
+      "resume": "The host closes by pointing viewers to another video, '50 Surprising Facts About Space You Didn't Know', if they enjoyed the idea of building a city on the Moon.",
+      "mots_cles": [
+        "outro",
+        "50 Surprising Facts About Space",
+        "recommended video",
+        "Infographics Show",
+        "call to action"
+      ],
+      "texte": "If you thought building a city on the Moon was wild, watch ‘50 Surprising Facts About Space You Didn't Know’. Or click on this video instead."
+    }
+  ]
+}
