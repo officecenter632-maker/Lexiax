@@ -1,0 +1,480 @@
+{
+  "version": 1,
+  "video_id": "44JXLX7wRDQ",
+  "titre_video": "Gamers Just Forced the EU to STOP THIS",
+  "duree_s": 1049.27,
+  "avancement": {
+    "lignes_traitees": 233,
+    "fin_traitee_s": 1049.27,
+    "nb_lignes_total": 233,
+    "complet": true
+  },
+  "nb_segments": 26,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.16,
+      "fin": 35.68,
+      "temps_estime": false,
+      "titre": "Hook: the kill switch hidden in digital games",
+      "resume": "Buying a digital game does not mean owning it: a kill switch on a server in Montreal can wipe a purchased game with no warning or refund. The industry told the EU that stopping it is a technical impossibility, while rogue engineers showed it can be done almost for free.",
+      "mots_cles": [
+        "kill switch",
+        "digital ownership",
+        "Montreal server",
+        "EU",
+        "technical impossibility",
+        "game preservation",
+        "video game industry"
+      ],
+      "texte": "When you buy a digital game, you assume you own it. But right now, sitting on a server in Montreal, is a 'Kill Switch' - a piece of code specifically designed to wipe a game you paid for like it never existed. No warning. No refund. Just… gone. The gaming industry told the European Union that stopping this switch is a 'technical impossibility' that would cost millions. That’s not just wrong. It’s a lie. And a small group of rogue engineers just proved you can save these games for almost nothing. So why won’t the industry do it? Like every good mystery, this one starts with a murder…"
+    },
+    {
+      "id": 2,
+      "debut": 35.68,
+      "fin": 68.16,
+      "temps_estime": false,
+      "titre": "The Crew shut down by Ubisoft",
+      "resume": "On March 31st, 2024 Ubisoft flipped the kill switch on The Crew, an online-only racing game almost a decade old. Millions of players were locked out, with the vague justification of server infrastructure and licensing constraints.",
+      "mots_cles": [
+        "Ubisoft",
+        "The Crew",
+        "March 31 2024",
+        "kill switch",
+        "online-only",
+        "server shutdown",
+        "licensing constraints"
+      ],
+      "texte": "Chapter One - The Execution of “The Crew” Ubisoft revealed exactly how they feel about their players on March 31st, 2024. That was the day they flicked the Kill Switch on The Crew, an online-only competitive racing game that had been running for almost a decade. Just like that… it was gone. Millions of players were suddenly locked out with no way back in. The reason? “Upcoming server infrastructure and licensing constraints”. It was typical vague corporate talk. And that might have held water if Ubisoft had just shut down the servers."
+    },
+    {
+      "id": 3,
+      "debut": 68.16,
+      "fin": 101.52,
+      "temps_estime": false,
+      "titre": "Licenses revoked and the sandwich analogy",
+      "resume": "In April 2024 Ubisoft went further and revoked player licenses through Ubisoft Connect, using DRM to stop players keeping game files, sometimes without refunds. The video compares it to a chef taking your half-eaten sandwich in front of the whole restaurant.",
+      "mots_cles": [
+        "license revocation",
+        "Ubisoft Connect",
+        "DRM",
+        "refund",
+        "sandwich analogy",
+        "digital rights management",
+        "The Crew"
+      ],
+      "texte": "They kept going. In April of that same year, Ubisoft began revoking player licenses via their Ubisoft Connect service. They used Digital Rights Management - or DRM - to prevent gamers from downloading or keeping any of the game files, sometimes without providing any kind of refund. For people who don’t play as many online games, think of it like going to a restaurant and ordering a sandwich. You take a bite, you’re halfway through enjoying it when the chef walks out of the kitchen. He grabs the sandwich and eats it in front of you. And even more insane, this is somehow happening to everyone in the restaurant at the same time."
+    },
+    {
+      "id": 4,
+      "debut": 101.52,
+      "fin": 144.64,
+      "temps_estime": false,
+      "titre": "A dangerous precedent for gaming",
+      "resume": "Beyond scamming customers out of $60 to $80, the shutdown sets a dangerous precedent. Reddit reactions and an Engadget quote compare it to streaming services removing series and studios deleting movies for tax write-offs, raising fears of a slippery slope.",
+      "mots_cles": [
+        "precedent",
+        "Reddit reaction",
+        "Engadget",
+        "streaming removal",
+        "tax write-off",
+        "consumer ownership",
+        "slippery slope"
+      ],
+      "texte": "But this is more than a company with a questionable history scamming their customers out of $60 to $80 apiece. It’s an extremely dangerous precedent to set for the entire gaming industry. One fan on reddit said, “This was the saddest and most ruthless decision I've ever seen in gaming history.” Another called it “abhorrent behavior that needs to stop being legal.” And as Engadget put it, it’s a reminder that we as consumers own nothing. We’re living in a world where streaming services can just remove a beloved series because it’s taking too much attention away from their expensive new releases.. Or a studio executive can snap his fingers and make a movie disappear for a tax write-off. Could a move like this push video games down the same slippery slope?"
+    },
+    {
+      "id": 5,
+      "debut": 144.64,
+      "fin": 187.92,
+      "temps_estime": false,
+      "titre": "Ubisoft exec: get comfortable not owning your games",
+      "resume": "Philippe Tremblay, Ubisoft's director of subscriptions, said gamers need to get comfortable not owning their games, like CDs and DVDs. Subscriptions earn companies more than one-off sales, and past consumer protests such as forum posts and review bombing have had little effect.",
+      "mots_cles": [
+        "Philippe Tremblay",
+        "Ubisoft",
+        "subscriptions",
+        "not owning games",
+        "consumer shift",
+        "review bombing",
+        "Steam"
+      ],
+      "texte": "This isn’t internet paranoia. Earlier in 2024, Philippe Tremblay, director of subscriptions at Ubisoft, said in a public statement: “...we saw… gamers are used to… having and owning their games. That's the consumer shift that needs to happen. They got comfortable not owning their CD collection or DVD collection. That's a transformation that's been a bit slower to happen [in games]... So it's about feeling comfortable with not owning your game.” After all, subscription services make a lot more money for companies than a one-off payment. If they decide they don’t want you to play that game anymore, or even have access to its files, well… that’s a you problem. What are you going to do? Take to the forums, review bomb their Steam pages? It’s not like they care."
+    },
+    {
+      "id": 6,
+      "debut": 187.92,
+      "fin": 253.68,
+      "temps_estime": false,
+      "titre": "Ross Scott and the birth of Stop Killing Games",
+      "resume": "Ross Scott, a gamer and Machinimator from Baton Rouge who called games as a service fraud in 2019, launched Stop Killing Games after The Crew. The movement aims to push for laws stopping publishers from destroying games, and The Crew was the ideal test case since it was essentially single-player with Always-On DRM.",
+      "mots_cles": [
+        "Ross Scott",
+        "Stop Killing Games",
+        "Machinimator",
+        "games as a service",
+        "preservation",
+        "consumer rights",
+        "Always-On DRM",
+        "The Crew"
+      ],
+      "texte": "But this time was different. Ubisoft annihilating The Crew was the straw that broke the camel’s back. This time, gamers were going to actually do something about it. Enter Ross Scott, a lifelong gamer and Machinimator from Baton Rouge, Louisiana. He’s spent most of his adult life being an outspoken champion of artistic preservation in gaming. In 2019, he called the concept of “games as a service” rather than a product “fraud.” And in the fallout of Ubisoft flicking the Kill Switch on The Crew, he was one of the most outspoken voices against it, describing it, quote, an “assault on both consumer rights and preservation of media.” It makes sense that he’d be the one to start “Stop Killing Games”, a movement with a specific, actionable goal in mind: To take this issue into the courts, and push for real laws that stop video game publishers from destroying games and leaving customers behind in the name of pure profit. And if there was ever going to be the perfect inflection point, it would be The Crew. It largely functioned as a single-player experience that only had online functionality to preserve its Always-On DRM. If the slide couldn’t be stopped here, it couldn’t be stopped at all."
+    },
+    {
+      "id": 7,
+      "debut": 253.68,
+      "fin": 269.04,
+      "temps_estime": false,
+      "titre": "The European Parliament as battleground",
+      "resume": "The fight moves to the European Parliament, where Stop Killing Games appears to have a strong case backed by millions of signatures and momentum. The gaming industry, however, has an ace up its sleeve.",
+      "mots_cles": [
+        "European Parliament",
+        "signatures",
+        "Stop Killing Games",
+        "gaming industry",
+        "momentum",
+        "lobbying"
+      ],
+      "texte": "The battleground for the future of gaming would be the European Parliament. It seemed that Stop Killing Games had a bulletproof case, with millions of signatures from online supporters and a real groundswell of momentum. But the gaming industry had an ace up its sleeve, too…"
+    },
+    {
+      "id": 8,
+      "debut": 269.04,
+      "fin": 314.56,
+      "temps_estime": false,
+      "titre": "Inside the EU hearing and the Citizens' Initiative",
+      "resume": "On April 16th, 2026 Ross Scott and Moritz Katzner presented their case at an EU Parliament hearing. The European Citizens' Initiative had reached 1.25 million signatures by mid-2025, and the campaigners seemed to be arguing successfully despite a technical knowledge gap with legislators.",
+      "mots_cles": [
+        "EU hearing",
+        "April 16 2026",
+        "Moritz Katzner",
+        "European Citizens' Initiative",
+        "1.25 million signatures",
+        "legislators",
+        "Ross Scott"
+      ],
+      "texte": "Chapter Two - Inside The EU Hearing On April 16th, 2026, Ross Scott and Moritz Katzner took the fight directly to an EU Parliament Hearing, where they had a once in a lifetime opportunity to present their case. In just 2 years, it’d gathered up an unprecedented level of grass roots support from consumers who’d had enough of being treated like pay pigs by the gaming industry. As a European Citizens’ Initiative, it had already reached 1.25 million signatures by mid-2025 - enough to fill the Roman colosseum 25 times over - and despite some naysayers in the online community, there was no slowing it. And even though there was a barrier between the technical understanding of the campaigners and that of the EU Legislators, it seemed like Ross and Moritz were successfully arguing their case."
+    },
+    {
+      "id": 9,
+      "debut": 314.56,
+      "fin": 347.04,
+      "temps_estime": false,
+      "titre": "Planned obsolescence and end-of-life budgets",
+      "resume": "Consultant Daniel Ondruska noted that games from 20 years ago still work while three-year-old games do not, calling it a design and business decision. Ross Scott added that the small budget for end-of-life planning is often inflated by counting features irrelevant to offline games.",
+      "mots_cles": [
+        "Daniel Ondruska",
+        "planned obsolescence",
+        "design decision",
+        "end of life planning",
+        "game budget",
+        "offline games"
+      ],
+      "texte": "Consultant Daniel Ondruška said, “Games that were developed 20 years ago still function. Games that were developed three years ago… don't. It's a design decision. It's a business decision.” In one sentence, Ondruška cut to the core of the dark truth here. It’s not about inherent limitations in running certain kinds of games, it’s about the looming specter of planned obsolescence. Ross touched on the tiny portion of a game’s budget that’s designated for “end of life planning”. But that these numbers are often inaccurate, due to factoring in features that aren’t applicable to offline games."
+    },
+    {
+      "id": 10,
+      "debut": 347.04,
+      "fin": 402.72,
+      "temps_estime": false,
+      "titre": "Industry's technical justifications: Video Games Europe",
+      "resume": "The industry fights with an avalanche of technical jargon to overwhelm lawmakers. Video Games Europe's statement argues private servers are not viable because of player data protection, illegal content and liability, and that the proposals would make online-only games prohibitively expensive.",
+      "mots_cles": [
+        "Video Games Europe",
+        "private servers",
+        "technical jargon",
+        "liability",
+        "player data",
+        "online-only games",
+        "lobbying"
+      ],
+      "texte": "But while the Stop Killing Games movement has the human numbers to make lawmakers sit up and take notice, any fight against multi-million dollar corporations is going to be an uphill battle. The question is what kind of justification could they possibly give for their anti-consumer practices? The answer is a crafty one. Using an avalanche of technical justifications to overwhelm the conversation, not clarify it. If the language is complex enough, the lawmakers - and the public - might not be tech literate enough to understand it. The official statement of Video Games Europe read, in part, “Private servers are not always a viable alternative option for players as the protections… to secure players’ data, remove illegal content, and combat unsafe community content would not exist and would leave rights holders liable… many titles are designed… to be online-only; in effect, these proposals would curtail developer choice by making these video games prohibitively expensive to create.”"
+    },
+    {
+      "id": 11,
+      "debut": 402.72,
+      "fin": 454.64,
+      "temps_estime": false,
+      "titre": "Knowledge imbalance and political fear",
+      "resume": "The core idea is that games should not be abandoned without an end-of-life plan replacing online-only DRM functionality. The danger is that corporate lobbyists exploit lawmakers' technical ignorance and fear of harming an economic sector, so the truth lies in the games' code.",
+      "mots_cles": [
+        "end-of-life plan",
+        "lobbyists",
+        "politicians",
+        "knowledge imbalance",
+        "corporate spin",
+        "DRM",
+        "regulation fear"
+      ],
+      "texte": "There’s a lot that’s wrong with this, which we’ll be able to thoroughly dissect with the secrets we’ve been able to dig up. But one part stands out as especially weak. Because at the core of the issue is a simple idea: games shouldn’t be abandoned without an end-of-life plan to replace DRM online-only functionality. The danger here is that the knowledge imbalance would shake out in favor of the corporate lobbyists. Politicians are skittish and change-averse by nature. If companies can use the idea of an entanglement between the gaming industry and these toxic systems, they might just be able to pull the wool over their political eyes. Nobody wants to be the politician who signed off on an act that ended up collapsing a sector of the economy. That’s exactly the fear that they want to instill in everyone’s minds with this kind of rhetoric. If we want to see the truth hidden inside all the self-serving corporate spin, we need to look at the code inside the games…"
+    },
+    {
+      "id": 12,
+      "debut": 454.64,
+      "fin": 512.96,
+      "temps_estime": false,
+      "titre": "Anatomy of a kill switch: microservices and Montreal servers",
+      "resume": "Shutting down a game is like defusing a bomb: live service games run over 500 microservices and heartbeat pings, and Ubisoft's linked central servers in Montreal carry every active release. Untangling them is risky and costs hundreds of thousands of dollars, so why take the risk?",
+      "mots_cles": [
+        "microservices",
+        "heartbeat pings",
+        "Ubisoft",
+        "Montreal",
+        "central servers",
+        "live service",
+        "shutdown cost"
+      ],
+      "texte": "Chapter Three - The Anatomy of a Kill Switch Switching off a game and its servers isn’t like packing it up in a box and going home. It’s more like trying to cut the right wires while defusing an active bomb. One wrong move, and you can compromise a number of games that you still want to suck money out of. The average online live service game is running a little over 500 microservices and heartbeat pings. Ubisoft alone has data centers around the world with central servers based in Montreal. These carry every active release on Ubisoft’s roster and they’re all linked. What does this mean? Simply put, that the “kill switch” is a lot more complicated for these companies than they’d ever let on. And a lot more expensive. We’re talking hundreds of thousands of dollars. Untangling this dense web of microservers is the equivalent of knocking down the bottom 20 floors of a skyscraper while hoping that the top 40 remain standing. One wrong move could compromise multiple servers and put millions of dollars in jeopardy. So… why take the risk?"
+    },
+    {
+      "id": 13,
+      "debut": 512.96,
+      "fin": 570.08,
+      "temps_estime": false,
+      "titre": "End-of-life plans and the cost excuses",
+      "resume": "Servers can still make money through microtransactions, and revoking licenses alienates customers. Stop Killing Games does not ask for perpetual server support, only an end-of-life plan such as an offline patch or tools for community servers, which the industry claims would add millions to development costs.",
+      "mots_cles": [
+        "end of life plan",
+        "microtransactions",
+        "offline patch",
+        "community servers",
+        "development cost",
+        "Stop Killing Games",
+        "excuses"
+      ],
+      "texte": "The servers, especially with microtransactions, can still be profit-generating ventures. Shutter a live-service game and revoking all the licenses will alienate paying customers in the process. Is it worth it? Clearly, there are forces at work here that we don’t understand. Motivations and incentives hidden behind the classic excuse: it’s just too expensive to keep a system like this running. Still, the Stop Killing Games movement isn’t even asking the games industry to provide server support in perpetuity. One of Stop Killing Games’ requests is that every live service game has an “End of Life” plan. It means a game could be patched to be enjoyed offline, or independent developers can have the tools to open their own servers. This is yet another thing that every company seems to have a thousand excuses for. Adding functionality like this will fundamentally alter the development process, not to mention add millions to the cost of development. And we might be sympathetic to that… if we didn’t already have the ultimate evidence to the contrary."
+    },
+    {
+      "id": 14,
+      "debut": 570.08,
+      "fin": 626.64,
+      "temps_estime": false,
+      "titre": "Velan Studios and Knockout City's sunset",
+      "resume": "Smaller studio Velan Studios closed Knockout City's servers in June 2023 with a celebratory sunset event and a $25,000 closing competition. It also released the game as a standalone Windows executable with private server support, so anyone can host servers for free forever.",
+      "mots_cles": [
+        "Velan Studios",
+        "Knockout City",
+        "June 2023",
+        "sunset event",
+        "private servers",
+        "standalone executable",
+        "open source tools"
+      ],
+      "texte": "Chapter Four - The Velan Blueprint All the arguments about it being “impossible” for major publishers like Ubisoft to release open-source tools start to fall apart the moment you look at what’s already been done. Because a far smaller studio, Velan Studios, has already done it. And they won the hearts of gamers everywhere. When their beloved cult multiplayer Knockout City closed its servers in June, 2023, players assumed that this would be yet another promising live service experience getting the sunset treatment. But this time, things were going to be different. Very different. Rather than making the sunset event a quiet, solemn piece of small print, Velan decided to make the whole thing a huge blowout dedicated to thanking their fans. As part of their sendoff, they even did a closing competition with a $25,000 prize. That in and of itself would be a pleasant gesture, but they were about to take it a step even further… and blow companies 10 times their size out of the water in the process."
+    },
+    {
+      "id": 15,
+      "debut": 626.64,
+      "fin": 665.92,
+      "temps_estime": false,
+      "titre": "How Velan made Knockout City private-server ready",
+      "resume": "Velan assigned a team to convert the game into a privately hosted version, removing licensed content and monetization systems. The work reportedly cost only about 0.5% of the total development budget and took three months, buying the game immortality.",
+      "mots_cles": [
+        "Velan Studios",
+        "0.5% budget",
+        "three months",
+        "private server version",
+        "monetization removed",
+        "licensed content",
+        "Knockout City"
+      ],
+      "texte": "Before the game was sunsetted, they released it as a standalone Windows executable with private server support. That meant anyone with the know-how could make their own server for free… forever. It’s enough to give a high level gaming executive a panic attack. Velan assigned a team of developers to modify the game into its privately hosted version. They removed licensed content, stripped out monetization systems, and reshaped it into something that could live independently. And according to reports, the cost was only around 0.5% of the game’s total development budget. The whole process took 3 months, but in the process, it bought the game immortality."
+    },
+    {
+      "id": 16,
+      "debut": 665.92,
+      "fin": 699.2,
+      "temps_estime": false,
+      "titre": "Velan's reception and the question for Ubisoft",
+      "resume": "Velan marketing director Josh Harrison said the private server release was the biggest factor in the sunset's positive reception, keeping the game alive forever. The video asks why a billion-dollar company like Ubisoft cannot do the same, noting that companies rarely answer and change tactics.",
+      "mots_cles": [
+        "Josh Harrison",
+        "Velan Studios",
+        "positive reception",
+        "indie studio",
+        "Ubisoft",
+        "sunset patch",
+        "billion dollar company"
+      ],
+      "texte": "Velan Studios director of marketing Josh Harrison thinks it was a worthy investment. He said, “It is the single biggest thing that we did to impact the positive reception of the sunset. It got great press, got great reactions from players, and ultimately, it keeps the game that everybody at the studio worked so hard on alive forever, even with the live servers offline.” If an indie development studio could create a sunset patch like this, why can’t a billion dollar company like Ubisoft? When this question is posed, they rarely actually answer. Instead, they change tactics."
+    },
+    {
+      "id": 17,
+      "debut": 699.2,
+      "fin": 758.16,
+      "temps_estime": false,
+      "titre": "The security myth and PirateSoftware",
+      "resume": "One argument claims releasing source code of sunsetted games creates security risks and helps hackers, championed by Jason Thor Hall, known as PirateSoftware. The video counters that anti-cheat evolves between games and that security through obscurity is an illusion of security.",
+      "mots_cles": [
+        "security myth",
+        "PirateSoftware",
+        "Jason Thor Hall",
+        "open source",
+        "hackers",
+        "security through obscurity",
+        "anti-cheat"
+      ],
+      "texte": "Chapter Five - The Security Myth One of the weaker arguments against the Stop Killing Games movement is the claim that releasing open-source patches for sunsetted games would open the door to massive security risks and give hackers a major advantage. One of the leading proponents for this is the controversial game developer and internet personality Jason “Thor” Hall, otherwise known as PirateSoftware. While private servers built from this source code would inevitably have to deal with bad actors, using that as a justification to deny post-sunset patches altogether doesn’t hold up. Given the consistent evolution of anti-cheating software between games, it’s unlikely that hackers would be able to use it as a road map to interfere with games that have active server support. While keeping the code under wraps follows the “Security Through Obscurity” Doctrine, it’s often been pointed out that this is actually more the illusion of security than any active measure towards it. The fact is, one of the biggest traps for game developers might just be something that they’re embarrassed to even admit."
+    },
+    {
+      "id": 18,
+      "debut": 758.16,
+      "fin": 796.0,
+      "temps_estime": false,
+      "titre": "What middleware is",
+      "resume": "Middleware is pre-made software glue between a game engine and features like animation and sound, such as Havok, Wwise, Autodesk and Nvidia. It can make up 15 to 20 percent of a live service game's codebase and is licensed from external companies.",
+      "mots_cles": [
+        "middleware",
+        "software glue",
+        "Havok",
+        "Wwise",
+        "Autodesk",
+        "Nvidia",
+        "codebase",
+        "game engine"
+      ],
+      "texte": "Chapter Six - The Middleware Trap There’s an extremely important part of modern gaming development that we’ve been tiptoeing around here. And it might just be the key to cracking this whole thing open: Middleware. It’s like a kind of bespoke, pre-made bridge between the gaming engine and some of its connected digital features, from animation and sound. Some programmers even compare Middleware to a kind of “Software Glue.” Think Havok, Wwise, Autodesk, and Nvidia. And this is no small part of the overall pie, either. Middleware, licensed by all these external companies, can sometimes make up 15 to 20% of a live service game’s codebase."
+    },
+    {
+      "id": 19,
+      "debut": 796.0,
+      "fin": 839.52,
+      "temps_estime": false,
+      "titre": "The middleware trap: developers don't own their games",
+      "resume": "Proprietary middleware embedded in server-side code is owned by others, so developers have no legal right to redistribute it. Business-to-business contracts mean neither players nor sellers fully own the game, choking consumer purchasing rights and leaving the live service industry in a dire state.",
+      "mots_cles": [
+        "proprietary middleware",
+        "redistribution rights",
+        "B2B contracts",
+        "server-side code",
+        "consumer rights",
+        "poisoned pill",
+        "live service"
+      ],
+      "texte": "It’s where the utopian ideas of the Stop Killing Games movement begin to hit an immovable wall. When it comes to proprietary Middleware embedded in the server-side code, not only do the developers not own it, they also don’t have the legal right to redistribute it. It’s the poisoned pill hiding inside live service code. That means, in the truest sense, not only do you not own the game, the people who sold it to you don’t fully own it. These business to business contracts are choking out everything, and crushing consumer purchasing rights in the process. This practice, inherent in the industry these days, is what’s making the state of the live service industry so dire for gamers these days. But we really should ask… how bad is it?"
+    },
+    {
+      "id": 20,
+      "debut": 839.52,
+      "fin": 875.76,
+      "temps_estime": false,
+      "titre": "Live service survival rates and dead game tally",
+      "resume": "83% of live service games launched since 2020 shut down within three years. Stop Killing Games tracks 441 unplayable games as of April 2026, and Sony cancelled 8 of 12 planned live service titles after poor returns.",
+      "mots_cles": [
+        "live service",
+        "83% shut down",
+        "441 dead games",
+        "Stop Killing Games",
+        "Sony",
+        "cancelled games",
+        "April 2026"
+      ],
+      "texte": "Chapter Seven - The Survival Rate As it currently stands, live service games are a bubble caught in mid pop. 83% of the live service games that have launched since 2020 have shut down within 3 years. Stop Killing Games actually keeps a living record of dead games. As of April 2026, the current tally of games that can’t be played in any way sits at 441. In 2026, Sony has severely scaled back its current live service plans, thanks to poor returns. How severe? They actually canceled 8 of the promised 12 live service games they were slated to release by 2025."
+    },
+    {
+      "id": 21,
+      "debut": 875.76,
+      "fin": 908.64,
+      "temps_estime": false,
+      "titre": "Failed live service games and the EU as last defense",
+      "resume": "Industry-wide implosions such as Highguard, Concord and Radical Heights all lasted under six months despite multi-million budgets. This game apocalypse could erase years of developers' work, making the EU the last line of defense for digital media.",
+      "mots_cles": [
+        "Concord",
+        "Highguard",
+        "Radical Heights",
+        "live service failures",
+        "game apocalypse",
+        "EU",
+        "digital media"
+      ],
+      "texte": "And it isn't just Sony. Across the industry, imploded games that’ve made headlines include The Cube Save Us, Highguard, Concord, and 2018’s Radical Heights. What unites all of these? Despite budgets in the millions, none of them lasted more than 6 months. These games are in the middle of a legitimate existential crisis, a game apocalypse, which will leave years of work from thousands of developers essentially wiped out. Right now, the EU seems like it might be the last line of defense for a generation of digital media. But just how much is really at stake here?"
+    },
+    {
+      "id": 22,
+      "debut": 908.64,
+      "fin": 933.44,
+      "temps_estime": false,
+      "titre": "Crossroads: owning versus renting digital media",
+      "resume": "The fight matters for all digital media: games, movies, eBooks and software. The question is whether paying means owning for life or whether buying is just renting with extra steps, with a hidden string that can be pulled at any time.",
+      "mots_cles": [
+        "digital ownership",
+        "renting vs owning",
+        "digital media",
+        "eBooks",
+        "software",
+        "consumer rights"
+      ],
+      "texte": "Chapter Eight - The Final Patch Right now, we’re at a crossroads. Not just for the future of gaming, but for digital media as a whole. Are we moving toward a world where paying for something actually means you own it for life? Or one where “buying” is really just renting… with extra steps? Because under the current model, every game, movie, eBook, or piece of software can come with a hidden string attached. And at any point, that string can be pulled."
+    },
+    {
+      "id": 23,
+      "debut": 933.44,
+      "fin": 966.16,
+      "temps_estime": false,
+      "titre": "The July 27th Commission response",
+      "resume": "A preliminary agenda says the European Commission will officially respond on July 27th. The hearing went better than many expected, with Ross Scott's team making a strong moral case, but the outcome still hangs in the balance.",
+      "mots_cles": [
+        "July 27",
+        "European Commission",
+        "hearing outcome",
+        "Stop Killing Games",
+        "digital rights",
+        "media preservation",
+        "agenda"
+      ],
+      "texte": "We'll have a good idea which future we’re gonna be entering by mid-2026. According to a preliminary agenda published not long after the hearing, July 27th will be the day the Commission officially responds to the legislative proposal. The time between now and then is shaping up to be a real nail-biter. Not just for gaming fans, but for digital rights advocates, media preservationists, and the companies trying to maximise their profits. The hearing was stronger than many expected, with Ross and the rest of the team articulating a good case for the moral principles behind the movement. But fate still very much hangs in the balance."
+    },
+    {
+      "id": 24,
+      "debut": 966.16,
+      "fin": 996.4,
+      "temps_estime": false,
+      "titre": "Best case: sunset standard in the Digital Fairness Act",
+      "resume": "If things go well, the movement could push a sunset standard into the upcoming Digital Fairness Act, a consumer rights bill for online spaces. Games released after a set point would have to ship with an end-of-life plan so players keep owning them in some form.",
+      "mots_cles": [
+        "Digital Fairness Act",
+        "sunset standard",
+        "end-of-life plan",
+        "consumer protection",
+        "EU legislation",
+        "game ownership"
+      ],
+      "texte": "If things go well for Stop Killing Games and for gamers in general, it’s possible the movement could help push a sunset Standard provision into the upcoming Digital Fairness Act. This is a consumer rights bill designed specifically to protect people in the online space. Under that kind of framework, games released after a certain point wouldn’t just launch and vanish into uncertainty. They’d be required to ship with a proper end-of-life plan. Even if server support did end, gamers would continue to own the games they bought in some form."
+    },
+    {
+      "id": 25,
+      "debut": 996.4,
+      "fin": 1030.16,
+      "temps_estime": false,
+      "titre": "Worst case: DFA cuts and economic competitiveness",
+      "resume": "Whispers in the Commission suggest cutting the Digital Fairness Act to keep Europe economically competitive, an ideology that eroded consumer rights in the US. Ross Scott believes he has a better chance with the EU than US courts, but the outcome is uncertain.",
+      "mots_cles": [
+        "Digital Fairness Act",
+        "deregulation",
+        "economic competitiveness",
+        "Commission",
+        "Ross Scott",
+        "US courts",
+        "consumer rights erosion"
+      ],
+      "texte": "There’s another side to this coin, too. There have been some whispers in the Commission about making cuts to the DFA. The worry is that too much regulation would make them less economically competitive with their overseas counterparts. This is a pretty seductive ideology for large corporations, and it’s actually responsible for a lot of the erosion of consumer rights stateside. If this philosophy wins out, all of the hard work of Stop Killing Games will come to very little. Ross has said he thinks he has a much better chance with the EU than with courts in the US. Which way will the pendulum swing? Only time will tell."
+    },
+    {
+      "id": 26,
+      "debut": 1030.16,
+      "fin": 1049.27,
+      "temps_estime": false,
+      "titre": "Closing: our future in our hands and next video",
+      "resume": "The video closes by saying the future of owning anything digital is still undecided. It teases the next video about how sleazy game companies are, titled Why EA Is TERRIFIED To Release A New Sims Game.",
+      "mots_cles": [
+        "outro",
+        "digital ownership",
+        "video game industry",
+        "EA",
+        "Sims",
+        "call to action"
+      ],
+      "texte": "Our future is still in our hands… for now. What happens next may decide what owning anything in the digital world even means. This is just the tip of the video game industry's nefarious activities. Find out how sleazy video game companies really are in “Why EA Is TERRIFIED To Release A New Sims Game”. Or watch this instead!"
+    }
+  ]
+}
