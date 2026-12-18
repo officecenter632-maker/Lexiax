@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "video_id": "O7y3-qEOtd4",
+  "titre_video": "Could You Survive the Stanford Prison Experiment",
+  "duree_s": 427.21,
+  "avancement": {
+    "lignes_traitees": 113,
+    "fin_traitee_s": 427.21,
+    "nb_lignes_total": 113,
+    "complet": true
+  },
+  "nb_segments": 18,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.36,
+      "fin": 37.71,
+      "temps_estime": false,
+      "titre": "Introduction: studying behavior by recreating an environment",
+      "resume": "The video opens with the idea of assessing how people behave and conform by recreating an environment and studying them like lab rats. It introduces the Stanford Prison Experiment of the early 1970s, which examined the psychological effects of power and authority between prisoners and wardens.",
+      "mots_cles": [
+        "Stanford Prison Experiment",
+        "Stanford University",
+        "power and authority",
+        "conformity",
+        "psychology",
+        "prisoners and wardens",
+        "Infographics Show"
+      ],
+      "texte": "Sometimes, the best way to assess how people will behave and conform within a particular environment is to create that environment and study them like you would rats in a lab. That’s exactly what happened at Stanford University in the early 1970’s, when a research group wanted to investigate the psychological effects of power and authority between prisoners and prison wardens. Today, we’ll take a closer look at how that went down, in this episode of The Infographics Show: The Stanford Prison Experiment."
+    },
+    {
+      "id": 2,
+      "debut": 37.71,
+      "fin": 62.16,
+      "temps_estime": false,
+      "titre": "Who ran the experiment, when, and who funded it",
+      "resume": "The experiment took place at Stanford University from August 14th to 20th, 1971, led by psychology professor Philip Zimbardo with unsuspecting college students. It was funded by the US Office of Naval Research to study conflicts between guards and prisoners in the Navy and Marine Corps.",
+      "mots_cles": [
+        "Philip Zimbardo",
+        "August 1971",
+        "Office of Naval Research",
+        "US Navy",
+        "Marine Corps",
+        "funding",
+        "college students"
+      ],
+      "texte": "The Stanford prison experiment was conducted at Stanford University between August 14th and 20th 1971, by a research group led by psychology professor Philip Zimbardo who ran his experiment with a group of unsuspecting college students. It was funded by the United States Office of Naval Research as an investigation into the causes of difficulties between guards and prisoners in the United States Navy and United States Marine Corps."
+    },
+    {
+      "id": 3,
+      "debut": 62.16,
+      "fin": 84.14,
+      "temps_estime": false,
+      "titre": "Research question: sadistic guards or the prison environment?",
+      "resume": "Zimbardo wanted to see how readily people conform to the roles of guard and prisoner in a role-playing prison simulation. He asked whether guard brutality in American prisons comes from sadistic personalities or from the prison environment itself.",
+      "mots_cles": [
+        "research aim",
+        "role conformity",
+        "guard brutality",
+        "sadistic personality",
+        "prison environment",
+        "situation vs disposition",
+        "role-playing"
+      ],
+      "texte": "The aim was to investigate how readily people would conform to the roles of guard and prisoner in a role-playing exercise that simulated prison life. In particular, Zimbardo wanted to find out whether the brutality reported among guards in American prisons was due to the sadistic personalities of the guards, or whether it had more to do with the prison environment. So how did he go about creating this laboratory prison?"
+    },
+    {
+      "id": 4,
+      "debut": 84.14,
+      "fin": 114.51,
+      "temps_estime": false,
+      "titre": "Building the mock prison and selecting participants",
+      "resume": "Zimbardo converted a basement of the Stanford psychology building into a mock prison and advertised for volunteers. Over 70 applicants were interviewed and tested to select 24 male students paid $15 per day, randomly split into prisoners and guards; one dropped out, leaving 10 prisoners, 11 guards and 2 reserves.",
+      "mots_cles": [
+        "mock prison",
+        "basement",
+        "volunteer recruitment",
+        "personality tests",
+        "24 students",
+        "$15 per day",
+        "random assignment",
+        "guards",
+        "prisoners"
+      ],
+      "texte": "Zimbardo converted a basement of the Stanford University psychology building into a mock prison and then advertised for volunteers to participate in a study of the psychological effects of prison life. More than 70 applicants were interviewed and given personality tests until 24 ideal test subjects had been chosen. They were all male students who were paid $15 per day to take part in the experiment. The group was then randomly split into prisoners and guards. 1 dropped out, leaving 10 prisoners and 11 guards, and 2 reserves."
+    },
+    {
+      "id": 5,
+      "debut": 114.51,
+      "fin": 125.76,
+      "temps_estime": false,
+      "titre": "Prison routine: shifts, cells and solitary confinement",
+      "resume": "Guards worked 8-hour shifts in groups of three, while prisoners were housed three to a cell. Solitary confinement was used for prisoners who broke the rules, to keep the mock prison as authentic as possible.",
+      "mots_cles": [
+        "guard shifts",
+        "cell housing",
+        "solitary confinement",
+        "prison rules",
+        "authenticity",
+        "mock prison"
+      ],
+      "texte": "The guards worked 8-hour shifts, in sets of three, and the prisoners were housed three to a cell. There was solitary confinement for prisoners who broke the rules, in an attempt to keep the mock prison as authentic as possible."
+    },
+    {
+      "id": 6,
+      "debut": 125.76,
+      "fin": 156.48,
+      "temps_estime": false,
+      "titre": "Surprise arrests and prisoner processing",
+      "resume": "The students were arrested at their homes, taken to the police station, fingerprinted, photographed and booked, then blindfolded and driven to the basement prison. They were stripped naked, lost their possessions, got prison clothes and were called only by number, all without warning to produce realistic reactions.",
+      "mots_cles": [
+        "arrest at home",
+        "police station",
+        "fingerprinting",
+        "blindfold",
+        "stripped naked",
+        "prisoner numbers",
+        "dehumanization",
+        "prison clothes",
+        "shock"
+      ],
+      "texte": "To make it even more realistic, the college students were arrested at their own homes and taken to the local police station. They were fingerprinted, photographed, and booked, before being blindfolded and driven to the psychology department of Stanford University and led to the basement prison. They were then stripped naked, and had all their personal possessions removed, which were locked away. They were given prison clothes & bedding, and they were referred to by their number only. All this was done without warning, to shock the test subjects so their reactions were as if this were a real life situation and they were real prisoners."
+    },
+    {
+      "id": 7,
+      "debut": 156.48,
+      "fin": 178.36,
+      "temps_estime": false,
+      "titre": "Guard uniforms, sunglasses and instructions",
+      "resume": "The guards wore identical uniforms, a whistle and a police baton, plus mirrored sunglasses that made eye contact with prisoners impossible. Physical violence was forbidden, but guards were told to do whatever was necessary to maintain law and order, while Zimbardo observed and acted as prison warden.",
+      "mots_cles": [
+        "guard uniforms",
+        "sunglasses",
+        "baton",
+        "whistle",
+        "anonymity",
+        "no physical violence",
+        "law and order",
+        "Zimbardo as warden"
+      ],
+      "texte": "The guards were dressed in identical uniforms, they carried a whistle around their neck and a small baton borrowed from the police. They also wore special sunglasses, so eye contact with prisoners was impossible. No physical violence was permitted but the guards were told to do whatever was necessary to maintain law and order in the prison. Zimbardo observed the behavior of the prisoners and guards as well as acted as a prison warden."
+    },
+    {
+      "id": 8,
+      "debut": 178.36,
+      "fin": 211.52,
+      "temps_estime": false,
+      "titre": "Day one: guards begin harassing prisoners",
+      "resume": "Within hours some guards used their new authority to harass prisoners, waking them at 2:30 in the morning with whistles for a count to assert control. They gave pointless, boring tasks and punished disobedience with push-ups, with one guard stepping on a prisoner's back.",
+      "mots_cles": [
+        "results",
+        "guard harassment",
+        "2:30 am count",
+        "push-ups",
+        "pointless tasks",
+        "abuse of authority",
+        "first day",
+        "control"
+      ],
+      "texte": "What were the results of this controversial psychology experiment? Within a few hours of the experiment beginning, some guards had already started to use their newfound authority to harass the prisoners. At 2:30 in the morning, the guards used their whistles to wake the prisoners up and do a count. This was to remind them of their number and also to demonstrate that the guards were in control. They provoked the prisoners by giving them pointless and boring tasks to accomplish, and if they disobeyed the rules at anytime, they were told to do push-ups. One of the guards stepped on the prisoners' backs while they did push-ups, making it much harder."
+    },
+    {
+      "id": 9,
+      "debut": 211.52,
+      "fin": 221.04,
+      "temps_estime": false,
+      "titre": "Prisoners adapt: gossiping and siding with guards",
+      "resume": "Being in the prison quickly changed the prisoners' behavior too. They gossiped to the guards about each other, and some sided with the guards against prisoners who did not obey the rules.",
+      "mots_cles": [
+        "prisoner behavior",
+        "gossip",
+        "siding with guards",
+        "informing",
+        "rule enforcement",
+        "social dynamics"
+      ],
+      "texte": "And being in the prison also quickly influenced the behavior of the prisoners. They gossiped to the guards about each other, and some even began siding with the guards against prisoners who did not obey the rules."
+    },
+    {
+      "id": 10,
+      "debut": 221.04,
+      "fin": 258.88,
+      "temps_estime": false,
+      "titre": "Day two: prisoner rebellion and the guards' response",
+      "resume": "After a calm first day, on day two the prisoners removed their caps and numbers and barricaded their cells with beds. Guards used a fire extinguisher, broke into cells, stripped prisoners and removed beds, put ringleaders in solitary and gave privileges to non-participants to split the prisoners.",
+      "mots_cles": [
+        "prisoner rebellion",
+        "barricade",
+        "fire extinguisher",
+        "solitary confinement",
+        "divide and rule",
+        "privileges",
+        "second day",
+        "escalation"
+      ],
+      "texte": "But the first day passed without too much trouble breaking out, which may have lulled the guards into a false sense of security for what lay ahead, because during the second day of the experiment, things got a little out of control. The prisoners removed their caps, ripped off their numbers, and barricaded themselves inside the prison cells by putting their beds against the door. The guards forced the prisoners away from their cell doors by letting off a fire extinguisher. Then the guards broke into each cell, stripped the prisoners naked and took the beds out. The ringleaders of the prisoner rebellion were placed into solitary confinement and the few prisoners who did not take part were given special privileges, deliberately causing a rift in the prison population."
+    },
+    {
+      "id": 11,
+      "debut": 258.88,
+      "fin": 268.7,
+      "temps_estime": false,
+      "titre": "Shifting guard-prisoner relationship and control",
+      "resume": "The relationship between guards and prisoners changed: as prisoners grew more dependent, guards became more divisive toward them. The guards used this division to hold on to control.",
+      "mots_cles": [
+        "guard-prisoner relationship",
+        "dependency",
+        "divisive tactics",
+        "control",
+        "power dynamics"
+      ],
+      "texte": "The relationships between the guards and the prisoners started to change. As the prisoners became more dependent, the guards became more divisive towards them, in order to hold on to control."
+    },
+    {
+      "id": 12,
+      "debut": 268.7,
+      "fin": 291.1,
+      "temps_estime": false,
+      "titre": "Prisoner 8612 breaks down and is released",
+      "resume": "Some prisoners suffered emotional and psychological effects; only 36 hours in, prisoner 8612 showed acute emotional disturbance, disorganized thinking, uncontrollable crying and rage. The guards told him he could not leave, he began to scream, and the psychologists released him.",
+      "mots_cles": [
+        "prisoner 8612",
+        "emotional disturbance",
+        "36 hours",
+        "psychological effects",
+        "breakdown",
+        "early release",
+        "crying and rage"
+      ],
+      "texte": "As the experiment progressed, some prisoners faced emotional and psychological effects from the experience. Only 36 hours in and prisoner 8612 began suffering from acute emotional disturbance and disorganized thinking, which resulted in uncontrollable crying and rage. The guards told him he could not leave and he soon began to act crazy and to scream, at which point the psychologists realized they had to let him out."
+    },
+    {
+      "id": 13,
+      "debut": 291.1,
+      "fin": 319.7,
+      "temps_estime": false,
+      "titre": "Visiting hour and the prison chaplain's evaluation",
+      "resume": "The guards held a visiting hour for parents and friends as in a real prison, and Zimbardo invited a Catholic priest, a former prison chaplain, to judge the setup's realism. Half the prisoners introduced themselves by number, and prisoner 819 broke down crying in front of the chaplain.",
+      "mots_cles": [
+        "visiting hour",
+        "Catholic priest",
+        "prison chaplain",
+        "realism",
+        "prisoner 819",
+        "lawyer",
+        "identity by number",
+        "hysterical crying"
+      ],
+      "texte": "The guards held a visiting hour for parents and friends, exactly as would happen in a real prison. Zimbardo also invited a Catholic priest who had been a prison chaplain to evaluate how realistic the prison setup was. The chaplain interviewed each prisoner telling them the only way they would get out was with the help of a lawyer. Half of the prisoners introduced themselves by their number rather than name. When prisoner 819 spoke to the chaplain, he broke down and began to cry hysterically. The psychologists told him to go and rest in his room before taking him to see a doctor."
+    },
+    {
+      "id": 14,
+      "debut": 319.7,
+      "fin": 335.14,
+      "temps_estime": false,
+      "titre": "Experiment ends early; Christina Maslach objects",
+      "resume": "Zimbardo planned two weeks but had to unlock the doors after six days. Christina Maslach, a Stanford PhD brought in to conduct interviews, was shocked at the abuse of the prisoners by the guards and protested to Zimbardo.",
+      "mots_cles": [
+        "experiment ended early",
+        "six days",
+        "Christina Maslach",
+        "interviews",
+        "abuse",
+        "ethical concerns",
+        "Zimbardo"
+      ],
+      "texte": "Zimbardo wanted the experiment to run for two weeks, but just six days in, he had to unlock the doors. Christina Maslach, a Stanford PhD who was brought in to conduct interviews, was shocked when she saw how the prisoners had been abused by the guards. \"It's terrible what you are doing to these boys!\" She said."
+    },
+    {
+      "id": 15,
+      "debut": 335.14,
+      "fin": 345.06,
+      "temps_estime": false,
+      "titre": "Zimbardo's reflection on his own role",
+      "resume": "Years later Zimbardo admitted he realized only much later how far into his prison role he had gone. He was thinking like a prison superintendent rather than a research psychologist.",
+      "mots_cles": [
+        "Zimbardo reflection",
+        "prison superintendent",
+        "research psychologist",
+        "role absorption",
+        "researcher bias",
+        "ethics"
+      ],
+      "texte": "Years later Zimbardo noted, “It wasn't until much later that I realized how far into my prison role I was. I was thinking like a prison superintendent rather than a research psychologist.”"
+    },
+    {
+      "id": 16,
+      "debut": 345.06,
+      "fin": 371.18,
+      "temps_estime": false,
+      "titre": "Conclusions: roles, institutions and Maria Konnikova",
+      "resume": "The experiment showed people readily conform to social roles, especially strongly stereotyped ones like prison guards. Writer Maria Konnikova of The New Yorker argues the lesson is not that anyone can become sadistic, but that certain institutions and environments demand such behavior and may change it.",
+      "mots_cles": [
+        "conformity to social roles",
+        "stereotyped roles",
+        "Maria Konnikova",
+        "The New Yorker",
+        "institutions",
+        "environment",
+        "sadism and tyranny",
+        "lessons"
+      ],
+      "texte": "The experiment demonstrated that people will readily conform to the social roles they are expected to play, especially if the roles are as strongly stereotyped as those of the prison guards. In the words of Maria Konnikova, a Russian-American writer with an A.B. in psychology who writes for The New Yorker, “the lesson of Stanford isn’t that any random human being is capable of descending into sadism and tyranny. It’s that certain institutions and environments demand those behaviors and, perhaps, can change them.”"
+    },
+    {
+      "id": 17,
+      "debut": 371.18,
+      "fin": 396.55,
+      "temps_estime": false,
+      "titre": "Controversy and the 2015 film adaptation",
+      "resume": "The Stanford Prison Experiment is described as one of the most controversial studies in the history of social psychology. It was turned into a film in 2015, with Billy Crudup playing Philip Zimbardo.",
+      "mots_cles": [
+        "controversial study",
+        "social psychology",
+        "2015 film",
+        "Billy Crudup",
+        "Philip Zimbardo",
+        "movie adaptation"
+      ],
+      "texte": "The Stanford Prison Experiment is one of the most controversial studies in the history of social psychology. It was even turned into film in 2015, starring Billy Crudup who played Philip Zimbardo."
+    },
+    {
+      "id": 18,
+      "debut": 396.55,
+      "fin": 427.21,
+      "temps_estime": false,
+      "titre": "Outro: audience question and related video",
+      "resume": "The video asks viewers how they would have handled being a prisoner in the experiment and invites comments. It recommends the video Worst Prison Experiments Conducted on Humans and ends with a call to like, share and subscribe.",
+      "mots_cles": [
+        "viewer question",
+        "comments",
+        "Worst Prison Experiments Conducted on Humans",
+        "call to action",
+        "subscribe",
+        "outro"
+      ],
+      "texte": "So, how do you think you would have handled being in prison as part of this experiment? Let us know in the comments. Also be sure to check out our other video, Worst Prison Experiments Conducted on Humans. Thanks for watching and as always, don’t forget to like, share and subscribe."
+    }
+  ]
+}
