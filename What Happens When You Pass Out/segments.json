@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "video_id": "exH-wgTORfs",
+  "titre_video": "What Happens When You Pass Out?",
+  "duree_s": 446.45,
+  "avancement": {
+    "lignes_traitees": 140,
+    "fin_traitee_s": 446.45,
+    "nb_lignes_total": 140,
+    "complet": true
+  },
+  "nb_segments": 15,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.32,
+      "fin": 7.4,
+      "temps_estime": false,
+      "titre": "Dashlane sponsor intro",
+      "resume": "The episode opens with a sponsor message from Dashlane, a password manager, inviting viewers to sign up for a free account so they never forget a password and keep credentials secure.",
+      "mots_cles": [
+        "Dashlane",
+        "sponsor",
+        "password manager",
+        "free account",
+        "credentials",
+        "security"
+      ],
+      "texte": "This episode is brought to you by Dashlane; never forget another password and keep all your credentials secure by signing up for a free account today!"
+    },
+    {
+      "id": 2,
+      "debut": 7.4,
+      "fin": 16.99,
+      "temps_estime": false,
+      "titre": "What 'passing out' means: syncope",
+      "resume": "Defines passing out as fainting or becoming unconscious. The medical term is syncope, from a Greek word meaning to cut off.",
+      "mots_cles": [
+        "pass out",
+        "faint",
+        "unconscious",
+        "syncope",
+        "medical term",
+        "Greek origin"
+      ],
+      "texte": "When we say “pass out,” we mean faint or become unconscious. The medical term for this is “syncope”, a word from Greek that basically mean to “cut off.”"
+    },
+    {
+      "id": 3,
+      "debut": 16.99,
+      "fin": 47.96,
+      "temps_estime": false,
+      "titre": "Reasons people pass out and episode intro",
+      "resume": "Lists causes of fainting such as bad news in movies, watching an autopsy, low blood sugar, hypotension, seizures and panic attacks (The Sopranos). Introduces the episode of The Infographics Show on what happens when you pass out.",
+      "mots_cles": [
+        "causes of fainting",
+        "bad news",
+        "autopsy",
+        "low blood sugar",
+        "hypotension",
+        "seizure",
+        "panic attack",
+        "The Infographics Show"
+      ],
+      "texte": "There are a multitude of reasons as to why someone might pass out, and we are sure you’ve all watched movies where someone passes out after hearing bad news (in older films it was always women), or perhaps when someone doesn’t have what it takes to watch an autopsy being performed. These situations could indeed make someone pass out, but so could low blood sugar, hypotension, a seizure, and if you’ve ever see the show The Sopranos, you’ll know that a bad panic attack can leave you on the floor, as well. Today we are going to look into this biological phenomenon, in this episode of the Infographics Show, What Happens When You Pass Out?"
+    },
+    {
+      "id": 4,
+      "debut": 47.96,
+      "fin": 113.13,
+      "temps_estime": false,
+      "titre": "Why fainting happens: less blood to the brain",
+      "resume": "People pass out mainly because the brain suddenly receives less blood. Consciousness requires constant blood flow delivering oxygen and glucose, and the reticular activating system in the brain stem must be switched on and fed. If it or both brain hemispheres lack blood, oxygen or glucose, the person collapses. The reticular activating system is defined as a network of nerve pathways in the brainstem mediating consciousness.",
+      "mots_cles": [
+        "brain blood flow",
+        "reticular activating system",
+        "brain stem",
+        "cerebellum",
+        "cerebrum",
+        "oxygen",
+        "glucose",
+        "consciousness",
+        "hemispheres"
+      ],
+      "texte": "The main reason we pass out is because the brain suddenly receives less blood. A more detailed explanation is this. The brain has different parts to it, such as the cerebellum, the cerebrum, and the brain stem. It’s also split into the left and right hemispheres. For you to remain conscious, you must be getting constant blood flow to the brain, which gives oxygen and glucose to the brain’s cells. For you to be awake, we are told that something called the “reticular activating system” in the brain stem has to be turned on, and either the right or left side of the brain needs to be getting enough blood. If the reticular activating system doesn’t the get blood it requires, it will turn off. If that happens, on the floor you go. The same will happen if both sides of the brain don’t get enough blood supply, oxygen or glucose, aka sugar. You can apparently have ok blood sugar but still faint if you are not getting enough blood to both sides of the brain or the reticular activating system. If you are still wondering what that is, the dictionary definition is as follows: “A diffuse network of nerve pathways in the brainstem connecting the spinal cord, cerebrum, and cerebellum, and mediating the overall level of consciousness.”"
+    },
+    {
+      "id": 5,
+      "debut": 113.13,
+      "fin": 139.39,
+      "temps_estime": false,
+      "titre": "Who faints: medical conditions, healthy people, ER statistics",
+      "resume": "People prone to fainting may have low blood sugar, heart problems, anemia or low blood pressure, but many healthy people also faint. Head trauma is a concussion, not fainting. Fainting accounts for 3 percent of ER visits and 6 percent of hospital visits.",
+      "mots_cles": [
+        "anemia",
+        "heart problems",
+        "low blood pressure",
+        "healthy people",
+        "concussion",
+        "head trauma",
+        "ER visits",
+        "hospital visits"
+      ],
+      "texte": "So those prone to fainting might have a medical condition such as low blood sugar, heart problems, anemia, or just low blood pressure. But that’s not always the case, and many healthy people with no existing medical conditions can pass out. By the way, head trauma is not seen as passing out. When this happens, we call it a concussion, and that’s an altogether different thing. In fact, it’s said that passing out accounts for 3 percent of visits to the ER, and 6 percent of all visits to the hospital."
+    },
+    {
+      "id": 6,
+      "debut": 139.39,
+      "fin": 180.17,
+      "temps_estime": false,
+      "titre": "Presyncope, vasovagal attack and what fainting feels like",
+      "resume": "Lightheadedness is called presyncope. The most common type of fainting is the vasovagal attack, with lightheadedness, nausea, a spinning room and vision fading to black. An episode lasts a few seconds; a prolonged one needs an ambulance. The person may twitch, remembers nothing and is confused on waking, and should get a physical examination.",
+      "mots_cles": [
+        "presyncope",
+        "lightheaded",
+        "vasovagal attack",
+        "nausea",
+        "fading to black",
+        "twitching",
+        "ambulance",
+        "confusion",
+        "physical examination"
+      ],
+      "texte": "What’s more common, and you’ve all probably had this at some point in your life, is getting lightheaded. This is called presyncope. The most common type of fainting is called a vasovagal attack, and this usually starts with some lightheadedness, maybe some nausea, a spinning room, and then your world starts to fade to black quite quickly. The fainting episode, though, usually only lasts a few seconds. If it is prolonged, then it could be serious, so if you are with someone who is down for a while, call an ambulance. You might also twitch, but this doesn’t always mean you are having a seizure. When you are out, you are out, meaning you remember nothing, and when you come back, you are usually confused for a few seconds. In cases that are not obvious, you should get yourself a physical examination after fainting."
+    },
+    {
+      "id": 7,
+      "debut": 180.17,
+      "fin": 199.93,
+      "temps_estime": false,
+      "titre": "Fainting when standing up too fast: postural hypotension",
+      "resume": "Blood vessels constantly tighten or expand to keep blood pressure constant. With low blood pressure, standing up quickly can starve the brain of blood, causing dizziness or fainting, called postural hypotension.",
+      "mots_cles": [
+        "postural hypotension",
+        "standing up quickly",
+        "blood vessels",
+        "blood pressure",
+        "dizzy",
+        "orthostatic"
+      ],
+      "texte": "Some people faint just because they stand up too quickly. There’s a reason for this. Your blood vessels are always changing their width to make sure you have constant blood pressure. They might tighten or expand. If you have low blood pressure, you might not get enough blood to the brain and that’s why you can feel dizzy when you get up fast. You may even faint when you get up too quickly, which in the medical world is called postural hypotension."
+    },
+    {
+      "id": 8,
+      "debut": 199.93,
+      "fin": 266.25,
+      "temps_estime": false,
+      "titre": "Fainting from shock or pain: adrenaline, acetylcholine and the vagus nerve",
+      "resume": "Fainting at the sight of a needle, blood, a broken bone or a dead body, or from pain, comes from a spike in blood pressure followed by a drop. Adrenaline raises it and acetylcholine lowers it. The stimulated vagus nerve slows the heart so too little blood reaches the head. It does not mean weakness and is often inherited from parents.",
+      "mots_cles": [
+        "vagus nerve",
+        "adrenaline",
+        "acetylcholine",
+        "blood pressure spike",
+        "fear of needles",
+        "blood",
+        "pain",
+        "heart rate",
+        "inherited",
+        "vasovagal"
+      ],
+      "texte": "You are probably wondering why someone might pass out when they hear the bad news that their dog got chewed up by a super-powerful lawnmower and are then shown the damage. This is the same reason why people might faint just by seeing a hypodermic needle or their broken bone sticking through their shin. It’s usually related to a life-threatening situation, which might just be the sight of a dead body or blood. These images can cause us great distress. This shock will cause the blood pressure to rise rapidly and then drop suddenly. It’s the same when we faint from pain. This is also due to a spike in blood pressure followed by a drop. The chemical adrenaline makes the blood pressure go up and the chemical acetylcholine makes it go down, a kind of chemically induced biological rollercoaster ride. Something called the vagus nerve is stimulated and this causes the release of acetylcholine, slowing down the heart and preventing you from getting enough blood to your head. This nerve is stimulated due to things we’ve already talked about, such as seeing a body being examined by a pathologist, but also when we feel extreme pain. Don’t feel bad if you are the person who is prone to this kind of fainting. It doesn’t mean that you are weak, it just means you are predisposed to fainting and that is often inherited. You might find that your usually healthy mom or dad also faints a lot."
+    },
+    {
+      "id": 9,
+      "debut": 266.25,
+      "fin": 293.18,
+      "temps_estime": false,
+      "titre": "Psychogenic pseudosyncope and conversion disorder",
+      "resume": "Fainting can also be psychological: a rush of emotions after bad news can cause psychogenic pseudosyncope, which is uncommon. It is a conversion disorder, where stress causes physical symptoms. Freud described people temporarily losing the use of a limb under stress.",
+      "mots_cles": [
+        "psychogenic pseudosyncope",
+        "conversion disorder",
+        "stress",
+        "emotions",
+        "Freud",
+        "psychological fainting"
+      ],
+      "texte": "But what might seem like someone fainting due to this rollercoaster of chemicals can also sometimes be psychological. So, someone could be told some bad news and pass out just because of the rush of emotions. It’s uncommon, but when it happens it’s called psychogenic pseudosyncope. This is known as a conversion disorder, meaning stress can cause physical problems. Freud talked a lot about this, stating that some people due to stress might for a while lose the use of a limb. You can also faint."
+    },
+    {
+      "id": 10,
+      "debut": 293.18,
+      "fin": 317.91,
+      "temps_estime": false,
+      "titre": "Hunger and dehydration as causes of fainting",
+      "resume": "Healthy people can faint from hunger, since skipped meals lower blood sugar the brain needs. Severe dehydration reduces blood fluid volume, making it hard for the nervous system to keep blood pressure normal, so blood pressure drops too low.",
+      "mots_cles": [
+        "hunger",
+        "skipped meals",
+        "low blood sugar",
+        "dehydration",
+        "blood volume",
+        "nervous system",
+        "blood pressure"
+      ],
+      "texte": "Another way healthy people might faint, believe it or not, is just because they are hungry. Yes, you might pass out ‘cos you’ve skipped a few meals. The reason, a drop in blood sugar, and we’ve already explained that the brain needs that sugar. So why faint when we are severely dehydrated, there’s no glucose in water? The reason is because the fluid in your blood decreases and this makes it difficult for your nervous system to keep your blood pressure at a normal rate. If it goes too low, bang, you’re out."
+    },
+    {
+      "id": 11,
+      "debut": 317.91,
+      "fin": 331.24,
+      "temps_estime": false,
+      "titre": "When to see a doctor after fainting",
+      "resume": "Most fainting is nothing to worry about, but a physical is advised if there is no obvious cause, such as holding your breath or witnessing something shocking.",
+      "mots_cles": [
+        "see a doctor",
+        "physical exam",
+        "no obvious cause",
+        "holding breath",
+        "not serious",
+        "fainting advice"
+      ],
+      "texte": "This all sounds kinda scary, but most of the time it’s nothing to worry about. As we say, you should probably go get a physical though if there’s no obvious causes, such as you holding your breath (preventing oxygen getting to the brain), or you’ve just witnessed someone’s head rolling down the street."
+    },
+    {
+      "id": 12,
+      "debut": 331.24,
+      "fin": 361.53,
+      "temps_estime": false,
+      "titre": "How common fainting is: NIH statistics and mortality",
+      "resume": "According to the US National Institute of Health, 18.1 to 39.7 per 1,000 people experience fainting. Rates are similar for men and women but rise with age, especially after 70. Annual mortality can reach 18 to 33% for cardiac causes and 0 to 12% for non-cardiac causes, so inexplicable fainting needs a doctor.",
+      "mots_cles": [
+        "NIH statistics",
+        "per 1,000",
+        "fainting rate",
+        "men and women",
+        "age over 70",
+        "mortality",
+        "cardiac cause",
+        "non-cardiac"
+      ],
+      "texte": "Will it happen to you? The U.S. National Institute of Health tells us out of the general population, 18.1–39.7 per 1,000 experience passing out. The rate is similar in men as it is for women, but as you get older, there’s much more chance of fainting, especially when you get past 70 years of age. “The annual mortality can reach between 18 and 33% if cardiac cause, and between 0 and 12% if the non-cardiac cause,” said the institute, so as we say, see a doctor after inexplicable fainting."
+    },
+    {
+      "id": 13,
+      "debut": 361.53,
+      "fin": 386.5,
+      "temps_estime": false,
+      "titre": "Password overload and Dashlane free trial",
+      "resume": "Humorous transition from fainting to the stress of memorizing many complex passwords with capital letters, digits and symbols. Pitches Dashlane free for 30 days to avoid getting lightheaded about cyber security.",
+      "mots_cles": [
+        "passwords",
+        "complex passwords",
+        "hackable",
+        "cyber security",
+        "Dashlane",
+        "free for 30 days",
+        "sponsor"
+      ],
+      "texte": "One thing that gets us to faint, is trying to memorize all our different passwords for all the various websites we visit. Particularly since we’re constantly being told to use increasingly more complex passwords that include capital letters, digits, and special symbols. We know its important to do that because we don’t want our passwords to be easily hackable, but who can keep track of them all?! Don’t let yourself get light-headed thinking about your cyber security; try Dashlane completely free for 30 days, and discover how much easier your password life can be!"
+    },
+    {
+      "id": 14,
+      "debut": 386.5,
+      "fin": 433.43,
+      "temps_estime": false,
+      "titre": "Dashlane features and promo code",
+      "resume": "Sponsor segment describing Dashlane as a password manager for digital identity: password generation, strong security, autofill, availability on PC, Mac, iOS and Android, and Premium syncing across devices. Promo code 'infographics' gives 10% off at dashlane.com/infographicsshow.",
+      "mots_cles": [
+        "Dashlane",
+        "password manager",
+        "autofill",
+        "password generator",
+        "Premium",
+        "sync devices",
+        "promo code infographics",
+        "10% off"
+      ],
+      "texte": "To make the lives of the staff at The Infographics show easier, we’ve decided to use Dashlane. Dashlane is a password manager that makes it easy for you to control your digital identity. Whether you’re great with computers or not, Dashlane is extremely easy to use! Anytime you have to come up with a new password, you can use Dashlane to generate a super secure one. The security of Dashlane is awesome, but the autofill is what makes it so much fun to use: you’ll never have to login to another website again, Dashlane does it automatically for you! Dashlane is available for PC’s, Mac’s, iOS and Android devices, and if you use Dashlane Premium, you can sync your passwords and secure login details across all your devices. Become more secure and support The Infographics Show at the same time by using the code ‘infographics’, and get 10% off Dashlane Premium from the get-go, by going to dashlane.com/infographicsshow or clicking the link in the description."
+    },
+    {
+      "id": 15,
+      "debut": 433.43,
+      "fin": 446.45,
+      "temps_estime": false,
+      "titre": "Outro: viewer question, related video and sign-off",
+      "resume": "Asks viewers whether they have ever fainted and why, inviting stories in the comments. Recommends the video What is Stone Man Syndrome?! and asks viewers to like, share and subscribe.",
+      "mots_cles": [
+        "viewer question",
+        "comments",
+        "Stone Man Syndrome",
+        "like and subscribe",
+        "outro",
+        "The Infographics Show"
+      ],
+      "texte": "So, have you ever fainted? What was the reason? We’d love to know the story. Share it with us in the comments! Also, be sure to check out our other video called What is Stone Man Syndrome?! Thanks for watching, and, as always, don’t forget to like, share, and subscribe. See you next time!"
+    }
+  ]
+}
