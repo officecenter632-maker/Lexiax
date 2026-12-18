@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "video_id": "UEi9MNEP2BU",
+  "titre_video": "Cicada 3301 Super Puzzle - Internet's Biggest Mystery",
+  "duree_s": 627.67,
+  "avancement": {
+    "lignes_traitees": 204,
+    "fin_traitee_s": 627.67,
+    "nb_lignes_total": 204,
+    "complet": true
+  },
+  "nb_segments": 18,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.22,
+      "fin": 39.22,
+      "temps_estime": false,
+      "titre": "Cicada 3301 is born on 4chan in 2012",
+      "resume": "In 2012 the so-called hardest puzzle on the Internet, Cicada 3301, appeared on 4chan with a message looking for highly intelligent individuals and a test to find them. The puzzles got harder step by step, requiring coding, cryptography and wordplay skills. The intro raises the questions of who was behind it: a cult, the government, the dark arts.",
+      "mots_cles": [
+        "Cicada 3301",
+        "4chan",
+        "2012",
+        "hardest puzzle on the Internet",
+        "intelligent individuals",
+        "recruitment test",
+        "3301 signature",
+        "mystery"
+      ],
+      "texte": "In 2012, the so-called hardest puzzle on the Internet was born: Cicada 3301. It was posted on 4Chan and this was the beginning of the message, “Hello. We are looking for highly intelligent individuals. To find them, we have devised a test.” They said that if you could complete this test you would have more chance of finding out who they were. They signed off, “3301”. What was actually presented was a series of puzzles with each one getting a bit harder. To pass them you had to know something about coding, or cryptography, or just have general smarts when it comes to wordplay and references. Who was doing this? A cult? The government? Was this the work of the dark arts? Was it dangerous? Will we ever find out who was behind it? Keep watching for the answers."
+    },
+    {
+      "id": 2,
+      "debut": 39.22,
+      "fin": 77.51,
+      "temps_estime": false,
+      "titre": "Who could be behind the puzzles: NSA, MI6 or a cyber-cult",
+      "resume": "The narrators admit they just look at the puzzles and solutions instead of solving them. They argue the creators must be very intelligent, probably people in IT and Internet security. Rumors suggest an agency such as the NSA or MI6 using it as a recruitment strategy, or a cyber-cult messing with people.",
+      "mots_cles": [
+        "theories",
+        "NSA",
+        "MI6",
+        "recruitment strategy",
+        "cyber-cult",
+        "IT security",
+        "intelligent creators",
+        "Infographics Show"
+      ],
+      "texte": "Ok, so first we need to know a bit more about the puzzles. We won’t pretend that here at the Infographics Show we are master puzzle breakers, so we’ll just cheat and look at some puzzles and the solutions. We should say it took some people a long time to figure those solutions out. The puzzles were undoubtedly put together by very intelligent individuals and we know that simply because to create what was called the “the most baffling and enigmatic mystery on the Internet” you had to be smart. We are looking for people who no doubt already hold high positions and likely work in IT and Internet security. There are also rumors that an organization such as the NSA or MI6 could be doing it as a recruitment strategy, or that some cyber-cult was just messing with people’s heads."
+    },
+    {
+      "id": 3,
+      "debut": 77.51,
+      "fin": 117.27,
+      "temps_estime": false,
+      "titre": "The first image and the Caesar-style cipher",
+      "resume": "The original 4chan image hid code lines containing the text TIBERIVS CLAVDIVS CAESAR followed by a ciphered string. The narrator explains what a cipher is and compares it to prison notes and the Zodiac killer's cyphers to police.",
+      "mots_cles": [
+        "hidden clue",
+        "image download",
+        "Tiberius Claudius Caesar",
+        "cipher",
+        "cypher",
+        "Zodiac",
+        "prison notes",
+        "decoding"
+      ],
+      "texte": "So, in that original image and message when the 3301 guys invited people to play, there was a hidden clue. You had to download that image and then you would see some lines of code, and in that code you would have read, “TIBERIVS CLAVDIVS CAESAR say lxxt>33m2mqkyv2gsq3q=w]O2ntk.” What does that mean? Not much to most of you, but it’s a cipher, which is a way to say something using disguised language or symbols. Gangsters sometimes use cyphers when they pass notes in prison. A man named the Zodiac used cyphers to communicate with police and lead them on a chase. You get the picture."
+    },
+    {
+      "id": 4,
+      "debut": 117.27,
+      "fin": 153.81,
+      "temps_estime": false,
+      "titre": "Steganography and the endless rabbit hole",
+      "resume": "Decoding the cipher led to another image with a clue to use a steganography program, explained as something like shorthand. Running the image through it led solvers to more puzzles with images and sets of numbers. This is the rabbit hole that kept getting deeper.",
+      "mots_cles": [
+        "steganography",
+        "shorthand",
+        "hidden messages",
+        "rabbit hole",
+        "images",
+        "numbers",
+        "puzzle trail",
+        "decoded image"
+      ],
+      "texte": "You could have worked out how this cypher worked or you might have used the Internet to find the way to decode it, but if you were successful you would have ended up with this image If you read that you might see a clue that tells you a certain stenography program needs to be implemented with this image. Stenography by the way is like shorthand, you know, like when journalists used to take notes fast and they had to shorten the words and sentences. Some people ran that image through a stenography program and they were taken to a place with more puzzles with images or sets of numbers. This is what we mean by the rabbit hole, it just kept getting deeper and deeper. There were more images and more hidden messages and this seemed endless to those taking part."
+    },
+    {
+      "id": 5,
+      "debut": 153.81,
+      "fin": 170.9,
+      "temps_estime": false,
+      "titre": "'The key has always been right in front of your eyes' and Arthurian texts",
+      "resume": "Solvers found a message saying the key was always in front of their eyes and that this is not the quest for the Holy Grail, showing the creators enjoyed their game. The puzzles also drew on early fictional texts such as the tales of King Arthur.",
+      "mots_cles": [
+        "key in front of your eyes",
+        "Holy Grail",
+        "King Arthur",
+        "early fiction",
+        "puzzle humor",
+        "hidden text",
+        "rabbit hole"
+      ],
+      "texte": "They might have found some text that read: “The key has always been right in front of your eyes. This isn't the quest for the Holy Grail. Stop making it more difficult than it is.” It seems the people behind the puzzle were really enjoying their game. There was text from some of the earliest known written fictional stories, such as the tales of King Arthur."
+    },
+    {
+      "id": 6,
+      "debut": 170.9,
+      "fin": 197.17,
+      "temps_estime": false,
+      "titre": "The phone number and the three prime numbers",
+      "resume": "At one point solvers had to call a phone number and heard a recorded message in a North American accent, which does not prove the sender was American. The message mentioned three primes tied to the original final.jpg image, 3301 being one, to be multiplied together with .com added to find the next step.",
+      "mots_cles": [
+        "phone number",
+        "voicemail message",
+        "prime numbers",
+        "3301",
+        "final.jpg",
+        "multiply primes",
+        ".com",
+        "North American accent"
+      ],
+      "texte": "At one point a person could have found a phone number and had to call that. There was of course a message awaiting them. The accent was north American, but that doesn’t mean the sender was American. This is what he said, “Very good. You have done well. There are three prime numbers associated with the original final.jpg image. 3301 is one of them. You will have to find the other two. Multiply all three of these numbers together and add a .com to find the next step. Good luck. Goodbye.”"
+    },
+    {
+      "id": 7,
+      "debut": 197.17,
+      "fin": 233.94,
+      "temps_estime": false,
+      "titre": "Coordinates and posters worldwide reveal a global team",
+      "resume": "Later puzzles gave coordinates around the world, leading to places in Poland, South Korea, the US west coast, Australia and Hawaii. Each spot had a poster with a cicada and a QR code containing more clues. This showed a big team able to post in many countries, not a solitary outfit, making people ask who they were playing with.",
+      "mots_cles": [
+        "coordinates",
+        "posters",
+        "QR code",
+        "cicada poster",
+        "Poland",
+        "South Korea",
+        "Australia",
+        "Hawaii",
+        "global team"
+      ],
+      "texte": "Later the problem solvers came up against something even stranger, and that was a bunch of coordinates from all over the world. What did this mean? Well, if you followed one of those coordinates you might have found yourself in Poland, South Korea, the west coast of the USA or in Australia or Hawaii. At the spot you’d find a poster with a print of a cicada on it and also a QR-code. There were more clues in that code. What did this mean? It meant that these guys were a big team and could put up posters in locations all over the world. This wasn’t some solitary outfit working in a dark London basement or a New York penthouse loft. It was about this time people started thinking, who the hell are we playing with? These guys are serious. They are global."
+    },
+    {
+      "id": 8,
+      "debut": 233.94,
+      "fin": 286.77,
+      "temps_estime": false,
+      "titre": "Strange references: Agrippa, a floppy disk poem and a musical cryptogram",
+      "resume": "Cicada kept using odd references, including Agrippa (A Book of the Dead), a book printed with photosensitive chemicals that fade over time, and a single-use poem on a floppy disk that encrypts itself after reading. Solvers sometimes had to visit the dark web, and there was even a musical cryptogram with a hidden message.",
+      "mots_cles": [
+        "Agrippa",
+        "A Book of the Dead",
+        "photosensitive ink",
+        "floppy disk",
+        "encryption",
+        "dark web",
+        "musical cryptogram",
+        "references"
+      ],
+      "texte": "The fact the people at cicada kept using strange references just made this whole thing more mysterious and perhaps frightening. At one point they referenced something called, “Agrippa (A Book of the Dead).” The words and images in this book were printed with photosensitive chemicals so with time they’d disappear. There is also a poem stored on a floppy disk, but it’s single use, meaning after use it becomes encrypted and you won’t be able to see it unless you can crack the encryption. Sometimes people had to go to the dark web to get more information, and in every case the person had to know a fair bit about encryption and code breaking to get farther. There was even a musical cryptogram. It sounded like this and contained a hidden message."
+    },
+    {
+      "id": 9,
+      "debut": 286.77,
+      "fin": 320.86,
+      "temps_estime": false,
+      "titre": "Arriving too slow and the end of the first game",
+      "resume": "Solvers who reached a page too slowly saw a message that leaders were wanted, not followers, and the game was over for them. Only a few could win and get a big reveal. When the first game ended, Cicada 3301 posted on Reddit that they had found the individuals they wanted, with a P.S. of numbers to unscramble.",
+      "mots_cles": [
+        "leaders not followers",
+        "game over",
+        "Reddit message",
+        "first game",
+        "no more opportunities",
+        "P.S. numbers",
+        "select few",
+        "winners"
+      ],
+      "texte": "Sometimes when a person solved a puzzle they would be taken to a page, but if they arrived there too slow they might have read a message that said leaders were wanted and not followers, and the game was over for them. Only a select few could win, and those folks were promised the pot of gold at the end of the rainbow, or at least a big reveal. So, what happened if you got that far? Well, cicada 3301 posted a message on Reddit when the first game was over and stated that they now had the intelligent individuals they were looking for. “There will be no more opportunities like this one,” read the message, which signed off with a P.S. This was again a bunch of numbers that needed unscrambling."
+    },
+    {
+      "id": 10,
+      "debut": 320.86,
+      "fin": 354.14,
+      "temps_estime": false,
+      "titre": "The second puzzle a year later and the pilgrimage message",
+      "resume": "A year later another puzzle appeared on 4chan and again only the fastest and best passed, including people who failed the first time. Some believed a great job waited at the end. Solvers read a message about epiphany, pilgrimage and enlightenment, but many failed to finish this digital Holy Grail hunt.",
+      "mots_cles": [
+        "second puzzle",
+        "4chan",
+        "epiphany",
+        "pilgrimage",
+        "enlightenment",
+        "digital Holy Grail",
+        "failed solvers",
+        "Arthurian legend"
+      ],
+      "texte": "Then a year later another puzzle ended up on 4Chan and again people were sent on puzzle trails and only the fastest and best passed. Some folks had actually been waiting for another opportunity, having failed the first time. Some of those people believed that a great job or something wonderful and mysterious waited for them where the rabbit hole ended. They will have read this message at one point in the puzzle, “Hello. Epiphany is upon you. Your pilgrimage has begun. Enlightenment awaits.” Sounds cool, eh, but many people failed to finish their pilgrimage and become enlightened. The digital Holy Grail was hard to find, worthy of Arthurian legend."
+    },
+    {
+      "id": 11,
+      "debut": 354.14,
+      "fin": 380.09,
+      "temps_estime": false,
+      "titre": "Philosophy, Emerson, the 2017 puzzle and Cicada's disappearance",
+      "resume": "Beyond code cracking, solvers had to be well-read, for example knowing the transcendentalist Ralph Waldo Emerson, so winning required being an all-rounder. The third and last set of puzzles came in 2017, after which Cicada 3301 vanished from the Internet.",
+      "mots_cles": [
+        "Ralph Waldo Emerson",
+        "transcendentalism",
+        "philosophy",
+        "well-read",
+        "all-rounder",
+        "2017 puzzle",
+        "third puzzle",
+        "vanished"
+      ],
+      "texte": "It wasn’t always about cracking code, either, you had to be well-read. An example to back that up is a reference they used to the 19th century American transcendentalist writer named Ralph Waldo Emerson. They might have cracked so many techno-puzzles, but then if the nerds on the net hadn’t also read some philosophy then failure likely awaited them. To win you had to be an all-rounder. The third and last set of puzzles was in 2017 and then cicada 3301 just vanished from the Internet."
+    },
+    {
+      "id": 12,
+      "debut": 380.09,
+      "fin": 437.2,
+      "temps_estime": false,
+      "titre": "The leaked email: an international group with shared beliefs",
+      "resume": "Asked what happened to the winners, the narrators cite one reliable proof of correspondence: an email leaked by a person who allegedly finished a puzzle, which many think is genuine. It says Cicada is an international group with no name, symbol, membership rosters or website, drawn together by beliefs that tyranny and oppression must end, that censorship is wrong and that privacy is an inalienable right. The video jokes about Fight Club's first rule.",
+      "mots_cles": [
+        "leaked email",
+        "international group",
+        "no name no symbol",
+        "censorship",
+        "privacy",
+        "tyranny and oppression",
+        "shared beliefs",
+        "Fight Club",
+        "winners"
+      ],
+      "texte": "But what happened to the winners, the guys that did find the grail? What happened to the Internet’s Sir Galahad? There is one reliable source as to proof of Cicada 3301 correspondence and that comes from a person who allegedly finished one of the puzzles. He leaked an email that was sent to him by members of Cicada 3301. Many people think the email is genuine. Here it is: “You have all wondered who we are, and so we shall now tell you. We are an international group. We have no name. We have no symbol. We have no membership rosters. We do not have a public website and we do not advertise ourselves. We are a group of individuals who have proven ourselves, much like you have, by completing this recruitment contest, and we are drawn together by common beliefs. A careful reading of the texts used in the contest would have revealed some of these beliefs: that tyranny and oppression of any kind must end, that censorship is wrong and that privacy is an inalienable right.” So, to join the club you have to win the game and then the only rule of Cicada 3301 club is you don’t talk about Cicada 3301 club."
+    },
+    {
+      "id": 13,
+      "debut": 437.2,
+      "fin": 473.11,
+      "temps_estime": false,
+      "titre": "Analysis of the email: secretive friends, not the NSA",
+      "resume": "The narrators read the email as describing a secret organization of intelligent individuals who favor free speech and Internet privacy, which would make NSA involvement hypocritical given US government spying. The tone seems antagonistic and anarchistic, so they guess a group of friends rather than an official body, with physical traces found in 11 US states and eight countries and a likely US origin with many British references.",
+      "mots_cles": [
+        "NSA hypocrisy",
+        "freedom of speech",
+        "internet privacy",
+        "anarchistic",
+        "group of friends",
+        "11 US states",
+        "eight countries",
+        "British references",
+        "government spying"
+      ],
+      "texte": "The email makes it sound like a secret organization that is filled with intelligent individuals who likely did ok in their latest IQ test. They obviously advocate freedom of speech and internet privacy, so if those guys were working for the NSA then they would be hypocrites, since the U.S. government has spied on its own people. This message sounds slightly antagonistic and anarchistic, and not related to the mechanisms of the establishment. It’s is probably a bunch of friends rather than an official organization, but they are good at keeping secrets and they are spread around. So far physical stuff used by the group has been found in 11 U.S. states and eight countries. It’s likely they are from the USA, but they reference British stuff a lot, too."
+    },
+    {
+      "id": 14,
+      "debut": 473.11,
+      "fin": 521.51,
+      "temps_estime": false,
+      "titre": "Joel Eriksson, a Swede who finished the puzzle",
+      "resume": "The narrators found one person who finished the puzzle: Swede Joel Eriksson, who calls himself an IT-security freak and told Fast Company he saw it as a brainteaser that turned out far bigger. He says he solved it alone while others collaborated, but was not recruited and does not think it is a recruitment tool, since governments like GCHQ openly advertise their recruiting puzzles.",
+      "mots_cles": [
+        "Joel Eriksson",
+        "Fast Company interview",
+        "IT-security",
+        "finished the puzzle",
+        "not recruited",
+        "GCHQ",
+        "recruitment puzzle",
+        "collaboration",
+        "Sweden"
+      ],
+      "texte": "We found one guy who finished the puzzle and he is a Swede named Joel Eriksson. On his website he calls himself a “IT-security freak.” In an interview with Fast Company, he said, “Initially, I just thought it would be a nice little brainteaser. I’ve always been interested in anything that can challenge me, and I never give up. In the case of Cicada, the puzzle in question turned out to be a lot more than I thought it would be when I started it.” Yep, that rabbit hole was a bit deeper than he was expecting. He also said that he did all the solutions by himself, but others collaborated and it was kind of cheating. They could get past a puzzle and find the next one without actually having solved it. Eriksson got right to the end, but what happened then? He said he didn’t think it was a recruitment tool and he certainly hasn’t been recruited by anyone. The governments of the world just wouldn’t sneak around on 4Chan. When the British Government Communications Headquarters put out a puzzle to crack when they were recruiting, they didn’t hide."
+    },
+    {
+      "id": 15,
+      "debut": 521.51,
+      "fin": 545.28,
+      "temps_estime": false,
+      "titre": "Not an organization: William Blake and the doors of perception",
+      "resume": "Eriksson believes the group is not an organization or business and that they are not just coders, having read far-out material such as William Blake, the visionary poet and artist adopted by counter-culture. The narrators say the CIA and NSA do not fit with Blake or the doors of perception.",
+      "mots_cles": [
+        "William Blake",
+        "doors of perception",
+        "counter-culture",
+        "visionary poet",
+        "not a business",
+        "CIA",
+        "NSA",
+        "Joel Eriksson"
+      ],
+      "texte": "Eriksson believes the group is not an organization or a business. He went on, saying that these guys are not just coders and they have certainly read some far out stuff. That might be the British man named William Blake, an 18th/19th visionary poet and artist who later was a staple in western counter-culture movements. The CIA and William Blake just don’t go together very well. The NSA and the “doors of perception” don’t exactly go hand in hand."
+    },
+    {
+      "id": 16,
+      "debut": 545.28,
+      "fin": 575.44,
+      "temps_estime": false,
+      "titre": "Aleister Crowley and the crypto-anarchist ideology",
+      "resume": "Cicada also references the occultist Aleister Crowley, tied to counter-culture from the 1960s to cyberpunk. Eriksson describes the group as intellectual, anti-establishment, ideologically driven and valuing logical thinking, sharing ideas with crypto-anarchy and old-school hackers. He received no prize except calling himself one of them, though the narrators doubt he is the movement.",
+      "mots_cles": [
+        "Aleister Crowley",
+        "occultist",
+        "cyberpunk",
+        "crypto-anarchy",
+        "old-school hackers",
+        "anti-establishment",
+        "no prize",
+        "Eriksson interview"
+      ],
+      "texte": "Cicada also mentions the English occultist Aleister Crowley, another far out writer that became associated with counter-culture movements from the hippy 60s to the cyber-punk movement of today. Eriksson said in the interview, “They are likely intellectual, anti-establishment, ideologically driven and they seem to be valuing logical/analytical thinking highly. They seem to share a lot of ideology with the crypto-anarchy movement, and old-school hackers.” But he didn’t get any prize for winning, except the fact he can now call himself one of them. Who knows, he might be the movement. We doubt that, though."
+    },
+    {
+      "id": 17,
+      "debut": 575.44,
+      "fin": 599.64,
+      "temps_estime": false,
+      "titre": "Nobody claims the prize and the group may return",
+      "resume": "No one online claims to know who Cicada 3301 is or to have won the grand prize. The group is somewhere out there, may be watching, and many think it will pop up again. The path may have led nowhere but was a fascinating trail, and the final puzzle is figuring out who they are, still unsolved.",
+      "mots_cles": [
+        "unsolved mystery",
+        "grand prize",
+        "who is Cicada 3301",
+        "return",
+        "digital forests of the night",
+        "final puzzle",
+        "unknown group"
+      ],
+      "texte": "We can tell you that we found no one online who claims to know who Cicada 3301 is or who says they collected the grand prize. They are out there, somewhere, tapping away in the digital forests of the night. They might even be watching this video. Many people think Cicada will pop up again. The path they created might have led to nowhere, but they certainly created a fascinating trail. You might say the final puzzle is to figure out who the group is, and that remains unsolved."
+    },
+    {
+      "id": 18,
+      "debut": 599.64,
+      "fin": 627.67,
+      "temps_estime": false,
+      "titre": "Hidden references challenge and outro",
+      "resume": "The narrators say they planted two references in the last bit of dialogue and challenge viewers to spot them. They recommend other videos about unsolved puzzles, The Sinking of USS Indianapolis and Why The Zodiac Killer Was Never Found, and ask viewers to like, share and subscribe.",
+      "mots_cles": [
+        "references challenge",
+        "USS Indianapolis",
+        "Zodiac Killer",
+        "unsolved puzzles",
+        "other videos",
+        "like share subscribe",
+        "outro"
+      ],
+      "texte": "By the way, we just planted two references in that last bit of dialogue. We wonder if you can guess what those references were? If you can’t do that, don’t even think about trying to solve Cicada’s own puzzles. Once you’ve figured that out we think you should watch some of our other videos that feature puzzles that have never been solved. One of those is “The Sinking of USS Indianapolis - What Happened to the Men on Board?” and the other is “Why The Zodiac Killer Was Never Found.” And if you enjoyed this video don’t forget to Like, Share, and Subscribe for more great content!"
+    }
+  ]
+}
