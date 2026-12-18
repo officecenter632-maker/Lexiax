@@ -1,0 +1,395 @@
+{
+  "version": 1,
+  "video_id": "cRH-khasTfg",
+  "titre_video": "Computer Virus That Caused $50 Billion Damage",
+  "duree_s": 727.15,
+  "avancement": {
+    "lignes_traitees": 197,
+    "fin_traitee_s": 727.15,
+    "nb_lignes_total": 197,
+    "complet": true
+  },
+  "nb_segments": 20,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.5,
+      "fin": 14.02,
+      "temps_estime": false,
+      "titre": "The $50 billion virus hook",
+      "resume": "The video opens by stating that a single computer virus caused $50 billion in damage. The host stresses the need to stay protected while browsing online.",
+      "mots_cles": [
+        "$50 billion",
+        "computer virus",
+        "damage",
+        "cost",
+        "online protection",
+        "browsing safety"
+      ],
+      "texte": "Fifty. Billion. Dollars. It’s a huge number, but as you’ll see in today’s video, that was the cost of the damage caused by just one computer virus. Even if you don’t have billions of dollars to lose, you still have to keep yourself protected when you’re browsing online."
+    },
+    {
+      "id": 2,
+      "debut": 14.02,
+      "fin": 72.11,
+      "temps_estime": false,
+      "titre": "Sponsor: Private Internet Access VPN",
+      "resume": "Sponsor segment for Private Internet Access, a no-log VPN with over 30 million downloads, nearly 20,000 servers in 70 countries and a kill switch. The host explains how a VPN hides the IP address, protects information and bypasses geo-restrictions, and gives the offer of 2 years plus 3 months for $2.59 per month.",
+      "mots_cles": [
+        "Private Internet Access",
+        "VPN",
+        "sponsor",
+        "no-log",
+        "kill switch",
+        "IP address",
+        "geo-restrictions",
+        "privacy",
+        "offer"
+      ],
+      "texte": "And that’s why we’re so happy that today’s video was sponsored by Private Internet Access, the leading no-log VPN service with over 30 million downloads. Not only does Private Internet Access’s VPN keep you safe by hiding your IP address and protecting your private information, it also helps you browse the internet in the way it was meant to be experienced, free of geo-restrictions or other location based blocks. I use a VPN literally every day, both to keep my information from being exposed to bad actors, the very same kind who might try to infect my machine with a devastating virus, but also to watch video from sources that are blocked in my country. Private Internet Access’s VPN has access to nearly 20,000 servers in 70 countries, works on virtually any device regardless of platform, a kill switch that disconnects you from the internet if your VPN connection drops to ensure that your real IP isn’t leaked, and best of all, no logging… Ever! So what are you waiting for? Give it a try today with the link in the description and get 2 years plus 3 extra months free for just $2.59 per month!"
+    },
+    {
+      "id": 3,
+      "debut": 72.11,
+      "fin": 128.45,
+      "temps_estime": false,
+      "titre": "January 26, 2004: the mysterious email",
+      "resume": "On 26 January 2004 a few thousand workers on the US east coast spot an unusual email among their inbox, with subjects like a failed delivery notice or 'Click me baby, one more time'. Most ignore it, but a few open the attachment, which is enough to unleash the most expensive virus in history.",
+      "mots_cles": [
+        "MyDoom",
+        "January 2004",
+        "infected email",
+        "attachment",
+        "spam",
+        "Britney Spears",
+        "east coast",
+        "inbox",
+        "social engineering"
+      ],
+      "texte": "26th January, 2004. It's 8 am eastern time and the sun is rising over the east coast of the United States. Tens of millions of commuters make their daily drive to offices from New York to Florida, sitting down to open their emails and get the world of American business started for the day. Each person's inbox is unique, but a few thousand workers can't help but spot a unique email amongst the typical spam, office gossip, or family member saying hello. The email's message varies- for some it's a failed delivery notification, for others it's a simple “hey!” or “Click me baby, one more time”, a funny throwback to Brittney Spear's 1998 megahit pop song. Wary of unknown email addresses, most people don't open the email and assume it's spam. However, a few handful of people do open the email. Out of them, several actually click the attached link. That's all it'll take to unleash the most expensive computer virus in history."
+    },
+    {
+      "id": 4,
+      "debut": 128.45,
+      "fin": 170.53,
+      "temps_estime": false,
+      "titre": "How the virus spreads through address books",
+      "resume": "The virus scans the address book of each victim, installs itself and emails itself to every contact within seconds. Because the emails come from familiar addresses, hundreds of people trust and open them, so one infected user can infect thousands within an hour.",
+      "mots_cles": [
+        "address book",
+        "email worm",
+        "self-replicating",
+        "trusted sender",
+        "exponential spread",
+        "infection",
+        "contacts",
+        "east coast"
+      ],
+      "texte": "The virus immediately scans the address book of the few fools who actually opened the included attachment, installing itself on their machines. Then, over the course of a few seconds, the virus emails itself to every single contact in the user's address book. This generates a new wave of infected emails- only this time coming from email addresses familiar, and safe, to hundreds of people. Those hundreds open their infected emails from a trusted source, immediately infecting their own computers. Once more, the virus scans their address books and emails itself to every contact on it. Within the span of an hour, a single infected user has successfully spread the infection to thousands of other users, the virus growing its web across the American east coast and far beyond."
+    },
+    {
+      "id": 5,
+      "debut": 170.53,
+      "fin": 201.59,
+      "temps_estime": false,
+      "titre": "Global spread and internet slowdown",
+      "resume": "MyDoom, originating from Russia, reaches computers around the world and security companies race to identify it. By lunchtime one in ten emails carries the virus, global internet speeds fall by ten percent and web page load times rise by fifty percent.",
+      "mots_cles": [
+        "MyDoom",
+        "Russia",
+        "global spread",
+        "internet slowdown",
+        "security companies",
+        "one in ten emails",
+        "page load times",
+        "worm"
+      ],
+      "texte": "By 9pm eastern, the virus, which originated from Russia, has begun to reach computers across the world. By noon, the tech world has woken up to the monster that is MyDoom. Security companies around the world race to identify the virus and work on a fix to the infection. By lunchtime in America, the virus has spread globally, with one in ten emails being sent containing the virus. Its reach is so pervasive that global internet speeds actually slow down by ten percent, and loading times on the average web page increase by a whopping fifty percent."
+    },
+    {
+      "id": 6,
+      "debut": 201.59,
+      "fin": 243.3,
+      "temps_estime": false,
+      "titre": "Reverse engineering and the botnet suspicion",
+      "resume": "IT experts let the virus infect an isolated network to study its behavior and ultimate goal. They discover it is preparing the first stage of a nefarious plan, turning infected machines into possibly the largest botnet in internet history, with its creator unknown.",
+      "mots_cles": [
+        "reverse engineering",
+        "isolated network",
+        "botnet",
+        "slave computers",
+        "virus goal",
+        "malware analysis",
+        "IT experts",
+        "infected computers"
+      ],
+      "texte": "IT experts are already working to reverse engineer the virus' code and come up with a fix. They allow the virus to infect an isolated network so they can monitor how the virus behaves- and more importantly, what the ultimate goal is. Perhaps it's just a harmless prank... with the staggering rate of infection computer security companies around the world certainly hope so, but their hopes are quickly dashed. The virus is preparing for stage one of an unknown nefarious purpose, with the infected computers being roped in to create what may be the largest botnet of infected computers in internet history. But who is creating a massive global network of slave computers, and once they have it, to what end will they turn the personal computers of hundreds of thousands of users to?"
+    },
+    {
+      "id": 7,
+      "debut": 243.3,
+      "fin": 285.44,
+      "temps_estime": false,
+      "titre": "Warnings, FBI investigation and first reward",
+      "resume": "Newscasters warn users to update antivirus software, but suspicious users refuse automatic updates and MyDoom keeps spreading. The next day the FBI and Secret Service investigate and a $250,000 reward is offered; infection slows to one in twelve emails.",
+      "mots_cles": [
+        "antivirus updates",
+        "FBI",
+        "Secret Service",
+        "$250,000 reward",
+        "news warning",
+        "one in twelve emails",
+        "investigation",
+        "MyDoom spread"
+      ],
+      "texte": "By the afternoon the virus has hit prime time and newscasters around the world are warning users to update their virus protection. However, it's already too late for most people, or even worse- suspicious users refuse to allow their anti-virus protections to automatically download critical updates, fearing a fresh infection. MyDoom continues to spread almost completely unchecked. By the next day the FBI and Secret Service begin to investigate the origins of the worm, and a $250,000 reward is offered for information leading to the arrest of the worm's creator. As users have become more aware, the spread of MyDoom has slowed slightly, it now is only in one in twelve of all emails being sent globally, still causing massive slowdowns of the internet."
+    },
+    {
+      "id": 8,
+      "debut": 285.44,
+      "fin": 330.33,
+      "temps_estime": false,
+      "titre": "MyDoom.B, antivirus blocking and the backdoor purpose",
+      "resume": "MyDoom.B appears two days later and prevents users from updating antivirus software. The botnet is aimed at Microsoft and SCO Group in a DDoS attack, but the attack looks faulty, revealing that the real purpose is backdoor access to their computers.",
+      "mots_cles": [
+        "MyDoom.B",
+        "DDoS",
+        "Distributed Denial of Service",
+        "SCO Group",
+        "Microsoft",
+        "backdoor",
+        "antivirus blocking",
+        "Russia",
+        "botnet"
+      ],
+      "texte": "Even worse, a second version of the worm, MyDoom.B begins to spread. Two days after the spread of MyDoom, MyDoom.B has now been officially discovered. This new version of the virus is even more malicious than the last, actually preventing users from updating their antivirus software and thus keeping their computers vulnerable to infection. While global security agencies have now identified Russia as the source of the attack, the massive global botnet is turned against Microsoft and internet security company SCO Group in a Distributed Denial of Service attack meant to bring the two company's networks to a screeching halt. However, the attack appears to be faulty, and it's quickly realized that the real purpose of MyDoom is to grant whoever unleashed it backdoor access to Microsoft and SCO Group's computers."
+    },
+    {
+      "id": 9,
+      "debut": 330.33,
+      "fin": 376.33,
+      "temps_estime": false,
+      "titre": "Half of all email, blocked security sites and early costs",
+      "resume": "MyDoom's spread skyrockets until half of global email traffic contains the virus. MyDoom.B blocks access to over 60 security company sites, targets online marketing firms, stops DoubleClick pop-up ads, and costs climb into the tens of millions in lost revenue and tech support.",
+      "mots_cles": [
+        "half of email traffic",
+        "blocked security websites",
+        "DoubleClick",
+        "online marketing",
+        "financial impact",
+        "tech support costs",
+        "MyDoom.B",
+        "pop-up ads"
+      ],
+      "texte": "Despite initially slowing down, MyDoom spread has now skyrocketed, with half of all email traffic in the world containing the virus. The virus now works to actively block users from the websites of over 60 internet security companies, leaving users unable to download critical security updates and fixes. MyDoom.B is working to ensure that infected users remain that way, and is being shockingly successful at it. Also targeted are online marketing companies, including many prominent American ones. In what may be the least annoying side-effect for infected users, MyDoom has prevented pop-up ads from DoubleClick and other advertisement companies from appearing. The financial impact however very quickly climbs into the tens of millions, both from lost revenue and the very quickly rising costs of technical support for users around the world."
+    },
+    {
+      "id": 10,
+      "debut": 376.33,
+      "fin": 412.6,
+      "temps_estime": false,
+      "titre": "Code bugs, $500,000 bounty and the SCO attack",
+      "resume": "By late January bugs in MyDoom.B slow its spread, though web traffic is already affected. Microsoft doubles the reward to half a million dollars, and on 1 February a huge denial of service attack hits SCO Group, which moves its site from www.sco.com to www.thescogroup.com.",
+      "mots_cles": [
+        "SCO Group",
+        "denial of service",
+        "1 February",
+        "Microsoft bounty",
+        "$500,000 reward",
+        "thescogroup.com",
+        "MyDoom.B bugs",
+        "website attack"
+      ],
+      "texte": "By the end of January, bugs in MyDoom.B's code are actually working against it, dramatically slowing down the rate of infection. However, it has already embedded itself in computers around the world, slowing down web traffic. Microsoft now matches the previous quarter million dollar reward for information leading to the arrest of MyDoom's creator, raising the bounty to half a million dollars. On the 1st of February, MyDoom really comes to life in a massive denial of service attack against the SCO Group, causing the company to move its website from www.sco.com to www.thescogroup.com in order to stay ahead of the attack, but most users are unable to reach the group's website."
+    },
+    {
+      "id": 11,
+      "debut": 412.6,
+      "fin": 465.49,
+      "temps_estime": false,
+      "titre": "Largest electronic attack ever, and Microsoft's defense",
+      "resume": "With over a million computers in the botnet it is the largest electronic attack in history, and 13% of American computers are infected, versus fewer in Russia. Microsoft prepares an alternate site, information.microsoft.com, so the attack has less impact than routine software updates and MyDoom is defeated.",
+      "mots_cles": [
+        "botnet",
+        "largest attack in history",
+        "Microsoft",
+        "information.microsoft.com",
+        "13% of computers",
+        "Russia",
+        "DDoS defense",
+        "preparation"
+      ],
+      "texte": "This has now become the largest electronic attack in history, as over one million computers are unleashed in a massive botnet built by MyDoom. While over 13% of all American computers are infected, in Russia- the virus' country of origin- this figure is much lower due to better security measures taken by users. Two days later MyDoom is unleashed against Microsoft, but the company has been very well prepared for this attack. Microsoft has already created an alternate website for users to access via information.microsoft.com, which the worm fails to target. The company has also been taking proactive measures in anticipation of the electronic assault to come, and its IT experts are very well prepared for the attack. In fact, Microsoft is so well prepared, that the effect of the attack against the company is less than the burden of normal day-to-day software updates distributed by the company. The unstoppable computer virus has at last met its match, and been roundly defeated."
+    },
+    {
+      "id": 12,
+      "debut": 465.49,
+      "fin": 509.08,
+      "temps_estime": false,
+      "titre": "Doomjuice and Kaspersky's spam relay theory",
+      "resume": "On 9 February the Doomjuice worm spreads through the backdoor created by MyDoom.B and launches a new DDoS attack against Microsoft. Kaspersky Labs confirms the Russian origin and warns the true goal may be email relays sold to the spam industry.",
+      "mots_cles": [
+        "Doomjuice",
+        "backdoor",
+        "Kaspersky Labs",
+        "spam industry",
+        "email relays",
+        "DDoS",
+        "Microsoft",
+        "Russian origin"
+      ],
+      "texte": "That does not mean the nightmare is over however. Despite it being known that MyDoom.B was attempting to create a backdoor into infected computers, many users remain unaware and on February 9th, Doomjuice is unleashed. This worm spreads only to infected computers, using the backdoor created by MyDoom.B to gain access. A new DdoS attack against Microsoft is launched. Though the identity of the virus creators remains unknown, Russian security firm Kaspersky Labs confirms that the virus is Russian in origin and works with authorities to track down the perpetrators. While the world remains focused on the DdoS attacks, Kaspersky Labs warns that the true purpose of the virus may be to create massive email relays that can be sold to the spam industry for incredible profit."
+    },
+    {
+      "id": 13,
+      "debut": 509.08,
+      "fin": 533.02,
+      "temps_estime": false,
+      "titre": "Organized crime theories and $650,000 bounty",
+      "resume": "The sophistication of the attack leads many to suspect organized crime in Russia, while others suggest Russian-registered domains were only used to hide tracks. The reward rises to $650,000, the largest bounty to date.",
+      "mots_cles": [
+        "organized crime",
+        "Russia",
+        "domains",
+        "$650,000 reward",
+        "attribution",
+        "bounty",
+        "cybercrime",
+        "perpetrators"
+      ],
+      "texte": "The attack is so sophisticated and well-coordinated that many around the world suspect organized crime to be behind the virus, and while many are convinced criminals in Russia to be behind the attack, others warn that the perpetrators may simply have been using domains registered in Russia to cover their tracks. The reward for information leading to the arrest of the perpetrators now skyrockets to $650,000, the largest such bounty to date."
+    },
+    {
+      "id": 14,
+      "debut": 533.02,
+      "fin": 569.17,
+      "temps_estime": false,
+      "titre": "MyDoom stops spreading but the backdoor stays open",
+      "resume": "The first MyDoom version stops spreading and MyDoom.B self-terminates on 1 March, yet the backdoor stays open, giving access to over half a million computers. Costs reach hundreds of millions, as the internet slowdown also hurts e-commerce.",
+      "mots_cles": [
+        "self-terminate",
+        "backdoor",
+        "half a million computers",
+        "hundreds of millions",
+        "e-commerce",
+        "economic damage",
+        "MyDoom.B",
+        "slowdown"
+      ],
+      "texte": "Three days later, the first version of MyDoom is programmed to stop spreading. Despite this, the backdoor secretly installed by the malicious bug remains open, and the perpetrators continue to have access to as many as over half a million computers around the world. By the first of March, MyDoom.B also self-terminates, but naturally the backdoor remains open. Security experts work to undo the damage caused by MyDoom, and costs climb into the hundreds of millions in lost revenue and technical assistance. The worm's slow down of the internet itself affects even businesses not targeted by the attack, causing e-commerce itself to slow down and further inflating the economic damage of the worm."
+    },
+    {
+      "id": 15,
+      "debut": 569.17,
+      "fin": 604.23,
+      "temps_estime": false,
+      "titre": "Google outage and MyDoom neutralized by 2005",
+      "resume": "In mid-summer 2004 a MyDoom variant takes down Google for nearly a day and slows AltaVista and Lycos. Awareness reduces infections and later variants fail to gain traction, so by early 2005 MyDoom is largely neutralized and vulnerabilities are patched.",
+      "mots_cles": [
+        "Google outage",
+        "AltaVista",
+        "Lycos",
+        "MyDoom variant",
+        "2005",
+        "neutralized",
+        "software updates",
+        "search engines"
+      ],
+      "texte": "Then in the middle of the summer, another variant of MyDoom manages to bring down Google, while also attacking popular search engines AltaVista and Lycos. Google quickly recovers, but is down for nearly a full day, and other search engines are so badly affected that they are significantly slowed down. However, knowledge of MyDoom has led to a steep reduction in infected computers, and despite fears of a new, more powerful variant of MyDoom being on the horizon, several updated versions of the worm fail to gain as much traction. By early 2005, MyDoom has been largely neutralized, and new software updates have plugged the vulnerabilities left behind in the virus's wake."
+    },
+    {
+      "id": 16,
+      "debut": 604.23,
+      "fin": 641.81,
+      "temps_estime": false,
+      "titre": "2009 resurgence targeting US and South Korea",
+      "resume": "In 2009 MyDoom resurfaces in a targeted attack on government and financial networks in South Korea and the US. Targets include the Blue House, the White House, the Pentagon, the NIS, the National Assembly, the NYSE, Washington Post, NASDAQ and Amazon, using old MyDoom code like a Frankenstein's monster.",
+      "mots_cles": [
+        "2009 attack",
+        "South Korea",
+        "Blue House",
+        "White House",
+        "Pentagon",
+        "NYSE",
+        "NASDAQ",
+        "Amazon",
+        "MyDoom code",
+        "Frankenstein"
+      ],
+      "texte": "The world breathes a sigh of relief... then in 2009, MyDoom resurfaces again. This time the attack is highly targeted, hitting government and financial networks in South Korea and the United States. South Korea's Blue House- the equivalent of the American White House- and the actual American White House are targeted, as well as the Pentagon, the South Korean National Intelligence Service, its National Assembly, and the American New York Stock Exchange, Washington Post, NASDAQ, and Amazon. The attack is very quickly identified, and global security experts realize that it is using bits of MyDoom's code, resurrecting the dead worm as some kind of electronic Frankenstein's monster."
+    },
+    {
+      "id": 17,
+      "debut": 641.81,
+      "fin": 678.99,
+      "temps_estime": false,
+      "titre": "A week of attacks and possible data-destroying code",
+      "resume": "For a week the US and South Korea face attacks meant to disrupt services rather than steal data. Part of the code was designed to destroy data and stop infected computers from rebooting, though experts are unsure it was activated; overall impact is low but millions are lost.",
+      "mots_cles": [
+        "week-long attack",
+        "service disruption",
+        "data destruction",
+        "reboot",
+        "wiper code",
+        "financial losses",
+        "US",
+        "South Korea"
+      ],
+      "texte": "For a full week both the US and South Korea weather a storm of electronic attacks against its government and financial networks. It's believed that whoever is launching the attacks is merely attempting to disrupt services, rather than penetrate networks and actually steal data- however, it is later discovered that part of the code used in the attack was meant to destroy data and stop infected computers from being rebooted. Security experts however are unsure if this code was ever activated, or if it was ever meant to. Despite coordinated and ongoing attacks over the course of a full week, the overall impact is low on the US and South Korea. Enough electronic commerce however has been disrupted to cause millions in financial losses."
+    },
+    {
+      "id": 18,
+      "debut": 678.99,
+      "fin": 698.92,
+      "temps_estime": false,
+      "titre": "Attribution to North Korea and doubts",
+      "resume": "South Korean intelligence quickly blames North Korea, though some experts doubt it. The attack coincided with a North Korean ballistic missile test, and intelligence says North Korea had ordered its cyber warriors to destroy South Korea's communications networks.",
+      "mots_cles": [
+        "North Korea",
+        "South Korean intelligence",
+        "attribution",
+        "ballistic missile test",
+        "cyber warriors",
+        "doubts",
+        "2009",
+        "culprit"
+      ],
+      "texte": "North Korea is very quickly identified as the culprit of the attack by the South's intelligence services, though some security experts have their doubts. The timing appears to be too coincidental, as on the day of the attack North Korea also carried out a ballistic missile test, and intelligence reveals that North Korea had ordered its cyber warriors to destroy South Korea's communications networks."
+    },
+    {
+      "id": 19,
+      "debut": 698.92,
+      "fin": 721.98,
+      "temps_estime": false,
+      "titre": "Final damage estimate: $30 to $50 billion",
+      "resume": "The creators of the original MyDoom remain unknown. The attack caused $30 to $50 billion in damage worldwide, making it the most destructive virus by raw economic impact, with traces still infecting users today.",
+      "mots_cles": [
+        "$50 billion",
+        "$30 billion",
+        "economic impact",
+        "most destructive virus",
+        "MyDoom",
+        "unknown creators",
+        "global damage",
+        "legacy"
+      ],
+      "texte": "However, the culprits of the original MyDoom attack remain unknown to this day. What is known is that the malicious attack caused anywhere between $30 and $50 billion in damage, affecting not just American companies but companies around the world. To date it remains the most destructive virus in terms of raw economic impact, and traces of the virus continue to infect unwary internet users around the world."
+    },
+    {
+      "id": 20,
+      "debut": 721.98,
+      "fin": 727.15,
+      "temps_estime": false,
+      "titre": "Outro and next video suggestion",
+      "resume": "The host closes by recommending the video The Virus That Saved The World From Nuclear Iran, or another suggested video.",
+      "mots_cles": [
+        "outro",
+        "next video",
+        "Nuclear Iran",
+        "recommendation",
+        "end screen"
+      ],
+      "texte": "Now go watch The Virus That Saved The World From Nuclear Iran, or click this other video instead!"
+    }
+  ]
+}
