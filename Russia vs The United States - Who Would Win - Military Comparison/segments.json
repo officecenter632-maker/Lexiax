@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "video_id": "i6gBnizjTM4",
+  "titre_video": "Russia vs The United States - Who Would Win - Military Comparison",
+  "duree_s": 218.15,
+  "avancement": {
+    "lignes_traitees": 50,
+    "fin_traitee_s": 218.15,
+    "nb_lignes_total": 50,
+    "complet": true
+  },
+  "nb_segments": 13,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.46,
+      "fin": 18.46,
+      "temps_estime": false,
+      "titre": "Defense budgets of Russia and the US",
+      "resume": "Introduces the Russia vs United States military comparison. Russia's annual defense budget is $47 billion (3.9% of GDP), while the United States spends $664 billion (2.4% of GDP).",
+      "mots_cles": [
+        "defense budget",
+        "Russia",
+        "United States",
+        "GDP",
+        "military spending",
+        "$47 billion",
+        "$664 billion"
+      ],
+      "texte": "Russia vs The United States The annual defense budget of Russia is $47 billion which is 3.9% of their GDP. The annual defense budget of the United States is $664 billion, which is 2.4% of their GDP."
+    },
+    {
+      "id": 2,
+      "debut": 18.46,
+      "fin": 47.66,
+      "temps_estime": false,
+      "titre": "Population and military personnel figures",
+      "resume": "Compares total population, fit-for-service population, active front-line personnel and active reserves. Russia has 143 million people, 47 million fit for service, 766,000 active and 2.5 million reserves; the US has 321 million people, 120 million fit for service, 1.4 million active and 1.1 million reserves.",
+      "mots_cles": [
+        "population",
+        "fit for service",
+        "active personnel",
+        "reserve personnel",
+        "manpower",
+        "Russia",
+        "United States"
+      ],
+      "texte": "Russia has a total population of 143 million people, with 47 million who are fit for service. It has 7 66,000 who are active front-line personnel, and it has 2.5 million who are active reserve personnel. The United States has a total population of 321 million people, with 120 million fit for service. It has 1.4 million people who are active front-line personnel, and it has 1.1 million who are active reserve personnel."
+    },
+    {
+      "id": 3,
+      "debut": 47.66,
+      "fin": 60.8,
+      "temps_estime": false,
+      "titre": "Front-line versus reserve manpower advantage",
+      "resume": "The US front-line manpower is more than twice that of Russia. If both nations called up their reserves, Russia would have the overall manpower advantage by 700,000 personnel, or 21%.",
+      "mots_cles": [
+        "manpower advantage",
+        "front-line",
+        "reserves",
+        "700,000 personnel",
+        "21%",
+        "Russia",
+        "United States"
+      ],
+      "texte": "The United States front-line manpower is more than twice the size than that of Russia; but if both nations called on their reserves Russia would have the overall manpower advantage by 700,000 personnel or 21%."
+    },
+    {
+      "id": 4,
+      "debut": 60.8,
+      "fin": 72.51,
+      "temps_estime": false,
+      "titre": "Tank arsenals",
+      "resume": "The United States is outmatched in tanks, with 8,800 against Russia's 15,400 tanks.",
+      "mots_cles": [
+        "tanks",
+        "armor",
+        "8,800 tanks",
+        "15,400 tanks",
+        "Russia",
+        "United States",
+        "ground forces"
+      ],
+      "texte": "The United States is absolutely outmatched when comparing both nations tanks, with only 8,800 tanks going up against Russia's massive arsenal of 15,400 tanks."
+    },
+    {
+      "id": 5,
+      "debut": 72.51,
+      "fin": 91.48,
+      "temps_estime": false,
+      "titre": "Armored fighting vehicles and other land units",
+      "resume": "The US makes up ground in armored fighting vehicles with 41,000 AFVs against Russia's 31,300. Both armies also employ self-propelled guns, towed artillery and multiple launch rocket systems.",
+      "mots_cles": [
+        "armored fighting vehicles",
+        "AFV",
+        "self-propelled guns",
+        "towed artillery",
+        "multiple launch rocket systems",
+        "41,000",
+        "31,300",
+        "land units"
+      ],
+      "texte": "The United States makes up some ground with their armored fighting vehicles, with 41,000 AFVs against Russia's 31,300 AFVs. Other land units that both armies employ are Self-Propelled Guns, Towed Artillery, and Multiple Launch Rocket Systems."
+    },
+    {
+      "id": 6,
+      "debut": 91.48,
+      "fin": 103.2,
+      "temps_estime": false,
+      "titre": "Aircraft strength",
+      "resume": "The United States vastly overpowers Russia in the air, with 13,444 aircraft compared to Russia's 3,547.",
+      "mots_cles": [
+        "aircraft",
+        "air power",
+        "13,444 aircraft",
+        "3,547 aircraft",
+        "air force",
+        "Russia",
+        "United States"
+      ],
+      "texte": "When comparing aircraft strength, the United States vastly overpowers Russia with 13,444 aircrafts compared to Russia's 3,547 aircrafts."
+    },
+    {
+      "id": 7,
+      "debut": 103.2,
+      "fin": 126.75,
+      "temps_estime": false,
+      "titre": "Naval power: carriers and corvettes",
+      "resume": "The US has a slight naval edge with 415 ships against Russia's 352. Two notable points: the US has 19 aircraft carriers to Russia's single one, while Russia owns 81 corvettes to the US's zero.",
+      "mots_cles": [
+        "naval power",
+        "ships",
+        "aircraft carriers",
+        "corvettes",
+        "415 ships",
+        "352 ships",
+        "81 corvettes",
+        "navy"
+      ],
+      "texte": "Looking at naval power, the United States has a slight edge with 415 total ships going up against Russia's 352 total ships. There are two major points of interest however. The United States boasts 19 aircraft carriers against a SINGLE aircraft carrier for Russia. However, Russia owns 81 Corvette warships against the United States' ZERO."
+    },
+    {
+      "id": 8,
+      "debut": 126.75,
+      "fin": 137.39,
+      "temps_estime": false,
+      "titre": "Nuclear warheads on stand-by",
+      "resume": "On nuclear warfare, the United States has 5,100 warheads on stand-by, while Russia controls less than half of that with 2,200 warheads.",
+      "mots_cles": [
+        "nuclear warfare",
+        "warheads",
+        "5,100 warheads",
+        "2,200 warheads",
+        "nuclear arsenal",
+        "Russia",
+        "United States"
+      ],
+      "texte": "On the subject of nuclear warfare, the United States has 5,100 warheads on stand-by. Russia controls less than half of that, with 2,200 warheads on stand-by."
+    },
+    {
+      "id": 9,
+      "debut": 137.39,
+      "fin": 163.97,
+      "temps_estime": false,
+      "titre": "Oil consumption, production and reserves",
+      "resume": "Military vehicles, aircraft and ships need fuel. Russia consumes 3.3 million barrels a day, produces 10 million and holds 80 billion barrels in reserve; the US consumes 19 million, produces 9 million and holds 37 billion barrels in reserve.",
+      "mots_cles": [
+        "oil",
+        "fuel",
+        "barrels per day",
+        "oil reserves",
+        "oil production",
+        "80 billion barrels",
+        "37 billion barrels",
+        "energy"
+      ],
+      "texte": "We must remember that almost every ground vehicle, aircraft, and naval unit needs fuel to be employed. Russia consumes 3.3 million barrels of oil a day and produces 10 million barrels daily with a massive 80 billion barrel oil reserve. The United States currently consumes 19 million barrels of oil a day and produces 9 million barrels daily with a 37 billion barrel oil reserve."
+    },
+    {
+      "id": 10,
+      "debut": 163.97,
+      "fin": 176.8,
+      "temps_estime": false,
+      "titre": "Allies and treaties",
+      "resume": "Allies are described as perhaps the most important resource in war. The United States has treaties with over 54 nations, while Russia has only 5 documented allies.",
+      "mots_cles": [
+        "allies",
+        "treaties",
+        "54 nations",
+        "5 allies",
+        "alliances",
+        "Russia",
+        "United States"
+      ],
+      "texte": "Perhaps the most important resource when it comes to war are allies. The United States boasts treaties that ally them with over 54 nations. Russia has only 5 documented allies."
+    },
+    {
+      "id": 11,
+      "debut": 176.8,
+      "fin": 191.72,
+      "temps_estime": false,
+      "titre": "Military experience: number of wars",
+      "resume": "Experience matters for a military and its commanders. The United States has been involved in 103 wars since 1776, while Russia has been involved in 107 wars since 1480.",
+      "mots_cles": [
+        "experience",
+        "wars",
+        "103 wars",
+        "107 wars",
+        "1776",
+        "1480",
+        "military history"
+      ],
+      "texte": "Experience also plays a big factor in the strength of a military and its commanders. The United States has been involved in 103 wars dating back to 1776. Russia has been involved in 107 wars dating back to 1480."
+    },
+    {
+      "id": 12,
+      "debut": 191.72,
+      "fin": 205.64,
+      "temps_estime": false,
+      "titre": "Cyber warfare capabilities",
+      "resume": "Cyber warfare is becoming a critical part of national strength in the digital age. The United States is investing heavily through its Cyber Command Program, while Russia does not share information about its cyber advances.",
+      "mots_cles": [
+        "cyber warfare",
+        "Cyber Command",
+        "digital age",
+        "Russia",
+        "United States",
+        "cyber capabilities"
+      ],
+      "texte": "As we progress through the digital age, cyber warfare is becoming a critical part of a nation's strength. The United States is known to be investing heavily in cyber warfare with their Cyber Command Program. Russia will not share information about their advances in cyber warfare."
+    },
+    {
+      "id": 13,
+      "debut": 205.64,
+      "fin": 218.15,
+      "temps_estime": false,
+      "titre": "Conclusion and call to action",
+      "resume": "Wraps up the brief look at how the two nations match up and asks viewers who has the stronger army. Invites comments, likes and subscriptions for more military and other comparisons.",
+      "mots_cles": [
+        "conclusion",
+        "stronger army",
+        "comments",
+        "like and subscribe",
+        "military comparisons",
+        "Russia vs United States"
+      ],
+      "texte": "This is a brief look at how these two nations match-up against one another. Who do you think has a stronger army? Let us know in the comments! Also, don’t forget to like the video and subscribe to the channel for more military and other comparisons."
+    }
+  ]
+}
