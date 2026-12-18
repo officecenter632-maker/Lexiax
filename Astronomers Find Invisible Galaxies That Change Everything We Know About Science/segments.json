@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "video_id": "JaViUWleqDs",
+  "titre_video": "Astronomers Find Invisible Galaxies That Change Everything We Know About Science",
+  "duree_s": 614.26,
+  "avancement": {
+    "lignes_traitees": 182,
+    "fin_traitee_s": 614.26,
+    "nb_lignes_total": 182,
+    "complet": true
+  },
+  "nb_segments": 20,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 0.23,
+      "fin": 20.29,
+      "temps_estime": false,
+      "titre": "Space 101: planets and the Solar System",
+      "resume": "Basic space primer: Earth is the third planet from the Sun, Mercury is the closest. The Solar System is the family of planets, dust, rocks, moons and asteroids orbiting the Sun.",
+      "mots_cles": [
+        "space 101",
+        "planet",
+        "Earth",
+        "Mercury",
+        "Sun",
+        "Solar System",
+        "asteroids",
+        "moons"
+      ],
+      "texte": "Ok, so here’s some space 101 for you. You know what a planet is, right? You’re sitting on one at this moment in time. It’s Earth, your home. We are the third rock from the sun. The first is Mercury, ‘cos he’s closest to that energy giver, the Sun. Our family is called the Solar System. The planets, dust, rocks, moons, asteroids, are all in this family."
+    },
+    {
+      "id": 2,
+      "debut": 20.29,
+      "fin": 40.15,
+      "temps_estime": false,
+      "titre": "The Milky Way galaxy and rogue planets",
+      "resume": "The Sun is part of a galaxy, ours is the Milky Way, with roughly 200 to 400 billion stars and perhaps 800 billion planets. Some planets have no star and are called rogue planets.",
+      "mots_cles": [
+        "galaxy",
+        "Milky Way",
+        "200 billion stars",
+        "400 billion stars",
+        "800 billion planets",
+        "rogue planets",
+        "orphan planets"
+      ],
+      "texte": "But that’s just one Sun, and it is part of what you could call an extended family, which is called a galaxy. Our galaxy is called the Milky Way, which is kind of cute. It consists of maybe 200 – 400 billion stars and maybe perhaps in the region of 800 billion planets. Some planets are star-less, orphans, and they are called rogue planets."
+    },
+    {
+      "id": 3,
+      "debut": 40.15,
+      "fin": 78.83,
+      "temps_estime": false,
+      "titre": "Why the numbers of stars, planets and galaxies keep changing",
+      "resume": "The narrator explains the background needed for the story: 200 to 400 billion stars in the Milky Way, 100 to 200 billion galaxies in the universe (or two trillion), and 100 to 800 billion planets. Astronomers can't be more exact, but they do an impressive job.",
+      "mots_cles": [
+        "number of galaxies",
+        "two trillion galaxies",
+        "estimates",
+        "inexact science",
+        "stars in the Milky Way",
+        "100 billion planets",
+        "astronomers"
+      ],
+      "texte": "We apologize if you are now groaning and saying, “C’mon, everyone knows that,” but if you didn’t know and we told you today’s story it wouldn’t really make any sense. You might have been surprised to hear that we said there are maybe 200 – 400 billion stars in our galaxy and maybe 100 – 200 billion galaxies altogether in the entire universe. Well, you might also read two trillion galaxies, but we’ll talk about that later. In just the Milky Way there could be 100 billion planets, or as we said 800 billion. The numbers keep changing. Talk about an inexact science, surely astronomers can do better than that? Well, not really, but they are already doing a pretty impressive job."
+    },
+    {
+      "id": 4,
+      "debut": 78.83,
+      "fin": 103.25,
+      "temps_estime": false,
+      "titre": "Counting ants from a mountaintop: why astronomers extrapolate",
+      "resume": "Analogy of standing on a mountain and counting all the ants in the world: impossible. Astronomers cannot count everything, so they make informed guesses from what they observe and extrapolate.",
+      "mots_cles": [
+        "ant counting analogy",
+        "extrapolation",
+        "informed guesses",
+        "scale of the universe",
+        "counting galaxies",
+        "astronomers' limits"
+      ],
+      "texte": "To understand what they are working with you have to first understand how big things are. Before you think they should do a better job, imagine standing at the top of a mountain and then being told to count all the ants in the world around you. You couldn’t, and astronomers simply can’t count everything in this universe. They make informed guesses based on what they do know and then extrapolate, something you could probably do with your ant-counting conundrum."
+    },
+    {
+      "id": 5,
+      "debut": 103.25,
+      "fin": 141.57,
+      "temps_estime": false,
+      "titre": "Andromeda Galaxy and the light year",
+      "resume": "The universe is huge. The nearest large galaxy, Andromeda, is 2.537 million light years away. A light year is the distance light travels in a year; light moves at about 186,000 miles per second (300,000 km/s).",
+      "mots_cles": [
+        "universe size",
+        "Andromeda Galaxy",
+        "nearest galaxy",
+        "2.537 million light years",
+        "light year",
+        "speed of light",
+        "300,000 km per second"
+      ],
+      "texte": "The universe, er, is big. We guess you know that, but do you know how big? The nearest galaxy to ours is called the Andromeda Galaxy, and that in terms of the bigger picture is just down the street. It’s our closest neighbor, our bosom-bigger-buddy. If our galaxy wanted to borrow some milk, it would just pop around to Andromeda. But it’s actually 2.537 million light years away. A light year is the distance light travels in a year. That means if we travelled at the speed of light, which is approximately 186,000 miles per second (300,000 km per second), it would take us 2.537 million years to get there, and that’s our next-door neighbor."
+    },
+    {
+      "id": 6,
+      "debut": 141.57,
+      "fin": 173.19,
+      "temps_estime": false,
+      "titre": "Apollo 10 speed and the Milky Way-Andromeda merger",
+      "resume": "The fastest humans have travelled was aboard Apollo 10 at 24,790 mph (39,897 km/h). The Milky Way and Andromeda will eventually merge in billions of years, and a probe sent now might reach Andromeda in about 3.9 billion years.",
+      "mots_cles": [
+        "Apollo 10",
+        "fastest human speed",
+        "24,790 mph",
+        "galaxy merger",
+        "Milky Way Andromeda collision",
+        "space probe",
+        "3.9 billion years"
+      ],
+      "texte": "Consider that the fastest any human has ever travelled was inside that old clunker Apollo 10, and that chugged along at 24,790 mph (39,897km/h). One day apparently the Milky Way and Andromeda will hook-up, according to astronomers. They will merge, but that love story won’t be completed for quite a few billion years so don’t go getting excited just yet. But as it’s getting closer some people say if we sent a probe there now it might reach Andromeda in a mere 3.9 billion years. We hope now you understand just what astronomers are working with."
+    },
+    {
+      "id": 7,
+      "debut": 173.19,
+      "fin": 200.65,
+      "temps_estime": false,
+      "titre": "Too big to observe: NASA's star estimates and naked-eye stargazing",
+      "resume": "The universe is too big to observe with clarity, which is why the numbers are inexact. NASA says the Milky Way may have 200 or 400 billion stars, while the naked eye can see about 5,000 stars at best, a humbling desert exercise.",
+      "mots_cles": [
+        "NASA",
+        "200 billion stars",
+        "400 billion stars",
+        "naked eye",
+        "5,000 stars",
+        "stargazing",
+        "observation limits"
+      ],
+      "texte": "That’s why the numbers are not accurate, the dammed universe is just too big to observe with any clarity, especially once we start looking further afield. So NASA tells us our Milky Way might have 200 billion stars, or it might have 400 billion stars. Most experts tell us that to the visible eye here on Earth at best you could probably count 5,000 stars. Go out to the desert and give it go. We recommend it as a sleep aid, or an exercise in making you feel humble down here on our blessed rock."
+    },
+    {
+      "id": 8,
+      "debut": 200.65,
+      "fin": 242.13,
+      "temps_estime": false,
+      "titre": "Hubble eXtreme Deep Field",
+      "resume": "With the Hubble Space Telescope, NASA stared at a tiny patch of sky for ten years to produce the Hubble eXtreme Deep Field. It revealed thousands of galaxies, each with billions of stars, in a spot the size of a pointed finger's dot.",
+      "mots_cles": [
+        "Hubble Space Telescope",
+        "Hubble eXtreme Deep Field",
+        "deep field",
+        "thousands of galaxies",
+        "NASA",
+        "ten years exposure",
+        "deepest reaches of the universe"
+      ],
+      "texte": "But we have toys, and those toys help us to see further. You don’t have a chance standing on that mountain in North America counting ants in a garden far, far away, but NASA has the Hubble Space Telescope and it is pretty amazing. It can do things like look at a patch of space for 10 whole years and it will come up with an image which is called the Hubble eXtreme Deep Field. So, what was the outcome of this image? Thousands of galaxies were revealed, and they were in the deepest reaches of the universe, farther than we have ever seen. But this patch was in space-terms just a spot, like if you pointed your finger to the sky and made a dot. Thousands of galaxies were in that one spot, and inside those galaxies were billions of stars."
+    },
+    {
+      "id": 9,
+      "debut": 242.13,
+      "fin": 258.44,
+      "temps_estime": false,
+      "titre": "2016 estimate: two trillion galaxies",
+      "resume": "In 2016 scientists said the visible universe could hold about 2 trillion galaxies, each with millions or billions of stars and many planets. This remains a very rough estimate.",
+      "mots_cles": [
+        "2016 estimate",
+        "two trillion galaxies",
+        "visible universe",
+        "galaxy count",
+        "rough estimate",
+        "planets"
+      ],
+      "texte": "As for changing numbers of galaxies, in 2016 some scientists said there were more galaxies in the visible universe than first thought, and it could hold something like 2 trillion of them. Each would contain millions or billions of stars, and a whole load of planets. Again, this is a very rough estimate."
+    },
+    {
+      "id": 10,
+      "debut": 258.44,
+      "fin": 302.3,
+      "temps_estime": false,
+      "titre": "Why billions turned into trillions: faint and undetectable galaxies",
+      "resume": "Citing a 2018 Forbes article, the narrator traces how galaxy counts rose from thousands to millions to billions as telescopes improved, then suddenly to two trillion. Some galaxies are too faint or caught up in the expansion of the universe to be detected, which complicates counting.",
+      "mots_cles": [
+        "Forbes 2018",
+        "galaxy count history",
+        "better telescopes",
+        "faint galaxies",
+        "undetectable galaxies",
+        "expansion of the universe",
+        "billions to trillions"
+      ],
+      "texte": "We think we should expand on why billions turned to trillions, so here goes. As Forbes wrote in 2018, for a long time just how many galaxies there are in the universe has been a thing of mystery. We thought perhaps there were thousands, then millions, and then billions. Telescopes kept getting better and the number kept increasing. As we said before, for quite a while now we thought there were maybe somewhere from 200 to 400 billion, but then all of a sudden- bang- we hear two trillion. Astronomers over time had more advanced equipment and began to see galaxies that couldn’t be seen before. But as things go, some things are so faint it’s hard to see them, and some galaxies are are caught up in the expansion of the Universe and they can be undetectable. This poses a problem when you are trying to count galaxies."
+    },
+    {
+      "id": 11,
+      "debut": 302.3,
+      "fin": 338.31,
+      "temps_estime": false,
+      "titre": "Pencil-beam surveys, dark matter and an evolving universe",
+      "resume": "Scientists observed small patches of space with a narrow pencil-like beam and extrapolated the galaxy count to the whole universe. Because the universe is young and old and keeps evolving, with dark matter, dark energy and seed fluctuations growing into stars and galaxy clusters, estimates were raised to two trillion.",
+      "mots_cles": [
+        "pencil-like beam",
+        "extrapolation",
+        "young and old universe",
+        "dark matter",
+        "dark energy",
+        "seed fluctuations",
+        "galaxy clusters",
+        "two trillion galaxies"
+      ],
+      "texte": "Then technology got better again, and scientists pointed at small places in space and observed what they called a “narrow, pencil-like beam.” As said before, astronomers could see how many galaxies there were in that small space and then extrapolate for the rest of the universe. But there is a young and old universe, and it keeps evolving. They see the effect of dark matter and dark energy,as well as small, seed fluctuations. These will grow and in time become stars, more galaxies, and more clusters of galaxies. Because of this constant evolution of the universe scientists have now upped the ante, saying that it’s possible that there are two trillion galaxies."
+    },
+    {
+      "id": 12,
+      "debut": 338.31,
+      "fin": 383.94,
+      "temps_estime": false,
+      "titre": "Forbes on undiscovered galaxies and human insignificance",
+      "resume": "A Forbes quote says the faintest, smallest, most distant galaxies remain undiscovered but must exist, allowing a first scientific estimate of galaxy numbers. The writer says we are just starting to grasp the cosmic puzzle; the narrator adds that we are not the center of the universe, though thinking about it is special.",
+      "mots_cles": [
+        "Forbes quote",
+        "undiscovered galaxies",
+        "faint distant galaxies",
+        "cosmic puzzle",
+        "universe growing up",
+        "inference",
+        "insignificance",
+        "center of the universe"
+      ],
+      "texte": "As the Forbes article states, “The faintest, smallest, most distant galaxies of all are continuing to go undiscovered, but we know they must be there. For the first time, we can scientifically estimate how many galaxies are out there in the Universe.” The writer says we are just starting to get a grip on what he calls the cosmic puzzle, and beginning to understand just how the universe grew up. This is important in regards to today’s show. Of course it’s not an exact science because as we said some galaxies are invisible or faint, so scientists infer how many there could be. Otherwise they would tell us there are like two trillion and 58 galaxies. And here you are sat on your bed on planet Earth thinking you are the center of the universe! If you are now feeling insignificant don’t worry, the fact you are thinking about it is pretty special in itself."
+    },
+    {
+      "id": 13,
+      "debut": 383.94,
+      "fin": 410.2,
+      "temps_estime": false,
+      "titre": "Today's topic: galaxies called primordial beasts",
+      "resume": "Introduction to the real topic: astronomers have found galaxies some call primordial beasts, meaning they date from the beginning of time. Many galaxies are invisible to astronomers, who keep looking for more.",
+      "mots_cles": [
+        "primordial beasts",
+        "primordial galaxies",
+        "invisible galaxies",
+        "new discovery",
+        "beginning of time",
+        "astronomers"
+      ],
+      "texte": "Now let’s get to the real topic of today’s video. We’ve digressed somewhat, but we feel that now that you have a picture of the universe in your head the topic will make more sense. As you now know, there are lots of galaxies not visible to astronomers but all the time they are on the look out for more. And as we write this they have done just that, galaxies some astronomers have called “primordial beasts.” If you don’t know what primordial means, it’s related to things that exist from the beginning of time."
+    },
+    {
+      "id": 14,
+      "debut": 410.2,
+      "fin": 442.17,
+      "temps_estime": false,
+      "titre": "University of Tokyo and the ALMA telescope",
+      "resume": "Researchers at the University of Tokyo's Institute of Astronomy say Hubble could not see these galaxies because their long wavelengths are invisible. They used the Atacama Large Millimeter/submillimeter Array (ALMA), an international $1.4 billion telescope, which found the new galaxies.",
+      "mots_cles": [
+        "University of Tokyo",
+        "Institute of Astronomy",
+        "Hubble limits",
+        "long wavelengths",
+        "ALMA",
+        "Atacama Large Millimeter/submillimeter Array",
+        "$1.4 billion telescope"
+      ],
+      "texte": "Researchers at the Institute of Astronomy at the University of Tokyo said the Hubble Telescope just couldn’t see some galaxies due to their long wavelengths being invisible to any eye and undetectable by a telescope. So, they turned to something called the Atacama Large Millimeter/submillimeter Array, aka, ALMA. It’s shared by a bunch of countries and it wasn’t a cheap telescope, coming it at $1.4 billion. An expensive piece of equipment if ever there was one. But ALMA, according to these researchers, is worth every cent because it’s just found these new galaxies."
+    },
+    {
+      "id": 15,
+      "debut": 442.17,
+      "fin": 470.27,
+      "temps_estime": false,
+      "titre": "Massive early galaxies: the missing link of galaxy evolution",
+      "resume": "The astronomers discovered a large group of massive galaxies formed near the start of the universe, after the big bang about 13.7 billion years ago. Called a missing link, they are thought to be ancestors of today's massive galaxies.",
+      "mots_cles": [
+        "massive galaxies",
+        "early universe",
+        "big bang",
+        "13.7 billion years",
+        "missing link",
+        "galaxy ancestors",
+        "galaxy evolution"
+      ],
+      "texte": "Those astronomers say they have just discovered a huge bunch of massive galaxies that were formed close to the beginning of the universe. As you know, there was a big bang, and that was something like 13.7 billion years ago. The universe was extremely hot and dense, and then things cooled down and the conditions were right for matter to build. Those scientists believe the new galaxies were around in the beginning. They have been called a “missing link” in the evolution of galaxies, said to be the ancestors of the modern-day massive galaxies."
+    },
+    {
+      "id": 16,
+      "debut": 470.27,
+      "fin": 511.18,
+      "temps_estime": false,
+      "titre": "CANDELS survey and ALMA detecting 63 infrared-bright galaxies",
+      "resume": "CANDELS (Cosmic Assembly Near-infrared Deep Extragalactic Legacy Survey) studies galactic evolution, including the cosmic dawn and cosmic noon. Of 63 infrared-bright galaxies in the CANDELS field, the Spitzer Space Telescope saw infrared but they vanished in near-visible bands; ALMA made them visible.",
+      "mots_cles": [
+        "CANDELS",
+        "cosmic dawn",
+        "cosmic noon",
+        "63 galaxies",
+        "infrared-bright galaxies",
+        "Spitzer Space Telescope",
+        "ALMA",
+        "star formation"
+      ],
+      "texte": "For a long time astronomers have been working on something called the Cosmic Assembly Near-infrared Deep Extragalactic Legacy Survey, aka, CANDELS. They observe galaxies in order to try and figure out galactic evolution. We can call this the cosmic dawn, when galaxies formed, and the cosmic noon, a period of vigorous star formation in those galaxies. So those astronomers looked closely at 63 infrared-bright galaxies in what’s called the CANDELS field. Something called the Spitzer Space Telescope could detect infrared radiation in those fields, but it would just disappear when looked at through near-visible wavebands. This might all sound confusing, so let’s just say ALMA did detect these galaxies. What were once invisible galaxies became visible."
+    },
+    {
+      "id": 17,
+      "debut": 511.18,
+      "fin": 544.15,
+      "temps_estime": false,
+      "titre": "Dust-covered star-forming galaxies and the too-much-dust puzzle",
+      "resume": "The galaxies burst with new stars but are hidden by dust; they formed one to three billion years after the big bang. Dying stars and supernovae create dust, yet astronomers cannot explain why there was so much dust so early.",
+      "mots_cles": [
+        "dust",
+        "supernova",
+        "star formation",
+        "dust-covered galaxies",
+        "one to three billion years after big bang",
+        "early dust puzzle",
+        "invisible galaxies"
+      ],
+      "texte": "These galaxies are said to be bursting with new stars, but they are covered by dust and hard to see. So these new galaxies it’s thought came about around one to three billion years after the big bang. Stars were formed, but stars also died. When they die, they create dust. Supernova explosions are messy affairs, a galactic version of a full vacuum-cleaner bag bursting. The thing is, according to one American expert in galaxy evolution, astronomers are unsure why there was so much dust so soon in the formation of those galaxies. It was too early for so much dust."
+    },
+    {
+      "id": 18,
+      "debut": 544.15,
+      "fin": 570.18,
+      "temps_estime": false,
+      "titre": "Expert quotes: star formation theory outdated, first large population confirmed",
+      "resume": "A US galaxy-evolution expert says we do not understand star formation in the early universe and theory is based on outdated observations. The lead Tokyo researcher says this is the first confirmation of such a large population of massive galaxies within the first two billion years.",
+      "mots_cles": [
+        "star formation theory",
+        "outdated observations",
+        "early universe",
+        "lead researcher Tokyo",
+        "first two billion years",
+        "massive galaxies population",
+        "expert quote"
+      ],
+      "texte": "That expert said this about the mess, “This means we do not understand star formation in the early universe. Theory is, as of this paper, based on outdated observations.” The leading researcher in Tokyo said this could teach us a lot about the formation of the universe. He told the media, “This is the first time that such a large population of massive galaxies was confirmed during the first two billion years of the 13.7-billion-year life of the universe.”"
+    },
+    {
+      "id": 19,
+      "debut": 570.18,
+      "fin": 597.57,
+      "temps_estime": false,
+      "titre": "Implications: dark matter, galaxy ages and the fossil-record analogy",
+      "resume": "These invisible galaxies could be the missing link and may teach us about dark matter, galaxy structure, precise ages and their role in cosmic evolution. The researcher compares it to a fossil-record find about the origin of life; another US astronomer calls it a surprise from the universe.",
+      "mots_cles": [
+        "missing link",
+        "dark matter",
+        "galaxy formation",
+        "galaxy ages",
+        "fossil record analogy",
+        "cosmic evolution",
+        "universe surprise"
+      ],
+      "texte": "These galaxies that were invisible could be that missing link. He said these new galaxies might help us to learn more about this stuff called invisible dark matter, which is important when we are thinking about the structure and formation of galaxies. We might come to know galaxies’ precise ages and what part they played in the evolution of the universe. In Earthly terms it’s like finding something in the fossil record that gives us more insight regarding the beginning of life on this planet. As another U.S. astronomer put it, “This is a surprise the universe had for us.”"
+    },
+    {
+      "id": 20,
+      "debut": 597.57,
+      "fin": 614.26,
+      "temps_estime": false,
+      "titre": "Closing: audience question and outro",
+      "resume": "The narrator asks viewers whether they are excited about the discovery, invites comments, recommends the video about mysterious objects in space we cannot explain yet, and asks viewers to like, share and subscribe.",
+      "mots_cles": [
+        "outro",
+        "comments",
+        "like share subscribe",
+        "mysterious objects in space",
+        "call to action",
+        "thanks for watching"
+      ],
+      "texte": "What do you think about all of this? Are you excited as those star-gazing scientists are or don’t really care? Tell us in the comments. Also, be sure to check out our other video What Are Some Mysterious Objects in Space We Can't Explain Yet? Thanks for watching, and as always, don’t forget to like, share and subscribe. See you next time."
+    }
+  ]
+}
