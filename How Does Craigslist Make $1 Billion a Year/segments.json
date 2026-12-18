@@ -1,0 +1,378 @@
+{
+  "version": 1,
+  "video_id": "9OpeTbY6U3Y",
+  "titre_video": "How Does Craigslist Make $1 Billion a Year?",
+  "duree_s": 602.38,
+  "avancement": {
+    "lignes_traitees": 157,
+    "fin_traitee_s": 602.38,
+    "nb_lignes_total": 157,
+    "complet": true
+  },
+  "nb_segments": 20,
+  "segments": [
+    {
+      "id": 1,
+      "debut": 2.26,
+      "fin": 41.17,
+      "temps_estime": false,
+      "titre": "Craig Newmark and the origins of Craigslist",
+      "resume": "Craigslist was founded by Craig Newmark, who turned a small email idea about San Francisco into a business covering 70 countries. Forbes estimates his fortune at $1.6 billion, which raises the question of how it happened.",
+      "mots_cles": [
+        "Craigslist",
+        "Craig Newmark",
+        "San Francisco",
+        "founder",
+        "70 countries",
+        "Forbes",
+        "$1.6 billion"
+      ],
+      "texte": "You might not be surprised to hear that Craigslist was started by a man called Craig, full name Craig Newmark. You could say this person turned a very small idea into something beyond anything he could have imagined. From sending emails to his friends in the city where he lived, his business now covers 70 countries. That little idea he had to keep email-buddies updated about what’s going on in San Francisco has turned him into a household name and according to Forbes, has netted him $1.6 billion dollars. But how exactly did this happen?"
+    },
+    {
+      "id": 2,
+      "debut": 41.17,
+      "fin": 69.07,
+      "temps_estime": false,
+      "titre": "The first email list in 1995",
+      "resume": "After losing his job, Newmark used his severance pay to build an email list of art and technology events in San Francisco. He sent the first email on March 1, 1995, at age 43, to only about 10 or 12 people.",
+      "mots_cles": [
+        "first email",
+        "March 1995",
+        "email list",
+        "severance",
+        "San Francisco events",
+        "Inc.com",
+        "origin story"
+      ],
+      "texte": "According to Forbes, after losing his job Newmark wanted to give something back to the community. He had a bit of cash from his severance pay and so wasn’t in any rush to get himself re-employed. Instead, he decided to create an email list from his contacts and list a bunch of art and technology events that were coming up in San Francisco. He sent that first email on March 1, 1995. He was aged 43. In an interview with Inc.com he was asked how many people that first email went to. His answer was, “10…or 12.”"
+    },
+    {
+      "id": 3,
+      "debut": 69.07,
+      "fin": 92.6,
+      "temps_estime": false,
+      "titre": "A tech-savvy founder spots a niche",
+      "resume": "Newmark had worked 17 years as a developer at IBM and understood how the internet connects people. His event emails proved popular and the internet was more convenient than newspaper listings.",
+      "mots_cles": [
+        "IBM",
+        "developer",
+        "niche",
+        "internet",
+        "events",
+        "newspaper listings",
+        "email newsletter"
+      ],
+      "texte": "Newmark was already tech savvy, having worked at IMB as a developer for 17 years. He understood very well how the internet could quickly connect people, but still, sending out details of events to friends didn’t seem at the time something that might make someone incredibly rich. But it was popular, and Newmark saw a niche. People liked being informed about what was happening and the internet was far more convenient than listing and looking at events in newspapers."
+    },
+    {
+      "id": 4,
+      "debut": 92.6,
+      "fin": 117.45,
+      "temps_estime": false,
+      "titre": "Going online and refusing investors",
+      "resume": "In 1996 the emails became a website with more categories, and Craigslist was born. By 1997 investors were interested, but Newmark declined funding to keep full control of the company.",
+      "mots_cles": [
+        "website 1996",
+        "categories",
+        "investors",
+        "venture capital",
+        "full control",
+        "1997",
+        "Craigslist launch"
+      ],
+      "texte": "A year later he took his idea online as a website and added more categories than art and tech events. Craigslist as we know it was born, but much smaller than today of course. By 1997 it was already very popular, and that caught the attention of investors and other big names in tech. But Newmark turned away from people dying to give him money, knowing that he was onto a good thing and doing it himself would give him full control over his enterprise."
+    },
+    {
+      "id": 5,
+      "debut": 117.45,
+      "fin": 158.69,
+      "temps_estime": false,
+      "titre": "Humility and the no-frills philosophy",
+      "resume": "Newmark insists he deserves little credit, saying the idea was simple and aimed at helping the community. He listened to users and kept the site free of bells and whistles because people want to get things done.",
+      "mots_cles": [
+        "humble",
+        "simplicity",
+        "no bells and whistles",
+        "community",
+        "user feedback",
+        "2016 interview",
+        "basic design"
+      ],
+      "texte": "He is humble, too. “Do not give me too much credit!” he said in a 2016 interview. He said it was a simple idea and indeed all he wanted to do was give something to the community. It just turned out that the community really liked being informed about what was going on. He also said he spent time listening to people about what information they wanted to see first in the email and then on the site. Another important thing, he said, was creating something without bells and whistles. Just give the community the information and be done with it. In his own words he said, “The idea is that people, oftentimes, do not want the fancy stuff. They want to get something done and get on with their lives.” He was right, too. Craigslist was basic and people were happy with it just the way it was."
+    },
+    {
+      "id": 6,
+      "debut": 158.69,
+      "fin": 208.33,
+      "temps_estime": false,
+      "titre": "Growing the team: Jim Buckmaster",
+      "resume": "Craigslist became a hit with job seekers, and by 2000 Newmark quit freelance programming to build a team of nine. Jim Buckmaster, hired as CTO and later CEO, added search, user posting, flagging, forums and Personals, expanding beyond San Francisco.",
+      "mots_cles": [
+        "Jim Buckmaster",
+        "CTO",
+        "CEO",
+        "job seekers",
+        "2000",
+        "search feature",
+        "Personals",
+        "forums",
+        "flagging"
+      ],
+      "texte": "It became a hit with people looking for jobs, especially in a city where tech-related positions were aplenty and people needed a place to look for them. By 2000, he really knew he was onto to something big and he quit the freelance programming work he’d been doing and got a team of nine together to work on Craigslist from his apartment in the city. One of those people was Jim Buckmaster, hired as Chief Technical Officer. He would later become Chief Executive Officer and still is today. This man helped transform the site, making it not just San Francisco-based but covering cities all around the USA. He also added a search feature, ways people could add their own posts, a flagging feature, forums and the very popular “Personals” part of the site. It can’t be understated how Buckmaster had a massive impact on the popularity of Craigslist, but Newmark’s vision and humble way of doing business was always pushing the site along."
+    },
+    {
+      "id": 7,
+      "debut": 208.33,
+      "fin": 226.19,
+      "temps_estime": false,
+      "titre": "International expansion",
+      "resume": "Craigslist took the USA by storm, reached Canada in 2001, and arrived in England, Ireland and Australia in 2004. Its growth is described as amazing and driven by what people wanted.",
+      "mots_cles": [
+        "expansion",
+        "Canada 2001",
+        "2004",
+        "England",
+        "Ireland",
+        "Australia",
+        "growth"
+      ],
+      "texte": "If you go to the actual Craigslist website and look at how quickly it expanded it’s nothing short of amazing. The site basically took the USA by storm, then starting in 2001 it crept into Canada, and then in 2004 made the trip to England, Ireland and Australia. It just had to happen, it was what the people wanted."
+    },
+    {
+      "id": 8,
+      "debut": 226.19,
+      "fin": 247.05,
+      "temps_estime": false,
+      "titre": "Impact on newspapers",
+      "resume": "Smaller traditional newspapers depended on classified advertising and were hurt by Craigslist's rise, and many closed. This was an unforeseen negative for access to local news.",
+      "mots_cles": [
+        "newspapers",
+        "classified ads",
+        "media decline",
+        "local news",
+        "disruption",
+        "closures"
+      ],
+      "texte": "The downside was that a lot of smaller traditional newspapers were negatively affected by this meteoric rise as they relied heavily on classified advertising as a source of income. Over the years many of these media outlets would close their doors, so while Craigslist was always a helpful thing, it did create some unforeseen negatives in terms of people having decent places to read news."
+    },
+    {
+      "id": 9,
+      "debut": 247.05,
+      "fin": 270.84,
+      "temps_estime": false,
+      "titre": "Worldwide spread in the 2000s",
+      "resume": "By 2005 ads could be found in cities from Bangkok to Buenos Aires, and hundreds of cities were added in following years. People wanted a simple site to buy things, find apartments and jobs, and see local events.",
+      "mots_cles": [
+        "2005",
+        "global cities",
+        "apartments",
+        "jobs",
+        "buying and selling",
+        "connection",
+        "simple site"
+      ],
+      "texte": "But Craigslist was unstoppable, and in 2005 you could find ads from Bangkok to Bangalore to Beijing to Birmingham to Buenos Aires. Thereafter for the next few years 100s of cities were added all over the globe. Newmark was right, people wanted to be connected, they wanted to know what was going on, they wanted a simple site where they could buy things, meet people, find apartments for rent, look for jobs, see what’s happening near them."
+    },
+    {
+      "id": 10,
+      "debut": 270.84,
+      "fin": 289.53,
+      "temps_estime": false,
+      "titre": "Craigslist today: scale and staff",
+      "resume": "Craigslist now covers 70 countries and about 570 cities with only 50 staff. According to Alexa it was the 116th most visited website in the world.",
+      "mots_cles": [
+        "70 countries",
+        "570 cities",
+        "50 employees",
+        "Alexa",
+        "116th most visited",
+        "traffic",
+        "small team"
+      ],
+      "texte": "So, in terms of success what has happened since Newmark sent that first email to ten or 12 of his buddies? Right now it’s said Craigslist covers 70 countries and around 570 cities. It employs only 50 staff and yet according to Alexa is the 116th most visited website in the world."
+    },
+    {
+      "id": 11,
+      "debut": 289.53,
+      "fin": 302.04,
+      "temps_estime": false,
+      "titre": "Company valuation estimates",
+      "resume": "Conservative estimates value Craigslist around $3 billion, some sources say up to $5 billion, and one even claimed $10 billion, which is seen as a stretch.",
+      "mots_cles": [
+        "valuation",
+        "$3 billion",
+        "$5 billion",
+        "$10 billion",
+        "company value",
+        "estimates"
+      ],
+      "texte": "As for the current value of the company, conservative estimates tell us about $3 billion, but reading some sources we hear it could go for as much as $5 billion. Once source said even ten, but that might be pushing it a bit."
+    },
+    {
+      "id": 12,
+      "debut": 302.04,
+      "fin": 358.0,
+      "temps_estime": false,
+      "titre": "Revenue estimates and secrecy",
+      "resume": "Estimates say Craigslist took in $694 million in 2016 with $500 million net, and CNBC cited about $1 billion for 2018. AIM Media Group put 2018 revenue at $1.034 billion versus about $7 million in 2003. The figures are guesses because the privately owned company does not disclose them.",
+      "mots_cles": [
+        "revenue",
+        "$694 million",
+        "$1.034 billion",
+        "2018",
+        "CNBC",
+        "AIM Media Group",
+        "Facebook Marketplace",
+        "private company",
+        "2003"
+      ],
+      "texte": "If you look for yearly revenue it’s hard to find a recent number for 2018, but in 2016 we were told the company took in $694 million and netted $500 million. In a CNBC article, though, written in 2019, one researcher was cited as saying the company revenue was closer to one billion in 2018. This is despite some new competition from Facebook Marketplace and the fact that Craigslist was forced to pull its extremely popular Personal Ads part of the site for reasons we won’t go into today. In fact, the AIM Media Group said things have never been so good, stating that it believes in 2018 Craigslist’ revenue was $1.034 billion, which was a huge increase from 2016. We might also add that it is thought in 2003 the site was only bringing in $7 million. All these numbers are guesses because Craigslist doesn’t disclose what it makes. It doesn’t have to, of course, as it is owned by Newmark and Buckmaster."
+    },
+    {
+      "id": 13,
+      "debut": 358.0,
+      "fin": 384.55,
+      "temps_estime": false,
+      "titre": "The question: how does it make money?",
+      "resume": "Posting is mostly free and there are no banner ads, so how Craigslist earns money is puzzling. Executives refuse to comment on figures or on how the site makes money.",
+      "mots_cles": [
+        "business model",
+        "free ads",
+        "no banner ads",
+        "no comment",
+        "spokesperson",
+        "monetization",
+        "revenue source"
+      ],
+      "texte": "Ok, so now to the question. How does it make all this money? It’s a question you might have asked yourself, as for the most part it is free to post an ad and it seems that the site isn’t making any cash from banner ads. When contacted the two main men in charge wouldn’t even say how the site made money, but one spokesperson did say, “We don't comment on numbers that are bandied around by media, analysts or others, and never have.” Hmm, ok, so how exactly is this cash cow getting milked?"
+    },
+    {
+      "id": 14,
+      "debut": 384.55,
+      "fin": 415.43,
+      "temps_estime": false,
+      "titre": "Paid categories: jobs, housing, cars, tickets",
+      "resume": "The owners are not greedy, but most revenue comes from charging for job postings in the USA. Other paid categories include apartment rentals in certain areas, ticket sales, car dealers and massage, with fees from $7 to $75 per Forbes.",
+      "mots_cles": [
+        "paid job postings",
+        "USA",
+        "apartment rentals",
+        "car dealers",
+        "tickets",
+        "massage",
+        "$7 to $75",
+        "Forbes",
+        "posting fees"
+      ],
+      "texte": "First of all, this is no ordinary business. In fact, people have often thought it operated for free. It doesn’t, but we can say for sure the owners aren’t greedy and could have potentially made many, many more millions. But as it stands, a lot of the money comes from charging for job postings only in the USA. There are other paid categories, too, such as renting properties in certain areas, ticket sales, cars posted for sale by dealers and even a section for massage that charges. Forbes tells us these paid-for posts can cost anything from $7 to $75."
+    },
+    {
+      "id": 15,
+      "debut": 415.43,
+      "fin": 451.27,
+      "temps_estime": false,
+      "titre": "Cash flow and minimal overhead",
+      "resume": "A former employee said San Francisco apartment ads once brought in $40,000 daily, and job postings are said to yield about $305 million a year. Costs are tiny: 50 staff, servers, office, legal bills and the holiday party.",
+      "mots_cles": [
+        "$40,000 per day",
+        "$305 million",
+        "job postings",
+        "overhead",
+        "50 staff",
+        "servers",
+        "profit margin",
+        "apartment ads"
+      ],
+      "texte": "A former employee of Craigslist said in the same article that money was rolling in from these ads, back in the day in San Francisco as much as $40,000 every day just for ads for renting apartments. One group tells us that these days about $305 million is made from job postings alone. It’s just these small markets where Craigslist makes all it’s money, and the amazing thing is, there are very few overheads. Only 50 staff have to be paid, servers must be paid for, office space and equipment, some legal bills, perhaps beer and sandwiches at the annual Craigslist Christmas bash, but there isn’t much else."
+    },
+    {
+      "id": 16,
+      "debut": 451.27,
+      "fin": 490.55,
+      "temps_estime": false,
+      "titre": "Newmark's modest life and philanthropy",
+      "resume": "An expert says Newmark's stubborn refusal to innovate made him billions, yet he lives modestly. He gives to charity, funds journalism, supports voting, women's rights and veterans, and enjoys podcasts, fiction and TV with his wife.",
+      "mots_cles": [
+        "modest lifestyle",
+        "philanthropy",
+        "journalism",
+        "charity",
+        "veterans",
+        "women's rights",
+        "nerd",
+        "doing good"
+      ],
+      "texte": "“One could argue that Craig Newmark, with his simple-minded stubbornness and refusal to innovate, made himself billions,” said one expert. Nonetheless, he is said to live a modest life, still contributes to various charities, and has started to put money back into journalism, something he has disrupted. This self-described “full-on nerd” has said in interviews he still believes he is doing some good in society, it’s just doing good has been good for him, too. He has helped empower people to vote, worked to improve women’s rights, helped veterans, and donated money all over the place. When he’s not having meetings and doing work stuff, he said he enjoys listening to podcasts and reading fiction, as well as watching TV with his wife."
+    },
+    {
+      "id": 17,
+      "debut": 490.55,
+      "fin": 523.69,
+      "temps_estime": false,
+      "titre": "Giving up potential wealth",
+      "resume": "Newmark says that by monetizing Craigslist as he did in 1999 he gave away 90 percent or more of his potential net worth. He wanted small businesses to keep their money, though the narrator notes he still earned plenty.",
+      "mots_cles": [
+        "monetization 1999",
+        "90% of potential net worth",
+        "classified fees",
+        "small business",
+        "business model",
+        "generosity"
+      ],
+      "texte": "“By monetizing Craigslist the way I did in 1999, I probably gave away already 90% or more of my potential net worth,” he said in another interview. He added, “The rationale is that if you’re a small businessman trying to put food on the table, I’d like you to keep the 100 bucks or whatever for a classified rather than me taking it and maybe giving back someday a buck.” Well, he didn’t need to take the 100 bucks from the little guy and it didn’t matter in terms of how much money he would make. He still made enough by anyone’s standards and he didn’t have to change the business model as the company was his."
+    },
+    {
+      "id": 18,
+      "debut": 523.69,
+      "fin": 546.11,
+      "temps_estime": false,
+      "titre": "Disputed net worth",
+      "resume": "Newmark calls the $1.6 billion figure a huge overestimate and says he is worth around $400 million, and that revenue is lower than experts claim. He declines to comment on money, leaving the audience to decide whom to believe.",
+      "mots_cles": [
+        "net worth",
+        "$400 million",
+        "$1.6 billion",
+        "overestimation",
+        "revenue dispute",
+        "experts",
+        "no comment"
+      ],
+      "texte": "As for the 1.6 billion he is said to be worth, he has said on record that this figure is a huge overestimation. He said he’s worth more in the region of $400 million, and also said the site revenue isn’t as much as some so-called experts say. Saying that, when other media has reached out to him to talk about money he has declined to comment. Do you believe him or the experts talking about him, that is the question?"
+    },
+    {
+      "id": 19,
+      "debut": 546.11,
+      "fin": 591.24,
+      "temps_estime": false,
+      "titre": "Customer service and death as exit strategy",
+      "resume": "Newmark says it has never been only about money and that he is committed to customer service for life, calling death his exit strategy. The final line spans a long silent stretch in the captions.",
+      "mots_cles": [
+        "customer service",
+        "exit strategy",
+        "quote",
+        "commitment",
+        "Newmark",
+        "not about the cash"
+      ],
+      "texte": "He maintains it has never just been about the cash, once telling a crowd at an event. “I am committed to customer service for the rest of my life. Death is my exit strategy.”"
+    },
+    {
+      "id": 20,
+      "debut": 591.24,
+      "fin": 602.38,
+      "temps_estime": false,
+      "titre": "Closing questions and outro",
+      "resume": "The narrator asks how much viewers think Newmark is worth and how much Craigslist makes. He promotes the show Who Owns The Internet? and asks viewers to like, share and subscribe.",
+      "mots_cles": [
+        "outro",
+        "audience question",
+        "Who Owns The Internet",
+        "subscribe",
+        "call to action",
+        "closing"
+      ],
+      "texte": "How much do you think he is worth? How much does Craigslist make in your opinion? Also, be sure to check out our other show Who Owns The Internet? Thanks for watching, and as always, don’t forget to like, share and subscribe. See you next time."
+    }
+  ]
+}
